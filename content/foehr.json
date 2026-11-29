@@ -1,75 +1,75 @@
 {
- "stand": "2026-11-22",
+ "stand": "2026-11-29",
  "items": [
   {
-   "datum": "2026-11-28",
+   "datum": "2026-11-29",
    "bis": "2026-11-29",
    "titel": {
-    "de": "Adventsmarkt im Haus des Gastes in Nieblum",
-    "en": "Advent market at the Haus des Gastes in Nieblum"
+    "de": "Adventsmärkte in Wrixum und Nieblum: letzter Tag",
+    "en": "Advent markets in Wrixum and Nieblum: last day"
    },
    "text": {
-    "de": "Am letzten November-Wochenende öffnet in Nieblum der Adventsmarkt im Haus des Gastes, jeweils von 12 bis 17 Uhr. Am Sonntag, 29.11., findet außerdem ein Weihnachtsmarkt im Forst in Wrixum statt.",
-    "en": "The Advent market opens at the Haus des Gastes in Nieblum on the last weekend of November, from 12 to 5 pm on both days. On Sunday, 29 November, there is also a Christmas market at the Forst in Wrixum."
+    "de": "Heute, am 29.11., findet von 11 bis 16 Uhr der Weihnachtsmarkt im Forst in Wrixum statt. Gegen 15 Uhr schaut der Weihnachtsmann vorbei. Der Adventsmarkt im Haus des Gastes in Nieblum hat heute noch von 12 bis 17 Uhr geöffnet.",
+    "en": "Today, 29 November, the Christmas market in the Forst in Wrixum runs from 11 am to 4 pm. Santa Claus is expected around 3 pm. The Advent market at the Haus des Gastes in Nieblum is also open today until 5 pm."
    },
    "quelle": "https://www.foehr.de/jahreswechsel",
-   "quelle_name": "foehr.de"
+   "quelle_name": "Föhr Tourismus (foehr.de)"
+  },
+  {
+   "datum": "2026-11-26",
+   "bis": "2027-01-03",
+   "titel": {
+    "de": "HüttenZauber: Glühweinhütte am Südstrand",
+    "en": "HüttenZauber: mulled wine hut at Südstrand"
+   },
+   "text": {
+    "de": "Die Glühweinhütte am Südstrand in Wyk ist bis zum 3. Januar donnerstags bis sonntags von 15 bis 19 Uhr geöffnet. Zusätzlich gibt es Öffnungszeiten am 25. und 26.12. Am 24.12., 29.12. und 31.12. bleibt sie geschlossen.",
+    "en": "The mulled wine hut at Südstrand in Wyk is open Thursday to Sunday from 3 to 7 pm until 3 January. It also opens on 25 and 26 December. It is closed on 24, 29 and 31 December."
+   },
+   "quelle": "https://www.foehr.de/huettenzauber-2026",
+   "quelle_name": "Föhr Tourismus (foehr.de)"
   },
   {
    "datum": "2026-12-05",
    "bis": "2026-12-06",
    "titel": {
-    "de": "Weihnachtsmarkt im Friesen-Museum",
-    "en": "Christmas market at the Friesen-Museum"
+    "de": "Festlicher Adventsmarkt im Friesen-Museum",
+    "en": "Festive Advent market at the Friesen Museum"
    },
    "text": {
-    "de": "Das Friesen-Museum in Wyk lädt am ersten Dezember-Wochenende zum Weihnachtsmarkt ein. Es gibt Kaffee, Kuchen und Punsch, geöffnet ist am Samstag und Sonntag von 11 bis 18 Uhr.",
-    "en": "The Friesen-Museum in Wyk invites you to its Christmas market on the first weekend of December. Coffee, cake and punch are served, and it is open on Saturday and Sunday from 11 am to 6 pm."
+    "de": "Am 5. und 6. Dezember öffnen die historischen Gebäude und das Außengelände des Friesen-Museums in Wyk für den Adventsmarkt, täglich von 11 bis 18 Uhr. Über 40 Handwerker und Kunstschaffende bieten ihre Waren an, dazu gibt es Kaffee, Kuchen und Punsch. Der Eintritt ist frei.",
+    "en": "On 5 and 6 December the historic buildings and grounds of the Friesen Museum in Wyk host the Advent market, daily from 11 am to 6 pm. More than 40 craftspeople and artists offer their wares, along with coffee, cake and punch. Admission is free."
    },
-   "quelle": "https://weihnachtsmarkt-magazin.de/maerkte/foehr-friesenmuseum/",
-   "quelle_name": "Weihnachtsmarkt Magazin"
+   "quelle": "https://www.moin.de/norddeutschland/nordsee/weihnachtsmaerkte-foehr-amrum-pellworm-faehre-id300897099.html",
+   "quelle_name": "moin.de"
   },
   {
-   "datum": "2026-12-04",
-   "bis": "2026-12-05",
+   "datum": "2026-12-13",
+   "bis": "2026-12-13",
    "titel": {
-    "de": "Musical Dinner im Upstalsboom Wyk",
-    "en": "Musical Dinner at the Upstalsboom Wyk"
+    "de": "Kleiner Weihnachtsmarkt im Wyker Gewerbegebiet",
+    "en": "Small Christmas market in Wyk"
    },
    "text": {
-    "de": "Im Upstalsboom Hotel in Wyk gibt es zwei Musical-Abende mit Menü, jeweils um 19 Uhr. Am 4.12. läuft ein MAMMA-MIA-Special, am 5.12. folgt das Original-Programm eines Hamburger Musical-Ensembles.",
-    "en": "The Upstalsboom Hotel in Wyk hosts two musical dinner evenings, both starting at 7 pm. A MAMMA MIA! special is on 4 December, and the original programme by a Hamburg musical ensemble follows on 5 December."
+    "de": "Am 13. Dezember von 14 bis 17 Uhr laden die Gebäude im Kohharder Weg 20 und 20a in Wyk zum Weihnachtsmarkt ein. Aussteller von der Insel zeigen ihre Produkte, draußen gibt es Punsch, Wurst vom Grill und Weihnachtsbäume.",
+    "en": "On 13 December from 2 to 5 pm, the buildings at Kohharder Weg 20 and 20a in Wyk host a Christmas market. Island exhibitors present their products, and outside there is punch, grilled sausages and Christmas trees for sale."
    },
-   "quelle": "https://www.upstalsboom-wyk.de/en/culture/events",
-   "quelle_name": "Upstalsboom Wyk auf Föhr"
+   "quelle": "https://www.nordseetourismus.de/kleiner-weihnachtsmarkt",
+   "quelle_name": "Nordsee-Tourismus"
   },
   {
-   "datum": "2026-11-22",
-   "bis": "2026-12-12",
-   "titel": {
-    "de": "Fährfahrplan Dagebüll–Föhr: aktueller Plan gilt bis 12. Dezember",
-    "en": "Dagebüll–Föhr ferry: current timetable valid until 12 December"
-   },
-   "text": {
-    "de": "Der veröffentlichte Fahrplan der W.D.R. reicht bis zum 12. Dezember 2026, ab dem 13. Dezember beginnt ein neuer Fahrplanzeitraum. Bei Wind und Niedrigwasser kann es kurzfristig zu Änderungen kommen, daher vor der Überfahrt bitte auf faehre.de nachsehen.",
-    "en": "The published W.D.R. timetable runs until 12 December 2026, and a new timetable period starts on 13 December. Wind and low water can cause short-notice changes, so please check faehre.de before you travel."
-   },
-   "quelle": "https://www.faehre-nordfriesland.de/en/foehr/",
-   "quelle_name": "Fähre Nordfriesland"
-  },
-  {
-   "datum": "2026-11-25",
+   "datum": "2026-12-13",
    "bis": "",
    "titel": {
-    "de": "Wattführungen und Vorträge der Schutzstation Wattenmeer",
-    "en": "Mudflat tours and talks with Schutzstation Wattenmeer"
+    "de": "Neuer Fährfahrplan ab 13. Dezember",
+    "en": "New ferry timetable from 13 December"
    },
    "text": {
-    "de": "Die Schutzstation Wattenmeer auf Föhr bietet auch im Winter Wattwanderungen und Führungen an, zum Beispiel am 25.11., 27.11., 29.11. und 2.12. Die Terminübersicht mit Uhrzeiten und Angeboten steht auf der Website der Station.",
-    "en": "Schutzstation Wattenmeer on Föhr offers mudflat walks and guided tours in winter too, for example on 25, 27 and 29 November and 2 December. The station's website lists the dates, times and available tours."
+    "de": "Mit dem Fahrplanwechsel am 13.12. ändert die W.D.R. ihre Verbindungen zwischen Dagebüll, Föhr und Amrum. Einige Direktfähren entfallen, die Abfahrt um 13 Uhr ab Dagebüll legt zunächst auf Föhr an. Von dort geht es um 13.55 Uhr weiter nach Amrum. Den vollständigen Plan gibt es auf der Website der Reederei.",
+    "en": "The W.D.R. changes its Dagebüll, Föhr and Amrum connections with the timetable change on 13 December. Some direct ferries are dropped, and the 1 pm departure from Dagebüll now calls at Föhr first. From there, a ferry continues to Amrum at 1:55 pm. The full timetable is available on the ferry company's website."
    },
-   "quelle": "https://www.schutzstation-wattenmeer.de/unsere-stationen/foehr/veranstaltungen-watt-erleben/",
-   "quelle_name": "Schutzstation Wattenmeer"
+   "quelle": "https://www.amrum-news.de/2026/11/27/weniger-direktfaehren-laengere-ueberfahrten/",
+   "quelle_name": "Amrum News"
   }
  ]
 }

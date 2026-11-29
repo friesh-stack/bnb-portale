@@ -1,61 +1,75 @@
 {
- "stand": "2026-11-28",
+ "stand": "2026-11-29",
  "items": [
   {
-   "datum": "2026-11-28",
-   "bis": "2026-12-19",
+   "datum": "2026-11-29",
+   "bis": "2026-11-30",
    "titel": {
-    "de": "Weihnachtsparade durch die Innenstadt",
-    "en": "Christmas parade through the city centre"
+    "de": "S1: Ersatzbusse zwischen Berliner Tor und Barmbek",
+    "en": "S1: Replacement buses between Berliner Tor and Barmbek"
    },
    "text": {
-    "de": "An allen Adventssamstagen zieht eine Weihnachtsparade um 14 und 17 Uhr durch die Hamburger Innenstadt. Sie startet an der Mönckebergstraße und führt Richtung Jungfernstieg. Die erste Parade ist heute, weitere folgen am 5., 12. und 19. Dezember.",
-    "en": "On every Advent Saturday a Christmas parade passes through Hamburg's city centre at 2 pm and 5 pm. It starts on Mönckebergstraße and heads towards Jungfernstieg. The first parade is today, with more on 5, 12 and 19 December."
+    "de": "Wegen Brückenbauarbeiten fährt die S1 noch bis Montagmorgen, 30. November, nicht zwischen Berliner Tor und Barmbek. Ersatzbusse bedienen Landwehr, Hasselbrook, Wandsbeker Chaussee und Friedrichsberg. Sie starten und enden an der U-Bahn-Station Lübecker Straße, die Sie vom Hauptbahnhof mit der U1 oder U3 erreichen.",
+    "en": "Due to bridge works, S1 trains are not running between Berliner Tor and Barmbek until Monday morning, 30 November. Replacement buses serve Landwehr, Hasselbrook, Wandsbeker Chaussee and Friedrichsberg. They start and end at Lübecker Straße metro station, which you can reach from the main station on the U1 or U3."
    },
-   "quelle": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/weihnachtsparaden/",
-   "quelle_name": "Hamburg Tourismus"
+   "quelle": "https://ms-aktuell.de/welt/s1-sperrung-hamburg-28-11-2026/",
+   "quelle_name": "ms-aktuell.de"
   },
   {
-   "datum": "2026-11-28",
+   "datum": "2026-12-05",
+   "bis": "2026-12-06",
+   "titel": {
+    "de": "Wochenende 5./6. Dezember: Ersatzbusse bei S2, S5 und S7",
+    "en": "Weekend of 5/6 December: replacement buses on S2, S5 and S7"
+   },
+   "text": {
+    "de": "Am Wochenende des 5. und 6. Dezember setzt die S-Bahn auf den Linien S2, S5 und S7 zwischen Altona und Sternschanze Ersatzbusse ein. Planen Sie für Fahrten zwischen diesen Stationen etwas mehr Zeit ein. Aktuelle Verbindungen finden Sie in der HVV-App.",
+    "en": "On the weekend of 5 and 6 December, replacement buses will run on lines S2, S5 and S7 between Altona and Sternschanze. Please allow a little extra time for trips between these stations. Current connections are available in the HVV app."
+   },
+   "quelle": "https://ms-aktuell.de/welt/s1-sperrung-hamburg-28-11-2026/",
+   "quelle_name": "ms-aktuell.de"
+  },
+  {
+   "datum": "2026-11-23",
    "bis": "2026-12-23",
    "titel": {
-    "de": "Weihnachtsmärkte am Jungfernstieg und Gänsemarkt",
-    "en": "Christmas markets at Jungfernstieg and Gänsemarkt"
+    "de": "Historischer Weihnachtsmarkt vor dem Rathaus",
+    "en": "Historic Christmas Market in front of City Hall"
    },
    "text": {
-    "de": "Mitten in der Innenstadt laden der Weihnachtsmarkt am Jungfernstieg und der Markt am Gänsemarkt zum Bummeln ein. Beide laufen noch bis zum 23. Dezember.",
-    "en": "In the heart of the city, the Christmas markets at Jungfernstieg and Gänsemarkt invite you to stroll and browse. Both run until 23 December."
+    "de": "Der Historische Weihnachtsmarkt auf dem Rathausmarkt läuft noch bis zum 23. Dezember und ist täglich von 11 bis 21 Uhr geöffnet. Der Markt setzt einen Schwerpunkt auf Nachhaltigkeit. Zu den Höhepunkten gehört der fliegende Weihnachtsmann.",
+    "en": "The Historic Christmas Market on Rathausmarkt runs until 23 December and is open daily from 11 am to 9 pm. It puts a special focus on sustainability. One of the highlights is the flying Santa Claus."
    },
-   "quelle": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/jahreshighlights-in-hamburg/",
+   "quelle": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092",
+   "quelle_name": "hamburg.de"
+  },
+  {
+   "datum": "2026-11-26",
+   "bis": "2026-12-23",
+   "titel": {
+    "de": "Alster-Adventfahrt ab Jungfernstieg",
+    "en": "Alster Advent cruise from Jungfernstieg"
+   },
+   "text": {
+    "de": "Bis zum 23. Dezember startet täglich um 15:30 Uhr die weihnachtliche Alster-Adventfahrt, freitags und samstags zusätzlich um 17:30 Uhr. Die Fahrt dauert etwa anderthalb Stunden und beginnt am Anleger 2 am Jungfernstieg. Anbieter ist die Alsterdampfschiffahrt e.V.",
+    "en": "Until 23 December, the festive Alster Advent cruise departs daily at 3:30 pm, with an extra departure at 5:30 pm on Fridays and Saturdays. The trip takes about an hour and a half and starts at pier 2 at Jungfernstieg. It is operated by Alsterdampfschiffahrt e.V."
+   },
+   "quelle": "https://www.hamburg-tourism.de/buchen/tickets/alster-adventfahrt/",
    "quelle_name": "Hamburg Tourismus"
   },
   {
-   "datum": "2026-11-28",
-   "bis": "2026-12-12",
+   "datum": "2026-11-29",
+   "bis": "",
    "titel": {
-    "de": "Bahn: Ersatzbusse zwischen Hauptbahnhof und Bad Oldesloe",
-    "en": "Rail: replacement buses between Hauptbahnhof and Bad Oldesloe"
+    "de": "Wetter: Ruhiger Start in die Dezemberwoche",
+    "en": "Weather: a calmer start to the December week"
    },
    "text": {
-    "de": "Bis zum 12. Dezember fallen die Regionalzüge RE8 und RE80 zwischen Hamburg Hauptbahnhof und Bad Oldesloe zeitweise aus. Stattdessen fahren Ersatzbusse. Wer Richtung Ahrensburg oder Bad Oldesloe unterwegs ist, sollte vorab die Fahrplanauskunft auf hvv.de oder in der hvv-App prüfen.",
-    "en": "Until 12 December, the regional trains RE8 and RE80 are cancelled at times between Hamburg Hauptbahnhof and Bad Oldesloe. Replacement buses run instead. If you are travelling towards Ahrensburg or Bad Oldesloe, please check the journey planner on hvv.de or in the hvv app beforehand."
+    "de": "Laut aktueller Prognose bleiben die Temperaturen nach dem Wochenende in Hamburg nahe 8 Grad. Der Regen soll sich verziehen, erwartet wird heiter bis wolkiges und überraschend trockenes Wetter. Für Spaziergänge und Marktbesuche sind warme Kleidung und feste Schuhe trotzdem eine gute Idee.",
+    "en": "According to the current forecast, temperatures in Hamburg will stay close to 8 degrees after the weekend. The rain is expected to clear, with fair to cloudy and surprisingly dry weather. Warm clothes and sturdy shoes are still a good idea for walks and market visits."
    },
-   "quelle": "https://ahrensburg-portal.de/s4-bahn-anbindungen-nach-hamburg-ausfaelle/",
-   "quelle_name": "Ahrensburg-Portal"
-  },
-  {
-   "datum": "2026-11-28",
-   "bis": "2026-11-28",
-   "titel": {
-    "de": "Flohmarkt Flohdom auf der Trabrennbahn Bahrenfeld",
-    "en": "Flohdom flea market at Trabrennbahn Bahrenfeld"
-   },
-   "text": {
-    "de": "Heute lockt der Flohmarkt auf der Trabrennbahn Bahrenfeld Schnäppchenjäger an. Der Markt beginnt schon morgens um 6 Uhr.",
-    "en": "Today the flea market at Trabrennbahn Bahrenfeld attracts bargain hunters. It opens early, at 6 am."
-   },
-   "quelle": "https://www.hamburg-travel.com/see-explore/events/events-calendar/",
-   "quelle_name": "Hamburg Tourismus (Veranstaltungskalender)"
+   "quelle": "https://www.daswetter.com/nachrichten/vorhersage/was-kann-das-hamburger-wetter-noch-nachste-woche-wird-fast-nichts-ausgelassen.html",
+   "quelle_name": "daswetter.com"
   }
  ]
 }

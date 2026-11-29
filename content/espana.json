@@ -1,105 +1,105 @@
 {
- "stand": "2026-11-22",
+ "stand": "2026-11-29",
  "items": [
   {
-   "datum": "2026-11-22",
-   "bis": "2026-11-23",
+   "datum": "2026-12-04",
+   "bis": "2026-12-08",
    "titel": {
-    "es": "Renfe: cancelada la huelga de maquinistas del 23 de noviembre",
-    "en": "Renfe: train drivers’ strike on 23 November called off",
-    "de": "Renfe: Lokführerstreik am 23. November abgesagt",
-    "fr": "Renfe : la grève des conducteurs du 23 novembre est annulée",
-    "it": "Renfe: sciopero dei macchinisti del 23 novembre revocato"
+    "es": "Paros parciales de Ouigo los días 4 y 8 de diciembre",
+    "en": "Ouigo partial strikes on 4 and 8 December",
+    "de": "Teilstreiks bei Ouigo am 4. und 8. Dezember",
+    "fr": "Grèves partielles chez Ouigo les 4 et 8 décembre",
+    "it": "Scioperi parziali di Ouigo il 4 e l’8 dicembre"
    },
    "text": {
-    "es": "El sindicato Semaf ha desconvocado la huelga prevista para el lunes 23 de noviembre tras llegar a un acuerdo con el Ministerio de Transportes y Renfe. Los trenes deberían circular con normalidad, pero conviene consultar el estado de su tren en la web de Renfe antes de salir.",
-    "en": "The Semaf union has called off the strike planned for Monday, 23 November, after reaching an agreement with the Transport Ministry and Renfe. Trains should run normally, but it is wise to check your service on the Renfe website before you set off.",
-    "de": "Die Gewerkschaft Semaf hat den für Montag, den 23. November geplanten Streik nach einer Einigung mit dem Verkehrsministerium und Renfe abgesagt. Die Züge sollten normal fahren. Prüfen Sie vor der Abreise trotzdem Ihre Verbindung auf der Renfe-Website.",
-    "fr": "Le syndicat Semaf a annulé la grève prévue le lundi 23 novembre après un accord avec le ministère des Transports et la Renfe. Les trains devraient circuler normalement, mais mieux vaut vérifier votre trajet sur le site de la Renfe avant de partir.",
-    "it": "Il sindacato Semaf ha revocato lo sciopero previsto per lunedì 23 novembre dopo un accordo con il Ministero dei Trasporti e Renfe. I treni dovrebbero circolare regolarmente, ma conviene controllare la propria corsa sul sito di Renfe prima di partire."
+    "es": "Ouigo tiene convocados paros parciales el 4 y el 8 de diciembre, en pleno puente. Según un medio, los horarios definitivos aún no estaban cerrados, y otro apunta a franjas de 6:00 a 12:00 y de 18:00 a 23:59. Conviene comprobar el estado de su billete antes de viajar.",
+    "en": "Ouigo has partial strikes called for 4 and 8 December, right in the holiday weekend. One outlet said the final hours were not yet set, another points to windows of 06:00–12:00 and 18:00–23:59. Please check your ticket status before travelling.",
+    "de": "Ouigo hat für den 4. und 8. Dezember Teilstreiks angekündigt, mitten im verlängerten Feiertagswochenende. Ein Medium nennt noch keine endgültigen Zeiten, ein anderes spricht von 6:00–12:00 und 18:00–23:59 Uhr. Bitte prüfen Sie vor der Reise den Status Ihres Tickets.",
+    "fr": "Ouigo a annoncé des grèves partielles les 4 et 8 décembre, en plein pont. Selon un média, les horaires définitifs n’étaient pas encore fixés, un autre évoque les plages 6h00–12h00 et 18h00–23h59. Vérifiez l’état de votre billet avant de voyager.",
+    "it": "Ouigo ha indetto scioperi parziali il 4 e l’8 dicembre, in pieno ponte. Secondo una testata gli orari definitivi non erano ancora fissati, un’altra indica le fasce 6:00–12:00 e 18:00–23:59. Controllate lo stato del biglietto prima di partire."
    },
-   "quelle": "https://www.eldebate.com/economia/20261120/semaf-desconvoca-huelga-maquinistas-dia-23-alcanzar-acuerdo-transportes-renfe_483131.html",
-   "quelle_name": "El Debate"
+   "quelle": "https://www.que.es/2026/10/27/huelga-trenes-renfe-ouigo-fechas/",
+   "quelle_name": "Qué.es"
   },
   {
-   "datum": "2026-11-21",
-   "bis": "2026-11-29",
-   "titel": {
-    "es": "Feriarte 2026 en IFEMA Madrid",
-    "en": "Feriarte 2026 at IFEMA Madrid",
-    "de": "Feriarte 2026 im IFEMA Madrid",
-    "fr": "Feriarte 2026 à l’IFEMA Madrid",
-    "it": "Feriarte 2026 all’IFEMA di Madrid"
-   },
-   "text": {
-    "es": "La feria de arte y antigüedades Feriarte se celebra en IFEMA Madrid, en el Campo de las Naciones, hasta el 29 de noviembre. Una buena ocasión para ver piezas exclusivas durante su estancia en la capital.",
-    "en": "The Feriarte art and antiques fair is on at IFEMA Madrid in the Campo de las Naciones until 29 November. It is a good chance to see exclusive pieces while you are in the capital.",
-    "de": "Die Kunst- und Antiquitätenmesse Feriarte findet noch bis zum 29. November im IFEMA Madrid im Campo de las Naciones statt. Eine schöne Gelegenheit, während des Hauptstadtbesuchs besondere Stücke zu entdecken.",
-    "fr": "Le salon d’art et d’antiquités Feriarte se tient à l’IFEMA Madrid, au Campo de las Naciones, jusqu’au 29 novembre. Une belle occasion de découvrir des pièces exclusives pendant votre séjour dans la capitale.",
-    "it": "La fiera d’arte e antiquariato Feriarte si tiene all’IFEMA di Madrid, al Campo de las Naciones, fino al 29 novembre. Una bella occasione per ammirare pezzi esclusivi durante il soggiorno nella capitale."
-   },
-   "quelle": "https://www.laguiago.com/madrid/que-hacer-madrid-fin-de-semana-20-22-noviembre/",
-   "quelle_name": "LaGuiaGO"
-  },
-  {
-   "datum": "2026-11-27",
-   "bis": "2026-12-31",
-   "titel": {
-    "es": "Mercadillo de Navidad en la Plaza Mayor de Madrid",
-    "en": "Christmas market on Madrid’s Plaza Mayor",
-    "de": "Weihnachtsmarkt auf der Plaza Mayor in Madrid",
-    "fr": "Marché de Noël sur la Plaza Mayor de Madrid",
-    "it": "Mercatino di Natale in Plaza Mayor a Madrid"
-   },
-   "text": {
-    "es": "El tradicional mercadillo navideño de la Plaza Mayor abre el 27 de noviembre y permanece hasta el 31 de diciembre. Entre semana abre de 10 a 21 h; viernes y fines de semana, hasta las 22 h.",
-    "en": "The traditional Christmas market on the Plaza Mayor opens on 27 November and runs until 31 December. It is open from 10 am to 9 pm on weekdays, and until 10 pm on Fridays and weekends.",
-    "de": "Der traditionelle Weihnachtsmarkt auf der Plaza Mayor öffnet am 27. November und läuft bis zum 31. Dezember. Er ist werktags von 10 bis 21 Uhr geöffnet, freitags und am Wochenende bis 22 Uhr.",
-    "fr": "Le traditionnel marché de Noël de la Plaza Mayor ouvre le 27 novembre et dure jusqu’au 31 décembre. Il est ouvert de 10 h à 21 h en semaine, et jusqu’à 22 h le vendredi et le week-end.",
-    "it": "Il tradizionale mercatino di Natale di Plaza Mayor apre il 27 novembre e resta aperto fino al 31 dicembre. Nei giorni feriali è aperto dalle 10 alle 21, il venerdì e nel fine settimana fino alle 22."
-   },
-   "quelle": "https://viajes.nationalgeographic.com.es/a/llega-navidad-espana-estos-son-mejores-mercados-navidenos-2023_13388",
-   "quelle_name": "National Geographic Viajes"
-  },
-  {
-   "datum": "2026-11-27",
+   "datum": "2026-11-28",
    "bis": "2026-12-23",
    "titel": {
     "es": "Fira de Santa Llúcia en Barcelona",
-    "en": "Fira de Santa Llúcia in Barcelona",
-    "de": "Fira de Santa Llúcia in Barcelona",
+    "en": "Santa Llúcia Christmas Fair in Barcelona",
+    "de": "Weihnachtsmarkt Fira de Santa Llúcia in Barcelona",
     "fr": "Fira de Santa Llúcia à Barcelone",
     "it": "Fira de Santa Llúcia a Barcellona"
    },
    "text": {
-    "es": "El mercadillo navideño más antiguo de Barcelona, que se celebra desde 1786, abre el 27 de noviembre y dura hasta el 23 de diciembre. Se encuentra en la avenida de la Catedral.",
-    "en": "Barcelona’s oldest Christmas market, held since 1786, opens on 27 November and runs until 23 December. You will find it on the Avinguda de la Catedral.",
-    "de": "Barcelonas ältester Weihnachtsmarkt, der seit 1786 stattfindet, öffnet am 27. November und läuft bis zum 23. Dezember. Er befindet sich an der Avenida de la Catedral.",
-    "fr": "Le plus ancien marché de Noël de Barcelone, organisé depuis 1786, ouvre le 27 novembre et dure jusqu’au 23 décembre. Il se tient sur l’avenue de la Cathédrale.",
-    "it": "Il più antico mercatino di Natale di Barcellona, che si tiene dal 1786, apre il 27 novembre e dura fino al 23 dicembre. Si trova lungo l’avenida de la Catedral."
+    "es": "El histórico mercado navideño frente a la Catedral abrió el 28 de noviembre y sigue hasta el 23 de diciembre. Hay figuras de belén, artesanía y productos de tradición catalana. Un buen plan para la mañana, antes de pasear entre luces y escaparates.",
+    "en": "The historic Christmas market in front of the Cathedral opened on 28 November and runs until 23 December. You will find nativity figures, crafts and Catalan traditional items. A nice morning plan before strolling past the lights and shop windows.",
+    "de": "Der traditionsreiche Weihnachtsmarkt vor der Kathedrale hat am 28. November eröffnet und läuft bis zum 23. Dezember. Es gibt Krippenfiguren, Kunsthandwerk und katalanische Traditionsartikel. Ein schöner Vormittagsplan, bevor es abends zu Lichtern und Schaufenstern geht.",
+    "fr": "Le marché de Noël historique devant la cathédrale a ouvert le 28 novembre et dure jusqu’au 23 décembre. On y trouve des santons de crèche, de l’artisanat et des produits traditionnels catalans. Idéal pour une matinée, avant de flâner parmi les lumières.",
+    "it": "Lo storico mercatino davanti alla Cattedrale ha aperto il 28 novembre e prosegue fino al 23 dicembre. Si trovano figure del presepe, artigianato e prodotti della tradizione catalana. Ottimo per la mattina, prima di una passeggiata tra luci e vetrine."
    },
-   "quelle": "https://viajes.nationalgeographic.com.es/a/llega-navidad-espana-estos-son-mejores-mercados-navidenos-2023_13388",
-   "quelle_name": "National Geographic Viajes"
+   "quelle": "https://www.fotocasa.es/fotocasa-life/curiosidades/eventos-de-diciembre-2026/",
+   "quelle_name": "Fotocasa"
   },
   {
-   "datum": "2026-11-07",
-   "bis": "2026-12-22",
+   "datum": "2026-11-29",
+   "bis": "2026-12-31",
    "titel": {
-    "es": "Feria del Belén en Sevilla",
-    "en": "Nativity Scene Fair in Seville",
-    "de": "Krippenmarkt (Feria del Belén) in Sevilla",
-    "fr": "Foire de la crèche (Feria del Belén) à Séville",
-    "it": "Fiera del Presepe (Feria del Belén) a Siviglia"
+    "es": "Navidad en Madrid: mercado de la Plaza Mayor y novedades de luces",
+    "en": "Christmas in Madrid: Plaza Mayor market and new lights",
+    "de": "Weihnachten in Madrid: Markt an der Plaza Mayor und neue Lichter",
+    "fr": "Noël à Madrid : marché de la Plaza Mayor et nouvelles lumières",
+    "it": "Natale a Madrid: mercatino in Plaza Mayor e nuove luci"
    },
    "text": {
-    "es": "La tradicional Feria del Belén se instala en la avenida de la Constitución de Sevilla y se puede visitar hasta el 22 de diciembre. Un buen plan para ambientarse en la Navidad andaluza.",
-    "en": "The traditional Feria del Belén is set up on Seville’s Avenida de la Constitución and can be visited until 22 December. A nice way to get into the Andalusian Christmas spirit.",
-    "de": "Die traditionelle Feria del Belén steht an der Avenida de la Constitución in Sevilla und kann bis zum 22. Dezember besucht werden. Eine schöne Gelegenheit, sich auf die andalusische Weihnachtszeit einzustimmen.",
-    "fr": "La traditionnelle Feria del Belén s’installe sur l’avenue de la Constitution à Séville et se visite jusqu’au 22 décembre. Une belle façon de se plonger dans l’ambiance de Noël andalouse.",
-    "it": "La tradizionale Feria del Belén si tiene lungo l’avenida de la Constitución a Siviglia e si può visitare fino al 22 dicembre. Un bel modo per entrare nell’atmosfera natalizia andalusa."
+    "es": "El mercado de Navidad de la Plaza Mayor tiene 104 casetas con figuras de belén, adornos y juguetes, y está previsto hasta el 31 de diciembre. Este año destaca un árbol de 37 metros en la Puerta del Sol. La Navideña de la plaza de España se prolonga hasta el 7 de enero.",
+    "en": "The Plaza Mayor Christmas market has 104 stalls with nativity figures, decorations and toys, and is planned to run until 31 December. This year’s highlights include a 37-metre tree at Puerta del Sol. La Navideña at Plaza de España continues until 7 January.",
+    "de": "Der Weihnachtsmarkt an der Plaza Mayor hat 104 Buden mit Krippenfiguren, Schmuck und Spielzeug und ist bis zum 31. Dezember geplant. Neu in diesem Jahr ist ein 37 Meter hoher Baum an der Puerta del Sol. La Navideña an der Plaza de España läuft bis zum 7. Januar.",
+    "fr": "Le marché de Noël de la Plaza Mayor compte 104 stands de santons, décorations et jouets, prévu jusqu’au 31 décembre. Parmi les nouveautés : un sapin de 37 mètres à la Puerta del Sol. La Navideña de la Plaza de España se poursuit jusqu’au 7 janvier.",
+    "it": "Il mercatino di Natale di Plaza Mayor conta 104 casette con figure del presepe, decorazioni e giocattoli ed è previsto fino al 31 dicembre. Tra le novità, un albero di 37 metri a Puerta del Sol. La Navideña di Plaza de España continua fino al 7 gennaio."
    },
-   "quelle": "https://gastronomiaymoda.com/mercadillos-navidad-2026-espana-fechas-ciudades/",
-   "quelle_name": "Gastronomía y Moda"
+   "quelle": "https://www.fotocasa.es/fotocasa-life/curiosidades/eventos-de-diciembre-2026/",
+   "quelle_name": "Fotocasa"
+  },
+  {
+   "datum": "2026-12-04",
+   "bis": "2026-12-08",
+   "titel": {
+    "es": "Catedral de Sevilla: visita limitada del 4 al 8 de diciembre",
+    "en": "Seville Cathedral: limited visits 4–8 December",
+    "de": "Kathedrale von Sevilla: eingeschränkte Besuche vom 4. bis 8. Dezember",
+    "fr": "Cathédrale de Séville : visites limitées du 4 au 8 décembre",
+    "it": "Cattedrale di Siviglia: visite limitate dal 4 all’8 dicembre"
+   },
+   "text": {
+    "es": "Según la web oficial de la Catedral, del 4 al 7 de diciembre la visita se limita a la Giralda y a una exposición vinculada a un congreso de hermandades. El 8 de diciembre no hay visita cultural. Si lo tiene en su lista, planifique otro día.",
+    "en": "According to the Cathedral’s official website, from 4 to 7 December visits are limited to the Giralda and an exhibition tied to a brotherhoods congress. There is no cultural visit on 8 December. If it is on your list, plan another day.",
+    "de": "Laut offizieller Website der Kathedrale ist der Besuch vom 4. bis 7. Dezember auf die Giralda und eine Ausstellung zu einem Bruderschaftskongress beschränkt. Am 8. Dezember gibt es keine Kulturbesichtigung. Planen Sie Ihren Besuch am besten für einen anderen Tag.",
+    "fr": "Selon le site officiel de la cathédrale, du 4 au 7 décembre la visite se limite à la Giralda et à une exposition liée à un congrès de confréries. Le 8 décembre, il n’y a pas de visite culturelle. Prévoyez plutôt un autre jour.",
+    "it": "Secondo il sito ufficiale della Cattedrale, dal 4 al 7 dicembre la visita è limitata alla Giralda e a una mostra legata a un congresso di confraternite. L’8 dicembre non c’è visita culturale. Meglio pianificare un altro giorno."
+   },
+   "quelle": "https://estonoesloquepareze.com/que-ver-espana-diciembre/",
+   "quelle_name": "Esto no es lo que parece"
+  },
+  {
+   "datum": "2026-12-01",
+   "bis": "2027-01-06",
+   "titel": {
+    "es": "Mercadillo navideño de San Sebastián desde el 1 de diciembre",
+    "en": "San Sebastián Christmas market from 1 December",
+    "de": "Weihnachtsmarkt in San Sebastián ab 1. Dezember",
+    "fr": "Marché de Noël de Saint-Sébastien dès le 1er décembre",
+    "it": "Mercatino di Natale di San Sebastián dal 1° dicembre"
+   },
+   "text": {
+    "es": "El mercadillo navideño se instala junto al río Urumea y la plaza Ramón Labayen del 1 de diciembre al 6 de enero. La tradicional Feria de Santo Tomás se celebra el lunes 21 de diciembre.",
+    "en": "The Christmas market is set up beside the Urumea river and Plaza Ramón Labayen from 1 December to 6 January. The traditional Santo Tomás fair takes place on Monday 21 December.",
+    "de": "Der Weihnachtsmarkt steht vom 1. Dezember bis zum 6. Januar am Fluss Urumea und an der Plaza Ramón Labayen. Die traditionelle Feria de Santo Tomás findet am Montag, 21. Dezember, statt.",
+    "fr": "Le marché de Noël s’installe près du fleuve Urumea et de la place Ramón Labayen du 1er décembre au 6 janvier. La traditionnelle Feria de Santo Tomás a lieu le lundi 21 décembre.",
+    "it": "Il mercatino di Natale è allestito vicino al fiume Urumea e a Plaza Ramón Labayen dal 1° dicembre al 6 gennaio. La tradizionale Feria de Santo Tomás si svolge lunedì 21 dicembre."
+   },
+   "quelle": "https://www.laguiago.com/espana/las-mejores-ciudades-de-espana-para-vivir-la-navidad-en-2026-luces-mercados-y-planes-imprescindibles/",
+   "quelle_name": "LaGuiaGO"
   }
  ]
 }

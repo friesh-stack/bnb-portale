@@ -1,75 +1,75 @@
 {
- "stand": "2026-11-28",
+ "stand": "2026-11-29",
  "items": [
   {
    "datum": "2026-11-28",
    "bis": "2027-01-03",
    "titel": {
-    "de": "Warnemünder Weihnachts- und Neujahrsmarkt startet",
-    "en": "Warnemünde Christmas and New Year Market opens"
+    "de": "Warnemünder Weihnachts- und Neujahrsmarkt auf dem Kirchenplatz",
+    "en": "Warnemünde Christmas and New Year market on Kirchenplatz"
    },
    "text": {
-    "de": "Heute öffnet der Markt auf dem Kirchenplatz in Warnemünde und läuft bis zum 3. Januar. Zur Eröffnung wird der Weihnachtsmann erwartet, und die Kindereisenbahn nimmt ihren Betrieb wieder auf. Bis zum 19. Dezember ist der Markt in der Regel mittwochs bis sonntags geöffnet, vom 21. Dezember an wieder täglich.",
-    "en": "The market on Warnemünde's Kirchenplatz opens today and runs until 3 January. Father Christmas is expected at the opening, and the children's railway starts running again. Until 19 December the market is usually open Wednesday to Sunday, and daily from 21 December."
+    "de": "Der kleine Markt im Zentrum von Warnemünde hat am 28. November eröffnet und läuft bis zum 3. Januar 2027. Bis zum 15. Dezember ist er von Mittwoch bis Sonntag ab 11 Uhr geöffnet, montags und dienstags bleibt er geschlossen. Danach ist täglich geöffnet.",
+    "en": "The small market in the centre of Warnemünde opened on 28 November and runs until 3 January 2027. Until 15 December it is open Wednesday to Sunday from 11 am and closed on Mondays and Tuesdays. After that it opens daily."
    },
-   "quelle": "https://der-warnemuender.de/dwmnewslesen,Nordmanntanne-aus-Gehlsdorf-schmueckt-den-Warnemuender-Kirchenplatz,showNews-10983.html",
-   "quelle_name": "Der Warnemünder"
+   "quelle": "https://www.ostsee.de/warnemuende/veranstaltungen.php",
+   "quelle_name": "ostsee.de"
   },
   {
    "datum": "2026-11-28",
-   "bis": "2026-11-29",
+   "bis": "2027-01-09",
    "titel": {
-    "de": "Weihnachtsmärkte auf Rügen: Putgarten, Göhren und Bergen",
-    "en": "Christmas markets on Rügen: Putgarten, Göhren and Bergen"
+    "de": "Inselglitzern: Winterlichter auf Usedom",
+    "en": "Inselglitzern: winter lights on Usedom"
    },
    "text": {
-    "de": "Am Wochenende (28. und 29. November) gibt es auf Rügen mehrere kleine Märkte. Der Rügenhof in Putgarten lockt mit Tannenwald, Stockbrot am Feuer und Live-Musik. In Göhren und Bergen auf Rügen gibt es Marktstände, Essen und Unterhaltung.",
-    "en": "Several small Christmas markets take place on Rügen this weekend (28 and 29 November). The Rügenhof in Putgarten offers a fir forest, bread on a stick over the fire and live music. Göhren and Bergen auf Rügen have market stalls, food and entertainment."
+    "de": "Seit dem 28. November bringt Inselglitzern winterliche Lichtstimmung auf die Insel Usedom, unter anderem nach Zinnowitz. Geplant sind Lichtinstallationen, beleuchtete Wege und winterliche Spaziergänge. Die Aktion läuft bis zum 9. Januar 2027.",
+    "en": "Since 28 November, Inselglitzern has been bringing winter lights to Usedom, including Zinnowitz. Light installations, illuminated paths and winter walks are planned. The event runs until 9 January 2027."
    },
-   "quelle": "https://www.treffpunkt-ostsee.de/ostsee/veranstaltungen/weihnachtsmarkt-weihnachtsmaerkte-mecklenburg-vorpommern.php",
-   "quelle_name": "Treffpunkt Ostsee"
+   "quelle": "https://www.zinnowitz-hotel.de/de/events-kultur/",
+   "quelle_name": "Hotel am Kurpark Zinnowitz"
   },
   {
-   "datum": "2026-11-28",
-   "bis": "2026-11-29",
+   "datum": "2026-12-04",
+   "bis": "2026-12-06",
    "titel": {
-    "de": "Weihnachtsmarkt vor der Ahlbecker Seebrücke",
-    "en": "Christmas market in front of Ahlbeck Pier"
+    "de": "Weihnachtsmarkt in Bergen auf Rügen",
+    "en": "Christmas market in Bergen auf Rügen"
    },
    "text": {
-    "de": "Auf Usedom findet vor der historischen Seebrücke in Ahlbeck noch bis Sonntag, 29. November, ein Weihnachtsmarkt statt. Ein Besuch lässt sich gut mit einem Winterspaziergang an der Promenade verbinden.",
-    "en": "On Usedom, a Christmas market is held in front of the historic pier in Ahlbeck until Sunday, 29 November. It combines nicely with a winter walk along the promenade."
+    "de": "Am zweiten Adventswochenende, vom 4. bis 6. Dezember, findet der Weihnachtsmarkt in der Bergener Innenstadt statt. Auf dem Rathausvorplatz sind Karussells und Kutschfahrten angekündigt. Im Klosterhof gibt es Kunsthandwerk, Glühwein und weihnachtliche Speisen.",
+    "en": "The Christmas market in Bergen town centre takes place on the second Advent weekend, from 4 to 6 December. Carousels and carriage rides are announced for the town hall square. The monastery courtyard offers crafts, mulled wine and festive food."
    },
-   "quelle": "https://wirliebendieostsee.de/weihnachtsmaerkte-ostsee/",
-   "quelle_name": "Wir lieben die Ostsee"
+   "quelle": "https://www.ruegen-abc.de/inseltipps/veranstaltung/weihnachtsmarkt-bergen-auf-ruegen-2026",
+   "quelle_name": "Rügen ABC"
   },
   {
-   "datum": "2026-11-28",
+   "datum": "2026-11-29",
    "bis": "2026-12-12",
    "titel": {
-    "de": "Rügen: B96b bei Neu Mukran wegen Baustelle gesperrt",
-    "en": "Rügen: B96b near Neu Mukran closed for roadworks"
+    "de": "Rügen: B96b zwischen Borchtitz und Neu Mukran gesperrt",
+    "en": "Rügen: B96b closed between Borchtitz and Neu Mukran"
    },
    "text": {
-    "de": "Die B96b zwischen Borchtitz und Neu Mukran ist in beiden Richtungen am Bahnübergang Nord-Rügen gesperrt. Laut ADAC-Meldung gilt die Sperrung noch bis zum 13. Dezember um 0 Uhr. Bitte etwas mehr Fahrzeit einplanen und die Umleitung beachten.",
-    "en": "The B96b between Borchtitz and Neu Mukran is closed in both directions at the Nord-Rügen level crossing. According to ADAC, the closure lasts until 0:00 on 13 December. Please allow extra travel time and follow the diversion."
+    "de": "Wegen einer Baustelle am Bahnübergang Nord-Rügen ist die B96b zwischen Borchtitz und Neu Mukran in beiden Richtungen gesperrt. Die Sperrung gilt laut ADAC bis zum 13. Dezember um 0 Uhr. Wer zum Hafen Mukran oder nach Sassnitz fährt, sollte etwas mehr Zeit einplanen.",
+    "en": "Because of roadworks at the Nord-Rügen level crossing, the B96b between Borchtitz and Neu Mukran is closed in both directions. According to ADAC the closure lasts until 0:00 on 13 December. If you are heading to Mukran port or Sassnitz, allow some extra time."
    },
    "quelle": "https://www.adac.de/verkehr/verkehrsinformationen/de/mecklenburg-vorpommern/",
    "quelle_name": "ADAC Verkehrsinformationen"
   },
   {
-   "datum": "2026-12-04",
-   "bis": "2026-12-05",
+   "datum": "2026-10-23",
+   "bis": "2027-03-31",
    "titel": {
-    "de": "Koserower Christmas Lane auf Usedom",
-    "en": "Koserow Christmas Lane on Usedom"
+    "de": "Hiddensee: Fähranleger Vitte wird erneuert",
+    "en": "Hiddensee: Vitte ferry pier under renovation"
    },
    "text": {
-    "de": "In Koserow auf Usedom findet am 4. und 5. Dezember die Christmas Lane statt. Sie beginnt am Freitag um 17 Uhr und endet am Samstag um 22 Uhr.",
-    "en": "The Christmas Lane takes place in Koserow on Usedom on 4 and 5 December. It starts on Friday at 5 pm and ends on Saturday at 10 pm."
+    "de": "Der Anleger der Versorgungsfähre im Hafen Vitte wird bis Ende März 2027 modernisiert. Die Insel Hiddensee bleibt für Gäste auch während der Bauzeit erreichbar. Ab Anfang April 2027 soll der reguläre Fährbetrieb wieder laufen.",
+    "en": "The pier for the supply ferry in Vitte harbour is being modernised until the end of March 2027. Hiddensee remains accessible to visitors throughout the works. Regular ferry operations are due to resume in early April 2027."
    },
-   "quelle": "https://www.ostsee.de/veranstaltungen/weihnachtsmaerkte.php",
-   "quelle_name": "ostsee.de"
+   "quelle": "https://www.seebad-hiddensee.de/aktuelle-faehrverbindung/",
+   "quelle_name": "Seebad Hiddensee"
   }
  ]
 }

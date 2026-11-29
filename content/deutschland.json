@@ -1,75 +1,75 @@
 {
- "stand": "2026-11-22",
+ "stand": "2026-11-29",
  "items": [
   {
-   "datum": "2026-11-25",
-   "bis": "2026-12-24",
+   "datum": "2026-11-29",
+   "bis": "2026-12-20",
    "titel": {
-    "de": "Striezelmarkt und Christkindlesmarkt starten",
-    "en": "Dresden Striezelmarkt and Nuremberg Christkindlesmarkt open"
+    "de": "Mittelalter-Advent am Schloss Strünkede in Herne",
+    "en": "Medieval Advent market at Strünkede Castle, Herne"
    },
    "text": {
-    "de": "Der Dresdner Striezelmarkt öffnet am 25. November. Der Nürnberger Christkindlesmarkt läuft vom 27. November bis 24. Dezember. Zum ersten Adventswochenende lohnt sich ein Blick auf die Öffnungszeiten vor Ort.",
-    "en": "Dresden's Striezelmarkt opens on 25 November. Nuremberg's Christkindlesmarkt runs from 27 November to 24 December. Please check the local opening hours before you go, especially around the first Advent weekend."
+    "de": "Seit dem ersten Advent verwandelt sich das Schloss Strünkede in einen Mittelalter-Weihnachtsmarkt. Es gibt Handwerkskunst, Livemusik, Gaukler und eine beleuchtete Schlossfassade. Geöffnet ist an allen vier Adventswochenenden jeweils Donnerstag bis Sonntag, der Eintritt beginnt bei 3 Euro.",
+    "en": "Since the first Advent weekend, Strünkede Castle has been turned into a medieval-style Christmas market. Visitors can expect crafts, live music, jugglers and an illuminated castle façade. It is open Thursday to Sunday on all four Advent weekends, with entry from 3 euros."
+   },
+   "quelle": "https://antenne.nrw/nrw/mittelalter-feeling-zum-1-advent-diese-burgen-und-schloesser-in-nrw-laden-zur-zeitreise-ein/",
+   "quelle_name": "ANTENNE NRW"
+  },
+  {
+   "datum": "2026-11-27",
+   "bis": "2026-12-24",
+   "titel": {
+    "de": "Nürnberger Christkindlesmarkt hat geöffnet",
+    "en": "Nuremberg Christkindlesmarkt is open"
+   },
+   "text": {
+    "de": "Der Nürnberger Christkindlesmarkt ist am 27. November gestartet und läuft bis Heiligabend. Er gehört zu den bekanntesten Weihnachtsmärkten in Deutschland und wird traditionell vom Christkind eröffnet.",
+    "en": "The Nuremberg Christkindlesmarkt opened on 27 November and runs until Christmas Eve. It is one of the best-known Christmas markets in Germany and is traditionally opened by the Christkind."
    },
    "quelle": "https://ratgeberheute.de/weihnachtsmaerkte-deutschland/",
    "quelle_name": "Ratgeber Heute"
   },
   {
-   "datum": "2026-11-26",
-   "bis": "2027-01-09",
+   "datum": "2026-12-13",
+   "bis": "2026-12-13",
    "titel": {
-    "de": "Christmas Garden: Lichterparks in Augsburg und Berlin",
-    "en": "Christmas Garden light trails in Augsburg and Berlin"
+    "de": "Münchner Krampuslauf am 13. Dezember",
+    "en": "Munich Krampus run on 13 December"
    },
    "text": {
-    "de": "Der Christmas Garden in Augsburg läuft vom 26. November 2026 bis zum 9. Januar 2027. Im Botanischen Garten Berlin ist der Lichterpark bereits seit dem 18. November geöffnet, und zwar bis zum 10. Januar 2027. Ein stimmungsvoller Abendspaziergang für kalte Tage.",
-    "en": "The Christmas Garden in Augsburg runs from 26 November 2026 to 9 January 2027. The light trail at the Berlin Botanical Garden has been open since 18 November and continues until 10 January 2027. It is a atmospheric evening stroll for cold days."
+    "de": "Am Sonntag, 13. Dezember, ziehen die Krampusse mit Masken und Glocken durch die Münchner Altstadt. Der Lauf findet von 15 bis 17 Uhr statt und zeigt die wilde Seite des Münchner Advents.",
+    "en": "On Sunday, 13 December, masked Krampus figures with bells parade through Munich's old town. The run takes place from 3 to 5 pm and shows the wilder side of Advent in Munich."
    },
-   "quelle": "https://tourism.com.de/weihnachtsmaerkte-2026-oeffnungskalender-nach-staedten-in-deutschland-und-europa",
-   "quelle_name": "tourism.com.de"
+   "quelle": "https://www.nachrichten-muenchen.com/1-advent-2026-in-muenchen-gottesdienste-kirchenmusik-und-adventskonzerte-im-ueberblick/231700/",
+   "quelle_name": "Nachrichten München"
   },
   {
-   "datum": "2026-11-14",
-   "bis": "2026-12-10",
+   "datum": "2026-12-03",
+   "bis": "2027-05-16",
    "titel": {
-    "de": "Ostfriesland: RE 1 Oldenburg–Leer mit Busersatz",
-    "en": "East Frisia: RE 1 Oldenburg–Leer replaced by buses"
+    "de": "Helmut-Newton-Schau im Museum für Fotografie Berlin",
+    "en": "Helmut Newton show at the Museum für Fotografie, Berlin"
    },
    "text": {
-    "de": "Voraussichtlich bis 10. Dezember fallen die Züge der Linie RE 1 zwischen Oldenburg Hbf und Leer aus. Die Bahn richtet einen Ersatzverkehr mit Bussen ein. Wer nach Norddeich Mole reist, sollte etwas mehr Zeit einplanen.",
-    "en": "Until about 10 December, RE 1 trains do not run between Oldenburg Hbf and Leer. Deutsche Bahn provides replacement buses. If you are travelling to Norddeich Mole, please allow some extra time."
+    "de": "Im Berliner Museum für Fotografie startet am 3. Dezember eine neue Ausstellung der Newton Foundation. Die Eröffnung ist am Abend des 2. Dezember. Zu sehen ist die Schau bis zum 16. Mai 2027.",
+    "en": "A new exhibition by the Newton Foundation starts at Berlin's Museum für Fotografie on 3 December. The opening evening is on 2 December. The show runs until 16 May 2027."
    },
-   "quelle": "https://www.juistnews.de/artikel/2026/11/13/streckensperrung-im-netz-der-deutschen-bahn",
-   "quelle_name": "Juist News"
+   "quelle": "https://www.tip-berlin.de/kultur/kunst/kunst-ausstellungen-dezember-2026-eroeffnungen/",
+   "quelle_name": "tip Berlin"
   },
   {
-   "datum": "2026-11-21",
-   "bis": "2026-12-12",
+   "datum": "2026-12-13",
+   "bis": "",
    "titel": {
-    "de": "Erfurt–Nordhausen: Busersatz an den Wochenenden",
-    "en": "Erfurt–Nordhausen: replacement buses on weekends"
+    "de": "Bahn: Hannover–Berlin ab 13. Dezember gesperrt",
+    "en": "Rail: Hannover–Berlin line closed from 13 December"
    },
    "text": {
-    "de": "Auf den Linien RE 55 und RE 56 zwischen Erfurt und Nordhausen gilt an den Wochenenden vom 21. November bis 12. Dezember ein Ersatzverkehr. Betroffen sind der 21., 22. und 29. November sowie der 5., 6. und 12. Dezember. Aktuelle Fahrpläne gibt es bei der Bahn.",
-    "en": "On the RE 55 and RE 56 lines between Erfurt and Nordhausen, replacement transport runs on weekends from 21 November to 12 December. The affected days are 21, 22 and 29 November as well as 5, 6 and 12 December. Please check the current timetable with Deutsche Bahn."
+    "de": "Mit dem neuen Fahrplanjahr ab 13. Dezember wird die Strecke zwischen Hannover und Berlin für längere Zeit gesperrt. Der Fernverkehr fährt dann über Braunschweig und Magdeburg und braucht rund 80 Minuten länger. Reisende sollten ihre Verbindung vorab prüfen und mehr Zeit einplanen.",
+    "en": "With the new timetable year from 13 December, the line between Hannover and Berlin will be closed for an extended period. Long-distance trains will be rerouted via Braunschweig and Magdeburg and take about 80 minutes longer. Travellers should check their connection in advance and allow extra time."
    },
-   "quelle": "https://regional.bahn.de/regionen/sachsen-anhalt/fahrplan/verkehrsmeldungen",
-   "quelle_name": "Deutsche Bahn Regional"
-  },
-  {
-   "datum": "2026-11-28",
-   "bis": "2027-02-21",
-   "titel": {
-    "de": "Nevin Aladağ im Sprengel Museum Hannover",
-    "en": "Nevin Aladağ at the Sprengel Museum Hannover"
-   },
-   "text": {
-    "de": "Anlässlich des Kurt Schwitters Preises 2026 zeigt das Sprengel Museum Hannover vom 28. November bis 21. Februar 2027 eine Ausstellung von Nevin Aladağ. Die Künstlerin präsentiert dabei ihre bisher persönlichste Arbeit. Ein guter Tipp für einen Kulturtag in Hannover.",
-    "en": "For the 2026 Kurt Schwitters Prize, the Sprengel Museum Hannover shows an exhibition by Nevin Aladağ from 28 November to 21 February 2027. The artist presents her most personal work to date. A good idea for a culture day in Hannover."
-   },
-   "quelle": "https://www.lifepr.de/pressemitteilung/sprengel-museum-hannover/Termine-Dezember-2026-I-Sprengel-Museum-Hannover/boxid/1077855",
-   "quelle_name": "lifePR / Sprengel Museum Hannover"
+   "quelle": "https://www.bahndampf.de/deutsche-bahn/baustellen",
+   "quelle_name": "Bahndampf"
   }
  ]
 }
