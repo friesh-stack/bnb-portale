@@ -1,75 +1,75 @@
 {
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "items": [
   {
-   "datum": "2026-11-29",
-   "bis": "",
-   "titel": {
-    "de": "Niedrigwasser: Fährzeiten zu mehreren Ostfriesischen Inseln vorab prüfen",
-    "en": "Low water: check ferry times for several East Frisian islands"
-   },
-   "text": {
-    "de": "Anhaltender Ostwind sorgt für niedrige Wasserstände im Wattenmeer. Laut Bericht verschieben sich oder entfallen einzelne Fahrten nach Langeoog, Spiekeroog und Wangerooge. Juist, Borkum und Baltrum sollen planmäßig fahren. Bitte vor der Anreise den aktuellen Fahrplan der Reederei prüfen.",
-    "en": "Persistent easterly winds are causing low water levels in the Wadden Sea. According to the report, some sailings to Langeoog, Spiekeroog and Wangerooge are shifted or cancelled. Juist, Borkum and Baltrum are reported to run as scheduled. Please check the operator's current timetable before you travel."
-   },
-   "quelle": "https://www.leinetal24.de/niedersachsen/viele-inseln-betroffen-nordsee-faehren-fallen-teilweise-aus-94612744.html",
-   "quelle_name": "leinetal24.de"
-  },
-  {
-   "datum": "2026-11-29",
-   "bis": "2026-11-29",
-   "titel": {
-    "de": "Kunsthandwerkermarkt in Nieblum auf Föhr",
-    "en": "Handicraft market in Nieblum on Föhr"
-   },
-   "text": {
-    "de": "Heute gibt es in Nieblum einen Kunsthandwerkermarkt mit handgemachten Dingen. Ein schöner Anlass für einen Bummel über die Insel an einem Adventssonntag.",
-    "en": "Today a handicraft market with handmade goods takes place in Nieblum. It is a nice reason for a stroll around the island on an Advent Sunday."
-   },
-   "quelle": "https://www.nordseetourismus.de/weihnachten-und-silvester-nordsee",
-   "quelle_name": "Nordsee-Tourismus-Service"
-  },
-  {
-   "datum": "2026-11-29",
-   "bis": "2026-11-29",
-   "titel": {
-    "de": "Adventsmarkt im Haus der Insel auf Langeoog",
-    "en": "Advent market at the Haus der Insel on Langeoog"
-   },
-   "text": {
-    "de": "Am ersten Adventswochenende lädt das Haus der Insel noch heute zum Markt ein. Es gibt Kunsthandwerk, weihnachtliche Leckereien und einen begleitenden Flohmarkt.",
-    "en": "On the first Advent weekend, the Haus der Insel is hosting its market, which is open until today. You will find handicrafts, festive treats and an accompanying flea market."
-   },
-   "quelle": "https://freizeitmonster.de/blog/weihnachtsmaerkte-norden",
-   "quelle_name": "Freizeitmonster"
-  },
-  {
-   "datum": "2026-12-03",
+   "datum": "2026-12-04",
    "bis": "2027-01-02",
    "titel": {
-    "de": "Winterzauber am Meer an der Sturmhaube auf Sylt",
-    "en": "Winter magic by the sea at the Sturmhaube on Sylt"
+    "de": "Sylter Wintermarkt startet in Westerland",
+    "en": "Sylt Winter Market opens in Westerland"
    },
    "text": {
-    "de": "Die Außenterrasse der Sturmhaube wird zum gemütlichen Weihnachtsmarkt. Laut Sylt-Seite ist er ab dem 3. Dezember donnerstags bis sonntags geöffnet, zuletzt am 2. Januar.",
-    "en": "The outdoor terrace of the Sturmhaube turns into a cosy Christmas market. According to the Sylt website, it opens Thursday to Sunday from 3 December, with the last day on 2 January."
+    "de": "Am Freitag, 4. Dezember, öffnet der Wintermarkt in der Neuen Mitte (Neue Straße 6) und läuft bis zum 2. Januar 2027. Die Eröffnung ist gegen 13:30 Uhr geplant. Am 6. Dezember kommt der Nikolaus vorbei.",
+    "en": "The winter market opens on Friday, 4 December, in the Neue Mitte (Neue Straße 6) and runs until 2 January 2027. The opening is planned for around 1:30 pm. Saint Nicholas visits on 6 December."
    },
-   "quelle": "https://www.sylt.de/veranstaltungen/weihnachtsmaerkte",
-   "quelle_name": "sylt.de"
+   "quelle": "https://sylt1.tv/sylter-wintermarkt-2026-warum-er-fuer-uns-immer-der-weihnachtsmarkt-bleibt/",
+   "quelle_name": "SYLT1"
+  },
+  {
+   "datum": "2026-12-01",
+   "bis": "2026-12-24",
+   "titel": {
+    "de": "Juist: Lebendiger Adventskalender",
+    "en": "Juist: Living Advent Calendar"
+   },
+   "text": {
+    "de": "Vom 1. bis 24. Dezember gibt es auf Juist jeden Tag eine andere Aktion. Vereine, Betriebe und Insulaner gestalten das Programm mit Musik, Geschichten und Bastelangeboten. Auch der Nikolaus kommt auf die Insel.",
+    "en": "From 1 to 24 December, Juist offers a different activity every day. Clubs, businesses and locals provide music, stories and creative workshops. Saint Nicholas will also visit the island."
+   },
+   "quelle": "https://www.lifepr.de/pressemitteilung/tourismus-agentur-nordsee-gmbh/Juist-24-Tage-unzhlige-Begegnungen-und-viel-weihnachtliche-Stimmung/boxid/1080651",
+   "quelle_name": "lifePR / Tourismus-Agentur Nordsee GmbH"
+  },
+  {
+   "datum": "2026-12-01",
+   "bis": "2026-12-01",
+   "titel": {
+    "de": "Borkum: Rumänischer Adventsabend im Wintermarkt",
+    "en": "Borkum: Romanian Advent evening at the winter market"
+   },
+   "text": {
+    "de": "Am Dienstag, 1. Dezember, gibt es von 16 bis 22 Uhr einen rumänischen Themenabend im Arthotel Bakker (Neue Straße 6b) in der Borkumer Altstadt. Geboten werden rumänische Spezialitäten und Live-Musik, der Eintritt ist frei. Bei sehr schlechtem Wetter kann die Veranstaltung ausfallen.",
+    "en": "On Tuesday, 1 December, from 4 to 10 pm, Arthotel Bakker (Neue Straße 6b) in Borkum's old town hosts a Romanian-themed evening. Expect Romanian specialities and live music, and entry is free. The event may be cancelled in very bad weather."
+   },
+   "quelle": "https://bremen.t-online.de/region/bremen/id_101538950/kurioser-weihnachtsmarkt-auf-borkum-winterzauber-lockt-mit-seltenem-thema.html",
+   "quelle_name": "t-online Bremen"
   },
   {
    "datum": "2026-12-05",
    "bis": "2026-12-06",
    "titel": {
-    "de": "Adventsmarkt im Friesen-Museum Wyk auf Föhr",
-    "en": "Advent market at the Frisian Museum in Wyk on Föhr"
+    "de": "Adventsmärkte auf Föhr und Amrum",
+    "en": "Advent markets on Föhr and Amrum"
    },
    "text": {
-    "de": "Am zweiten Adventswochenende findet im Dr.-Carl-Häberlin-Friesen-Museum in Wyk ein festlicher Adventsmarkt statt. Er läuft am 5. und 6. Dezember.",
-    "en": "On the second Advent weekend, a festive Advent market takes place at the Dr. Carl Häberlin Frisian Museum in Wyk. It runs on 5 and 6 December."
+    "de": "Am 5. und 6. Dezember öffnet auf Föhr der Adventsmarkt im Friesen-Museum in Wyk, der Eintritt ist frei. Auf Amrum findet am 5. Dezember ab 13 Uhr der Winterzauber in Norddorf auf der Terrasse des Seeblick Resorts statt. Anreise per Fähre einplanen.",
+    "en": "On 5 and 6 December, the Advent market at the Friesen Museum in Wyk on Föhr opens, with free admission. On Amrum, the Winterzauber market takes place on 5 December from 1 pm on the terrace of the Seeblick Resort in Norddorf. Remember to plan your ferry trip."
    },
-   "quelle": "https://maerkteradar.de/adventsmarkt/wyk-auf-foehr/",
-   "quelle_name": "Märkteradar"
+   "quelle": "https://www.moin.de/norddeutschland/nordsee/weihnachtsmaerkte-foehr-amrum-pellworm-faehre-id300897099.html",
+   "quelle_name": "moin.de"
+  },
+  {
+   "datum": "2026-11-30",
+   "bis": "",
+   "titel": {
+    "de": "Amrum–Dagebüll: Winterfahrplan mit Zwischenstopp auf Föhr",
+    "en": "Amrum–Dagebüll: winter timetable with a stop on Föhr"
+   },
+   "text": {
+    "de": "Im Herbst/Winter-Fahrplan fährt die Freitagsfähre um 12.05 Uhr ab Amrum nicht mehr direkt, sondern hält zuerst auf Föhr. Die Überfahrt nach Dagebüll dauert dadurch 125 statt 90 Minuten. Auch die Fähre ab Dagebüll um 13 Uhr legt erst auf Föhr an, ab dort geht es um 13.55 Uhr weiter nach Amrum.",
+    "en": "In the autumn/winter timetable, the Friday 12:05 ferry from Amrum no longer sails directly but calls at Föhr first. The crossing to Dagebüll therefore takes 125 instead of 90 minutes. The 1 pm ferry from Dagebüll also stops at Föhr first, with a connection to Amrum at 1:55 pm."
+   },
+   "quelle": "https://www.amrum-news.de/2026/11/27/weniger-direktfaehren-laengere-ueberfahrten/",
+   "quelle_name": "Amrum News"
   }
  ]
 }

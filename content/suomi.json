@@ -1,115 +1,115 @@
 {
- "stand": "2026-11-23",
+ "stand": "2026-11-30",
  "items": [
   {
-   "datum": "2026-11-27",
+   "datum": "2026-11-30",
    "bis": "2026-12-22",
    "titel": {
-    "fi": "Tuomaan Markkinat avautuvat Senaatintorilla",
-    "en": "Tuomas Christmas Market opens at Senate Square",
-    "de": "Tuomaan Markkinat: Weihnachtsmarkt am Senatsplatz öffnet",
-    "sv": "Tuomaan Markkinat öppnar på Senatstorget",
-    "da": "Tuomaan Markkinat åbner på Senatspladsen",
-    "nb": "Tuomaan Markkinat åpner på Senatstorget"
+    "fi": "Tuomaan Markkinat Helsingin Senaatintorilla",
+    "en": "Helsinki Christmas Market at Senate Square",
+    "de": "Helsinkier Weihnachtsmarkt auf dem Senatsplatz",
+    "sv": "Tomasmarknaden på Senatstorget i Helsingfors",
+    "da": "Julemarked på Senatspladsen i Helsinki",
+    "nb": "Julemarkedet på Senatstorget i Helsingfors"
    },
    "text": {
-    "fi": "Helsingin perinteinen joulumarkkina on avoinna Senaatintorilla 27.11.–22.12. Aukioloajat ovat ma–to ja su klo 11–19 sekä pe–la klo 11–20.",
-    "en": "Helsinki's traditional Christmas market runs on Senate Square from 27 Nov to 22 Dec. It is open Mon–Thu and Sun 11–19, and Fri–Sat 11–20.",
-    "de": "Der traditionelle Weihnachtsmarkt von Helsinki findet vom 27.11. bis 22.12. auf dem Senatsplatz statt. Geöffnet ist Mo–Do und So von 11 bis 19 Uhr, Fr–Sa von 11 bis 20 Uhr.",
-    "sv": "Helsingfors traditionella julmarknad hålls på Senatstorget 27.11–22.12. Den är öppen mån–tors och sön kl. 11–19 samt fre–lör kl. 11–20.",
-    "da": "Helsingfors' traditionelle julemarked holdes på Senatspladsen 27.11.–22.12. Der er åbent man–tors og søn kl. 11–19 samt fre–lør kl. 11–20.",
-    "nb": "Helsinkis tradisjonelle julemarked holdes på Senatstorget 27.11.–22.12. Det er åpent man–tors og søn kl. 11–19 og fre–lør kl. 11–20."
+    "fi": "Tuomaan Markkinat on avoinna Helsingissä 27.11.–22.12.2026. Joulutori on hyvä pysähdyspaikka glögille ja käsitöille, ja se päättyy ennen joulua.",
+    "en": "The Tuomaan Markkinat Christmas market in Helsinki is open from 27 Nov to 22 Dec 2026. It is a good stop for mulled wine and handicrafts, and it closes before Christmas.",
+    "de": "Der Weihnachtsmarkt Tuomaan Markkinat in Helsinki ist vom 27.11. bis 22.12.2026 geöffnet. Er lädt zu Glögi und Kunsthandwerk ein und endet vor dem Weihnachtsfest.",
+    "sv": "Julmarknaden Tuomaan Markkinat i Helsingfors är öppen 27.11–22.12.2026. Den passar bra för glögg och hantverk och avslutas före jul.",
+    "da": "Julemarkedet Tuomaan Markkinat i Helsinki har åbent fra 27.11. til 22.12.2026. Det er et godt sted at tage en gløgg og se kunsthåndværk, og det slutter før jul.",
+    "nb": "Julemarkedet Tuomaan Markkinat i Helsingfors er åpent fra 27.11. til 22.12.2026. Det passer fint for gløgg og håndverk, og avsluttes før jul."
    },
-   "quelle": "https://suomiguide.fi/tutustu-suomeen/kulttuuri-muotoilu-ja-perinteet/juhlat-ja-perinteet/finland-christmas-markets/",
-   "quelle_name": "SuomiGuide"
+   "quelle": "https://joulumarkkinat.fi/",
+   "quelle_name": "Joulumarkkinat.fi"
   },
   {
-   "datum": "2026-11-23",
-   "bis": "2026-12-22",
-   "titel": {
-    "fi": "Tampereen Joulutori on jo osittain auki",
-    "en": "Tampere Christmas Market already partly open",
-    "de": "Tamperes Joulutori ist teilweise schon geöffnet",
-    "sv": "Tammerfors Joulutori är redan delvis öppen",
-    "da": "Tampere Joulutori er allerede delvist åbent",
-    "nb": "Tampere Joulutori er allerede delvis åpent"
-   },
-   "text": {
-    "fi": "Tampereen Joulutori on avoinna 22.12. asti, ja osa alueesta on auki jo nyt. Kaikki mökit avautuvat 28.11. alkaen, ja tori on päivittäin auki klo 11–19.",
-    "en": "Tampere's Joulutori market is open until 22 Dec, and part of the area is already open. All the huts open from 28 Nov, and the market is open daily 11–19.",
-    "de": "Der Joulutori in Tampere ist bis zum 22.12. geöffnet, ein Teil des Geländes bereits jetzt. Ab dem 28.11. sind alle Hütten offen, täglich von 11 bis 19 Uhr.",
-    "sv": "Joulutori i Tammerfors är öppen till 22.12, och en del av området är redan öppet. Från 28.11 öppnar alla stugor, och torget är öppet dagligen kl. 11–19.",
-    "da": "Joulutori i Tampere er åbent til 22.12., og en del af området er allerede åbent. Fra 28.11. åbner alle hytterne, og markedet har åbent dagligt kl. 11–19.",
-    "nb": "Joulutori i Tampere er åpent til 22.12., og en del av området er allerede åpent. Fra 28.11. åpner alle bodene, og markedet har åpent daglig kl. 11–19."
-   },
-   "quelle": "https://suomiguide.fi/tutustu-suomeen/kulttuuri-muotoilu-ja-perinteet/juhlat-ja-perinteet/finland-christmas-markets/",
-   "quelle_name": "SuomiGuide"
-  },
-  {
-   "datum": "2026-12-04",
-   "bis": "2026-12-22",
-   "titel": {
-    "fi": "Porvoon Joulupolku alkaa 4.12.",
-    "en": "Porvoo Christmas Trail starts on 4 Dec",
-    "de": "Joulupolku in Porvoo beginnt am 4. Dezember",
-    "sv": "Borgå Joulupolku startar den 4 december",
-    "da": "Joulupolku i Porvoo starter 4. december",
-    "nb": "Joulupolku i Porvoo starter 4. desember"
-   },
-   "text": {
-    "fi": "Porvoon Joulupolku on avoinna 4.–22.12. tiistaista sunnuntaihin klo 12–19. Maanantaisin on suljettu, paitsi 21.12.",
-    "en": "The Porvoo Christmas Trail (Joulupolku) runs 4–22 Dec, Tuesday to Sunday, 12–19. It is closed on Mondays except 21 Dec.",
-    "de": "Der Joulupolku in Porvoo läuft vom 4. bis 22.12., Dienstag bis Sonntag von 12 bis 19 Uhr. Montags ist geschlossen, außer am 21.12.",
-    "sv": "Borgå Joulupolku pågår 4–22.12, tisdag–söndag kl. 12–19. På måndagar är det stängt, utom 21.12.",
-    "da": "Joulupolku i Porvoo kører 4.–22.12., tirsdag til søndag kl. 12–19. Mandage er der lukket, undtagen 21.12.",
-    "nb": "Joulupolku i Porvoo går 4.–22.12., tirsdag til søndag kl. 12–19. Mandager er det stengt, unntatt 21.12."
-   },
-   "quelle": "https://suomiguide.fi/tutustu-suomeen/kulttuuri-muotoilu-ja-perinteet/juhlat-ja-perinteet/finland-christmas-markets/",
-   "quelle_name": "SuomiGuide"
-  },
-  {
-   "datum": "2026-11-23",
+   "datum": "2026-11-30",
    "bis": "",
    "titel": {
-    "fi": "VR lisää junavuoroja joulukuun aikataulumuutoksessa",
-    "en": "VR adds more train services from mid-December",
-    "de": "VR bietet ab Mitte Dezember mehr Zugverbindungen",
-    "sv": "VR lägger till tåg i decembers tidtabell",
-    "da": "VR tilføjer flere togafgange fra midten af december",
-    "nb": "VR legger til flere togavganger fra midten av desember"
+    "fi": "VR: uusi aikataulukausi alkaa 13.12.",
+    "en": "VR: new timetable period starts 13 Dec",
+    "de": "VR: Neuer Fahrplan ab 13. Dezember",
+    "sv": "VR: ny tidtabellsperiod från 13 december",
+    "da": "VR: ny køreplan fra 13. december",
+    "nb": "VR: ny rutetabell fra 13. desember"
    },
    "text": {
-    "fi": "VR:n uudet aikataulut tulevat voimaan 13.12.2026. Helsingin ja Oulun välille tulee kaksi uutta päivittäistä vuoroa, ja Turun–Tampereen sekä Joensuun reiteille lisätään vuoroja. Myös Helsingistä Tampereelle ja Jyväskylään pääsee aiempaa myöhemmin.",
-    "en": "VR's new timetables take effect on 13 Dec 2026. Helsinki–Oulu gets two new daily trains, and there are more services between Turku and Tampere and on the Joensuu route. Later evening trains also run from Helsinki to Tampere and Jyväskylä.",
-    "de": "Der neue VR-Fahrplan gilt ab dem 13.12.2026. Zwischen Helsinki und Oulu kommen zwei neue tägliche Züge hinzu, und auch auf den Strecken Turku–Tampere und nach Joensuu gibt es mehr Verbindungen. Von Helsinki nach Tampere und Jyväskylä fahren zudem spätere Abendzüge.",
-    "sv": "VR:s nya tidtabeller gäller från 13.12.2026. Mellan Helsingfors och Uleåborg tillkommer två nya dagliga tåg, och det blir fler turer mellan Åbo och Tammerfors samt till Joensuu. Det går också senare kvällståg från Helsingfors till Tammerfors och Jyväskylä.",
-    "da": "VR's nye køreplaner træder i kraft 13.12.2026. Mellem Helsingfors og Oulu kommer to nye daglige tog, og der er flere afgange mellem Turku og Tampere samt til Joensuu. Der kører også senere aftentog fra Helsingfors til Tampere og Jyväskylä.",
-    "nb": "VRs nye rutetider gjelder fra 13.12.2026. Mellom Helsinki og Oulu kommer to nye daglige tog, og det blir flere avganger mellom Turku og Tampere og til Joensuu. Det går også senere kveldstog fra Helsinki til Tampere og Jyväskylä."
+    "fi": "VR lisää joulukuun puolivälissä vuoroja erityisesti Oulun ja Joensuun reiteille sekä Turun ja Tampereen välille. Myös Helsingistä Tampereelle ja Jyväskylään pääsee aiempaa myöhemmin illalla.",
+    "en": "In mid-December VR adds services, especially on the routes to Oulu and Joensuu and between Turku and Tampere. Later evening connections from Helsinki to Tampere and Jyväskylä also improve.",
+    "de": "Mitte Dezember nimmt VR zusätzliche Verbindungen in Betrieb, vor allem nach Oulu und Joensuu sowie zwischen Turku und Tampere. Auch von Helsinki nach Tampere und Jyväskylä gibt es spätere Abendverbindungen.",
+    "sv": "I mitten av december lägger VR till turer, särskilt till Uleåborg och Joensuu samt mellan Åbo och Tammerfors. Även kvällsförbindelserna från Helsingfors till Tammerfors och Jyväskylä blir senare.",
+    "da": "I midten af december indsætter VR flere afgange, især til Oulu og Joensuu samt mellem Turku og Tampere. Der kommer også senere aftenforbindelser fra Helsinki til Tampere og Jyväskylä.",
+    "nb": "I midten av desember setter VR inn flere avganger, særlig til Oulu og Joensuu samt mellom Turku og Tampere. Det blir også senere kveldsforbindelser fra Helsingfors til Tampere og Jyväskylä."
    },
-   "quelle": "https://www.sttinfo.fi/tiedote/72527931/vr-lisaa-junavuoroja-vuodelle-2027-luvassa-kokonaan-uusia-vuoroja-erityisesti-myohaisempiin-iltoihin?lang=fi",
-   "quelle_name": "VR / STT Info"
+   "quelle": "https://yle.fi/a/74-20258498",
+   "quelle_name": "Yle"
   },
   {
-   "datum": "2026-12-04",
-   "bis": "2026-12-06",
+   "datum": "2026-11-30",
+   "bis": "",
    "titel": {
-    "fi": "Vapaalaskufestivaalien elokuvajuhlat Pyhällä",
-    "en": "Freeride film festival weekend in Pyhä",
-    "de": "Freeride-Filmfestival am Unabhängigkeitswochenende in Pyhä",
-    "sv": "Frifestivalens filmfest i Pyhä",
-    "da": "Freeride-filmfestival i Pyhä",
-    "nb": "Freeride-filmfestival i Pyhä"
+    "fi": "Uudet Sm7-lähijunat liikenteeseen 14.12.",
+    "en": "New Sm7 commuter trains enter service on 14 Dec",
+    "de": "Neue Sm7-Nahverkehrszüge ab 14. Dezember",
+    "sv": "Nya Sm7-pendeltåg i trafik från 14 december",
+    "da": "Nye Sm7-pendlertog fra 14. december",
+    "nb": "Nye Sm7-pendeltog i trafikk fra 14. desember"
    },
    "text": {
-    "fi": "Pyhällä vietetään 4.–6.12. elokuvajuhlia itsenäisyyspäivän viikonloppuna. Ohjelmassa on elokuvia, välinetestejä, joogaa ja perheohjelmaa.",
-    "en": "Pyhä hosts a film festival weekend on 4–6 Dec, over Finland's Independence Day weekend. The programme includes films, gear tests, yoga and activities for the whole family.",
-    "de": "In Pyhä findet vom 4. bis 6.12. am Wochenende des finnischen Unabhängigkeitstags ein Filmfest statt. Geboten werden Filme, Ausrüstungstests, Yoga und ein Programm für die ganze Familie.",
-    "sv": "I Pyhä hålls en filmfest 4–6.12 under självständighetsdagens helg. Programmet innehåller filmer, utrustningstester, yoga och aktiviteter för hela familjen.",
-    "da": "I Pyhä holdes der filmfest 4.–6.12. i weekenden omkring Finlands uafhængighedsdag. Programmet byder på film, udstyrstest, yoga og aktiviteter for hele familien.",
-    "nb": "I Pyhä arrangeres en filmfest 4.–6.12. i helgen rundt Finlands selvstendighetsdag. Programmet har film, utstyrstester, yoga og aktiviteter for hele familien."
+    "fi": "VR:n uudet Sm7-lähijunat aloittavat liikenteen maanantaina 14.12. Junissa on noin 340 istumapaikkaa, wifi sekä pistokkeet ja USB-portit istuimilla.",
+    "en": "VR's new Sm7 commuter trains start service on Monday 14 Dec. Each unit has about 340 seats, Wi-Fi, and power sockets and USB ports at the seats.",
+    "de": "Die neuen Sm7-Nahverkehrszüge von VR starten am Montag, 14.12. Jede Einheit bietet etwa 340 Sitzplätze, WLAN sowie Steckdosen und USB-Anschlüsse an den Sitzen.",
+    "sv": "VR:s nya Sm7-pendeltåg sätts i trafik måndagen den 14 december. Varje tåg har cirka 340 sittplatser, wifi samt eluttag och USB-portar vid sätena.",
+    "da": "VR's nye Sm7-pendlertog sættes i drift mandag den 14. december. Hvert tog har cirka 340 siddepladser, wifi samt stikkontakter og USB-porte ved sæderne.",
+    "nb": "VRs nye Sm7-pendeltog settes i trafikk mandag 14. desember. Hvert tog har rundt 340 sitteplasser, wifi samt stikkontakter og USB-porter ved setene."
    },
-   "quelle": "https://ski.fi/keskusuutiset/laskijan-tarkeat-paivat-kaudella-2026-2027/",
-   "quelle_name": "Suomen Hiihtokeskusyhdistys (ski.fi)"
+   "quelle": "https://www.vr.fi/ajankohtaista/2026/11/30/uudet-sm7-lahijunat-aloittavat-liikenteessa-14-12-kyytiin-voi-paasta-jo-joulukuun-alussa",
+   "quelle_name": "VR"
+  },
+  {
+   "datum": "2026-11-30",
+   "bis": "2026-12-12",
+   "titel": {
+    "fi": "Joulugaala Kemissä ja Rovaniemellä 11.–12.12.",
+    "en": "Joulugaala pre-Christmas festival in Kemi and Rovaniemi",
+    "de": "Joulugaala-Festival in Kemi und Rovaniemi",
+    "sv": "Joulugaala-festivalen i Kemi och Rovaniemi",
+    "da": "Joulugaala-festival i Kemi og Rovaniemi",
+    "nb": "Joulugaala-festivalen i Kemi og Rovaniemi"
+   },
+   "text": {
+    "fi": "Joulugaala-pikkujoulutapahtuma järjestetään Kemissä ja Rovaniemellä perjantaina 11. ja lauantaina 12.12.2026. Ohjelmassa on kotimaista popmusiikkia ja 90-luvun hittejä, mukana mm. Haloo Helsinki!",
+    "en": "The Joulugaala pre-Christmas event takes place in Kemi and Rovaniemi on Friday 11 and Saturday 12 Dec 2026. Expect Finnish pop and 90s hits, with Haloo Helsinki! among the performers.",
+    "de": "Das Joulugaala, eine vorweihnachtliche Party, findet am Freitag, 11.12., und Samstag, 12.12.2026 in Kemi und Rovaniemi statt. Auf dem Programm stehen finnischer Pop und Hits der 90er, unter anderem mit Haloo Helsinki!",
+    "sv": "Förjulsevenemanget Joulugaala hålls i Kemi och Rovaniemi fredagen den 11 och lördagen den 12 december 2026. På programmet står finländsk pop och 90-talshits, bland andra Haloo Helsinki!",
+    "da": "Førjulsarrangementet Joulugaala afholdes i Kemi og Rovaniemi fredag den 11. og lørdag den 12. december 2026. Der er finsk pop og hits fra 90'erne på programmet, blandt andre Haloo Helsinki!",
+    "nb": "Førjulsarrangementet Joulugaala holdes i Kemi og Rovaniemi fredag 11. og lørdag 12. desember 2026. Programmet har finsk pop og 90-tallshits, blant andre Haloo Helsinki!"
+   },
+   "quelle": "https://www.eventmedia.fi/uutiset/haloo-helsinki-thditt-lapin-suurinta-pikkujoulufestivaali-joulugaalaa",
+   "quelle_name": "Eventmedia"
+  },
+  {
+   "datum": "2026-11-30",
+   "bis": "2026-12-20",
+   "titel": {
+    "fi": "Vanhan suurtorin joulu Turussa",
+    "en": "Old Great Square Christmas in Turku",
+    "de": "Weihnacht auf dem Alten Großen Markt in Turku",
+    "sv": "Jul på Gamla Stortorget i Åbo",
+    "da": "Jul på Gamle Stortorv i Turku",
+    "nb": "Jul på Gamle Stortorget i Turku"
+   },
+   "text": {
+    "fi": "Vanhan suurtorin joulu Turussa jatkuu viikonloppuisin 5.–6.12., 12.–13.12. ja 19.–20.12.2026. Samalla viikonloppuna 12.–13.12. Rovaniemellä järjestetään Taitava Lappi -joulumarkkinat.",
+    "en": "The Old Great Square Christmas in Turku continues on weekends: 5–6, 12–13 and 19–20 Dec 2026. On 12–13 Dec the Taitava Lappi Christmas market also takes place in Rovaniemi.",
+    "de": "Die Weihnacht auf dem Alten Großen Markt in Turku findet an den Wochenenden 5./6.12., 12./13.12. und 19./20.12.2026 statt. Am 12./13.12. gibt es zudem den Weihnachtsmarkt Taitava Lappi in Rovaniemi.",
+    "sv": "Julen på Gamla Stortorget i Åbo fortsätter på helgerna 5–6, 12–13 och 19–20 december 2026. Den 12–13 december hålls även julmarknaden Taitava Lappi i Rovaniemi.",
+    "da": "Julen på Gamle Stortorv i Turku fortsætter i weekenderne 5.–6., 12.–13. og 19.–20. december 2026. Den 12.–13. december holdes også julemarkedet Taitava Lappi i Rovaniemi.",
+    "nb": "Julen på Gamle Stortorget i Turku fortsetter i helgene 5.–6., 12.–13. og 19.–20. desember 2026. 12.–13. desember arrangeres også julemarkedet Taitava Lappi i Rovaniemi."
+   },
+   "quelle": "https://parastasuomessa.fi/tapahtumia/",
+   "quelle_name": "Parastasuomessa.fi"
   }
  ]
 }

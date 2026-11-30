@@ -1,75 +1,75 @@
 {
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "items": [
   {
-   "datum": "2026-11-29",
+   "datum": "2026-11-30",
    "bis": "2026-12-24",
    "titel": {
-    "de": "Münchner Christkindlmarkt am Marienplatz läuft",
-    "en": "Munich Christkindlmarkt at Marienplatz is open"
+    "de": "Münchner Christkindlmarkt am Marienplatz",
+    "en": "Munich Christkindlmarkt at Marienplatz"
    },
    "text": {
-    "de": "Der Christkindlmarkt am Marienplatz hat begonnen und dauert bis Heiligabend. Heute (Sonntag) ist er von 10 bis 20 Uhr geöffnet. Auch am Sendlinger Tor und am Chinesischen Turm gibt es Märkte.",
-    "en": "The Christkindlmarkt at Marienplatz has started and runs until Christmas Eve. Today (Sunday) it is open from 10 am to 8 pm. There are also markets at Sendlinger Tor and the Chinese Tower."
+    "de": "Der Christkindlmarkt auf dem Marienplatz läuft noch bis Heiligabend. Er ist aktuell täglich etwa von 10 bis 21 Uhr geöffnet, am Montag mit Programm vom Rathausbalkon. Die Eintrittnahme ist frei.",
+    "en": "The Christkindlmarkt on Marienplatz runs until Christmas Eve. Currently it is open daily from about 10 am to 9 pm. Music from the town hall balcony is part of the programme, and entry is free."
    },
    "quelle": "https://www.muenchen.de/veranstaltungen/weihnachtsmaerkte-christkindlmaerkte-2026",
    "quelle_name": "muenchen.de"
   },
   {
-   "datum": "2026-11-29",
-   "bis": "2026-12-01",
+   "datum": "2026-11-30",
+   "bis": "2026-12-22",
    "titel": {
-    "de": "Frostig zum ersten Advent, Glättegefahr am Montag",
-    "en": "Frosty first Advent Sunday, slippery roads on Monday"
+    "de": "Christkindlmarkt am Sendlinger Tor mit Christkindltram",
+    "en": "Christkindlmarkt at Sendlinger Tor with the Christkindltram"
    },
    "text": {
-    "de": "Heute liegen die Temperaturen laut Vorhersage zwischen -2 und 1 Grad, warme Kleidung ist ratsam. In der Nacht zum Montag und am Montag kann es Schneeregen geben, besonders morgens ist es möglicherweise glatt. Für Dienstag sind viele Wolken, aber kein Niederschlag angekündigt.",
-    "en": "Today temperatures are forecast between -2 and 1 °C, so dress warmly. Sleet is possible overnight into Monday and during the day, and mornings may be slippery. Tuesday should be cloudy but dry."
-   },
-   "quelle": "https://www.muenchen.de/freizeit/wetter-aktuell-muenchen",
-   "quelle_name": "muenchen.de"
-  },
-  {
-   "datum": "2026-11-29",
-   "bis": "2026-12-07",
-   "titel": {
-    "de": "S-Bahn: Bauarbeiten an der Stammstrecke am Wochenende und ab 4. Dezember",
-    "en": "S-Bahn: construction work on the main trunk line this weekend and from 4 December"
-   },
-   "text": {
-    "de": "Wegen Arbeiten zur 2. Stammstrecke gibt es am Leuchtenbergring Einschränkungen noch bis Montag, 30.11., 4:40 Uhr. Die nächste Bauphase beginnt am Freitag, 4.12., um 22:10 Uhr und dauert bis Montag, 7.12., 4:40 Uhr. Dann fällt unter anderem die S6 zwischen Trudering und Pasing aus. Bitte plant mehr Zeit ein und prüft die Verbindung vor der Abfahrt, besonders bei Fahrten zum Flughafen.",
-    "en": "Because of work on the 2nd trunk line, restrictions apply at Leuchtenbergring until Monday, 30 Nov, 4:40 am. The next phase starts on Friday, 4 Dec, at 10:10 pm and lasts until Monday, 7 Dec, 4:40 am. Among other things, the S6 will not run between Trudering and Pasing. Please allow extra time and check your connection before departing, especially when travelling to the airport."
-   },
-   "quelle": "https://www.s-bahn-muenchen.de/de/fahren/baustellen/stammstrecke",
-   "quelle_name": "S-Bahn München"
-  },
-  {
-   "datum": "2026-11-29",
-   "bis": "2027-01-10",
-   "titel": {
-    "de": "Münchner Eiszauber am Stachus",
-    "en": "Münchner Eiszauber ice rink at Stachus"
-   },
-   "text": {
-    "de": "Der Münchner Eiszauber am Karlsplatz (Stachus) hat geöffnet und läuft bis 10. Januar. Am Wochenende ist er von 10:30 bis 22 Uhr zugänglich. Ein winterlicher Programmpunkt mitten in der Innenstadt.",
-    "en": "The Münchner Eiszauber at Karlsplatz (Stachus) is open and runs until 10 January. A listing for Friday showed hours from 10:30 am to 10 pm, so please check current times. It is a wintry activity right in the city centre."
+    "de": "Am Sendlinger Tor ist der Christkindlmarkt noch bis 22. Dezember täglich ab 10:30 Uhr geöffnet. Zusätzlich fährt dort bis 20. Dezember die Christkindltram.",
+    "en": "The Christkindlmarkt at Sendlinger Tor is open daily from 10:30 am until 22 December. The Christkindltram also runs from the Sendlinger-Tor-Platz until 20 December."
    },
    "quelle": "https://www.muenchen.de/veranstaltungen/event/wochenende",
    "quelle_name": "muenchen.de"
   },
   {
-   "datum": "2026-11-29",
-   "bis": "2027-02-28",
+   "datum": "2026-11-30",
+   "bis": "2027-01-10",
    "titel": {
-    "de": "Polarwelten: immersive Ausstellung in der Alten Paketposthalle",
-    "en": "Polarwelten: immersive exhibition at the Alte Paketposthalle"
+    "de": "Münchner Eiszauber am Stachus",
+    "en": "Munich Eiszauber ice rink at Stachus"
    },
    "text": {
-    "de": "Die Ausstellung führt wie eine Expedition in Arktis und Antarktis, von der Polarforschung bis zu einem 360-Grad-Raum mit Gletschern und Polarlichtern. Sie ist im Pineapple Park an der Arnulfstraße 195 zu sehen und läuft bis 28. Februar 2027. Ein guter Tipp für kalte Wintertage.",
-    "en": "The exhibition works like an expedition to the Arctic and Antarctic, from polar research to a 360-degree room with glaciers and auroras. It is at Pineapple Park, Arnulfstraße 195, and runs until 28 February 2027. A good idea for cold winter days."
+    "de": "Mitten in der Stadt gibt es 750 Quadratmeter Eisfläche zum Schlittschuhlaufen. In dieser Saison ist der Eiszauber täglich von 10:30 bis 22 Uhr geöffnet, und zwar bis 10. Januar 2027.",
+    "en": "There are 750 square metres of ice for skating right in the city centre. This season the rink is open daily from 10:30 am to 10 pm, until 10 January 2027."
    },
-   "quelle": "https://www.in-muenchen.de/ausstellungen/immersive-ausstellungen-muenchen.html",
+   "quelle": "https://www.in-muenchen.de/themes/weihnachtsmaerkte",
    "quelle_name": "in-muenchen.de"
+  },
+  {
+   "datum": "2026-11-30",
+   "bis": "2026-12-07",
+   "titel": {
+    "de": "S-Bahn: Bauarbeiten auf Stammstrecke und S2",
+    "en": "S-Bahn: construction work on the main line and S2"
+   },
+   "text": {
+    "de": "Von Freitag, 4.12., 22:10 Uhr bis Montag, 7.12., 4:40 Uhr kommt es auf der Stammstrecke zu Änderungen. Die S4 aus Richtung Geltendorf endet zum Beispiel in Pasing. Auf der S2 fahren bis 7.12. zwischen Allach und Laim keine S-Bahnen, es gibt Ersatzbusse. Bitte mehr Zeit einplanen, besonders auf dem Weg zum Flughafen.",
+    "en": "From Friday 4 Dec (10:10 pm) to Monday 7 Dec (4:40 am), the S-Bahn main line has changes. For example, the S4 from Geltendorf ends at Pasing. On the S2, no trains run between Allach and Laim until 7 Dec, so replacement buses operate. Please allow extra travel time, especially for airport trips."
+   },
+   "quelle": "https://www.muenchen.de/verkehr/oeffentlicher-nahverkehr/s-bahn-muenchen-fahrplaene-strecken-sperrungen",
+   "quelle_name": "muenchen.de"
+  },
+  {
+   "datum": "2026-11-30",
+   "bis": "2026-11-30",
+   "titel": {
+    "de": "Winterwetter: Frost und Glätte zum Wochenstart",
+    "en": "Winter weather: frost and icy patches at the start of the week"
+   },
+   "text": {
+    "de": "Nach einer frostigen Nacht kann es am Montagmorgen in München und Umgebung stellenweise glatt sein. Die Temperaturen liegen um null bis drei Grad, es bleibt meist bewölkt, zeitweise fällt etwas Niederschlag. Warme Kleidung und feste Schuhe helfen beim Bummel über die Märkte.",
+    "en": "After a frosty night, some spots in Munich and the surrounding area may be slippery on Monday morning. Temperatures are around 0 to 3 degrees, mostly cloudy, with occasional precipitation. Warm clothes and sturdy shoes are a good idea for visiting the markets."
+   },
+   "quelle": "https://muenchen.t-online.de/region/muenchen/id_101551460/frost-und-glaette-in-muenchen-so-wird-das-wetter-am-ersten-advent.html",
+   "quelle_name": "t-online München"
   }
  ]
 }

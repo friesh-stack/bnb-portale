@@ -1,75 +1,75 @@
 {
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "items": [
-  {
-   "datum": "2026-11-29",
-   "bis": "2026-11-30",
-   "titel": {
-    "de": "S1: Ersatzbusse zwischen Berliner Tor und Barmbek",
-    "en": "S1: Replacement buses between Berliner Tor and Barmbek"
-   },
-   "text": {
-    "de": "Wegen Brückenbauarbeiten fährt die S1 noch bis Montagmorgen, 30. November, nicht zwischen Berliner Tor und Barmbek. Ersatzbusse bedienen Landwehr, Hasselbrook, Wandsbeker Chaussee und Friedrichsberg. Sie starten und enden an der U-Bahn-Station Lübecker Straße, die Sie vom Hauptbahnhof mit der U1 oder U3 erreichen.",
-    "en": "Due to bridge works, S1 trains are not running between Berliner Tor and Barmbek until Monday morning, 30 November. Replacement buses serve Landwehr, Hasselbrook, Wandsbeker Chaussee and Friedrichsberg. They start and end at Lübecker Straße metro station, which you can reach from the main station on the U1 or U3."
-   },
-   "quelle": "https://ms-aktuell.de/welt/s1-sperrung-hamburg-28-11-2026/",
-   "quelle_name": "ms-aktuell.de"
-  },
-  {
-   "datum": "2026-12-05",
-   "bis": "2026-12-06",
-   "titel": {
-    "de": "Wochenende 5./6. Dezember: Ersatzbusse bei S2, S5 und S7",
-    "en": "Weekend of 5/6 December: replacement buses on S2, S5 and S7"
-   },
-   "text": {
-    "de": "Am Wochenende des 5. und 6. Dezember setzt die S-Bahn auf den Linien S2, S5 und S7 zwischen Altona und Sternschanze Ersatzbusse ein. Planen Sie für Fahrten zwischen diesen Stationen etwas mehr Zeit ein. Aktuelle Verbindungen finden Sie in der HVV-App.",
-    "en": "On the weekend of 5 and 6 December, replacement buses will run on lines S2, S5 and S7 between Altona and Sternschanze. Please allow a little extra time for trips between these stations. Current connections are available in the HVV app."
-   },
-   "quelle": "https://ms-aktuell.de/welt/s1-sperrung-hamburg-28-11-2026/",
-   "quelle_name": "ms-aktuell.de"
-  },
   {
    "datum": "2026-11-23",
    "bis": "2026-12-23",
    "titel": {
-    "de": "Historischer Weihnachtsmarkt vor dem Rathaus",
-    "en": "Historic Christmas Market in front of City Hall"
+    "de": "Historischer Weihnachtsmarkt auf dem Rathausmarkt",
+    "en": "Historic Christmas Market at the Town Hall Square"
    },
    "text": {
-    "de": "Der Historische Weihnachtsmarkt auf dem Rathausmarkt läuft noch bis zum 23. Dezember und ist täglich von 11 bis 21 Uhr geöffnet. Der Markt setzt einen Schwerpunkt auf Nachhaltigkeit. Zu den Höhepunkten gehört der fliegende Weihnachtsmann.",
-    "en": "The Historic Christmas Market on Rathausmarkt runs until 23 December and is open daily from 11 am to 9 pm. It puts a special focus on sustainability. One of the highlights is the flying Santa Claus."
+    "de": "Vor dem Rathaus ist noch bis zum 23. Dezember der Historische Weihnachtsmarkt geöffnet, täglich von 11 bis 21 Uhr. Der Markt setzt auf Nachhaltigkeit, und der fliegende Weihnachtsmann ist ein besonderer Hingucker.",
+    "en": "The Historic Christmas Market in front of the Town Hall is open until 23 December, daily from 11 am to 9 pm. It focuses on sustainability, and the flying Santa Claus is a highlight."
    },
    "quelle": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092",
    "quelle_name": "hamburg.de"
   },
   {
-   "datum": "2026-11-26",
+   "datum": "2026-11-18",
    "bis": "2026-12-23",
    "titel": {
-    "de": "Alster-Adventfahrt ab Jungfernstieg",
-    "en": "Alster Advent cruise from Jungfernstieg"
+    "de": "Weißer Zauber am Jungfernstieg mit Märchenschiffen",
+    "en": "Weißer Zauber at Jungfernstieg with Fairytale Ships"
    },
    "text": {
-    "de": "Bis zum 23. Dezember startet täglich um 15:30 Uhr die weihnachtliche Alster-Adventfahrt, freitags und samstags zusätzlich um 17:30 Uhr. Die Fahrt dauert etwa anderthalb Stunden und beginnt am Anleger 2 am Jungfernstieg. Anbieter ist die Alsterdampfschiffahrt e.V.",
-    "en": "Until 23 December, the festive Alster Advent cruise departs daily at 3:30 pm, with an extra departure at 5:30 pm on Fridays and Saturdays. The trip takes about an hour and a half and starts at pier 2 at Jungfernstieg. It is operated by Alsterdampfschiffahrt e.V."
+    "de": "Am Jungfernstieg locken weiße Pagodenzelte, ein historisches Riesenrad und der Blick auf die Alstertanne, noch bis zum 23. Dezember. Montags bis donnerstags und sonntags ist von 11 bis 21 Uhr geöffnet, freitags und samstags bis 22 Uhr. Die geschmückten Märchenschiffe liegen direkt am Wasser der Binnenalster.",
+    "en": "Jungfernstieg has white pagoda tents, a historic Ferris wheel and a view of the Alster Christmas tree, until 23 December. Opening hours are 11 am to 9 pm Monday to Thursday and Sunday, and until 10 pm on Friday and Saturday. The decorated Fairytale Ships are moored right on the Binnenalster."
    },
-   "quelle": "https://www.hamburg-tourism.de/buchen/tickets/alster-adventfahrt/",
-   "quelle_name": "Hamburg Tourismus"
+   "quelle": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-jungfernstieg-301080",
+   "quelle_name": "hamburg.de"
   },
   {
-   "datum": "2026-11-29",
-   "bis": "",
+   "datum": "2026-11-06",
+   "bis": "2026-12-06",
    "titel": {
-    "de": "Wetter: Ruhiger Start in die Dezemberwoche",
-    "en": "Weather: a calmer start to the December week"
+    "de": "Winterdom auf dem Heiligengeistfeld",
+    "en": "Winter DOM at the Heiligengeistfeld"
    },
    "text": {
-    "de": "Laut aktueller Prognose bleiben die Temperaturen nach dem Wochenende in Hamburg nahe 8 Grad. Der Regen soll sich verziehen, erwartet wird heiter bis wolkiges und überraschend trockenes Wetter. Für Spaziergänge und Marktbesuche sind warme Kleidung und feste Schuhe trotzdem eine gute Idee.",
-    "en": "According to the current forecast, temperatures in Hamburg will stay close to 8 degrees after the weekend. The rain is expected to clear, with fair to cloudy and surprisingly dry weather. Warm clothes and sturdy shoes are still a good idea for walks and market visits."
+    "de": "Der Winterdom läuft noch bis zum 6. Dezember auf dem Heiligengeistfeld. Das Volksfest bringt Fahrgeschäfte, Leckereien und winterliche Stimmung nach St. Pauli. Danach folgt der Frühlingsdom vom 19. März bis 18. April 2027.",
+    "en": "The Winter DOM runs on the Heiligengeistfeld until 6 December. The funfair brings rides, treats and a wintry atmosphere to St. Pauli. The Spring DOM follows from 19 March to 18 April 2027."
    },
-   "quelle": "https://www.daswetter.com/nachrichten/vorhersage/was-kann-das-hamburger-wetter-noch-nachste-woche-wird-fast-nichts-ausgelassen.html",
-   "quelle_name": "daswetter.com"
+   "quelle": "https://www.hamburg.de/freizeit/dom/aktuelles-336294?view=",
+   "quelle_name": "hamburg.de"
+  },
+  {
+   "datum": "2026-12-05",
+   "bis": "2026-12-19",
+   "titel": {
+    "de": "Weihnachtsparade in der Innenstadt",
+    "en": "Christmas Parade in the City Centre"
+   },
+   "text": {
+    "de": "Am nächsten Samstag, 5. Dezember, zieht wieder die Weihnachtsparade mit Rentieren, Weihnachtsmann und Elfen durch die City. Sie startet um 14 und um 17 Uhr in der Mönckebergstraße vor dem MediaMarkt. Weitere Termine sind der 12. und der 19. Dezember.",
+    "en": "On Saturday, 5 December, the Christmas Parade with reindeer, Santa Claus and elves winds through the city centre again. It starts at 2 pm and 5 pm on Mönckebergstraße in front of MediaMarkt. Further dates are 12 and 19 December."
+   },
+   "quelle": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsparade-307962",
+   "quelle_name": "hamburg.de"
+  },
+  {
+   "datum": "2026-11-30",
+   "bis": "2026-12-05",
+   "titel": {
+    "de": "Bauarbeiten mit Ersatzverkehr bei S-Bahn und Regionalzügen",
+    "en": "Construction Work and Replacement Buses on S-Bahn and Regional Trains"
+   },
+   "text": {
+    "de": "Auf der S1 zwischen Berliner Tor und Barmbek gibt es wegen Brückenbauarbeiten bis zum 30. November Ersatzverkehr. Auf den Linien RB81 und RE80 zwischen Hamburg Hbf bzw. Ahrensburg und Bad Oldesloe gibt es bis 5. Dezember jeweils abends und nachts Bauarbeiten mit Ersatzverkehr. Bitte vor der Fahrt die aktuelle Auskunft beim hvv prüfen.",
+    "en": "On the S1 between Berliner Tor and Barmbek, replacement buses run until 30 November because of bridge works. On lines RB81 and RE80 between Hamburg Hbf or Ahrensburg and Bad Oldesloe, evening and night construction work with replacement buses continues until 5 December. Please check the latest hvv travel information before you set off."
+   },
+   "quelle": "https://www.hamburg.de/verkehr/hvv/fahrplanabweichungen-409300",
+   "quelle_name": "hamburg.de"
   }
  ]
 }
