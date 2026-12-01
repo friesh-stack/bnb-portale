@@ -1,75 +1,75 @@
 {
- "stand": "2026-11-30",
+ "stand": "2026-12-01",
  "items": [
   {
-   "datum": "2026-11-30",
+   "datum": "2026-11-28",
    "bis": "2027-01-03",
    "titel": {
     "de": "Warnemünder Weihnachts- und Neujahrsmarkt auf dem Kirchenplatz",
-    "en": "Warnemünde Christmas and New Year Market on Kirchenplatz"
+    "en": "Warnemünde Christmas and New Year Market at Kirchenplatz"
    },
    "text": {
-    "de": "Der kleine Markt im Zentrum von Warnemünde hat bis zum 3. Januar geöffnet, mit Kulturprogramm und Ruhetagen. Silvester ist bis in die Nacht geöffnet. Aktuelle Öffnungszeiten stehen auf der Seite des Veranstalters.",
-    "en": "The small market in the centre of Warnemünde is open until 3 January, with a cultural programme and some rest days. On New Year's Eve it stays open into the night. Current opening hours are on the organiser's website."
+    "de": "Der kleine Markt im Zentrum von Warnemünde läuft noch bis zum 3. Januar. In den ersten drei Wochen ist er montags und dienstags geschlossen. Mittwochs bis sonntags ist ab 11 Uhr geöffnet, freitags und samstags bis 22 Uhr.",
+    "en": "The small market in the centre of Warnemünde runs until 3 January. During the first three weeks it is closed on Mondays and Tuesdays. Wednesday to Sunday it opens at 11 am, with hours until 10 pm on Fridays and Saturdays."
    },
-   "quelle": "https://wmnde.de/weihnachtsmarkt-warnemuende-2026/",
-   "quelle_name": "WMNDE Warnemünde"
+   "quelle": "https://der-warnemuender.de/dwmnewslesen,Warnemuender-Weihnachtsmarkt-2026:-Neuer-Verein,-Programm-und-Silvesterparty,showNews-10977.html",
+   "quelle_name": "Der Warnemünder"
   },
   {
-   "datum": "2026-11-30",
-   "bis": "2026-12-31",
+   "datum": "2026-12-01",
+   "bis": "2026-12-11",
    "titel": {
-    "de": "Stralsunder Weihnachtsmarkt in der Altstadt",
-    "en": "Stralsund Christmas Market in the Old Town"
+    "de": "Rasender Roland: Schienenersatzverkehr zwischen Putbus und Binz",
+    "en": "Rasender Roland: replacement bus service between Putbus and Binz"
    },
    "text": {
-    "de": "In der historischen Altstadt von Stralsund finden bis zum 31. Dezember vier Weihnachtsmärkte statt. Stralsund liegt am Tor zur Insel Rügen, daher passt ein Besuch gut zu An- oder Abreise.",
-    "en": "Four Christmas markets take place in Stralsund's historic old town until 31 December. The city is the gateway to Rügen, so a visit fits well with your arrival or departure."
+    "de": "Wegen Bauarbeiten fahren zwischen Putbus und Binz LB bis zum 11. Dezember Ersatzbusse statt der Schmalspurbahn. Zwischen Binz LB und Göhren verkehren die Züge wie gewohnt nach Plan. Bitte plant für Ausflüge etwas mehr Zeit ein.",
+    "en": "Due to construction work, replacement buses run instead of the narrow-gauge train between Putbus and Binz LB until 11 December. Trains between Binz LB and Göhren run to the normal timetable. Please allow a little extra time for day trips."
    },
-   "quelle": "https://www.ruegen-hiddensee.de/veranstaltungen/feste-festivals-maerkte/",
-   "quelle_name": "Rügen & Hiddensee Tourismus"
+   "quelle": "https://ruegensche-baederbahn.de/termine/",
+   "quelle_name": "Rügensche BäderBahn"
+  },
+  {
+   "datum": "2026-12-03",
+   "bis": "2026-12-07",
+   "titel": {
+    "de": "Lichterzauber auf dem Baumwipfelpfad Rügen",
+    "en": "Magical lights at the Rügen Treetop Walk"
+   },
+   "text": {
+    "de": "Im Naturerbe Zentrum Rügen sind Aussichtsturm und Pfad an diesen Tagen festlich beleuchtet. Geplant sind Lichterketten sowie Lichtbilder und 3D-Installationen. Geöffnet ist laut Veranstaltungskalender jeweils von 11 bis 19 Uhr.",
+    "en": "At the Naturerbe Zentrum Rügen, the observation tower and walkway are festively illuminated on these days. Expect strings of lights plus light projections and 3D installations. According to the event calendar, it is open from 11 am to 7 pm each day."
+   },
+   "quelle": "https://treetop-walks.com/ruegen/veranstaltungen/",
+   "quelle_name": "Naturerbe Zentrum Rügen"
   },
   {
    "datum": "2026-12-04",
    "bis": "2026-12-06",
    "titel": {
     "de": "Weihnachtsmarkt in Bergen auf Rügen",
-    "en": "Christmas Market in Bergen auf Rügen"
+    "en": "Christmas market in Bergen auf Rügen"
    },
    "text": {
-    "de": "Am zweiten Adventswochenende, von Freitag bis Sonntag, findet der Weihnachtsmarkt rund um Rathausvorplatz und Klosterhof statt. Angekündigt sind Handwerk, Kulinarik, Karussells und Kutschfahrten.",
-    "en": "On the second Advent weekend, Friday to Sunday, the Christmas market takes place around the town hall square and the monastery courtyard. Crafts, food, carousel rides and carriage rides are announced."
+    "de": "Am zweiten Adventswochenende lädt Bergen rund um den Rathausvorplatz und den Klosterhof an der St.-Marien-Kirche zum Weihnachtsmarkt ein. Angekündigt sind Handwerk, Kulinarisches sowie Karussells und Kutschfahrten auf dem Rathausvorplatz.",
+    "en": "On the second Advent weekend, Bergen invites visitors to its Christmas market around the town hall square and the Klosterhof by St. Marien church. Crafts, food, carousels and carriage rides on the town hall square are announced."
    },
    "quelle": "https://www.ruegen-abc.de/inseltipps/veranstaltung/weihnachtsmarkt-bergen-auf-ruegen-2026",
    "quelle_name": "Rügen ABC"
   },
   {
-   "datum": "2026-11-30",
-   "bis": "2027-03-31",
+   "datum": "2026-12-06",
+   "bis": "",
    "titel": {
-    "de": "Hiddensee: Bauarbeiten am Fähranleger im Hafen Vitte",
-    "en": "Hiddensee: Ferry Pier Construction in Vitte Harbour"
+    "de": "Nikolausfest auf dem Museumshof in Göhren",
+    "en": "St. Nicholas festival at the Göhren museum courtyard"
    },
    "text": {
-    "de": "Der Fähranleger in Vitte wird bis Ende März 2027 erneuert. Im Hafenbereich kann es zeitweise zu Einschränkungen kommen. Der Güterverkehr läuft über einen Ersatzanleger. Ab Anfang April 2027 soll der reguläre Fährbetrieb wieder starten. Aktuelle Verbindungen finden Sie auf der Seite des Seebads Hiddensee.",
-    "en": "The ferry pier in Vitte is being renewed until the end of March 2027. There may be temporary restrictions in the harbour area. Freight traffic uses a temporary landing. Regular ferry operation is planned to resume in early April 2027. Current connections are listed on the Seebad Hiddensee website."
+    "de": "Am 6. Dezember von 15 bis 18 Uhr zeigt sich der Museumshof in der Strandstraße 4 stimmungsvoll beleuchtet. Es gibt Glühwein, Kakao, frisch gebackene Waffeln und kleine Überraschungen für die Besucher.",
+    "en": "On 6 December from 3 to 6 pm, the museum courtyard at Strandstraße 4 is atmospherically lit up. Mulled wine, cocoa, freshly baked waffles and small surprises await visitors."
    },
-   "quelle": "https://www.seebad-hiddensee.de/aktuelle-faehrverbindung/",
-   "quelle_name": "Seebad Hiddensee"
-  },
-  {
-   "datum": "2026-12-05",
-   "bis": "2026-12-06",
-   "titel": {
-    "de": "Zinnowitzer Adventsfest der Vereine",
-    "en": "Zinnowitz Advent Festival of the Local Clubs"
-   },
-   "text": {
-    "de": "Am zweiten Adventswochenende laden die Zinnowitzer Vereine zum Adventsfest am Konzertplatz an der Strandpromenade ein. Zu erwarten sind ein vorweihnachtliches Programm mit Musik, Punsch und Gebäck.",
-    "en": "On the second Advent weekend, local clubs invite visitors to the Advent festival at the concert square on the beach promenade in Zinnowitz. Expect a pre-Christmas programme with music, punch and baked treats."
-   },
-   "quelle": "https://www.zinnowitz-hotel.de/de/events-kultur/",
-   "quelle_name": "Hotel am Kurpark Zinnowitz"
+   "quelle": "https://www.goehren-ruegen.de/veranstaltungen/",
+   "quelle_name": "Ostseebad Göhren"
   }
  ]
 }

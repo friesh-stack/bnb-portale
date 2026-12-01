@@ -1,75 +1,75 @@
 {
- "stand": "2026-11-30",
+ "stand": "2026-12-01",
  "items": [
   {
-   "datum": "2026-11-23",
+   "datum": "2026-12-01",
    "bis": "2026-12-23",
    "titel": {
     "de": "Historischer Weihnachtsmarkt auf dem Rathausmarkt",
-    "en": "Historic Christmas Market at the Town Hall Square"
+    "en": "Historic Christmas Market at Rathausmarkt"
    },
    "text": {
-    "de": "Vor dem Rathaus ist noch bis zum 23. Dezember der Historische Weihnachtsmarkt geöffnet, täglich von 11 bis 21 Uhr. Der Markt setzt auf Nachhaltigkeit, und der fliegende Weihnachtsmann ist ein besonderer Hingucker.",
-    "en": "The Historic Christmas Market in front of the Town Hall is open until 23 December, daily from 11 am to 9 pm. It focuses on sustainability, and the flying Santa Claus is a highlight."
+    "de": "Der Weihnachtsmarkt vor dem Rathaus läuft noch bis zum 23. Dezember. Eine Besonderheit ist der fliegende Weihnachtsmann, der dreimal täglich mit seinem Schlitten über den Markt schwebt.",
+    "en": "The Christmas market in front of City Hall runs until 23 December. A highlight is the flying Santa Claus, who glides over the market on his sleigh three times a day."
    },
-   "quelle": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092",
+   "quelle": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
    "quelle_name": "hamburg.de"
   },
   {
-   "datum": "2026-11-18",
-   "bis": "2026-12-23",
-   "titel": {
-    "de": "Weißer Zauber am Jungfernstieg mit Märchenschiffen",
-    "en": "Weißer Zauber at Jungfernstieg with Fairytale Ships"
-   },
-   "text": {
-    "de": "Am Jungfernstieg locken weiße Pagodenzelte, ein historisches Riesenrad und der Blick auf die Alstertanne, noch bis zum 23. Dezember. Montags bis donnerstags und sonntags ist von 11 bis 21 Uhr geöffnet, freitags und samstags bis 22 Uhr. Die geschmückten Märchenschiffe liegen direkt am Wasser der Binnenalster.",
-    "en": "Jungfernstieg has white pagoda tents, a historic Ferris wheel and a view of the Alster Christmas tree, until 23 December. Opening hours are 11 am to 9 pm Monday to Thursday and Sunday, and until 10 pm on Friday and Saturday. The decorated Fairytale Ships are moored right on the Binnenalster."
-   },
-   "quelle": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-jungfernstieg-301080",
-   "quelle_name": "hamburg.de"
-  },
-  {
-   "datum": "2026-11-06",
+   "datum": "2026-12-01",
    "bis": "2026-12-06",
    "titel": {
     "de": "Winterdom auf dem Heiligengeistfeld",
-    "en": "Winter DOM at the Heiligengeistfeld"
+    "en": "Winterdom at Heiligengeistfeld"
    },
    "text": {
-    "de": "Der Winterdom läuft noch bis zum 6. Dezember auf dem Heiligengeistfeld. Das Volksfest bringt Fahrgeschäfte, Leckereien und winterliche Stimmung nach St. Pauli. Danach folgt der Frühlingsdom vom 19. März bis 18. April 2027.",
-    "en": "The Winter DOM runs on the Heiligengeistfeld until 6 December. The funfair brings rides, treats and a wintry atmosphere to St. Pauli. The Spring DOM follows from 19 March to 18 April 2027."
+    "de": "Der Winterdom in St. Pauli ist noch bis zum 6. Dezember geöffnet. Wer Fahrgeschäfte und Volksfestatmosphäre mag, hat in dieser Woche noch die letzte Gelegenheit.",
+    "en": "The Winterdom funfair in St. Pauli is open until 6 December. If you enjoy rides and a fairground atmosphere, this week is your last chance."
    },
-   "quelle": "https://www.hamburg.de/freizeit/dom/aktuelles-336294?view=",
-   "quelle_name": "hamburg.de"
+   "quelle": "https://www.weihnachtszeit-hamburg.de/weihnachtsmaerkte-in-hamburg/",
+   "quelle_name": "weihnachtszeit-hamburg.de"
   },
   {
    "datum": "2026-12-05",
-   "bis": "2026-12-19",
+   "bis": "2026-12-07",
    "titel": {
-    "de": "Weihnachtsparade in der Innenstadt",
-    "en": "Christmas Parade in the City Centre"
+    "de": "S-Bahn: Ersatzbusse am Wochenende und am Montagabend",
+    "en": "S-Bahn: replacement buses at the weekend and on Monday evening"
    },
    "text": {
-    "de": "Am nächsten Samstag, 5. Dezember, zieht wieder die Weihnachtsparade mit Rentieren, Weihnachtsmann und Elfen durch die City. Sie startet um 14 und um 17 Uhr in der Mönckebergstraße vor dem MediaMarkt. Weitere Termine sind der 12. und der 19. Dezember.",
-    "en": "On Saturday, 5 December, the Christmas Parade with reindeer, Santa Claus and elves winds through the city centre again. It starts at 2 pm and 5 pm on Mönckebergstraße in front of MediaMarkt. Further dates are 12 and 19 December."
+    "de": "Am 5. und 6. Dezember fahren zwischen Altona und Sternschanze auf den Linien S2, S5 und S7 Ersatzbusse. Am Montag, 7. Dezember, gilt ab etwa 21 Uhr bis Betriebsende ein Busersatzverkehr auf der S1 zwischen Blankenese und Othmarschen. Bitte vorab in der HVV-App oder Fahrplanauskunft prüfen.",
+    "en": "On 5 and 6 December, replacement buses run between Altona and Sternschanze on lines S2, S5 and S7. On Monday, 7 December, buses replace the S1 between Blankenese and Othmarschen from about 9 pm until the end of service. Please check the HVV app or journey planner beforehand."
    },
-   "quelle": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsparade-307962",
-   "quelle_name": "hamburg.de"
+   "quelle": "https://ms-aktuell.de/welt/s1-sperrung-hamburg-28-11-2026/",
+   "quelle_name": "ms-aktuell.de"
   },
   {
-   "datum": "2026-11-30",
-   "bis": "2026-12-05",
+   "datum": "2026-12-05",
+   "bis": "2026-12-08",
    "titel": {
-    "de": "Bauarbeiten mit Ersatzverkehr bei S-Bahn und Regionalzügen",
-    "en": "Construction Work and Replacement Buses on S-Bahn and Regional Trains"
+    "de": "Adventssingen in St. Nikolai und im Michel",
+    "en": "Advent singing at St. Nikolai and the Michel"
    },
    "text": {
-    "de": "Auf der S1 zwischen Berliner Tor und Barmbek gibt es wegen Brückenbauarbeiten bis zum 30. November Ersatzverkehr. Auf den Linien RB81 und RE80 zwischen Hamburg Hbf bzw. Ahrensburg und Bad Oldesloe gibt es bis 5. Dezember jeweils abends und nachts Bauarbeiten mit Ersatzverkehr. Bitte vor der Fahrt die aktuelle Auskunft beim hvv prüfen.",
-    "en": "On the S1 between Berliner Tor and Barmbek, replacement buses run until 30 November because of bridge works. On lines RB81 and RE80 between Hamburg Hbf or Ahrensburg and Bad Oldesloe, evening and night construction work with replacement buses continues until 5 December. Please check the latest hvv travel information before you set off."
+    "de": "Am Samstag, 5. Dezember, gibt es in der Hauptkirche St. Nikolai ein offenes Adventssingen. Am 8. Dezember folgt im Hamburger Michel ein Weihnachtskonzert zum Mitsingen.",
+    "en": "On Saturday, 5 December, the Hauptkirche St. Nikolai hosts an open Advent singalong. On 8 December, the Hamburger Michel follows with a Christmas concert where everyone can join in."
    },
-   "quelle": "https://www.hamburg.de/verkehr/hvv/fahrplanabweichungen-409300",
-   "quelle_name": "hamburg.de"
+   "quelle": "https://hhguide.de/weihnachtskonzerte-in-hamburg-mal-froehlich-mal-festlich",
+   "quelle_name": "Hamburg Guide"
+  },
+  {
+   "datum": "2026-12-06",
+   "bis": "2026-12-06",
+   "titel": {
+    "de": "Sonntagmorgen-Spezial zum Fischmarkt",
+    "en": "Sunday morning special at the Fish Market"
+   },
+   "text": {
+    "de": "Am Sonntag, 6. Dezember, startet um 5 Uhr ein Fischmarkt-Spezial. Treffpunkt ist der U-Bahnhof St. Pauli am Ausgang Millerntorplatz/Reeperbahn. Details stehen im Veranstaltungskalender.",
+    "en": "On Sunday, 6 December, a Fish Market special starts at 5 am. The meeting point is St. Pauli underground station, exit Millerntorplatz/Reeperbahn. Details are in the events calendar."
+   },
+   "quelle": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/",
+   "quelle_name": "Hamburg Tourismus"
   }
  ]
 }

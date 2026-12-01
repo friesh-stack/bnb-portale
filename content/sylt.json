@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30",
+ "stand": "2026-12-01",
  "items": [
   {
    "datum": "2026-12-04",
@@ -9,11 +9,11 @@
     "en": "Sylt Winter Market opens in Westerland"
    },
    "text": {
-    "de": "Ab Freitag, 4. Dezember, öffnet der Wintermarkt in der Neuen Mitte in Westerland. Er hat täglich von 12 bis 20 Uhr geöffnet, an Heiligabend und Silvester von 12 bis 16 Uhr. Es gibt Buden mit Kulinarischem, Kunsthandwerk und weihnachtlicher Dekoration.",
-    "en": "From Friday, 4 December, the Winter Market opens in the Neue Mitte in Westerland. It is open daily from 12 to 8 pm, and from 12 to 4 pm on Christmas Eve and New Year's Eve. Expect stalls with food, handicrafts and festive decorations."
+    "de": "Der Wintermarkt in der Neuen Mitte in Westerland startet am 4. Dezember und läuft bis zum 2. Januar 2027. Er ist täglich von 12 bis 20 Uhr geöffnet, an Heiligabend und Silvester nur bis 16 Uhr.",
+    "en": "The Winter Market in Westerland's Neue Mitte opens on 4 December and runs until 2 January 2027. It is open daily from 12 to 8 pm, and until 4 pm on Christmas Eve and New Year's Eve."
    },
    "quelle": "https://www.insel-sylt.de/weihnachtsmaerkte-auf-sylt/",
-   "quelle_name": "Insel Sylt Tourismus-Service (insel-sylt.de)"
+   "quelle_name": "Insel Sylt Tourismus-Service"
   },
   {
    "datum": "2026-12-04",
@@ -23,53 +23,53 @@
     "en": "Kampen Christmas Market at the Kaamp-Hüs"
    },
    "text": {
-    "de": "Am zweiten Adventswochenende wird das Kaamp-Hüs in Kampen zum Weihnachtsmarkt. Geöffnet ist am Freitag, 4. Dezember, von 15 bis 19 Uhr, am Samstag von 12 bis 18 Uhr und am Sonntag von 12 bis 17 Uhr.",
-    "en": "The Kaamp-Hüs in Kampen turns into a Christmas market on the weekend of 4 to 6 December. Opening hours are Friday 3 to 7 pm, Saturday 12 to 6 pm and Sunday 12 to 5 pm."
+    "de": "Am ersten Adventswochenende im Dezember lädt das Kaamp-Hüs in Kampen zum Weihnachtsmarkt ein. Geöffnet ist am 4. Dezember von 15 bis 19 Uhr, am 5. Dezember von 12 bis 18 Uhr und am 6. Dezember von 12 bis 17 Uhr. Es gibt Handgemachtes und winterliche Spezialitäten.",
+    "en": "The Kaamp-Hüs in Kampen hosts its Christmas market over the weekend of 4 to 6 December. Opening hours are 3 to 7 pm on 4 December, 12 to 6 pm on 5 December and 12 to 5 pm on 6 December. Expect handmade gifts and winter treats."
    },
    "quelle": "https://www.insel-sylt.de/weihnachtsmaerkte-auf-sylt/",
-   "quelle_name": "Insel Sylt Tourismus-Service (insel-sylt.de)"
+   "quelle_name": "Insel Sylt Tourismus-Service"
   },
   {
-   "datum": "2026-11-30",
+   "datum": "2026-12-05",
+   "bis": "2027-01-03",
+   "titel": {
+    "de": "Wenningstedter Wintertreff auf dem Kapellenplatz",
+    "en": "Wenningstedt Winter Gathering at Kapellenplatz"
+   },
+   "text": {
+    "de": "Ab dem 5. Dezember gibt es in Wenningstedt den Wintertreff auf dem Kapellenplatz, Ecke Strandstraße und Westerstraße. Er läuft bis zum 3. Januar 2027, die Veranstaltungen beginnen um 15 Uhr.",
+    "en": "From 5 December, Wenningstedt hosts its Winter Gathering at the Kapellenplatz, at the corner of Strandstraße and Westerstraße. It runs until 3 January 2027, and events start at 3 pm."
+   },
+   "quelle": "https://www.sylt.de/veranstaltungen",
+   "quelle_name": "Sylt Marketing"
+  },
+  {
+   "datum": "2026-12-01",
+   "bis": "2026-12-13",
+   "titel": {
+    "de": "Sylt Shuttle: Sparpreise an den Wochenenden",
+    "en": "Sylt Shuttle: Saver fares at weekends"
+   },
+   "text": {
+    "de": "Für den roten Autozug gibt es von Freitag bis Sonntag zusätzliche Sparpreise ab 49,99 Euro. Das Angebot gilt bis zum 13. Dezember 2026. Außerdem sind 10 Euro Rabatt auf die Rückfahrt mit Comfort- oder Eco-Ticket möglich. Der neue Fahrplan für Dezember und 2027 ist schon buchbar.",
+    "en": "The red car shuttle offers extra saver fares from 49.99 euros on Fridays to Sundays. The offer runs until 13 December 2026. There is also a 10 euro discount on the return trip with a Comfort or Eco ticket. The new timetable for December and 2027 can already be booked."
+   },
+   "quelle": "https://www.syltshuttle.de/syltshuttle-de",
+   "quelle_name": "DB Sylt Shuttle"
+  },
+  {
+   "datum": "2026-12-01",
    "bis": "2027-01-02",
    "titel": {
     "de": "Winterzauber am Meer an der Sturmhaube",
     "en": "Winter Magic by the Sea at the Sturmhaube"
    },
    "text": {
-    "de": "Die Außenterrasse der Sturmhaube in Kampen ist noch bis zum 2. Januar ein gemütlicher Weihnachtsmarkt direkt am Strand. Ein Ausflug lässt sich gut mit einem Winterspaziergang verbinden.",
-    "en": "The outdoor terrace of the Sturmhaube in Kampen is a cosy Christmas market by the beach until 2 January. It pairs nicely with a winter walk."
+    "de": "Die Terrasse der Sturmhaube in Kampen wird zum gemütlichen Winterplatz direkt am Strand. Geöffnet ist donnerstags bis sonntags von 12 bis 20 Uhr, noch bis zum 2. Januar 2027.",
+    "en": "The Sturmhaube terrace in Kampen becomes a cosy winter spot right by the beach. It is open Thursday to Sunday from 12 to 8 pm, until 2 January 2027."
    },
-   "quelle": "https://www.sylt.de/veranstaltungen/weihnachtsmaerkte",
-   "quelle_name": "Sylt Marketing (sylt.de)"
-  },
-  {
-   "datum": "2026-12-05",
-   "bis": "2027-01-03",
-   "titel": {
-    "de": "Wintertreff auf dem Kapellenplatz in Wenningstedt",
-    "en": "Winter Meeting Point at the Kapellenplatz in Wenningstedt"
-   },
-   "text": {
-    "de": "Ab Samstag, 5. Dezember, gibt es auf dem Kapellenplatz in Wenningstedt den Wintertreff. Er ist bis zum 3. Januar an 20 Terminen geplant, Beginn jeweils um 15 Uhr. Der Platz liegt an der Ecke Strandstraße und Westerstraße.",
-    "en": "From Saturday, 5 December, Wenningstedt hosts its Winter Meeting Point at the Kapellenplatz. It is planned on 20 dates until 3 January, each starting at 3 pm. The square is at the corner of Strandstraße and Westerstraße."
-   },
-   "quelle": "https://www.sylt.de/veranstaltungen/All",
-   "quelle_name": "Sylt Marketing (sylt.de)"
-  },
-  {
-   "datum": "2026-11-30",
-   "bis": "2026-12-12",
-   "titel": {
-    "de": "Blauer Autozug fährt nach Übergangsfahrplan",
-    "en": "Blue Autozug runs on a transitional timetable"
-   },
-   "text": {
-    "de": "Der blaue Autozug von Niebüll nach Westerland fährt bis einschließlich 12. Dezember nach dem Übergangsfahrplan. Der rote Sylt Shuttle fährt bereits seit dem 2. November nach dem Winterfahrplan. Am 13. Dezember folgt der nächste Fahrplanwechsel. Bitte prüfen Sie vor der Anreise die aktuellen Zeiten beim jeweiligen Betreiber.",
-    "en": "The blue Autozug between Niebüll and Westerland runs on a transitional timetable up to and including 12 December. The red Sylt Shuttle has been on its winter timetable since 2 November. The next timetable change follows on 13 December. Please check the current times with the operator before you travel."
-   },
-   "quelle": "https://sylt1.tv/der-sommer-steigt-ab-seit-heute-gilt-beim-blauen-autozug-der-uebergangsfahrplan/",
-   "quelle_name": "SYLT1"
+   "quelle": "https://www.koenig-sylt.de/urlaub/events/weihnachtsmaerkte-auf-sylt/",
+   "quelle_name": "König Appartement Sylt"
   }
  ]
 }

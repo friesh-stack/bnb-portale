@@ -1,75 +1,75 @@
 {
- "stand": "2026-11-30",
+ "stand": "2026-12-01",
  "items": [
+  {
+   "datum": "2026-12-01",
+   "bis": "2026-12-09",
+   "titel": {
+    "de": "Spiekeroog: Frachtschiff länger in der Werft",
+    "en": "Spiekeroog: cargo ship stays longer in the shipyard"
+   },
+   "text": {
+    "de": "Das Frachtschiff Spiekeroog IV bleibt länger in der Werft als geplant. Nach aktuellem Stand fährt es voraussichtlich ab dem 9. Dezember wieder regulär. Bis dahin übernimmt die Spiekeroog I die Abfahrten. Der Fahrplan der Reederei nennt außerdem Änderungen für den 7. und 8. Dezember, deshalb vor der Anreise bitte dort nachsehen.",
+    "en": "The cargo ship Spiekeroog IV is staying in the shipyard longer than planned. It is currently expected to return to regular service on 9 December. Until then the Spiekeroog I covers its departures. The ferry timetable also lists changes for 7 and 8 December, so please check it before you travel."
+   },
+   "quelle": "https://www.spiekeroog.de/informieren/anreise/fahrplan",
+   "quelle_name": "Nordseebad Spiekeroog"
+  },
+  {
+   "datum": "2026-12-01",
+   "bis": "2026-12-25",
+   "titel": {
+    "de": "Norderney im Dezember: Winterfahrplan und geschlossenes bade:haus",
+    "en": "Norderney in December: winter ferry schedule and bade:haus closed"
+   },
+   "text": {
+    "de": "Die Inselfähre Norddeich–Norderney fährt im Winterfahrplan an normalen Tagen neunmal pro Richtung, die Schnellfähre ist im Dezember nicht im Einsatz. Bei extremem Wetter kann der Fahrplan angepasst werden. Das bade:haus ist noch bis zum 25. Dezember geschlossen.",
+    "en": "On regular days the Norddeich–Norderney ferry runs nine times in each direction on its winter timetable. The fast ferry is not in service in December. The timetable can be adjusted in extreme weather. The bade:haus stays closed until 25 December."
+   },
+   "quelle": "https://www.norderney.org/dezember/",
+   "quelle_name": "Norderney.org"
+  },
   {
    "datum": "2026-12-04",
    "bis": "2027-01-02",
    "titel": {
-    "de": "Sylter Wintermarkt startet in Westerland",
-    "en": "Sylt Winter Market opens in Westerland"
+    "de": "Sylter Wintermarkt in Westerland",
+    "en": "Sylt Winter Market in Westerland"
    },
    "text": {
-    "de": "Am Freitag, 4. Dezember, öffnet der Wintermarkt in der Neuen Mitte (Neue Straße 6) und läuft bis zum 2. Januar 2027. Die Eröffnung ist gegen 13:30 Uhr geplant. Am 6. Dezember kommt der Nikolaus vorbei.",
-    "en": "The winter market opens on Friday, 4 December, in the Neue Mitte (Neue Straße 6) and runs until 2 January 2027. The opening is planned for around 1:30 pm. Saint Nicholas visits on 6 December."
+    "de": "Der Wintermarkt in Westerland öffnet am 4. Dezember und läuft bis zum 2. Januar. Er ist täglich von 12 bis 20 Uhr geöffnet. Auch an Heiligabend gibt es nachmittags Glühwein.",
+    "en": "The winter market in Westerland opens on 4 December and runs until 2 January. It is open daily from 12 to 8 pm. Mulled wine is also served on Christmas Eve afternoon."
    },
-   "quelle": "https://sylt1.tv/sylter-wintermarkt-2026-warum-er-fuer-uns-immer-der-weihnachtsmarkt-bleibt/",
-   "quelle_name": "SYLT1"
-  },
-  {
-   "datum": "2026-12-01",
-   "bis": "2026-12-24",
-   "titel": {
-    "de": "Juist: Lebendiger Adventskalender",
-    "en": "Juist: Living Advent Calendar"
-   },
-   "text": {
-    "de": "Vom 1. bis 24. Dezember gibt es auf Juist jeden Tag eine andere Aktion. Vereine, Betriebe und Insulaner gestalten das Programm mit Musik, Geschichten und Bastelangeboten. Auch der Nikolaus kommt auf die Insel.",
-    "en": "From 1 to 24 December, Juist offers a different activity every day. Clubs, businesses and locals provide music, stories and creative workshops. Saint Nicholas will also visit the island."
-   },
-   "quelle": "https://www.lifepr.de/pressemitteilung/tourismus-agentur-nordsee-gmbh/Juist-24-Tage-unzhlige-Begegnungen-und-viel-weihnachtliche-Stimmung/boxid/1080651",
-   "quelle_name": "lifePR / Tourismus-Agentur Nordsee GmbH"
-  },
-  {
-   "datum": "2026-12-01",
-   "bis": "2026-12-01",
-   "titel": {
-    "de": "Borkum: Rumänischer Adventsabend im Wintermarkt",
-    "en": "Borkum: Romanian Advent evening at the winter market"
-   },
-   "text": {
-    "de": "Am Dienstag, 1. Dezember, gibt es von 16 bis 22 Uhr einen rumänischen Themenabend im Arthotel Bakker (Neue Straße 6b) in der Borkumer Altstadt. Geboten werden rumänische Spezialitäten und Live-Musik, der Eintritt ist frei. Bei sehr schlechtem Wetter kann die Veranstaltung ausfallen.",
-    "en": "On Tuesday, 1 December, from 4 to 10 pm, Arthotel Bakker (Neue Straße 6b) in Borkum's old town hosts a Romanian-themed evening. Expect Romanian specialities and live music, and entry is free. The event may be cancelled in very bad weather."
-   },
-   "quelle": "https://bremen.t-online.de/region/bremen/id_101538950/kurioser-weihnachtsmarkt-auf-borkum-winterzauber-lockt-mit-seltenem-thema.html",
-   "quelle_name": "t-online Bremen"
+   "quelle": "https://www.moin.de/norddeutschland/nordsee/nordsee-inseln-weihnachten-silvester-ausflugsziele-oeffnungszeiten-id300897976.html",
+   "quelle_name": "moin.de"
   },
   {
    "datum": "2026-12-05",
    "bis": "2026-12-06",
    "titel": {
-    "de": "Adventsmärkte auf Föhr und Amrum",
-    "en": "Advent markets on Föhr and Amrum"
+    "de": "Föhr: Adventsmarkt im Friesen-Museum Wyk",
+    "en": "Föhr: Advent market at the Frisian Museum in Wyk"
    },
    "text": {
-    "de": "Am 5. und 6. Dezember öffnet auf Föhr der Adventsmarkt im Friesen-Museum in Wyk, der Eintritt ist frei. Auf Amrum findet am 5. Dezember ab 13 Uhr der Winterzauber in Norddorf auf der Terrasse des Seeblick Resorts statt. Anreise per Fähre einplanen.",
-    "en": "On 5 and 6 December, the Advent market at the Friesen Museum in Wyk on Föhr opens, with free admission. On Amrum, the Winterzauber market takes place on 5 December from 1 pm on the terrace of the Seeblick Resort in Norddorf. Remember to plan your ferry trip."
+    "de": "Am 5. und 6. Dezember öffnen im Dr.-Carl-Häberlin-Friesen-Museum in Wyk historische Gebäude und das Außengelände für den Adventsmarkt. Der Eintritt ist frei.",
+    "en": "On 5 and 6 December the Dr. Carl Häberlin Frisian Museum in Wyk opens its historic buildings and grounds for an Advent market. Admission is free."
    },
    "quelle": "https://www.moin.de/norddeutschland/nordsee/weihnachtsmaerkte-foehr-amrum-pellworm-faehre-id300897099.html",
    "quelle_name": "moin.de"
   },
   {
-   "datum": "2026-11-30",
-   "bis": "",
+   "datum": "2026-12-03",
+   "bis": "2026-12-03",
    "titel": {
-    "de": "Amrum–Dagebüll: Winterfahrplan mit Zwischenstopp auf Föhr",
-    "en": "Amrum–Dagebüll: winter timetable with a stop on Föhr"
+    "de": "Borkum: Musikabend mit dem Shantychor Oldtimer",
+    "en": "Borkum: evening of music with the Oldtimer shanty choir"
    },
    "text": {
-    "de": "Im Herbst/Winter-Fahrplan fährt die Freitagsfähre um 12.05 Uhr ab Amrum nicht mehr direkt, sondern hält zuerst auf Föhr. Die Überfahrt nach Dagebüll dauert dadurch 125 statt 90 Minuten. Auch die Fähre ab Dagebüll um 13 Uhr legt erst auf Föhr an, ab dort geht es um 13.55 Uhr weiter nach Amrum.",
-    "en": "In the autumn/winter timetable, the Friday 12:05 ferry from Amrum no longer sails directly but calls at Föhr first. The crossing to Dagebüll therefore takes 125 instead of 90 minutes. The 1 pm ferry from Dagebüll also stops at Föhr first, with a connection to Amrum at 1:55 pm."
+    "de": "Am Donnerstag, 3. Dezember, gibt der Borkumer Shantychor Oldtimer einen Musikabend unter dem Titel Wie Pech und Schwefel. Beginn und Veranstaltungsort stehen in der Borkumer Veranstaltungsübersicht Saison der Sinne.",
+    "en": "On Thursday, 3 December, the Borkum shanty choir Oldtimer performs an evening of music called Wie Pech und Schwefel. Start time and venue are listed in the Borkum events programme Saison der Sinne."
    },
-   "quelle": "https://www.amrum-news.de/2026/11/27/weniger-direktfaehren-laengere-ueberfahrten/",
-   "quelle_name": "Amrum News"
+   "quelle": "https://lokalklick.eu/2026/11/30/weihnachten-in-ostfriesland-2026-maerkte-braeuche-und-silvester",
+   "quelle_name": "LokalKlick.eu"
   }
  ]
 }

@@ -1,115 +1,115 @@
 {
- "stand": "2026-11-24",
+ "stand": "2026-12-01",
  "items": [
   {
-   "datum": "2026-11-24",
-   "bis": "2026-12-23",
+   "datum": "2026-12-01",
+   "bis": "2026-12-20",
    "titel": {
-    "sv": "Julmarknader i Stockholm: Stortorget och Skansen",
-    "en": "Christmas markets in Stockholm: Stortorget and Skansen",
-    "de": "Weihnachtsmärkte in Stockholm: Stortorget und Skansen",
-    "nb": "Julemarkeder i Stockholm: Stortorget og Skansen",
-    "da": "Julemarkeder i Stockholm: Stortorget og Skansen",
-    "fi": "Joulutorit Tukholmassa: Stortorget ja Skansen"
+    "sv": "Skansens julmarknad i Stockholm",
+    "en": "Skansen Christmas market in Stockholm",
+    "de": "Weihnachtsmarkt auf Skansen in Stockholm",
+    "nb": "Skansens julemarked i Stockholm",
+    "da": "Skansens julemarked i Stockholm",
+    "fi": "Skansenin joulumarkkinat Tukholmassa"
    },
    "text": {
-    "sv": "Julmarknaden på Stortorget i Gamla stan har öppet varje dag till och med den 23 december, med fri entré. Skansens julmarknad startar fredag 27 november och håller öppet fredag till söndag till och med den 20 december.",
-    "en": "The Christmas market on Stortorget in Gamla Stan is open daily until 23 December, and entry is free. The Skansen Christmas market opens on Friday, 27 November, and runs Friday to Sunday until 20 December.",
-    "de": "Der Weihnachtsmarkt auf dem Stortorget in Gamla Stan ist täglich bis zum 23. Dezember geöffnet, der Eintritt ist frei. Der Weihnachtsmarkt auf Skansen startet am Freitag, 27. November, und findet freitags bis sonntags bis zum 20. Dezember statt.",
-    "nb": "Julemarkedet på Stortorget i Gamla stan er åpent hver dag til og med 23. desember, og det er gratis inngang. Julemarkedet på Skansen åpner fredag 27. november og holder åpent fredag til søndag til og med 20. desember.",
-    "da": "Julemarkedet på Stortorget i Gamla stan har åbent hver dag til og med den 23. december, og der er gratis adgang. Julemarkedet på Skansen åbner fredag den 27. november og har åbent fredag til søndag til og med den 20. december.",
-    "fi": "Joulutori Gamla Stanin Stortorgetilla on avoinna päivittäin 23. joulukuuta asti, ja sisäänpääsy on ilmainen. Skansenin joulutori avautuu perjantaina 27. marraskuuta ja on auki perjantaista sunnuntaihin 20. joulukuuta asti."
+    "sv": "Skansens julmarknad är öppen på fredagar, lördagar och söndagar till och med den 20 december. Perfekt för hantverk, julgodis och stämning i det fria. Kontrollera öppettiderna hos arrangören före besöket.",
+    "en": "The Skansen Christmas market is open on Fridays, Saturdays and Sundays until 20 December. It is a good place for crafts, festive treats and an outdoor holiday atmosphere. Please check the opening hours with the organiser before you go.",
+    "de": "Der Weihnachtsmarkt auf Skansen ist freitags, samstags und sonntags noch bis zum 20. Dezember geöffnet. Hier gibt es Kunsthandwerk, Weihnachtsleckereien und Stimmung unter freiem Himmel. Die genauen Öffnungszeiten bitte vor dem Besuch beim Veranstalter prüfen.",
+    "nb": "Skansens julemarked er åpent på fredager, lørdager og søndager til og med 20. desember. Her finner du håndverk, julegodt og julestemning utendørs. Sjekk åpningstidene hos arrangøren før du drar.",
+    "da": "Skansens julemarked har åbent fredag, lørdag og søndag til og med den 20. december. Her kan du finde håndværk, julegodter og julestemning under åben himmel. Tjek åbningstiderne hos arrangøren, før du tager af sted.",
+    "fi": "Skansenin joulumarkkinat ovat auki perjantaisin, lauantaisin ja sunnuntaisin 20. joulukuuta asti. Tarjolla on käsitöitä, jouluherkkuja ja tunnelmaa ulkoilmassa. Tarkista aukioloajat järjestäjältä ennen käyntiä."
    },
-   "quelle": "https://www.evenemangstockholm.se/guider/julmarknader-stockholm",
+   "quelle": "https://julmarknaderna.se/en/guide-basta-julmarknaderna/",
+   "quelle_name": "julmarknaderna.se"
+  },
+  {
+   "datum": "2026-12-05",
+   "bis": "2026-12-13",
+   "titel": {
+    "sv": "Nobel Week Lights i Stockholm",
+    "en": "Nobel Week Lights in Stockholm",
+    "de": "Nobel Week Lights in Stockholm",
+    "nb": "Nobel Week Lights i Stockholm",
+    "da": "Nobel Week Lights i Stockholm",
+    "fi": "Nobel Week Lights Tukholmassa"
+   },
+   "text": {
+    "sv": "Från 5 till 13 december lyser en gratis ljusfestival upp Stockholm. Ljuskonstverken hyllar Nobelpristagarna och deras forskning. En trevlig kvällspromenad i vintermörkret.",
+    "en": "From 5 to 13 December, a free festival of lights brightens Stockholm. The installations celebrate the Nobel Prize laureates and their work. It makes for a pleasant evening stroll in the winter darkness.",
+    "de": "Vom 5. bis 13. Dezember erhellt ein kostenloses Lichterfestival die Stadt Stockholm. Die Lichtinstallationen würdigen die Nobelpreisträger und ihre Arbeit. Ein schöner Abendspaziergang in der dunklen Jahreszeit.",
+    "nb": "Fra 5. til 13. desember lyser en gratis lysfestival opp Stockholm. Lyskunstverkene hedrer nobelprisvinnerne og arbeidet deres. En fin kveldstur i vintermørket.",
+    "da": "Fra den 5. til den 13. december lyser en gratis lysfestival Stockholm op. Lysinstallationerne hylder nobelprismodtagerne og deres arbejde. Det er en dejlig aftentur i vintermørket.",
+    "fi": "Ilmainen valofestivaali valaisee Tukholmaa 5.–13. joulukuuta. Valotaideteokset kunnioittavat Nobel-palkittuja ja heidän työtään. Mukava iltakävely talven pimeydessä."
+   },
+   "quelle": "https://visitsweden.com/about-sweden/winter/",
+   "quelle_name": "Visit Sweden"
+  },
+  {
+   "datum": "2026-12-11",
+   "bis": "2026-12-13",
+   "titel": {
+    "sv": "Luciafirande i Stockholm",
+    "en": "Lucia celebrations in Stockholm",
+    "de": "Lucia-Feiern in Stockholm",
+    "nb": "Luciafeiring i Stockholm",
+    "da": "Luciafejring i Stockholm",
+    "fi": "Lucia-juhlat Tukholmassa"
+   },
+   "text": {
+    "sv": "Lucia firas söndag 13 december. De flesta luciakonserter i Stockholms kyrkor hålls 11–13 december, bland annat på Skansen och i Engelbrektskyrkan. Platserna är begränsade, så boka gärna i förväg.",
+    "en": "Lucia is celebrated on Sunday, 13 December. Most Lucia concerts in Stockholm churches take place between 11 and 13 December, including at Skansen and Engelbrekt Church. Seats are limited, so booking ahead is a good idea.",
+    "de": "Lucia wird am Sonntag, den 13. Dezember gefeiert. Die meisten Lucia-Konzerte in Stockholmer Kirchen finden vom 11. bis 13. Dezember statt, unter anderem auf Skansen und in der Engelbrektskyrkan. Die Plätze sind begrenzt, eine frühzeitige Buchung lohnt sich.",
+    "nb": "Lucia feires søndag 13. desember. De fleste luciakonsertene i Stockholms kirker holdes 11.–13. desember, blant annet på Skansen og i Engelbrektskyrkan. Plassene er begrenset, så bestill gjerne i forveien.",
+    "da": "Lucia fejres søndag den 13. december. De fleste luciakoncerter i Stockholms kirker finder sted den 11.–13. december, blandt andet på Skansen og i Engelbrektskyrkan. Pladserne er begrænsede, så book gerne i forvejen.",
+    "fi": "Lucia-päivää vietetään sunnuntaina 13. joulukuuta. Useimmat Lucia-konsertit Tukholman kirkoissa pidetään 11.–13. joulukuuta, muun muassa Skansenilla ja Engelbrektskyrkanissa. Paikkoja on rajoitetusti, joten ennakkovaraus kannattaa."
+   },
+   "quelle": "https://www.evenemangstockholm.se/guider/julkonserter-lucia-stockholm",
    "quelle_name": "Evenemang Stockholm"
   },
   {
-   "datum": "2026-11-24",
-   "bis": "2026-12-30",
+   "datum": "2026-12-13",
+   "bis": "2026-12-18",
    "titel": {
-    "sv": "Julstämning i Göteborg: Liseberg, Kronhusjul och Haga",
-    "en": "Christmas in Gothenburg: Liseberg, Kronhusjul and Haga",
-    "de": "Weihnachtszeit in Göteborg: Liseberg, Kronhusjul und Haga",
-    "nb": "Julestemning i Göteborg: Liseberg, Kronhusjul og Haga",
-    "da": "Julestemning i Göteborg: Liseberg, Kronhusjul og Haga",
-    "fi": "Joulutunnelmaa Göteborgissa: Liseberg, Kronhusjul ja Haga"
+    "sv": "Ny tågtidtabell och banarbeten på västkusten",
+    "en": "New train timetable and track works on the west coast",
+    "de": "Neuer Bahnfahrplan und Bauarbeiten an der Westküste",
+    "nb": "Ny togtidtabell og banearbeid på vestkysten",
+    "da": "Ny togplan og banearbejde på vestkysten",
+    "fi": "Uusi junien aikataulu ja ratatöitä länsirannikolla"
    },
    "text": {
-    "sv": "Jul på Liseberg pågår till och med den 30 december. Kronhusjul i Kronhuset öppnar den 25 november och pågår till den 20 december. Jul i Haga lockar på lördagar och söndagar från den 28 november till den 20 december.",
-    "en": "The Christmas market at Liseberg runs until 30 December. Kronhusjul in the old Kronhuset opens on 25 November and runs until 20 December. Jul i Haga fills the cobbled street on Saturdays and Sundays from 28 November to 20 December.",
-    "de": "Der Weihnachtsmarkt im Liseberg läuft bis zum 30. Dezember. Kronhusjul im historischen Kronhuset öffnet am 25. November und dauert bis zum 20. Dezember. Jul i Haga findet vom 28. November bis 20. Dezember jeweils samstags und sonntags statt.",
-    "nb": "Julemarkedet på Liseberg varer til og med 30. desember. Kronhusjul i Kronhuset åpner 25. november og varer til 20. desember. Jul i Haga går på lørdager og søndager fra 28. november til 20. desember.",
-    "da": "Julemarkedet på Liseberg varer til og med den 30. december. Kronhusjul i Kronhuset åbner den 25. november og varer til den 20. december. Jul i Haga holdes lørdage og søndage fra den 28. november til den 20. december.",
-    "fi": "Lisebergin joulutori on avoinna 30. joulukuuta asti. Kronhusjul avautuu Kronhusetissa 25. marraskuuta ja kestää 20. joulukuuta asti. Jul i Haga on auki lauantaisin ja sunnuntaisin 28. marraskuuta–20. joulukuuta."
+    "sv": "Den 13 december börjar den nya svenska tågplanen att gälla. Mellan Båstad och Halmstad ersätts vissa Öresundståg av buss 14–18 december. Kontrollera din avgång innan du reser.",
+    "en": "The new Swedish train timetable takes effect on 13 December. Between Båstad and Halmstad, some Öresund trains will be replaced by buses from 14 to 18 December. Please check your departure before you travel.",
+    "de": "Am 13. Dezember tritt der neue schwedische Fahrplan in Kraft. Zwischen Båstad und Halmstad werden vom 14. bis 18. Dezember einige Öresundzüge durch Busse ersetzt. Bitte vor der Reise die Verbindung prüfen.",
+    "nb": "Den 13. desember trer den nye svenske togplanen i kraft. Mellom Båstad og Halmstad erstattes noen Öresundtog av buss 14.–18. desember. Sjekk avgangen din før du reiser.",
+    "da": "Den 13. december træder den nye svenske togplan i kraft. Mellem Båstad og Halmstad erstattes nogle Öresundtog af busser den 14.–18. december. Tjek din afgang, før du rejser.",
+    "fi": "Uusi ruotsalainen junien aikataulu tulee voimaan 13. joulukuuta. Båstadin ja Halmstadin välillä osa Öresund-junista korvataan busseilla 14.–18. joulukuuta. Tarkista lähtösi ennen matkaa."
    },
-   "quelle": "https://julmarknaderna.se/en/christmas-markets-gothenburg/",
-   "quelle_name": "julmarknaderna.se"
+   "quelle": "https://hurbra.se/tag-jul-2026/",
+   "quelle_name": "Hurbra"
   },
   {
-   "datum": "2026-11-24",
-   "bis": "2026-12-06",
-   "titel": {
-    "sv": "Julmässa på Kalmar slott och Gamla Linköping",
-    "en": "Christmas fair at Kalmar Castle and Gamla Linköping",
-    "de": "Weihnachtsmesse im Schloss Kalmar und in Gamla Linköping",
-    "nb": "Julemesse på Kalmar slott og Gamla Linköping",
-    "da": "Julemesse på Kalmar Slot og i Gamla Linköping",
-    "fi": "Joulumessut Kalmarin linnassa ja Gamla Linköpingissä"
-   },
-   "text": {
-    "sv": "Julmässan på Kalmar slott hålls 26–29 november. Gamla Linköpings julmarknad i friluftsmuseet pågår 28–29 november och 5–6 december.",
-    "en": "The Christmas fair at Kalmar Castle takes place from 26 to 29 November. The Christmas market in Gamla Linköping is held on 28–29 November and 5–6 December.",
-    "de": "Die Weihnachtsmesse im Schloss Kalmar findet vom 26. bis 29. November statt. Der Weihnachtsmarkt in Gamla Linköping ist am 28./29. November und am 5./6. Dezember geöffnet.",
-    "nb": "Julemessen på Kalmar slott holdes 26.–29. november. Julemarkedet i Gamla Linköping arrangeres 28.–29. november og 5.–6. desember.",
-    "da": "Julemessen på Kalmar Slot afholdes den 26.–29. november. Julemarkedet i Gamla Linköping holdes den 28.–29. november og den 5.–6. december.",
-    "fi": "Kalmarin linnan joulumessut pidetään 26.–29. marraskuuta. Gamla Linköpingin joulutori on auki 28.–29. marraskuuta ja 5.–6. joulukuuta."
-   },
-   "quelle": "https://julmarknaderna.se/en/guide-nar-oppnar-julmarknaderna/",
-   "quelle_name": "julmarknaderna.se"
-  },
-  {
-   "datum": "2026-11-24",
-   "bis": "2026-12-13",
-   "titel": {
-    "sv": "Nobel Week Lights lyser upp Stockholm",
-    "en": "Nobel Week Lights illuminates Stockholm",
-    "de": "Nobel Week Lights erleuchtet Stockholm",
-    "nb": "Nobel Week Lights lyser opp Stockholm",
-    "da": "Nobel Week Lights oplyser Stockholm",
-    "fi": "Nobel Week Lights valaisee Tukholman"
-   },
-   "text": {
-    "sv": "Ljuskonstfestivalen Nobel Week Lights pågår 5–13 december och är gratis för alla. I år visas verken både i Tensta och i centrala Stockholm.",
-    "en": "The light art festival Nobel Week Lights runs from 5 to 13 December and is free for everyone. This year the artworks can be seen in Tensta and in central Stockholm.",
-    "de": "Das Lichtkunstfestival Nobel Week Lights läuft vom 5. bis 13. Dezember und ist für alle kostenlos. Die Werke sind in diesem Jahr in Tensta und in der Stockholmer Innenstadt zu sehen.",
-    "nb": "Lyskunstfestivalen Nobel Week Lights pågår 5.–13. desember og er gratis for alle. I år vises verkene både i Tensta og i sentrum av Stockholm.",
-    "da": "Lyskunstfestivalen Nobel Week Lights løber fra den 5. til den 13. december og er gratis for alle. I år vises værkerne både i Tensta og i det centrale Stockholm.",
-    "fi": "Valotaidefestivaali Nobel Week Lights järjestetään 5.–13. joulukuuta, ja se on kaikille ilmainen. Tänä vuonna teokset nähdään sekä Tenstassa että Tukholman keskustassa."
-   },
-   "quelle": "https://www.visitstockholm.com/events/nobel-week-lights-2/2026-12-05/",
-   "quelle_name": "Visit Stockholm"
-  },
-  {
-   "datum": "2026-11-23",
+   "datum": "2026-12-01",
    "bis": "",
    "titel": {
-    "sv": "Nya tider för Gotlandsfärjan från 1 februari",
-    "en": "New Gotland ferry times from 1 February",
-    "de": "Neue Fahrzeiten der Gotlandfähre ab 1. Februar",
-    "nb": "Nye tider for Gotlandsfergen fra 1. februar",
-    "da": "Nye tider for Gotlandsfærgen fra 1. februar",
-    "fi": "Gotlannin lauttojen uudet aikataulut 1. helmikuuta alkaen"
+    "sv": "Justerad tidtabell för Gotlandstrafiken 2027",
+    "en": "Adjusted Gotland ferry timetable for 2027",
+    "de": "Angepasster Fahrplan der Gotland-Fähren für 2027",
+    "nb": "Justert rutetabell for Gotlandstrafikken 2027",
+    "da": "Justeret køreplan for Gotlandstrafikken 2027",
+    "fi": "Gotlannin lauttaliikenteen aikataulu 2027 tarkentuu"
    },
    "text": {
-    "sv": "Från 1 februari 2027 gäller nya tider för färjorna mellan Visby och Nynäshamn respektive Oskarshamn. Kvällsankomsten till Visby tidigareläggs med cirka 30–60 minuter jämfört med det första förslaget. Det påverkar inte dagens resor, men är bra att veta vid planering av resor på nyåret.",
-    "en": "New times apply from 1 February 2027 for the ferries between Visby and Nynäshamn and Oskarshamn. Evening arrivals in Visby will be about 30 to 60 minutes earlier than first planned. This does not affect current sailings, but it is useful when planning trips early next year.",
-    "de": "Ab dem 1. Februar 2027 gelten neue Fahrzeiten für die Fähren zwischen Visby und Nynäshamn bzw. Oskarshamn. Die Ankunft in Visby am Abend erfolgt rund 30 bis 60 Minuten früher als zunächst geplant. Aktuelle Überfahrten sind nicht betroffen, für Reisen im neuen Jahr ist es aber gut zu wissen.",
-    "nb": "Fra 1. februar 2027 gjelder nye tider for fergene mellom Visby og Nynäshamn og Oskarshamn. Kveldsankomsten til Visby kommer cirka 30–60 minutter tidligere enn i det første forslaget. Det påvirker ikke dagens avganger, men er nyttig å vite når du planlegger reiser i det nye året.",
-    "da": "Fra den 1. februar 2027 gælder nye tider for færgerne mellem Visby og Nynäshamn samt Oskarshamn. Aftenankomsten til Visby bliver cirka 30–60 minutter tidligere end i det første forslag. Det påvirker ikke de nuværende afgange, men er godt at vide, når man planlægger rejser i det nye år.",
-    "fi": "Visbyn sekä Nynäshamnin ja Oskarshamnin väliset lautat siirtyvät uusiin aikatauluihin 1. helmikuuta 2027. Iltasaapuminen Visbyyn aikaistuu noin 30–60 minuuttia alkuperäiseen ehdotukseen verrattuna. Tämä ei vaikuta nykyisiin vuoroihin, mutta on hyvä tietää ensi vuoden matkoja suunnitellessa."
+    "sv": "Trafikverket och Destination Gotland har presenterat en uppdaterad tidtabell för Gotlandstrafiken 2027. Bland annat anländer kvällsturerna till Visby tidigare under lågsäsong. Planerar du en resa till Gotland bör du kolla tiderna i god tid.",
+    "en": "The Swedish Transport Administration and Destination Gotland have published an updated timetable for the Gotland ferries in 2027. Among other changes, evening sailings to Visby will arrive earlier in the low season. If you plan a trip to Gotland, check the times in good time.",
+    "de": "Trafikverket und Destination Gotland haben einen aktualisierten Fahrplan für den Gotland-Verkehr 2027 vorgestellt. Unter anderem kommen die Abendfähren nach Visby in der Nebensaison früher an. Wer eine Gotland-Reise plant, sollte die Zeiten rechtzeitig prüfen.",
+    "nb": "Trafikverket og Destination Gotland har lagt frem en oppdatert rutetabell for Gotlandstrafikken 2027. Blant annet ankommer kveldsavgangene til Visby tidligere i lavsesongen. Planlegger du en tur til Gotland, bør du sjekke tidene i god tid.",
+    "da": "Trafikverket og Destination Gotland har fremlagt en opdateret køreplan for Gotlandstrafikken 2027. Blandt andet ankommer aftenafgangene til Visby tidligere i lavsæsonen. Planlægger du en tur til Gotland, bør du tjekke tiderne i god tid.",
+    "fi": "Trafikverket ja Destination Gotland ovat julkaisseet päivitetyn aikataulun Gotlannin liikenteelle vuodelle 2027. Muun muassa Visbyn iltavuorot saapuvat matalan kauden aikana aiemmin. Jos suunnittelet matkaa Gotlantiin, tarkista ajat ajoissa."
    },
-   "quelle": "https://www.vt.se/ekonomi/inrikes/artikel/efter-protesterna-nya-tider-for-gotlandsfarjan/r23k483l",
-   "quelle_name": "VT.se (TT)"
+   "quelle": "https://via.tt.se/pressmeddelande/4648910/justeringar-i-tidtabellen-for-gotlandstrafiken-nasta-ar?publisherId=44450&lang=sv",
+   "quelle_name": "Trafikverket / Destination Gotland (TT Pressmeddelande)"
   }
  ]
 }
