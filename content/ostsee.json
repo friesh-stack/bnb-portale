@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-01",
+ "stand": "2026-12-03",
  "items": [
   {
    "datum": "2026-11-28",
    "bis": "2027-01-03",
    "titel": {
-    "de": "Warnemünder Weihnachts- und Neujahrsmarkt auf dem Kirchenplatz",
-    "en": "Warnemünde Christmas and New Year Market at Kirchenplatz"
+    "de": "Weihnachtsmarkt Warnemünde auf dem Kirchenplatz",
+    "en": "Warnemünde Christmas Market at Kirchenplatz"
    },
    "text": {
-    "de": "Der kleine Markt im Zentrum von Warnemünde läuft noch bis zum 3. Januar. In den ersten drei Wochen ist er montags und dienstags geschlossen. Mittwochs bis sonntags ist ab 11 Uhr geöffnet, freitags und samstags bis 22 Uhr.",
-    "en": "The small market in the centre of Warnemünde runs until 3 January. During the first three weeks it is closed on Mondays and Tuesdays. Wednesday to Sunday it opens at 11 am, with hours until 10 pm on Fridays and Saturdays."
+    "de": "Der kleine Weihnachtsmarkt im Herzen von Warnemünde ist noch bis zum 3. Januar 2027 geöffnet. Am Sonntag, 6. Dezember, findet um 15:30 Uhr eine Weihnachtsmannsprechstunde für Kinder statt.",
+    "en": "The small Christmas market in the heart of Warnemünde is open until 3 January 2027. On Sunday, 6 December at 3:30 pm, Santa holds a session for children."
    },
-   "quelle": "https://der-warnemuender.de/dwmnewslesen,Warnemuender-Weihnachtsmarkt-2026:-Neuer-Verein,-Programm-und-Silvesterparty,showNews-10977.html",
-   "quelle_name": "Der Warnemünder"
-  },
-  {
-   "datum": "2026-12-01",
-   "bis": "2026-12-11",
-   "titel": {
-    "de": "Rasender Roland: Schienenersatzverkehr zwischen Putbus und Binz",
-    "en": "Rasender Roland: replacement bus service between Putbus and Binz"
-   },
-   "text": {
-    "de": "Wegen Bauarbeiten fahren zwischen Putbus und Binz LB bis zum 11. Dezember Ersatzbusse statt der Schmalspurbahn. Zwischen Binz LB und Göhren verkehren die Züge wie gewohnt nach Plan. Bitte plant für Ausflüge etwas mehr Zeit ein.",
-    "en": "Due to construction work, replacement buses run instead of the narrow-gauge train between Putbus and Binz LB until 11 December. Trains between Binz LB and Göhren run to the normal timetable. Please allow a little extra time for day trips."
-   },
-   "quelle": "https://ruegensche-baederbahn.de/termine/",
-   "quelle_name": "Rügensche BäderBahn"
-  },
-  {
-   "datum": "2026-12-03",
-   "bis": "2026-12-07",
-   "titel": {
-    "de": "Lichterzauber auf dem Baumwipfelpfad Rügen",
-    "en": "Magical lights at the Rügen Treetop Walk"
-   },
-   "text": {
-    "de": "Im Naturerbe Zentrum Rügen sind Aussichtsturm und Pfad an diesen Tagen festlich beleuchtet. Geplant sind Lichterketten sowie Lichtbilder und 3D-Installationen. Geöffnet ist laut Veranstaltungskalender jeweils von 11 bis 19 Uhr.",
-    "en": "At the Naturerbe Zentrum Rügen, the observation tower and walkway are festively illuminated on these days. Expect strings of lights plus light projections and 3D installations. According to the event calendar, it is open from 11 am to 7 pm each day."
-   },
-   "quelle": "https://treetop-walks.com/ruegen/veranstaltungen/",
-   "quelle_name": "Naturerbe Zentrum Rügen"
+   "quelle": "https://weihnachtsmarkt-warnemuende.de/",
+   "quelle_name": "Weihnachtsmarkt Warnemünde"
   },
   {
    "datum": "2026-12-04",
    "bis": "2026-12-06",
    "titel": {
     "de": "Weihnachtsmarkt in Bergen auf Rügen",
-    "en": "Christmas market in Bergen auf Rügen"
+    "en": "Christmas Market in Bergen on Rügen"
    },
    "text": {
-    "de": "Am zweiten Adventswochenende lädt Bergen rund um den Rathausvorplatz und den Klosterhof an der St.-Marien-Kirche zum Weihnachtsmarkt ein. Angekündigt sind Handwerk, Kulinarisches sowie Karussells und Kutschfahrten auf dem Rathausvorplatz.",
-    "en": "On the second Advent weekend, Bergen invites visitors to its Christmas market around the town hall square and the Klosterhof by St. Marien church. Crafts, food, carousels and carriage rides on the town hall square are announced."
+    "de": "Von Freitag bis Sonntag gibt es auf dem Klosterhof und dem Marktplatz in Bergen weihnachtliches Treiben. Am 5. und 6. Dezember öffnet zusätzlich der Garzer Weihnachtsmarkt in der Stadtmitte, mit Kunsthandwerk, Märchenwald und Kinderkarussell.",
+    "en": "From Friday to Sunday, the Klosterhof and market square in Bergen host a festive Christmas market. On 5 and 6 December, the Garz Christmas market also opens in the town centre, with crafts, a fairytale forest and a children's carousel."
    },
-   "quelle": "https://www.ruegen-abc.de/inseltipps/veranstaltung/weihnachtsmarkt-bergen-auf-ruegen-2026",
-   "quelle_name": "Rügen ABC"
+   "quelle": "https://www.ostseeappartements-ruegen.de/blog/allgemein/weihnachtsmaerkte-auf-ruegen.php",
+   "quelle_name": "RügenInsider"
   },
   {
-   "datum": "2026-12-06",
-   "bis": "",
+   "datum": "2026-12-10",
+   "bis": "2026-12-13",
    "titel": {
-    "de": "Nikolausfest auf dem Museumshof in Göhren",
-    "en": "St. Nicholas festival at the Göhren museum courtyard"
+    "de": "Binzer Weihnachtsmarkt Engel, Licht & Meer",
+    "en": "Binz Christmas Market Engel, Licht & Meer"
    },
    "text": {
-    "de": "Am 6. Dezember von 15 bis 18 Uhr zeigt sich der Museumshof in der Strandstraße 4 stimmungsvoll beleuchtet. Es gibt Glühwein, Kakao, frisch gebackene Waffeln und kleine Überraschungen für die Besucher.",
-    "en": "On 6 December from 3 to 6 pm, the museum courtyard at Strandstraße 4 is atmospherically lit up. Mulled wine, cocoa, freshly baked waffles and small surprises await visitors."
+    "de": "Ab Donnerstag, 10. Dezember, lädt der Weihnachtsmarkt im Binzer Kurpark und auf dem Seebrückenvorplatz zum Bummeln ein. Geboten werden regionale Produkte, Köstlichkeiten sowie Musik und Unterhaltung. Er läuft bis Sonntag, 13. Dezember.",
+    "en": "From Thursday, 10 December, the Christmas market in Binz's Kurpark and on the pier forecourt invites visitors to stroll. Regional products, treats, music and entertainment are on offer. It runs until Sunday, 13 December."
    },
-   "quelle": "https://www.goehren-ruegen.de/veranstaltungen/",
-   "quelle_name": "Ostseebad Göhren"
+   "quelle": "https://www.ostseeappartements-ruegen.de/blog/allgemein/weihnachtsmaerkte-auf-ruegen.php",
+   "quelle_name": "RügenInsider"
+  },
+  {
+   "datum": "2026-10-23",
+   "bis": "2027-03-31",
+   "titel": {
+    "de": "Hiddensee: Fähranleger Vitte wird erneuert",
+    "en": "Hiddensee: Vitte ferry pier under renovation"
+   },
+   "text": {
+    "de": "Der Anleger der Versorgungsfähre im Hafen Vitte wird bis Ende März 2027 modernisiert. Die Insel bleibt laut Seebad Hiddensee während der gesamten Bauzeit erreichbar. Der Güterverkehr läuft in dieser Zeit anders, ab April 2027 soll der reguläre Betrieb wieder starten.",
+    "en": "The supply ferry pier in Vitte harbour is being modernised until the end of March 2027. According to Seebad Hiddensee, the island remains accessible throughout the works. Freight is routed differently in the meantime, and regular operation is due to resume in April 2027."
+   },
+   "quelle": "https://www.seebad-hiddensee.de/aktuelle-faehrverbindung/",
+   "quelle_name": "Seebad Hiddensee"
+  },
+  {
+   "datum": "2026-12-09",
+   "bis": "2026-12-09",
+   "titel": {
+    "de": "Bansin: Vortrag Küstenflieger über Ostsee und Stettiner Haff",
+    "en": "Bansin: Talk on coastal flights over the Baltic Sea and Szczecin Lagoon"
+   },
+   "text": {
+    "de": "Am Mittwoch, 9. Dezember, gibt es im Haus des Gastes in Seebad Bansin einen Vortrag über die Küstenflieger. Er beginnt um 19:30 Uhr, Tickets gibt es ab 5 Euro.",
+    "en": "On Wednesday, 9 December, the Haus des Gastes in Seebad Bansin hosts a talk on the coastal flyers. It starts at 7:30 pm, with tickets from 5 euros."
+   },
+   "quelle": "https://www.insel-usedom.info/veranstaltungen/",
+   "quelle_name": "insel-usedom.info"
   }
  ]
 }

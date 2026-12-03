@@ -1,72 +1,72 @@
 {
- "stand": "2026-12-01",
+ "stand": "2026-12-03",
  "items": [
-  {
-   "datum": "2026-12-01",
-   "bis": "2026-12-09",
-   "titel": {
-    "de": "Spiekeroog: Frachtschiff länger in der Werft",
-    "en": "Spiekeroog: cargo ship stays longer in the shipyard"
-   },
-   "text": {
-    "de": "Das Frachtschiff Spiekeroog IV bleibt länger in der Werft als geplant. Nach aktuellem Stand fährt es voraussichtlich ab dem 9. Dezember wieder regulär. Bis dahin übernimmt die Spiekeroog I die Abfahrten. Der Fahrplan der Reederei nennt außerdem Änderungen für den 7. und 8. Dezember, deshalb vor der Anreise bitte dort nachsehen.",
-    "en": "The cargo ship Spiekeroog IV is staying in the shipyard longer than planned. It is currently expected to return to regular service on 9 December. Until then the Spiekeroog I covers its departures. The ferry timetable also lists changes for 7 and 8 December, so please check it before you travel."
-   },
-   "quelle": "https://www.spiekeroog.de/informieren/anreise/fahrplan",
-   "quelle_name": "Nordseebad Spiekeroog"
-  },
-  {
-   "datum": "2026-12-01",
-   "bis": "2026-12-25",
-   "titel": {
-    "de": "Norderney im Dezember: Winterfahrplan und geschlossenes bade:haus",
-    "en": "Norderney in December: winter ferry schedule and bade:haus closed"
-   },
-   "text": {
-    "de": "Die Inselfähre Norddeich–Norderney fährt im Winterfahrplan an normalen Tagen neunmal pro Richtung, die Schnellfähre ist im Dezember nicht im Einsatz. Bei extremem Wetter kann der Fahrplan angepasst werden. Das bade:haus ist noch bis zum 25. Dezember geschlossen.",
-    "en": "On regular days the Norddeich–Norderney ferry runs nine times in each direction on its winter timetable. The fast ferry is not in service in December. The timetable can be adjusted in extreme weather. The bade:haus stays closed until 25 December."
-   },
-   "quelle": "https://www.norderney.org/dezember/",
-   "quelle_name": "Norderney.org"
-  },
   {
    "datum": "2026-12-04",
    "bis": "2027-01-02",
    "titel": {
-    "de": "Sylter Wintermarkt in Westerland",
-    "en": "Sylt Winter Market in Westerland"
+    "de": "Sylter Wintermarkt in Westerland startet",
+    "en": "Sylt Winter Market opens in Westerland"
    },
    "text": {
-    "de": "Der Wintermarkt in Westerland öffnet am 4. Dezember und läuft bis zum 2. Januar. Er ist täglich von 12 bis 20 Uhr geöffnet. Auch an Heiligabend gibt es nachmittags Glühwein.",
-    "en": "The winter market in Westerland opens on 4 December and runs until 2 January. It is open daily from 12 to 8 pm. Mulled wine is also served on Christmas Eve afternoon."
+    "de": "Ab Freitag, 4. Dezember, öffnet in Westerland der Sylter Wintermarkt. Er läuft bis zum 2. Januar und ist montags bis donnerstags von 12 bis 20 Uhr, freitags bis sonntags von 12 bis 22 Uhr geöffnet. An Heiligabend und Silvester schließt er schon um 16 Uhr.",
+    "en": "The Sylt Winter Market opens in Westerland on Friday, 4 December, and runs until 2 January. It is open 12 to 8 pm Monday to Thursday and 12 to 10 pm Friday to Sunday. On Christmas Eve and New Year's Eve it closes at 4 pm."
    },
-   "quelle": "https://www.moin.de/norddeutschland/nordsee/nordsee-inseln-weihnachten-silvester-ausflugsziele-oeffnungszeiten-id300897976.html",
-   "quelle_name": "moin.de"
+   "quelle": "https://nordfriesland-online.de/weihnachtsmaerkte-schleswig-holstein",
+   "quelle_name": "Nordfriesland Online"
   },
   {
    "datum": "2026-12-05",
    "bis": "2026-12-06",
    "titel": {
-    "de": "Föhr: Adventsmarkt im Friesen-Museum Wyk",
-    "en": "Föhr: Advent market at the Frisian Museum in Wyk"
+    "de": "Adventsmärkte auf Föhr und Amrum am 2. Adventswochenende",
+    "en": "Advent markets on Föhr and Amrum this weekend"
    },
    "text": {
-    "de": "Am 5. und 6. Dezember öffnen im Dr.-Carl-Häberlin-Friesen-Museum in Wyk historische Gebäude und das Außengelände für den Adventsmarkt. Der Eintritt ist frei.",
-    "en": "On 5 and 6 December the Dr. Carl Häberlin Frisian Museum in Wyk opens its historic buildings and grounds for an Advent market. Admission is free."
+    "de": "Auf Föhr öffnet am 5. und 6. Dezember der Adventsmarkt im Friesen-Museum in Wyk, der Eintritt ist frei. Auf Amrum gibt es am 5. Dezember ab 13 Uhr den kleinen Winterzauber auf der Terrasse des Seeblick Resorts in Norddorf. Die Fähren starten in Dagebüll.",
+    "en": "On Föhr, the Advent market at the Friesen Museum in Wyk is open on 5 and 6 December, with free admission. On Amrum, the small Winterzauber market takes place on 5 December from 1 pm on the terrace of the Seeblick resort in Norddorf. Ferries depart from Dagebüll."
    },
    "quelle": "https://www.moin.de/norddeutschland/nordsee/weihnachtsmaerkte-foehr-amrum-pellworm-faehre-id300897099.html",
    "quelle_name": "moin.de"
   },
   {
    "datum": "2026-12-03",
-   "bis": "2026-12-03",
+   "bis": "2026-12-09",
    "titel": {
-    "de": "Borkum: Musikabend mit dem Shantychor Oldtimer",
-    "en": "Borkum: evening of music with the Oldtimer shanty choir"
+    "de": "Spiekeroog: Fahrplanänderungen wegen Werftzeit des Frachtschiffs",
+    "en": "Spiekeroog: timetable changes due to cargo ship shipyard stay"
    },
    "text": {
-    "de": "Am Donnerstag, 3. Dezember, gibt der Borkumer Shantychor Oldtimer einen Musikabend unter dem Titel Wie Pech und Schwefel. Beginn und Veranstaltungsort stehen in der Borkumer Veranstaltungsübersicht Saison der Sinne.",
-    "en": "On Thursday, 3 December, the Borkum shanty choir Oldtimer performs an evening of music called Wie Pech und Schwefel. Start time and venue are listed in the Borkum events programme Saison der Sinne."
+    "de": "Das Frachtschiff Spiekeroog IV ist länger in der Werft als geplant und soll voraussichtlich am 9. Dezember zurückkehren. Bis dahin übernimmt die Spiekeroog I seine Abfahrten. Für den 7. und 8. Dezember sind einzelne Änderungen im Fahrplan aufgeführt, bitte vor der Anreise dort nachsehen.",
+    "en": "The cargo ship Spiekeroog IV is spending longer in the shipyard than planned and is expected back around 9 December. Until then, Spiekeroog I covers its departures. Individual changes are listed for 7 and 8 December, so please check the timetable before you travel."
+   },
+   "quelle": "https://www.spiekeroog.de/informieren/anreise/fahrplan",
+   "quelle_name": "Nordseebad Spiekeroog"
+  },
+  {
+   "datum": "2026-12-03",
+   "bis": "2027-01-31",
+   "titel": {
+    "de": "Norderney: Winterfahrplan der Inselfähre",
+    "en": "Norderney: winter ferry timetable"
+   },
+   "text": {
+    "de": "Die Inselfähre Norddeich–Norderney fährt im Winterfahrplan bis zum 31. Januar 2027 täglich neunmal pro Richtung, zwischen 6:15 und 18:15 Uhr. Die Überfahrt dauert rund 60 Minuten. Die Schnellfähre ist im Dezember nicht im Einsatz.",
+    "en": "The Norddeich–Norderney ferry runs on its winter timetable until 31 January 2027, with nine daily sailings in each direction between 6:15 am and 6:15 pm. The crossing takes about 60 minutes. The fast ferry is not in service in December."
+   },
+   "quelle": "https://www.norderney.org/dezember/",
+   "quelle_name": "Norderney.org"
+  },
+  {
+   "datum": "2026-12-03",
+   "bis": "2026-12-10",
+   "titel": {
+    "de": "Borkum: Musikabende im Dezember",
+    "en": "Borkum: music evenings in December"
+   },
+   "text": {
+    "de": "Der Borkumer Shantychor Oldtimer lädt heute, am 3. Dezember, zum Programm Wie Pech und Schwefel ein. Am 10. Dezember folgt der Abend Sing man tau mit dem Musikzug der Freiwilligen Feuerwehr. Beginn und Orte stehen auf der Veranstaltungsseite von Borkum.",
+    "en": "The Borkum shanty choir Oldtimer performs its programme Wie Pech und Schwefel today, 3 December. On 10 December, the evening Sing man tau follows with the fire brigade's music corps. Start times and venues are listed on Borkum's event pages."
    },
    "quelle": "https://lokalklick.eu/2026/11/30/weihnachten-in-ostfriesland-2026-maerkte-braeuche-und-silvester",
    "quelle_name": "LokalKlick.eu"
