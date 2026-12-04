@@ -1,0 +1,28 @@
+name: worker-test
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          cat > p.py <<'PY'
+          import json,urllib.request,time
+          def g(u):
+              time.sleep(2.5)
+              try: return json.load(urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0"}),timeout=30))
+              except Exception as e: return {"ERR":str(e)}
+          B="https://www.thesportsdb.com/api/v1/json/123/"
+          for c in ["Hungary","Austria","Greece","Switzerland","Portugal"]:
+              d=g(B+"search_all_leagues.php?c="+c+"&s=Soccer")
+              print("L",c,[(x["idLeague"],x["strLeague"],x.get("strCurrentSeason")) for x in (d.get("countries") or [])][:3])
+          for i,s in [("4621","2026-2027"),("4336","2026-2027"),("4675","2026-2027"),("4344","2026-2027"),("4340","2026-2027")]:
+              t=g(B+f"lookuptable.php?l={i}&s={s}"); tb=t.get("table") or []
+              print("T",i,len(tb),[(r.get("strLeague"),r.get("strTeam"),r.get("intPoints")) for r in tb[:2]],t.get("ERR",""))
+          for d in ["2026-11-28","2026-11-29","2026-11-30"]:
+              e=g(B+f"eventsday.php?d={d}&l=4340"); ev=e.get("events") or []
+              print("D",d,len(ev),[(x.get("strHomeTeam"),x.get("intHomeScore"),x.get("intAwayScore"),x.get("strAwayTeam"),x.get("strStatus")) for x in ev[:6]],e.get("ERR",""))
+          e=g(B+"eventsround.php?id=4340&r=16&s=2026-2027"); ev=e.get("events") or []
+          print("R",len(ev),[(x.get("dateEvent"),x.get("strHomeTeam"),x.get("intHomeScore"),x.get("intAwayScore")) for x in ev[:3]])
+          PY
+          python3 p.py
+          curl -s https://api.openligadb.de/getbltable/bl1/2026 | head -c 300; echo
