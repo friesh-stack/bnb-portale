@@ -490,6 +490,9 @@ def baue(cfg, p, alle):
     orte = ROOT / "content" / "orte" / f"{p['repo']}.json" if "ROOT" in globals() else None
     if p.get("spiel") and orte and orte.exists():
         shutil.copy(orte, ziel / "orte.json")
+    fb = ROOT / "content" / "fussball" / f"{p['repo']}.json"
+    if p.get("spiel") and fb.exists():
+        shutil.copy(fb, ziel / "fussball.json")
     if p.get("angebot") == "allgemein":
         (ziel / "vermieter.html").write_text(s.vermieter(), encoding="utf-8")
     return ziel
