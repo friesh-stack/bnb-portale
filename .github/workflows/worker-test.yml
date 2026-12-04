@@ -1,0 +1,30 @@
+name: worker-test
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          cat > p.py <<'PY'
+          import json,urllib.request
+          def g(u):
+              try:
+                  return json.load(urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0"}),timeout=30))
+              except Exception as e: return {"ERR":str(e)}
+          B="https://www.thesportsdb.com/api/v1/json/123/"
+          for c in ["Sweden","Norway","Finland","Denmark","Hungary","Austria","Greece","Switzerland","Portugal","France","Spain","Italy","Germany"]:
+              d=g(B+"search_all_leagues.php?c="+c+"&s=Soccer")
+              L=[(x["idLeague"],x["strLeague"],x.get("strCurrentSeason")) for x in (d.get("countries") or d.get("countrys") or [])][:4]
+              print("LIGEN",c,L)
+              if L:
+                  i,n,s=L[0]
+                  t=g(B+f"lookuptable.php?l={i}&s={s}")
+                  tb=t.get("table") or []
+                  print("  TABLE",n,s,len(tb),[(r.get("intRank"),r.get("strTeam"),r.get("intPoints"),r.get("intPlayed")) for r in tb[:3]])
+                  e=g(B+f"eventspastleague.php?id={i}")
+                  ev=e.get("events") or []
+                  print("  PAST",len(ev),[(x.get("dateEvent"),x.get("strHomeTeam"),x.get("intHomeScore"),x.get("intAwayScore"),x.get("strAwayTeam")) for x in ev[:2]])
+                  e=g(B+f"eventsnextleague.php?id={i}")
+                  print("  NEXT",len(e.get("events") or []))
+          PY
+          python3 p.py
