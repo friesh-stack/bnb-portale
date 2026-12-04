@@ -12,19 +12,12 @@ jobs:
                   return json.load(urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0"}),timeout=30))
               except Exception as e: return {"ERR":str(e)}
           B="https://www.thesportsdb.com/api/v1/json/123/"
-          for c in ["Sweden","Norway","Finland","Denmark","Hungary","Austria","Greece","Switzerland","Portugal","France","Spain","Italy","Germany"]:
-              d=g(B+"search_all_leagues.php?c="+c+"&s=Soccer")
-              L=[(x["idLeague"],x["strLeague"],x.get("strCurrentSeason")) for x in (d.get("countries") or d.get("countrys") or [])][:4]
-              print("LIGEN",c,L)
-              if L:
-                  i,n,s=L[0]
-                  t=g(B+f"lookuptable.php?l={i}&s={s}")
-                  tb=t.get("table") or []
-                  print("  TABLE",n,s,len(tb),[(r.get("intRank"),r.get("strTeam"),r.get("intPoints"),r.get("intPlayed")) for r in tb[:3]])
-                  e=g(B+f"eventspastleague.php?id={i}")
-                  ev=e.get("events") or []
-                  print("  PAST",len(ev),[(x.get("dateEvent"),x.get("strHomeTeam"),x.get("intHomeScore"),x.get("intAwayScore"),x.get("strAwayTeam")) for x in ev[:2]])
-                  e=g(B+f"eventsnextleague.php?id={i}")
-                  print("  NEXT",len(e.get("events") or []))
+          for i,s in [("4347","2026"),("4358","2026"),("4636","2026"),("4340","2026-2027"),("4691","2026-2027"),("4621","2026-2027"),("4336","2026-2027"),("4675","2026-2027"),("4344","2026-2027"),("4334","2026-2027"),("4335","2026-2027"),("4332","2026-2027"),("4331","2026-2027")]:
+              t=g(B+f"lookuptable.php?l={i}&s={s}"); tb=t.get("table") or []
+              print("T",i,s,len(tb),[(r.get("strLeague"),r.get("intRank"),r.get("strTeam"),r.get("intPoints"),r.get("intPlayed")) for r in tb[:2]], t.get("ERR",""))
+              e=g(B+f"eventspastleague.php?id={i}"); ev=e.get("events") or []
+              print("P",i,len(ev),[(x.get("dateEvent"),x.get("strHomeTeam"),x.get("intHomeScore"),x.get("intAwayScore"),x.get("strAwayTeam"),x.get("strStatus")) for x in ev[:2]])
+              e=g(B+f"eventsnextleague.php?id={i}"); ev=e.get("events") or []
+              print("N",i,len(ev),[(x.get("dateEvent"),x.get("strTime"),x.get("strHomeTeam"),x.get("strAwayTeam")) for x in ev[:1]])
           PY
           python3 p.py
