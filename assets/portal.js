@@ -117,34 +117,58 @@
   });
 })();
 
-// ---- Fußball am Spieltag (HSV, St. Pauli, FC Bayern): nur an Tagen mit Spiel, live während des Spiels ----
+// ---- Fußball: Spieltag der Vereine (live über places-proxy) und Fr–Mo Liga-Ergebnisse + Tabelle (fussball.json) ----
 (function () {
   var box = document.getElementById('fbBox'); if (!box || !window.fetch) return;
-  // beide Sprachen ausgeben; die Sprachumschaltung der Seite blendet die passende ein
-  function zw(d, e) { var l = document.documentElement.lang || 'de'; return '<span lang="de"' + (l.indexOf('de') ? ' hidden' : '') + '>' + d + '</span><span lang="en"' + (l.indexOf('de') ? '' : ' hidden') + '>' + e + '</span>'; }
-  var de = true;
-  var T = { titel: zw('Fußball heute', 'Football today'), heute: zw('Heute', 'Today'), live: 'LIVE', ende: zw('Endstand', 'Full time'), quelle: zw('Daten: OpenLigaDB', 'Data: OpenLigaDB') };
+  var tpl = document.getElementById('fbLbl'), lbl = {};
+  if (tpl) Array.prototype.forEach.call(tpl.content.querySelectorAll('i[data-k]'), function (i) { lbl[i.dataset.k] = i.innerHTML; });
+  function L(k) { // Beschriftung in allen Sprachen; die aktuelle bleibt sichtbar, die Umschaltung der Seite erfasst die übrigen
+    var d = document.createElement('span'); d.innerHTML = lbl[k] || ''; var cur = document.documentElement.lang || '';
+    Array.prototype.forEach.call(d.querySelectorAll('[lang]'), function (e) { e.hidden = e.getAttribute('lang') !== cur; });
+    if (!d.querySelector('[lang]:not([hidden])')) { var f = d.querySelector('[lang]'); if (f) f.hidden = false; }
+    return d.innerHTML;
+  }
   function esc(x) { return String(x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function heute(t) { var d = new Date(t), n = new Date(); return d.getFullYear() === n.getFullYear() && d.getMonth() === n.getMonth() && d.getDate() === n.getDate(); }
-  function zeit(t) { return new Date(t).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' }); }
-  function laden() {
+  function heute(t) { var d = new Date(t), n = new Date(); return d.toDateString() === n.toDateString(); }
+  function zeit(t, mitTag) { var d = new Date(t), l = document.documentElement.lang || 'de';
+    return (mitTag ? d.toLocaleDateString(l, { weekday: 'short' }) + ' ' : '') + d.toLocaleTimeString(l, { hour: '2-digit', minute: '2-digit' }); }
+  var wt = new Date().getDay(), wochenende = wt === 5 || wt === 6 || wt === 0 || wt === 1;
+  var vereine = '', liga = '', laeuft = false, offen = false;
+  function zeigen() {
+    if (!vereine && !liga) { box.hidden = true; return; }
+    box.innerHTML = '<strong>⚽ ' + L('titel') + '</strong>' + vereine + liga;
+    box.hidden = false;
+  }
+  function vereineLaden() {
+    if (!box.dataset.v) return;
     fetch('https://places-proxy.friesh.workers.dev/fussball?v=' + encodeURIComponent(box.dataset.v)).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
       if (!d) return;
-      var zeilen = [], seen = {}, laeuft = false, offen = false;
+      var z = [], seen = {}; laeuft = false; offen = false;
       Object.keys(d).forEach(function (id) {
         var x = d[id] || {};
         (x.live || []).forEach(function (m) { var k = m.h + m.a + m.t; if (seen[k]) return; seen[k] = 1; laeuft = true;
-          zeilen.push('<li class="live"><b>● ' + T.live + '</b> ' + esc(m.h) + ' <b>' + m.s[0] + ':' + m.s[1] + '</b> ' + esc(m.a) + '</li>'); });
+          z.push('<li class="live"><b>● LIVE</b> ' + esc(m.h) + ' <b>' + m.s[0] + ':' + m.s[1] + '</b> ' + esc(m.a) + '</li>'); });
         (x.naechste || []).forEach(function (m) { var k = m.h + m.a + m.t; if (seen[k] || !heute(m.t)) return; seen[k] = 1; offen = true;
-          zeilen.push('<li>' + T.heute + ' ' + zeit(m.t) + ' · ' + esc(m.h) + ' – ' + esc(m.a) + ' <small>' + esc(m.liga || '') + '</small></li>'); });
+          z.push('<li>' + L('heute') + ' ' + zeit(m.t) + ' · ' + esc(m.h) + ' – ' + esc(m.a) + '</li>'); });
         (x.letzte || []).forEach(function (m) { var k = m.h + m.a + m.t; if (seen[k] || !heute(m.t)) return; seen[k] = 1;
-          zeilen.push('<li>' + T.ende + ': ' + esc(m.h) + ' <b>' + m.s[0] + ':' + m.s[1] + '</b> ' + esc(m.a) + '</li>'); });
+          z.push('<li>' + L('ende') + ': ' + esc(m.h) + ' <b>' + m.s[0] + ':' + m.s[1] + '</b> ' + esc(m.a) + '</li>'); });
       });
-      if (!zeilen.length) { box.hidden = true; return; }
-      box.innerHTML = '<strong>⚽ ' + T.titel + '</strong><ul>' + zeilen.join('') + '</ul><small class="q">' + T.quelle + '</small>';
-      box.hidden = false;
-      if (laeuft || offen) setTimeout(laden, 120000);
+      vereine = z.length ? '<ul>' + z.join('') + '</ul>' : ''; zeigen();
+      if (laeuft || offen) setTimeout(vereineLaden, 120000);
     }).catch(function () { });
   }
-  laden();
+  function ligaLaden() {
+    if (!wochenende) return;
+    fetch('fussball.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      if (!d || !d.tabelle || !d.tabelle.length) return;
+      var top = {}; d.tabelle.slice(0, 5).forEach(function (r) { top[r[1]] = 1; });
+      var sp = (d.spiele || []).filter(function (m) { return (top[m.h] || top[m.a]) && m.s && m.s[0] != null; });
+      var h = '<p class="fb-liga"><b>' + esc(d.liga) + '</b></p>';
+      if (sp.length) h += '<ul>' + sp.map(function (m) { return '<li>' + zeit(m.t, true) + ' · ' + esc(m.h) + ' <b>' + m.s[0] + ':' + m.s[1] + '</b> ' + esc(m.a) + (m.st === 'LIVE' ? ' <b style="color:#d6304f">● LIVE</b>' : '') + '</li>'; }).join('') + '</ul>';
+      h += '<p class="fb-tab">' + L('tab') + ': ' + d.tabelle.slice(0, 5).map(function (r) { return r[0] + '. ' + esc(r[1]) + ' <b>' + r[4] + '</b>'; }).join(' · ') + '</p>';
+      h += '<small class="q">' + esc(d.quelle) + ' · ' + new Date(d.stand).toLocaleString(document.documentElement.lang || 'de', { weekday: 'short', hour: '2-digit', minute: '2-digit' }) + '</small>';
+      liga = h; zeigen();
+    }).catch(function () { });
+  }
+  vereineLaden(); ligaLaden();
 })();

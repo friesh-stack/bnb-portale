@@ -111,6 +111,17 @@ def lade_json(pfad, standard):
         return standard
 
 
+FB_UI = {
+    "de": ("Fußball", "Tabelle", "Wochenende", "Heute", "Endstand"), "en": ("Football", "Table", "Weekend", "Today", "Full time"),
+    "fr": ("Football", "Classement", "Week-end", "Aujourd’hui", "Score final"), "es": ("Fútbol", "Clasificación", "Fin de semana", "Hoy", "Final"),
+    "it": ("Calcio", "Classifica", "Weekend", "Oggi", "Finale"), "nl": ("Voetbal", "Stand", "Weekend", "Vandaag", "Eindstand"),
+    "sv": ("Fotboll", "Tabell", "Helgen", "I dag", "Slutresultat"), "nb": ("Fotball", "Tabell", "Helgen", "I dag", "Sluttresultat"),
+    "da": ("Fodbold", "Stilling", "Weekenden", "I dag", "Slutresultat"), "fi": ("Jalkapallo", "Sarjataulukko", "Viikonloppu", "Tänään", "Lopputulos"),
+    "pt": ("Futebol", "Classificação", "Fim de semana", "Hoje", "Resultado final"), "hu": ("Labdarúgás", "Tabella", "Hétvége", "Ma", "Végeredmény"),
+    "el": ("Ποδόσφαιρο", "Βαθμολογία", "Σαββατοκύριακο", "Σήμερα", "Τελικό"),
+}
+
+
 class Seite:
     def __init__(self, cfg, p, alle):
         self.cfg, self.p, self.alle = cfg, p, alle
@@ -227,8 +238,11 @@ class Seite:
                           f'<p>{self.t(i["text"])}</p>{quelle}</article>')
         inhalt = "".join(karten) or f'<p class="leer">{self.ui("news_leer")}</p>'
         stand = f'<p class="stand">{self.ui("stand")}: {E(daten.get("stand", ""))}</p>' if daten.get("stand") else ""
-        fb = {"hamburg": "HSV,STP", "muenchen": "FCB"}.get(self.p["slug"], "")  # Fußball am Spieltag (OpenLigaDB über places-proxy)
-        fbbox = f'<div id="fbBox" class="fbbox" data-v="{fb}" hidden></div>' if fb else ""
+        fb = {"hamburg": "HSV,STP", "muenchen": "FCB"}.get(self.p["slug"], "")  # Vereine live (OpenLigaDB über places-proxy)
+        fbbox = ""
+        if self.p.get("spiel"):  # Fußball: Spieltag der Vereine, Fr–Mo Liga-Ergebnisse und Tabelle (fussball.json)
+            lbl = "".join(f'<i data-k="{k}">{self.t({l: FB_UI[l][n] for l in FB_UI})}</i>' for n, k in enumerate(["titel", "tab", "we", "heute", "ende"]))
+            fbbox = f'<div id="fbBox" class="fbbox" data-v="{fb}" hidden><template id="fbLbl">{lbl}</template></div>'
         return f"""<section id="aktuell" class="block">
   {fbbox}
   <h2>{self.ui("news_titel")}</h2>
