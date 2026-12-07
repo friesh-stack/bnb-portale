@@ -14,31 +14,31 @@
     "nordsee": {
       "url": "https://nordsee-webdesign.de",
       "preis": {
-        "de": "Inselseite + Portal: 19 € im Monat, Zusatzoptionen dazubuchbar. Nur Portal-Eintrag: 99 € im ersten Jahr, danach 20 € pro Jahr. Keine Provision."
+        "de": "KI-Website: 9,99 € im Monat oder 99 € im Jahr. Mit Belegungsplan und allen Extras: 19,99 € im Monat oder 199 € im Jahr. Beide 14 Tage gratis, 0 % Provision."
       }
     },
     "ostsee": {
       "url": "https://ruegenwebdesign.de",
       "preis": {
-        "de": "Website + Portal: 19 € im Monat, Zusatzoptionen dazubuchbar. Nur Portal-Eintrag: 99 € im ersten Jahr, danach 20 € pro Jahr. Keine Provision."
+        "de": "KI-Website: 9,99 € im Monat oder 99 € im Jahr. Mit Belegungsplan und allen Extras: 19,99 € im Monat oder 199 € im Jahr. Beide 14 Tage gratis, 0 % Provision."
       }
     },
     "allgemein": {
       "url": "https://eu-bnb.com/vermieten/",
       "preis": {
-        "de": "Eigene Unterseite + Portal: 19 € im Monat. Nur Portal-Eintrag: 99 € im ersten Jahr, danach 20 € pro Jahr. Keine Provision.",
-        "en": "Own page + portal: €19 per month. Portal listing only: €99 in the first year, then €20 per year. No commission.",
-        "it": "Pagina propria + portale: 19 € al mese. Solo inserzione: 99 € il primo anno, poi 20 € all'anno. Nessuna commissione.",
-        "fr": "Page propre + portail : 19 € par mois. Annonce seule : 99 € la première année, puis 20 € par an. Sans commission.",
-        "es": "Página propia + portal: 19 € al mes. Solo anuncio: 99 € el primer año, después 20 € al año. Sin comisión.",
-        "nl": "Eigen pagina + portaal: € 19 per maand. Alleen vermelding: € 99 het eerste jaar, daarna € 20 per jaar. Geen commissie.",
-        "da": "Egen side + portal: 19 € om måneden. Kun portalannonce: 99 € første år, derefter 20 € om året. Ingen provision.",
-        "sv": "Egen sida + portal: 19 € per månad. Endast portalannons: 99 € första året, därefter 20 € per år. Ingen provision.",
-        "nb": "Egen side + portal: 19 € per måned. Kun portaloppføring: 99 € første år, deretter 20 € per år. Ingen provisjon.",
-        "fi": "Oma sivu + portaali: 19 € kuukaudessa. Pelkkä ilmoitus: 99 € ensimmäisenä vuonna, sen jälkeen 20 € vuodessa. Ei välityspalkkiota.",
-        "pt": "Página própria + portal: 19 € por mês. Só anúncio: 99 € no primeiro ano, depois 20 € por ano. Sem comissão.",
-        "hu": "Saját oldal + portál: havi 19 €. Csak portálhirdetés: 99 € az első évben, utána évi 20 €. Jutalék nélkül.",
-        "el": "Δική σας σελίδα + πύλη: 19 € τον μήνα. Μόνο καταχώριση: 99 € το πρώτο έτος, έπειτα 20 € τον χρόνο. Χωρίς προμήθεια."
+        "de": "KI-Website: 9,99 € im Monat oder 99 € im Jahr. Mit Belegungsplan und allen Extras: 19,99 € im Monat oder 199 € im Jahr. Beide 14 Tage gratis, 0 % Provision.",
+        "en": "AI website: €9.99 per month or €99 per year. With booking calendar and all extras: €19.99 per month or €199 per year. Both free for 14 days, 0% commission.",
+        "it": "Sito web con IA: 9,99 € al mese o 99 € all'anno. Con calendario delle disponibilità e tutti gli extra: 19,99 € al mese o 199 € all'anno. Entrambi gratis per 14 giorni, nessuna commissione.",
+        "fr": "Site web IA : 9,99 € par mois ou 99 € par an. Avec calendrier des disponibilités et tous les extras : 19,99 € par mois ou 199 € par an. Les deux gratuits pendant 14 jours, sans commission.",
+        "es": "Web con IA: 9,99 € al mes o 99 € al año. Con calendario de disponibilidad y todos los extras: 19,99 € al mes o 199 € al año. Ambas gratis 14 días, sin comisión.",
+        "nl": "AI-website: € 9,99 per maand of € 99 per jaar. Met beschikbaarheidskalender en alle extra's: € 19,99 per maand of € 199 per jaar. Beide 14 dagen gratis, geen commissie.",
+        "da": "AI-hjemmeside: 9,99 € om måneden eller 99 € om året. Med belægningskalender og alle ekstra funktioner: 19,99 € om måneden eller 199 € om året. Begge gratis i 14 dage, ingen provision.",
+        "sv": "AI-webbplats: 9,99 € per månad eller 99 € per år. Med beläggningskalender och alla extrafunktioner: 19,99 € per månad eller 199 € per år. Båda gratis i 14 dagar, ingen provision.",
+        "nb": "AI-nettside: 9,99 € per måned eller 99 € per år. Med beleggskalender og alle ekstrafunksjoner: 19,99 € per måned eller 199 € per år. Begge gratis i 14 dager, ingen provisjon.",
+        "fi": "Tekoälyverkkosivu: 9,99 € kuukaudessa tai 99 € vuodessa. Varauskalenterin ja kaikkien lisäominaisuuksien kanssa: 19,99 € kuukaudessa tai 199 € vuodessa. Molemmat ilmaiseksi 14 päivää, ei välityspalkkiota.",
+        "pt": "Site com IA: 9,99 € por mês ou 99 € por ano. Com calendário de ocupação e todos os extras: 19,99 € por mês ou 199 € por ano. Ambos grátis durante 14 dias, sem comissão.",
+        "hu": "MI-weboldal: havi 9,99 € vagy évi 99 €. Foglaltsági naptárral és minden extrával: havi 19,99 € vagy évi 199 €. Mindkettő 14 napig ingyenes, jutalék nélkül.",
+        "el": "Ιστοσελίδα με ΤΝ: 9,99 € τον μήνα ή 99 € τον χρόνο. Με ημερολόγιο διαθεσιμότητας και όλα τα επιπλέον: 19,99 € τον μήνα ή 199 € τον χρόνο. Και τα δύο δωρεάν για 14 ημέρες, χωρίς προμήθεια."
       }
     }
   },

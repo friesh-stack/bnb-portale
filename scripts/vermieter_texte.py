@@ -120,19 +120,102 @@ for l, d in T.items():
 
 # Preise je Paket (p1 Portal-Eintrag, p2 Website + Portal, p3 Buchungsservice)
 PREISE = {
-"de":("99 € im 1. Jahr, danach 20 € pro Jahr – ohne Zusatzoptionen","19 € pro Monat – Zusatzoptionen dazubuchbar","Preis auf Anfrage"),
-"en":("€99 in year 1, then €20 per year – no add-ons","€19 per month – add-ons available","Price on request"),
-"it":("99 € il 1° anno, poi 20 € all'anno – senza opzioni aggiuntive","19 € al mese – opzioni aggiuntive prenotabili","Prezzo su richiesta"),
-"fr":("99 € la 1re année, puis 20 € par an – sans options","19 € par mois – options disponibles","Prix sur demande"),
-"es":("99 € el 1.er año, después 20 € al año – sin opciones adicionales","19 € al mes – opciones adicionales disponibles","Precio a consultar"),
-"nl":("€ 99 in het 1e jaar, daarna € 20 per jaar – zonder extra opties","€ 19 per maand – extra opties bij te boeken","Prijs op aanvraag"),
-"da":("99 € første år, derefter 20 € om året – uden tilvalg","19 € om måneden – tilvalg kan bestilles","Pris efter aftale"),
-"sv":("99 € första året, därefter 20 € per år – utan tillval","19 € per månad – tillval kan bokas","Pris på förfrågan"),
-"nb":("99 € første år, deretter 20 € per år – uten tilvalg","19 € per måned – tilvalg kan bestilles","Pris etter avtale"),
-"pt":("99 € no 1.º ano, depois 20 € por ano – sem opções adicionais","19 € por mês – opções adicionais disponíveis","Preço sob consulta"),
-"hu":("99 € az 1. évben, utána évi 20 € – kiegészítők nélkül","havi 19 € – kiegészítők rendelhetők","Ár egyeztetés alapján"),
-"el":("99 € το 1ο έτος, έπειτα 20 € τον χρόνο – χωρίς πρόσθετες επιλογές","19 € τον μήνα – διαθέσιμες πρόσθετες επιλογές","Τιμή κατόπιν αιτήματος"),
-"fi":("99 € 1. vuonna, sen jälkeen 20 € vuodessa – ilman lisävalintoja","19 € kuukaudessa – lisävalinnat tilattavissa","Hinta pyynnöstä"),
+"de":("9,99 € im Monat oder 99 € im Jahr · 14 Tage gratis","19,99 € im Monat oder 199 € im Jahr · 14 Tage gratis","Preis auf Anfrage"),
+"en":("€9.99 per month or €99 per year · 14 days free","€19.99 per month or €199 per year · 14 days free","Price on request"),
+"it":("9,99 € al mese o 99 € all'anno · 14 giorni gratis","19,99 € al mese o 199 € all'anno · 14 giorni gratis","Prezzo su richiesta"),
+"fr":("9,99 € par mois ou 99 € par an · 14 jours gratuits","19,99 € par mois ou 199 € par an · 14 jours gratuits","Prix sur demande"),
+"es":("9,99 € al mes o 99 € al año · 14 días gratis","19,99 € al mes o 199 € al año · 14 días gratis","Precio a consultar"),
+"nl":("€ 9,99 per maand of € 99 per jaar · 14 dagen gratis","€ 19,99 per maand of € 199 per jaar · 14 dagen gratis","Prijs op aanvraag"),
+"da":("9,99 € om måneden eller 99 € om året · 14 dage gratis","19,99 € om måneden eller 199 € om året · 14 dage gratis","Pris efter aftale"),
+"sv":("9,99 € per månad eller 99 € per år · 14 dagar gratis","19,99 € per månad eller 199 € per år · 14 dagar gratis","Pris på förfrågan"),
+"nb":("9,99 € per måned eller 99 € per år · 14 dager gratis","19,99 € per måned eller 199 € per år · 14 dager gratis","Pris etter avtale"),
+"fi":("9,99 € kuukaudessa tai 99 € vuodessa · 14 päivää ilmaiseksi","19,99 € kuukaudessa tai 199 € vuodessa · 14 päivää ilmaiseksi","Hinta pyynnöstä"),
+"pt":("9,99 € por mês ou 99 € por ano · 14 dias grátis","19,99 € por mês ou 199 € por ano · 14 dias grátis","Preço sob consulta"),
+"hu":("havi 9,99 € vagy évi 99 € · 14 nap ingyen","havi 19,99 € vagy évi 199 € · 14 nap ingyen","Ár egyeztetés alapján"),
+"el":("9,99 € τον μήνα ή 99 € τον χρόνο · 14 ημέρες δωρεάν","19,99 € τον μήνα ή 199 € τον χρόνο · 14 ημέρες δωρεάν","Τιμή κατόπιν αιτήματος"),
+}
+# Paketnamen und -texte (Dez 2026: KI-Website / Website + Belegungsplan)
+NAMEN = {
+"de": [
+"KI-Website",
+"In 10 Minuten mit der KI erstellt: Fotos oder Screenshots hochladen, Text erzählen oder eintippen – wir geben das Format vor. Mit Portal-Eintrag und Anfragen per E-Mail oder WhatsApp.",
+"Website + Belegungsplan",
+"Alles aus der KI-Website, dazu Belegungsplan, Sprachassistent für Ihre Gäste und alle Extras inklusive."
+],
+"en": [
+"AI website",
+"Created with AI in 10 minutes: upload photos or screenshots, speak or type your text – we provide the format. Includes portal listing and enquiries by e-mail or WhatsApp.",
+"Website + booking calendar",
+"Everything in the AI website, plus booking calendar, a voice assistant for your guests and all extras included."
+],
+"it": [
+"Sito web con IA",
+"Creato con l'IA in 10 minuti: caricate foto o screenshot, raccontate o scrivete il testo – il formato lo diamo noi. Con inserzione nel portale e richieste via e-mail o WhatsApp.",
+"Sito web + calendario",
+"Tutto del sito con IA, più calendario delle disponibilità, assistente vocale per gli ospiti e tutti gli extra inclusi."
+],
+"fr": [
+"Site web IA",
+"Créé avec l'IA en 10 minutes : téléversez photos ou captures d'écran, dictez ou tapez votre texte – nous fournissons le format. Avec annonce sur le portail et demandes par e-mail ou WhatsApp.",
+"Site web + calendrier",
+"Tout le site IA, plus calendrier des disponibilités, assistant vocal pour vos hôtes et tous les extras inclus."
+],
+"es": [
+"Web con IA",
+"Creada con IA en 10 minutos: suba fotos o capturas, dicte o escriba el texto – nosotros damos el formato. Con anuncio en el portal y consultas por e-mail o WhatsApp.",
+"Web + calendario",
+"Todo lo de la web con IA, más calendario de disponibilidad, asistente de voz para sus huéspedes y todos los extras incluidos."
+],
+"nl": [
+"AI-website",
+"In 10 minuten met AI gemaakt: foto's of screenshots uploaden, tekst inspreken of typen – wij leveren het format. Met portaalvermelding en aanvragen per e-mail of WhatsApp.",
+"Website + kalender",
+"Alles van de AI-website, plus beschikbaarheidskalender, spraakassistent voor uw gasten en alle extra's inbegrepen."
+],
+"da": [
+"AI-hjemmeside",
+"Lavet med AI på 10 minutter: upload fotos eller skærmbilleder, fortæl eller skriv teksten – vi leverer formatet. Med portalopslag og forespørgsler pr. e-mail eller WhatsApp.",
+"Hjemmeside + kalender",
+"Alt fra AI-hjemmesiden plus belægningskalender, stemmeassistent til dine gæster og alle ekstra funktioner inkluderet."
+],
+"sv": [
+"AI-webbplats",
+"Skapad med AI på 10 minuter: ladda upp foton eller skärmbilder, berätta eller skriv texten – vi står för formatet. Med portalannons och förfrågningar via e-post eller WhatsApp.",
+"Webbplats + kalender",
+"Allt i AI-webbplatsen plus beläggningskalender, röstassistent för dina gäster och alla extrafunktioner ingår."
+],
+"nb": [
+"AI-nettside",
+"Laget med AI på 10 minutter: last opp bilder eller skjermbilder, fortell eller skriv teksten – vi står for formatet. Med portaloppføring og forespørsler på e-post eller WhatsApp.",
+"Nettside + kalender",
+"Alt i AI-nettsiden, pluss beleggskalender, stemmeassistent for gjestene og alle ekstrafunksjoner inkludert."
+],
+"fi": [
+"Tekoälysivu",
+"Valmis tekoälyn avulla 10 minuutissa: lataa kuvia tai kuvakaappauksia, kerro tai kirjoita teksti – me annamme muodon. Sisältää portaali-ilmoituksen ja yhteydenotot sähköpostilla tai WhatsAppilla.",
+"Sivu + varauskalenteri",
+"Kaikki tekoälysivusta sekä varauskalenteri, ääniavustaja vieraille ja kaikki lisäominaisuudet."
+],
+"pt": [
+"Site com IA",
+"Criado com IA em 10 minutos: carregue fotos ou capturas de ecrã, fale ou escreva o texto – nós damos o formato. Com anúncio no portal e pedidos por e-mail ou WhatsApp.",
+"Site + calendário",
+"Tudo do site com IA, mais calendário de ocupação, assistente de voz para os hóspedes e todos os extras incluídos."
+],
+"hu": [
+"MI-weboldal",
+"10 perc alatt MI-vel: töltsön fel fotókat vagy képernyőképeket, mondja el vagy írja be a szöveget – a formátumot mi adjuk. Portálhirdetéssel, megkeresések e-mailben vagy WhatsAppon.",
+"Weboldal + naptár",
+"Minden az MI-weboldalból, plusz foglaltsági naptár, hangasszisztens a vendégeknek és minden extra benne."
+],
+"el": [
+"Ιστοσελίδα με ΤΝ",
+"Έτοιμη με ΤΝ σε 10 λεπτά: ανεβάστε φωτογραφίες ή στιγμιότυπα, πείτε ή γράψτε το κείμενο – τη μορφή τη δίνουμε εμείς. Με καταχώριση στην πύλη και αιτήματα μέσω e-mail ή WhatsApp.",
+"Ιστοσελίδα + ημερολόγιο",
+"Όλα της ιστοσελίδας με ΤΝ, συν ημερολόγιο διαθεσιμότητας, φωνητικό βοηθό για τους επισκέπτες και όλα τα επιπλέον."
+]
 }
 for l, d in T.items():
     d["pr1"], d["pr2"], d["pr3"] = PREISE.get(l, PREISE["en"])
+for l, d in T.items():
+    d["p1"], d["p1t"], d["p2"], d["p2t"] = NAMEN.get(l, NAMEN["en"])

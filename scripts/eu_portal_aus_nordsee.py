@@ -2,9 +2,12 @@
 import re,sys,json
 src,dst=sys.argv[1],sys.argv[2]
 s=open(src,encoding='utf-8').read()
+FEHLT=[]
 def R(a,b,cnt=1):
     global s
-    assert a in s,("FEHLT",a[:90]); s=s.replace(a,b) if cnt==0 else s.replace(a,b,cnt)
+    if a not in s:
+        FEHLT.append(a[:110]); return
+    s=s.replace(a,b) if cnt==0 else s.replace(a,b,cnt)
 
 # --- Konfiguration
 i=s.index('var PORTAL = {'); j=s.index('kontakt: {',i)
@@ -35,7 +38,6 @@ i=s.index('var REGIONEN='); j=s.index('];',s.index('var ORTE=',i))+2
 s=s[:i]+REG+"\nvar ORTE=[\n"+orte+"\n];"+s[j:]
 
 # --- Pakete
-R('name:"Inselseite + Portal", provision:"0 %", grundgebuehr:"19 €", einheit:"pro Monat"','name:"Länderseite + Portal", provision:"0 %", grundgebuehr:"19 €", einheit:"pro Monat"')
 R('"Ihre Unterseite auf syltbnb.de, amrumbnb.de, foehrbnb.de oder wangeroogebnb.de – alle anderen Orte unter nordseebnb.de"','"Ihre Unterseite auf dem Länderportal – z. B. it-bnb.com, fr-bnb.com, es-bnb.com, dk-bnb.dk, se-bnb.com, no-bnb.com, fi-bnb.com"')
 s=s.replace("Alles aus Inselseite + Portal","Alles aus Länderseite + Portal")
 s=s.replace("Kurkarten & Kurabgabe für Ihre Gäste – automatisch, wo Ihr Ort es zulässt","Kurtaxe bzw. Ortstaxe für Ihre Gäste – automatisch, wo Ihr Ort es zulässt")
@@ -194,6 +196,7 @@ s=re.sub(r'var EXAMPLES = \[.*?\n\];', lambda m: '''var EXAMPLES = [
 ];''', s, count=1, flags=re.S)
 R('Zwei Beispiele aus unserem eigenen Bestand: <b>Dünenvilla 3</b> und <b>Dünenvilla 5</b>.','Drei Stile zur Wahl – <b>Mittelmeer</b>, <b>Skandinavien</b> und <b>Stadt &amp; Altbau</b>, gezeigt an unseren eigenen Wohnungen Dünenvilla 3 und 5.')
 
+print('FEHLT:',len(FEHLT));[print('  -',x) for x in FEHLT]
 open(dst,'w',encoding='utf-8').write(s)
 rest=re.sub(r'data:[^"\')]{200,}','',s)
 print("fertig", len(s), "| Rest Nordsee:", len(re.findall(r'Nordsee',rest)), "| Insel:", len(re.findall(r'Insel',rest)))
