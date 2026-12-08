@@ -2,60 +2,32 @@
  "stand": "2026-12-08",
  "items": [
   {
+   "datum": "2026-12-13",
+   "bis": "",
+   "titel": {
+    "de": "Fahrplanwechsel am 13. Dezember: neue ICE-Sprinter, S1 mit Änderungen",
+    "en": "Timetable change on 13 December: new ICE Sprinters, changes on the S1"
+   },
+   "text": {
+    "de": "Zum Fahrplanwechsel am Sonntag, 13. Dezember, starten ab Hamburg neue ICE-Sprinter nach München, die rund 20 Minuten schneller sind. Auf der S1 zwischen Hasselbrook und Poppenbüttel fährt die Bahn morgens und nachmittags nur noch alle zehn Minuten. Wer nach Poppenbüttel will, steigt in Ohlsdorf um. Der Flughafen bleibt aus der Innenstadt weiter ohne Umstieg erreichbar.",
+    "en": "With the timetable change on Sunday, 13 December, new ICE Sprinter trains from Hamburg to Munich start running, about 20 minutes faster than before. On the S1 between Hasselbrook and Poppenbüttel, trains run every ten minutes in the morning and afternoon. If you are going to Poppenbüttel, change trains at Ohlsdorf. The airport can still be reached from the city centre without changing."
+   },
+   "quelle": "https://www.boerse.de/nachrichten/Vor-dem-Fahrplanwechsel-das-aendert-sich-fuer-die-Hamburger/38758711",
+   "quelle_name": "boerse.de (dpa-AFX)"
+  },
+  {
    "datum": "2026-12-08",
    "bis": "2026-12-23",
    "titel": {
-    "de": "Historischer Weihnachtsmarkt auf dem Rathausmarkt",
-    "en": "Historic Christmas Market at Rathausmarkt"
+    "de": "Weihnachtsmärkte: Rathausmarkt und viele weitere noch geöffnet",
+    "en": "Christmas markets: Rathausmarkt and many others still open"
    },
    "text": {
-    "de": "Der Weihnachtsmarkt vor dem Rathaus ist noch bis zum 23. Dezember täglich von 11 bis 21 Uhr geöffnet. Ein Besuch lässt sich gut mit einem Spaziergang durch die Innenstadt verbinden.",
-    "en": "The Christmas market in front of City Hall is open daily from 11 am to 9 pm until 23 December. It fits well into a stroll through the city centre."
+    "de": "Der Historische Weihnachtsmarkt am Rathausmarkt hat noch bis zum 23. Dezember geöffnet, ebenso der Weiße Zauber am Jungfernstieg und der Winter Pride in St. Georg. Länger bleiben einige Märkte offen: Harburg bis 28. Dezember, die HafenCity bis 30. Dezember und der Wandsbeker Winterzauber bis 1. Januar.",
+    "en": "The Historic Christmas Market at the Rathausmarkt is open until 23 December, as are the Weißer Zauber at Jungfernstieg and Winter Pride in St. Georg. Some markets stay open longer: Harburg until 28 December, HafenCity until 30 December and the Wandsbeker Winterzauber until 1 January."
    },
-   "quelle": "https://www.erlebe-hamburg.de/ratgeber/weihnachtsmarkt-hamburg/",
-   "quelle_name": "erlebe-hamburg.de"
-  },
-  {
-   "datum": "2026-12-08",
-   "bis": "2026-12-30",
-   "titel": {
-    "de": "Weihnachtsmärkte, die länger geöffnet bleiben",
-    "en": "Christmas markets staying open longer"
-   },
-   "text": {
-    "de": "Einige Märkte haben auch über Weihnachten hinaus auf. Der Harburger Weihnachtsmarkt läuft bis zum 28. Dezember. Die Märkte in der HafenCity, in Barmbek, Eppendorf, Bergedorf und an der Osterstraße sind bis zum 30. Dezember geöffnet.",
-    "en": "Some markets stay open beyond Christmas. The Harburg Christmas market runs until 28 December. The markets in HafenCity, Barmbek, Eppendorf, Bergedorf and Osterstraße are open until 30 December."
-   },
-   "quelle": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
-   "quelle_name": "hamburg.de"
-  },
-  {
-   "datum": "2026-12-11",
-   "bis": "2026-12-13",
-   "titel": {
-    "de": "Hito Steyerl in den Deichtorhallen: Führungen und Kunstlabor",
-    "en": "Hito Steyerl at Deichtorhallen: tours and art lab"
-   },
-   "text": {
-    "de": "Zur Ausstellung von Hito Steyerl in der Halle für aktuelle Kunst gibt es am Freitag, 11. Dezember, eine Kuratorinnenführung von 16 bis 17 Uhr. Am Samstag, 12. Dezember, wird von 13 bis 15 Uhr das Kunstlabor #31 eröffnet. Am Sonntag, 13. Dezember, folgt um 11:30 Uhr eine Familienführung.",
-    "en": "On Friday, 11 December, a curator-led tour of the Hito Steyerl exhibition takes place from 4 to 5 pm. The Kunstlabor #31 opens on Saturday, 12 December, from 1 to 3 pm. A family tour follows on Sunday, 13 December, at 11:30 am."
-   },
-   "quelle": "https://www.deichtorhallen.de/de/kalender",
-   "quelle_name": "Deichtorhallen Hamburg"
-  },
-  {
-   "datum": "2026-12-08",
-   "bis": "2026-12-12",
-   "titel": {
-    "de": "AKN A1: Ersatzverkehr zwischen Ulzburg Süd und Quickborn",
-    "en": "AKN A1: replacement buses between Ulzburg Süd and Quickborn"
-   },
-   "text": {
-    "de": "Wegen Bauarbeiten und Instandhaltung fahren auf der Linie A1 zwischen Ulzburg Süd und Quickborn bis zum 12. Dezember Ersatzbusse. Wer in Richtung Norden unterwegs ist, sollte etwas mehr Zeit einplanen. Alle aktuellen Fahrplanabweichungen stehen auf hamburg.de.",
-    "en": "Due to construction and maintenance work, replacement buses run on line A1 between Ulzburg Süd and Quickborn until 12 December. If you are travelling north, allow some extra time. All current timetable changes are listed on hamburg.de."
-   },
-   "quelle": "https://www.hamburg.de/verkehr/hvv/fahrplanabweichungen-409300",
-   "quelle_name": "hamburg.de"
+   "quelle": "https://hamburg.t-online.de/region/hamburg/id_100987186/hamburg-weihnachtsmarkt-2026-alle-termine-und-winter-maerkte-im-ueberblick.html",
+   "quelle_name": "t-online Hamburg"
   },
   {
    "datum": "2026-12-12",
@@ -65,11 +37,39 @@
     "en": "Flohdom flea market at Trabrennbahn Bahrenfeld"
    },
    "text": {
-    "de": "Am Samstag, 12. Dezember, findet ab 6 Uhr der Flohmarkt Flohdom auf der Trabrennbahn Bahrenfeld statt. Zum Stöbern und Entdecken eignet er sich am besten am Vormittag. Veranstaltungen können kurzfristig ausfallen, daher lohnt ein kurzer Blick in den Kalender vorab.",
-    "en": "The Flohdom flea market takes place at Trabrennbahn Bahrenfeld on Saturday, 12 December, starting at 6 am. Mornings are the best time to browse. Events can be cancelled at short notice, so check the calendar beforehand."
+    "de": "Am Samstag, 12. Dezember, findet auf der Trabrennbahn Bahrenfeld der Flohmarkt Flohdom statt. Die Einträge im Veranstaltungskalender nennen 6 Uhr als Beginn. Wer stöbern möchte, sollte sich also früh auf den Weg machen.",
+    "en": "The Flohdom flea market takes place at the Trabrennbahn Bahrenfeld on Saturday, 12 December. The events calendar lists a 6 am start. If you like to browse, plan to head there early."
    },
-   "quelle": "https://www.hamburg-travel.com/see-explore/events/events-calendar/",
+   "quelle": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/",
    "quelle_name": "Hamburg Tourismus"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "2027-01-10",
+   "titel": {
+    "de": "MK&G: Fotoausstellung Fürsorge von Sara Sallam",
+    "en": "MK&G: Sara Sallam photography exhibition on care"
+   },
+   "text": {
+    "de": "Das Museum für Kunst und Gewerbe zeigt noch bis zum 10. Januar 2027 die Fotoausstellung Fürsorge von Sara Sallam. Geöffnet ist dienstags bis sonntags von 10 bis 18 Uhr, donnerstags bis 21 Uhr. Das reguläre Ticket kostet 14 Euro.",
+    "en": "The Museum für Kunst und Gewerbe (MK&G) is showing the photography exhibition Fürsorge by Sara Sallam until 10 January 2027. It is open Tuesday to Sunday from 10 am to 6 pm, and until 9 pm on Thursdays. A regular ticket costs 14 euros."
+   },
+   "quelle": "https://hamburg.mitvergnuegen.com/2026/ausstellungen-hamburg-2026/",
+   "quelle_name": "Mitvergnügen Hamburg"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "2026-12-31",
+   "titel": {
+    "de": "S3/S5 Stade–Neugraben: abends Bauarbeiten",
+    "en": "S3/S5 Stade–Neugraben: evening construction work"
+   },
+   "text": {
+    "de": "Wegen Gleisbauarbeiten kommt es auf der Strecke Stade–Neugraben bis Ende Dezember abends vereinzelt zu Fahrplanänderungen und Ausfällen. Wer abends in Richtung Stade unterwegs ist, prüft vorher die aktuellen Fahrplanabweichungen des HVV.",
+    "en": "Due to track works, there are occasional evening timetable changes and cancellations between Stade and Neugraben until the end of December. If you are travelling towards Stade in the evening, check the current HVV service disruptions beforehand."
+   },
+   "quelle": "https://www.hamburg.de/verkehr/hvv/fahrplanabweichungen-409300",
+   "quelle_name": "hamburg.de"
   }
  ]
 }
