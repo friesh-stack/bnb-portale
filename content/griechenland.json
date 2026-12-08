@@ -1,105 +1,105 @@
 {
- "stand": "2026-11-26",
+ "stand": "2026-12-08",
  "items": [
   {
-   "datum": "2026-11-24",
-   "bis": "",
+   "datum": "2026-12-21",
+   "bis": "2026-12-22",
    "titel": {
-    "el": "Η Αθήνα άναψε το χριστουγεννιάτικο δέντρο στο Σύνταγμα",
-    "en": "Athens switches on its Christmas tree at Syntagma Square",
-    "de": "Athen hat den Weihnachtsbaum am Syntagma-Platz entzündet",
-    "fr": "Athènes a allumé son sapin de Noël place Syntagma",
-    "it": "Atene accende l’albero di Natale in piazza Syntagma"
+    "el": "48ωρη απεργία πλοίων στις 21 και 22 Δεκεμβρίου",
+    "en": "48-hour ferry strike on 21 and 22 December",
+    "de": "48-stündiger Fährstreik am 21. und 22. Dezember",
+    "fr": "Grève de 48 heures des ferries les 21 et 22 décembre",
+    "it": "Sciopero di 48 ore dei traghetti il 21 e 22 dicembre"
    },
    "text": {
-    "el": "Το 21 μέτρων δέντρο φωταγωγήθηκε στην πλατεία Συντάγματος με ζωντανή μουσική και άνοιξε επίσημα η εορταστική περίοδος. Σύμφωνα με τον δήμαρχο, το πρόγραμμα διαρκεί 48 ημέρες με 130 εκδηλώσεις σε περισσότερα από 45 σημεία της πόλης.",
-    "en": "The 21-metre tree was lit in Syntagma Square with live music, officially opening the festive season. According to the mayor, the programme runs for 48 days with 130 events at more than 45 locations across the city.",
-    "de": "Der 21 Meter hohe Baum wurde auf dem Syntagma-Platz bei Live-Musik beleuchtet und eröffnet offiziell die Festtagssaison. Laut Bürgermeister läuft das Programm 48 Tage mit 130 Veranstaltungen an mehr als 45 Orten in der Stadt.",
-    "fr": "Le sapin de 21 mètres a été illuminé place Syntagma en musique, ouvrant officiellement la saison des fêtes. Selon le maire, le programme dure 48 jours avec 130 événements dans plus de 45 lieux de la ville.",
-    "it": "L’albero di 21 metri è stato acceso in piazza Syntagma con musica dal vivo, aprendo ufficialmente il periodo natalizio. Secondo il sindaco, il programma dura 48 giorni con 130 eventi in più di 45 luoghi della città."
+    "el": "Η ΠΝΟ προκήρυξε πανελλαδική απεργία σε όλες τις κατηγορίες πλοίων από τις 00:01 της Δευτέρας 21 Δεκεμβρίου έως τα μεσάνυχτα της Τρίτης 22 Δεκεμβρίου. Για τη γραμμή Πέραμα–Σαλαμίνα και Φανερωμένη θα υπάρξει ειδικός σχεδιασμός. Όσοι ταξιδεύουν προς τα νησιά ή επιστρέφουν πριν τα Χριστούγεννα καλό είναι να προγραμματίσουν έγκαιρα.",
+    "en": "The Panhellenic Seamen's Federation (PNO) has called a nationwide strike for all ship categories, from 00:01 on Monday 21 December to midnight on Tuesday 22 December. Special arrangements are planned for the Perama–Salamis and Faneromeni ferry lines. If you are travelling to or from the islands before Christmas, please plan ahead.",
+    "de": "Die Panhellenische Seeleute-Föderation (PNO) hat für alle Schiffskategorien einen landesweiten Streik angekündigt, und zwar von Montag, 21. Dezember, 00:01 Uhr bis Dienstag, 22. Dezember, 24:00 Uhr. Für die Fährlinien Perama–Salamis und Faneromeni ist eine Sonderregelung vorgesehen. Wer vor Weihnachten zu den Inseln oder zurück aufs Festland reist, sollte frühzeitig planen.",
+    "fr": "La fédération des marins grecs (PNO) a appelé à une grève nationale pour toutes les catégories de navires, du lundi 21 décembre à 00h01 au mardi 22 décembre à minuit. Un dispositif spécial est prévu pour les lignes Perama–Salamine et Faneromeni. Si vous voyagez vers les îles ou en revenez avant Noël, pensez à anticiper.",
+    "it": "La federazione dei marittimi greci (PNO) ha proclamato uno sciopero nazionale per tutte le categorie di navi, dalle 00:01 di lunedì 21 dicembre alla mezzanotte di martedì 22 dicembre. Per le linee Perama–Salamina e Faneromeni è previsto un piano speciale. Chi viaggia da o verso le isole prima di Natale dovrebbe organizzarsi per tempo."
    },
-   "quelle": "https://greekcitytimes.com/2026/11/25/athens-lights-up-21-metre-christmas-tree-in-syntagma-square/",
+   "quelle": "https://www.dnews.gr/eidhseis/ellada/626522/apergia-pno-demena-ta-ploia-sta-limania-stis-21-kai-22-dekemvriou",
+   "quelle_name": "Dnews"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "2027-01-10",
+   "titel": {
+    "el": "Χριστούγεννα στην Αθήνα: 130 εκδηλώσεις και Athens Santa Run",
+    "en": "Christmas in Athens: 130 events and the Athens Santa Run",
+    "de": "Weihnachten in Athen: 130 Veranstaltungen und der Athens Santa Run",
+    "fr": "Noël à Athènes : 130 événements et l'Athens Santa Run",
+    "it": "Natale ad Atene: 130 eventi e l'Athens Santa Run"
+   },
+   "text": {
+    "el": "Το εορταστικό πρόγραμμα του Δήμου Αθηναίων περιλαμβάνει 130 εκδηλώσεις σε περισσότερα από 45 σημεία και διαρκεί έως τις 10 Ιανουαρίου. Στις 19 και 20 Δεκεμβρίου γιορτάζεται το χειμερινό ηλιοστάσιο με μουσική και δράσεις στην πόλη. Την Κυριακή 20 Δεκεμβρίου στις 10:00 διοργανώνεται ο αγώνας Athens Santa Run.",
+    "en": "The City of Athens festive programme offers 130 events at more than 45 locations and runs until 10 January. On 19 and 20 December the city marks the winter solstice with music and cultural activities. The Athens Santa Run takes place on Sunday 20 December at 10:00.",
+    "de": "Das Festprogramm der Stadt Athen bietet 130 Veranstaltungen an mehr als 45 Orten und läuft bis zum 10. Januar. Am 19. und 20. Dezember feiert die Stadt die Wintersonnenwende mit Musik und Kulturaktionen. Am Sonntag, 20. Dezember, findet um 10:00 Uhr der Athens Santa Run statt.",
+    "fr": "Le programme de fêtes de la Ville d'Athènes propose 130 événements en plus de 45 lieux, jusqu'au 10 janvier. Les 19 et 20 décembre, la ville célèbre le solstice d'hiver avec de la musique et des animations. L'Athens Santa Run a lieu le dimanche 20 décembre à 10h00.",
+    "it": "Il programma natalizio del Comune di Atene offre 130 eventi in oltre 45 luoghi ed è in corso fino al 10 gennaio. Il 19 e 20 dicembre la città celebra il solstizio d'inverno con musica e iniziative culturali. L'Athens Santa Run si svolge domenica 20 dicembre alle 10:00."
+   },
+   "quelle": "https://www.topontiki.gr/2026/11/30/christougenna-stin-athina-130-ekdilosis-se-perissotera-apo-45-simia-to-programma-tou-dimou-athineon/",
+   "quelle_name": "Το Ποντίκι"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "2027-01-07",
+   "titel": {
+    "el": "Christmas World στο Κέντρο Πολιτισμού Ίδρυμα Σταύρος Νιάρχος",
+    "en": "Christmas World at the Stavros Niarchos Foundation Cultural Center",
+    "de": "Christmas World im Kulturzentrum der Stavros-Niarchos-Stiftung",
+    "fr": "Christmas World au Centre culturel de la Fondation Stavros Niarchos",
+    "it": "Christmas World al Centro Culturale della Fondazione Stavros Niarchos"
+   },
+   "text": {
+    "el": "Έως τις 7 Ιανουαρίου το πάρκο του ΚΠΙΣΝ γεμίζει με φωτεινές εγκαταστάσεις, συναυλίες και δραστηριότητες για όλες τις ηλικίες. Κεντρικό σημείο είναι το υπαίθριο παγοδρόμιο δίπλα στο Κανάλι, που λειτουργεί καθημερινά. Το Φεστιβάλ Φωτεινών Εγκαταστάσεων επιστρέφει με το έργο Dreamscape.",
+    "en": "Until 7 January the SNFCC park is filled with light installations, concerts and activities for all ages. A highlight is the open-air ice rink along the Canal, open daily. The Light Installations Festival returns with the work Dreamscape.",
+    "de": "Bis zum 7. Januar verwandelt sich der Park des SNFCC mit Lichtinstallationen, Konzerten und Angeboten für alle Altersgruppen. Ein Highlight ist die Freiluft-Eisbahn am Kanal, die täglich geöffnet ist. Das Lichtinstallationen-Festival kehrt mit dem Werk Dreamscape zurück.",
+    "fr": "Jusqu'au 7 janvier, le parc du SNFCC se remplit d'installations lumineuses, de concerts et d'activités pour tous les âges. La patinoire en plein air le long du Canal, ouverte tous les jours, en est un temps fort. Le festival des installations lumineuses revient avec l'œuvre Dreamscape.",
+    "it": "Fino al 7 gennaio il parco dello SNFCC si riempie di installazioni luminose, concerti e attività per tutte le età. Un punto forte è la pista di pattinaggio all'aperto lungo il Canale, aperta ogni giorno. Il Festival delle installazioni luminose torna con l'opera Dreamscape."
+   },
+   "quelle": "https://www.travelling-greece.com/athens-welcomes-christmas-with-ice-skating-light-installations-and-festive-events-at-snfcc/",
+   "quelle_name": "Travelling Greece"
+  },
+  {
+   "datum": "2026-12-11",
+   "bis": "2026-12-20",
+   "titel": {
+    "el": "The Meet Market Christmas Edition στην Ερμού και Πειραιώς",
+    "en": "The Meet Market Christmas Edition at Ermou and Peiraios",
+    "de": "The Meet Market Christmas Edition an der Ermou/Peiraios",
+    "fr": "The Meet Market Christmas Edition à Ermou et Peiraios",
+    "it": "The Meet Market Christmas Edition a Ermou e Peiraios"
+   },
+   "text": {
+    "el": "Από 11 έως 20 Δεκεμβρίου η χριστουγεννιάτικη αγορά The Meet Market φιλοξενείται στην παλιά αμαξοστοιχία-αμαξοστάσιο ΟΣΥ, στη γωνία Ερμού και Πειραιώς. Παράλληλα, το δωρεάν Χριστουγεννιάτικο Χωριό στο Πεδίον του Άρεως λειτουργεί έως τις 7 Ιανουαρίου.",
+    "en": "From 11 to 20 December the Christmas market The Meet Market is held at the old OSY bus depot at the corner of Ermou and Peiraios streets. The free Christmas village in Pedion tou Areos park also continues until 7 January.",
+    "de": "Vom 11. bis 20. Dezember findet der Weihnachtsmarkt The Meet Market im alten OSY-Busdepot an der Ecke Ermou/Peiraios statt. Außerdem ist das kostenlose Weihnachtsdorf im Pedion-tou-Areos-Park noch bis zum 7. Januar geöffnet.",
+    "fr": "Du 11 au 20 décembre, le marché de Noël The Meet Market s'installe dans l'ancien dépôt de bus OSY, à l'angle des rues Ermou et Peiraios. Le village de Noël gratuit du parc Pedion tou Areos reste ouvert jusqu'au 7 janvier.",
+    "it": "Dall'11 al 20 dicembre il mercatino natalizio The Meet Market si tiene nell'ex deposito bus OSY, all'angolo tra le vie Ermou e Peiraios. Il villaggio di Natale gratuito nel parco Pedion tou Areos resta aperto fino al 7 gennaio."
+   },
+   "quelle": "https://greekcitytimes.com/2026/12/04/athens-christmas-markets-2026/",
    "quelle_name": "Greek City Times"
   },
   {
-   "datum": "2026-11-28",
-   "bis": "2027-01-07",
+   "datum": "2026-12-08",
+   "bis": "2027-01-06",
    "titel": {
-    "el": "Χριστουγεννιάτικο χωριό στο Πεδίον του Άρεως και γιορτινό ΚΠΙΣΝ",
-    "en": "Christmas village at Pedion tou Areos and festive SNFCC",
-    "de": "Weihnachtsdorf im Pedion tou Areos und festliches SNFCC",
-    "fr": "Village de Noël au Pedion tou Areos et SNFCC en fête",
-    "it": "Villaggio di Natale al Pedion tou Areos e SNFCC in festa"
+    "el": "DEI Christmas Factory 2026 στην Τεχνόπολη, Γκάζι",
+    "en": "DEI Christmas Factory 2026 at Technopolis, Gazi",
+    "de": "DEI Christmas Factory 2026 in der Technopolis, Gazi",
+    "fr": "DEI Christmas Factory 2026 à Technopolis, Gazi",
+    "it": "DEI Christmas Factory 2026 a Technopolis, Gazi"
    },
    "text": {
-    "el": "Από τις 28 Νοεμβρίου έως τις 7 Ιανουαρίου το Πεδίον του Άρεως γίνεται χριστουγεννιάτικο χωριό. Από τις 29 Νοεμβρίου το Κέντρο Πολιτισμού Ίδρυμα Σταύρος Νιάρχος προσφέρει γιορτινούς φωτισμούς και χορογραφημένα σιντριβάνια.",
-    "en": "From 28 November to 7 January, Pedion tou Areos park turns into a Christmas village. From 29 November, the Stavros Niarchos Foundation Cultural Center adds festive lights and choreographed fountains.",
-    "de": "Vom 28. November bis 7. Januar verwandelt sich der Park Pedion tou Areos in ein Weihnachtsdorf. Ab dem 29. November sorgt das Stavros Niarchos Kulturzentrum für festliche Beleuchtung und choreografierte Wasserspiele.",
-    "fr": "Du 28 novembre au 7 janvier, le parc Pedion tou Areos se transforme en village de Noël. Dès le 29 novembre, le Centre culturel Stavros Niarchos propose illuminations et fontaines chorégraphiées.",
-    "it": "Dal 28 novembre al 7 gennaio il parco Pedion tou Areos diventa un villaggio di Natale. Dal 29 novembre il Centro Culturale Stavros Niarchos offre luci festive e fontane coreografate."
+    "el": "Έως τις 6 Ιανουαρίου η Τεχνόπολη Δήμου Αθηναίων στο Γκάζι φιλοξενεί το Christmas Factory με θέμα Christmas Without Borders. Τα παιδιά συλλέγουν σφραγίδες σε 10 χώρες μέσα από εργαστήρια και παραστάσεις δρόμου. Η είσοδος είναι με εισιτήριο.",
+    "en": "Until 6 January, Technopolis City of Athens in Gazi hosts the Christmas Factory under the theme Christmas Without Borders. Children collect stamps across 10 countries through workshops and street entertainment. Entry is ticketed.",
+    "de": "Bis zum 6. Januar findet in der Technopolis im Stadtteil Gazi die Christmas Factory unter dem Motto Christmas Without Borders statt. Kinder sammeln mit Workshops und Straßenunterhaltung Stempel in 10 Ländern. Der Eintritt ist kostenpflichtig.",
+    "fr": "Jusqu'au 6 janvier, Technopolis, dans le quartier de Gazi, accueille la Christmas Factory sur le thème Christmas Without Borders. Les enfants collectent des tampons dans 10 pays grâce à des ateliers et des animations de rue. L'entrée est payante.",
+    "it": "Fino al 6 gennaio Technopolis, nel quartiere Gazi, ospita la Christmas Factory sul tema Christmas Without Borders. I bambini raccolgono timbri in 10 paesi tra laboratori e spettacoli di strada. L'ingresso è a pagamento."
    },
-   "quelle": "https://www.iefimerida.gr/poli/poy-na-pate-dorean-ta-hristoygenna-stin-athina",
-   "quelle_name": "iefimerida.gr"
-  },
-  {
-   "datum": "2026-11-26",
-   "bis": "2026-11-29",
-   "titel": {
-    "el": "Βροχές και ισχυροί άνεμοι στην Ελλάδα έως την Κυριακή",
-    "en": "Heavy rain and strong winds across Greece until Sunday",
-    "de": "Starkregen und kräftiger Wind in Griechenland bis Sonntag",
-    "fr": "Fortes pluies et vents violents en Grèce jusqu’à dimanche",
-    "it": "Forti piogge e vento intenso in Grecia fino a domenica"
-   },
-   "text": {
-    "el": "Βροχές και καταιγίδες αναμένονται τις επόμενες ημέρες, με έξαρση από την Παρασκευή. Την Κυριακή 29 Νοεμβρίου οι άνεμοι στο Αιγαίο μπορεί να φτάσουν τα 9 μποφόρ. Ελέγξτε την πρόγνωση πριν από εκδρομές και ταξίδια.",
-    "en": "Rain and thunderstorms are expected over the coming days and will intensify from Friday. On Sunday, 29 November, winds in the Aegean may reach force 9 on the Beaufort scale. Please check the forecast before excursions and trips.",
-    "de": "In den nächsten Tagen sind Regen und Gewitter zu erwarten, ab Freitag verstärkt. Am Sonntag, 29. November, können die Winde in der Ägäis Stärke 9 Beaufort erreichen. Bitte prüfen Sie vor Ausflügen und Reisen die aktuelle Vorhersage.",
-    "fr": "Pluie et orages sont attendus dans les prochains jours, avec une intensification dès vendredi. Dimanche 29 novembre, les vents en mer Égée pourraient atteindre 9 Beaufort. Consultez les prévisions avant vos excursions et déplacements.",
-    "it": "Nei prossimi giorni sono attese piogge e temporali, in intensificazione da venerdì. Domenica 29 novembre i venti nell’Egeo potrebbero raggiungere forza 9 della scala Beaufort. Controllate le previsioni prima di escursioni e spostamenti."
-   },
-   "quelle": "https://www.news247.gr/en/greece-weather-five-days-of-heavy-rainfall-ahead-meteorologist-warns-of-extreme-rainfall-on-sunday/",
-   "quelle_name": "News247"
-  },
-  {
-   "datum": "2026-12-02",
-   "bis": "2026-12-02",
-   "titel": {
-    "el": "Φωταγώγηση δέντρου στην πλατεία Αριστοτέλους, Θεσσαλονίκη",
-    "en": "Christmas tree lighting at Aristotelous Square, Thessaloniki",
-    "de": "Weihnachtsbaum-Beleuchtung am Aristotelous-Platz in Thessaloniki",
-    "fr": "Illumination du sapin place Aristotelous à Thessalonique",
-    "it": "Accensione dell’albero in piazza Aristotelous a Salonicco"
-   },
-   "text": {
-    "el": "Ο Δήμος Θεσσαλονίκης φωταγωγεί το χριστουγεννιάτικο δέντρο την Τετάρτη 2 Δεκεμβρίου στις 19:30 στην πλατεία Αριστοτέλους. Η πόλη προσκαλεί μικρούς και μεγάλους στη γιορτή.",
-    "en": "The City of Thessaloniki lights its Christmas tree on Wednesday, 2 December at 7:30 pm in Aristotelous Square. Everyone is invited to join the celebration.",
-    "de": "Die Stadt Thessaloniki beleuchtet ihren Weihnachtsbaum am Mittwoch, 2. Dezember, um 19:30 Uhr auf dem Aristotelous-Platz. Groß und Klein sind zum Fest eingeladen.",
-    "fr": "La Ville de Thessalonique illumine son sapin de Noël le mercredi 2 décembre à 19h30 place Aristotelous. Petits et grands sont invités à la fête.",
-    "it": "Il Comune di Salonicco accende l’albero di Natale mercoledì 2 dicembre alle 19:30 in piazza Aristotelous. Grandi e piccoli sono invitati alla festa."
-   },
-   "quelle": "https://thessaloniki.gr/lighting-of-the-christmas-tree/",
-   "quelle_name": "Δήμος Θεσσαλονίκης (thessaloniki.gr)"
-  },
-  {
-   "datum": "2026-12-05",
-   "bis": "2026-12-05",
-   "titel": {
-    "el": "Λευκή Νύχτα και συναυλία Μαραβέγια στην Καλαμαριά",
-    "en": "White Night and Maraveyas concert in Kalamaria",
-    "de": "Weiße Nacht und Maravegias-Konzert in Kalamaria",
-    "fr": "Nuit Blanche et concert de Maravegias à Kalamaria",
-    "it": "Notte Bianca e concerto di Maravegias a Kalamaria"
-   },
-   "text": {
-    "el": "Το Σάββατο 5 Δεκεμβρίου η Καλαμαριά στη Θεσσαλονίκη διοργανώνει Λευκή Νύχτα με φωταγώγηση δέντρου στην πλατεία Προσφυγικού Ελληνισμού. Από τις 18:30 οι δρόμοι γεμίζουν γιορτινές φιγούρες και μουσική, και η βραδιά κορυφώνεται με ανοιχτή συναυλία του Κωστή Μαραβέγια.",
-    "en": "On Saturday, 5 December, Kalamaria in Thessaloniki holds a White Night with a tree lighting at Prosfygikou Ellinismou Square. From 6:30 pm the streets fill with festive characters and music, and the evening ends with an open-air concert by Kostis Maraveyas.",
-    "de": "Am Samstag, 5. Dezember, veranstaltet Kalamaria in Thessaloniki eine Weiße Nacht mit Baumbeleuchtung am Platz Prosfygikou Ellinismou. Ab 18:30 Uhr füllen sich die Straßen mit Weihnachtsfiguren und Musik, den Höhepunkt bildet ein Open-Air-Konzert von Kostis Maraveyas.",
-    "fr": "Le samedi 5 décembre, Kalamaria à Thessalonique organise une Nuit Blanche avec illumination du sapin place Prosfygikou Ellinismou. Dès 18h30, les rues s’animent de personnages festifs et de musique, avec un concert en plein air de Kostis Maraveyas en point d’orgue.",
-    "it": "Sabato 5 dicembre Kalamaria, a Salonicco, organizza una Notte Bianca con accensione dell’albero in piazza Prosfygikou Ellinismou. Dalle 18:30 le strade si riempiono di personaggi natalizi e musica, e la serata culmina con un concerto all’aperto di Kostis Maraveyas."
-   },
-   "quelle": "https://www.ertnews.gr/ert3/thessaloniki-leyki-nyxta-me-fotagogisi-tou-xristougenniatikou-dentrou-kai-synaylia-tou-kosti-maravegia-stin-kalamaria/",
-   "quelle_name": "ertnews.gr"
+   "quelle": "https://www.thisisathens.org/events/dei-christmas-factory-2026-christmas-without-borders",
+   "quelle_name": "This is Athens"
   }
  ]
 }

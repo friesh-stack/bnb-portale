@@ -1,105 +1,105 @@
 {
- "stand": "2026-11-26",
+ "stand": "2026-12-08",
  "items": [
   {
-   "datum": "2026-11-13",
+   "datum": "2026-12-13",
+   "bis": "",
+   "titel": {
+    "de": "Neuer ÖBB-Fahrplan ab 13. Dezember",
+    "en": "New ÖBB timetable from 13 December",
+    "nl": "Nieuwe ÖBB-dienstregeling vanaf 13 december",
+    "it": "Nuovo orario ÖBB dal 13 dicembre",
+    "fr": "Nouvel horaire ÖBB à partir du 13 décembre"
+   },
+   "text": {
+    "de": "Am 13. Dezember startet der neue Bahnfahrplan mit zusätzlichen Verbindungen. Auf der Railjet-Strecke Wien–Innsbruck–Bregenz halten viele Züge wegen Bauarbeiten nicht mehr in Jenbach, dort ist öfter ein Umstieg in Wörgl oder Innsbruck nötig. Die S-Bahn-Stammstrecke in Wien bleibt weiterhin gesperrt. Bitte vor der Fahrt die Verbindung prüfen.",
+    "en": "The new rail timetable starts on 13 December and adds extra connections. On the Railjet line Wien–Innsbruck–Bregenz, many trains will skip Jenbach because of construction work, so a change at Wörgl or Innsbruck is often needed. The S-Bahn Stammstrecke in Vienna stays closed. Please check your connection before you travel.",
+    "nl": "Op 13 december gaat de nieuwe treindienstregeling in met extra verbindingen. Op de Railjet-lijn Wenen–Innsbruck–Bregenz stoppen veel treinen door werkzaamheden niet meer in Jenbach, dus vaak moet u overstappen in Wörgl of Innsbruck. De S-Bahn-Stammstrecke in Wenen blijft afgesloten. Controleer uw verbinding vóór vertrek.",
+    "it": "Il 13 dicembre entra in vigore il nuovo orario ferroviario con collegamenti aggiuntivi. Sulla linea Railjet Vienna–Innsbruck–Bregenz molti treni non fermano più a Jenbach a causa dei lavori, quindi spesso serve un cambio a Wörgl o Innsbruck. La Stammstrecke della S-Bahn di Vienna resta chiusa. Controllate il collegamento prima di partire.",
+    "fr": "Le nouvel horaire ferroviaire entre en vigueur le 13 décembre, avec des liaisons supplémentaires. Sur la ligne Railjet Vienne–Innsbruck–Bregenz, de nombreux trains ne s’arrêtent plus à Jenbach en raison de travaux ; une correspondance à Wörgl ou Innsbruck est souvent nécessaire. La Stammstrecke du S-Bahn de Vienne reste fermée. Vérifiez votre trajet avant le départ."
+   },
+   "quelle": "https://www.kosmo.at/neuer-oebb-fahrplan-ab-13-dezember-mehr-zuege-weniger-halte-hoehere-preise/",
+   "quelle_name": "Kosmo"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "2026-12-27",
+   "titel": {
+    "de": "Bauarbeiten in Deutschland: Änderungen bei Zügen Richtung Deutschland",
+    "en": "Construction in Germany: changes to trains towards Germany",
+    "nl": "Werkzaamheden in Duitsland: wijzigingen bij treinen richting Duitsland",
+    "it": "Lavori in Germania: modifiche ai treni verso la Germania",
+    "fr": "Travaux en Allemagne : changements pour les trains vers l’Allemagne"
+   },
+   "text": {
+    "de": "Wegen Bauarbeiten der Deutschen Bahn gibt es bis 27. Dezember Fahrplanänderungen im Fernverkehr über Passau und Salzburg nach Deutschland. Reisen nach Deutschland und Westösterreich können dadurch anders verlaufen. Aktuelle Details stehen in den ÖBB-Verkehrsmeldungen.",
+    "en": "Because of Deutsche Bahn construction work, long-distance trains via Passau and Salzburg to Germany run on changed schedules until 27 December. Journeys to Germany and western Austria may therefore differ from usual. Current details are listed in the ÖBB traffic notices.",
+    "nl": "Door werkzaamheden van de Deutsche Bahn gelden tot en met 27 december gewijzigde dienstregelingen voor langeafstandstreinen via Passau en Salzburg naar Duitsland. Reizen naar Duitsland en West-Oostenrijk kunnen daardoor anders verlopen. Actuele details staan in de verkeersmeldingen van de ÖBB.",
+    "it": "A causa dei lavori della Deutsche Bahn, fino al 27 dicembre i treni a lunga percorrenza via Passau e Salisburgo verso la Germania hanno orari modificati. I viaggi verso la Germania e l’Austria occidentale possono quindi svolgersi in modo diverso. I dettagli aggiornati sono nei avvisi sul traffico delle ÖBB.",
+    "fr": "En raison de travaux de la Deutsche Bahn, les trains grandes lignes via Passau et Salzbourg vers l’Allemagne circulent avec des horaires modifiés jusqu’au 27 décembre. Les trajets vers l’Allemagne et l’ouest de l’Autriche peuvent donc être différents. Les détails actuels figurent dans les informations trafic des ÖBB."
+   },
+   "quelle": "https://www.unsereoebb.at/de/verkehrsmeldungen",
+   "quelle_name": "Unsere ÖBB"
+  },
+  {
+   "datum": "2026-12-08",
    "bis": "2026-12-26",
    "titel": {
     "de": "Wiener Christkindlmarkt am Rathausplatz",
-    "en": "Vienna Christkindlmarkt at Rathausplatz",
+    "en": "Vienna Christkindlmarkt at the Rathausplatz",
     "nl": "Weense Christkindlmarkt op het Rathausplatz",
     "it": "Mercatino di Natale di Vienna al Rathausplatz",
-    "fr": "Marché de Noël de Vienne sur le Rathausplatz"
+    "fr": "Marché de Noël de Vienne sur la Rathausplatz"
    },
    "text": {
-    "de": "Der Christkindlmarkt vor dem Wiener Rathaus ist noch bis 26. Dezember täglich von 10 bis 22 Uhr geöffnet. Der Eislaufbetrieb Wiener Eistraum läuft sogar bis 6. Januar 2027. Anreise bequem mit der U2 bis Rathaus.",
-    "en": "The Christkindlmarkt in front of Vienna City Hall is open daily from 10 am to 10 pm until 26 December. The Vienna Ice Dream skating trails run even longer, until 6 January 2027. The easiest way to get there is the U2 to Rathaus.",
-    "nl": "De Christkindlmarkt voor het Weense stadhuis is nog tot en met 26 december dagelijks open van 10 tot 22 uur. De schaatsbanen van de Wiener Eistraum blijven zelfs tot 6 januari 2027 open. Je komt er het makkelijkst met de U2 tot Rathaus.",
-    "it": "Il mercatino di Natale davanti al municipio di Vienna è aperto ogni giorno dalle 10 alle 22 fino al 26 dicembre. Le piste di pattinaggio del Wiener Eistraum restano aperte addirittura fino al 6 gennaio 2027. Si raggiunge comodamente con la U2 fino a Rathaus.",
-    "fr": "Le marché de Noël devant l’hôtel de ville de Vienne est ouvert tous les jours de 10 h à 22 h jusqu’au 26 décembre. Les pistes de patinage du Wiener Eistraum restent même ouvertes jusqu’au 6 janvier 2027. Le plus simple est de prendre la ligne U2 jusqu’à Rathaus."
+    "de": "Der Christkindlmarkt vor dem Wiener Rathaus ist noch bis 26. Dezember täglich von 10 bis 22 Uhr geöffnet. Am 24. Dezember schließt er schon um 18:30 Uhr. Der Eintritt ist frei.",
+    "en": "The Christkindlmarkt in front of Vienna City Hall is open daily from 10 am to 10 pm until 26 December. On 24 December it closes earlier, at 6:30 pm. Admission is free.",
+    "nl": "De Christkindlmarkt voor het Weense stadhuis is nog tot en met 26 december dagelijks open van 10.00 tot 22.00 uur. Op 24 december sluit hij al om 18.30 uur. De toegang is gratis.",
+    "it": "Il mercatino di Natale davanti al municipio di Vienna è aperto ogni giorno dalle 10 alle 22 fino al 26 dicembre. Il 24 dicembre chiude già alle 18:30. L’ingresso è gratuito.",
+    "fr": "Le marché de Noël devant l’hôtel de ville de Vienne est ouvert tous les jours de 10 h à 22 h jusqu’au 26 décembre. Le 24 décembre, il ferme dès 18 h 30. L’entrée est gratuite."
    },
-   "quelle": "https://www.sacher.com/en/blog/guide-to-viennas-christmas-markets/",
-   "quelle_name": "Sacher"
+   "quelle": "https://vivent.at/veranstaltungen/weihnachtsmaerkte/",
+   "quelle_name": "vivent.at"
   },
   {
-   "datum": "2026-11-21",
-   "bis": "2026-12-24",
-   "titel": {
-    "de": "Zwei Weihnachtsmärkte in Linz",
-    "en": "Two Christmas markets in Linz",
-    "nl": "Twee kerstmarkten in Linz",
-    "it": "Due mercatini di Natale a Linz",
-    "fr": "Deux marchés de Noël à Linz"
-   },
-   "text": {
-    "de": "In Linz sind der Christkindlmarkt am Hauptplatz und der Weihnachtsmarkt im Volksgarten seit 21. November geöffnet. Beide laufen bis einschließlich 24. Dezember. Der Volksgarten-Markt feiert heuer sein 70-jähriges Bestehen.",
-    "en": "In Linz, the Christkindlmarkt on Hauptplatz and the Christmas market in the Volksgarten have been open since 21 November. Both run until 24 December inclusive. The Volksgarten market celebrates its 70th anniversary this year.",
-    "nl": "In Linz zijn de Christkindlmarkt op het Hauptplatz en de kerstmarkt in het Volksgarten sinds 21 november open. Beide duren tot en met 24 december. De markt in het Volksgarten viert dit jaar zijn 70-jarig bestaan.",
-    "it": "A Linz il mercatino Christkindlmarkt in Hauptplatz e quello nel Volksgarten sono aperti dal 21 novembre. Entrambi durano fino al 24 dicembre incluso. Il mercatino del Volksgarten festeggia quest’anno i 70 anni.",
-    "fr": "À Linz, le Christkindlmarkt de la Hauptplatz et le marché de Noël du Volksgarten sont ouverts depuis le 21 novembre. Les deux se tiennent jusqu’au 24 décembre inclus. Le marché du Volksgarten fête cette année ses 70 ans."
-   },
-   "quelle": "https://christkindlmarkt-linz.at/",
-   "quelle_name": "Christkindlmarkt Linz"
-  },
-  {
-   "datum": "2026-11-25",
-   "bis": "2027-01-06",
-   "titel": {
-    "de": "Christkindlmarkt in der Innsbrucker Maria-Theresien-Straße",
-    "en": "Christkindlmarkt on Maria-Theresien-Straße in Innsbruck",
-    "nl": "Christkindlmarkt in de Maria-Theresien-Straße in Innsbruck",
-    "it": "Mercatino di Natale in Maria-Theresien-Straße a Innsbruck",
-    "fr": "Marché de Noël de la Maria-Theresien-Straße à Innsbruck"
-   },
-   "text": {
-    "de": "Seit 25. November gibt es in Innsbruck auch den Christkindlmarkt in der Maria-Theresien-Straße. Er ist bis 6. Januar 2027 täglich geöffnet. Die Innsbrucker Altstadt und die Hungerburg haben ebenfalls eigene Märkte.",
-    "en": "Since 25 November, Innsbruck also has a Christkindlmarkt on Maria-Theresien-Straße. It is open daily until 6 January 2027. The Old Town and the Hungerburg have their own markets too.",
-    "nl": "Sinds 25 november heeft Innsbruck ook een Christkindlmarkt in de Maria-Theresien-Straße. Die is dagelijks open tot 6 januari 2027. Ook de oude stad en de Hungerburg hebben hun eigen markten.",
-    "it": "Dal 25 novembre a Innsbruck c’è anche il mercatino in Maria-Theresien-Straße. È aperto ogni giorno fino al 6 gennaio 2027. Anche la città vecchia e la Hungerburg hanno i loro mercatini.",
-    "fr": "Depuis le 25 novembre, Innsbruck propose aussi un marché de Noël dans la Maria-Theresien-Straße. Il est ouvert tous les jours jusqu’au 6 janvier 2027. La vieille ville et la Hungerburg ont également leurs propres marchés."
-   },
-   "quelle": "https://www.ausflugsziele.jetzt/magazin/adventmaerkte-oesterreich-2026/",
-   "quelle_name": "ausflugsziele.jetzt"
-  },
-  {
-   "datum": "2026-11-26",
+   "datum": "2026-12-11",
    "bis": "",
    "titel": {
-    "de": "Skisaison in Tirol nimmt Fahrt auf",
-    "en": "Tyrol ski season picks up speed",
-    "nl": "Skiseizoen in Tirol komt op gang",
-    "it": "La stagione sciistica in Tirolo prende il via",
-    "fr": "La saison de ski démarre au Tyrol"
+    "de": "Weitere Tiroler Skigebiete starten in die Saison",
+    "en": "More Tyrolean ski areas open for the season",
+    "nl": "Meer Tiroolse skigebieden openen het seizoen",
+    "it": "Altre aree sciistiche tirolesi aprono la stagione",
+    "fr": "D’autres stations tyroliennes ouvrent la saison"
    },
    "text": {
-    "de": "Ischgl startet am 26. November in die Skisaison, am 27. November folgen Kühtai und der Skicircus Fieberbrunn. Ski Arlberg mit St. Anton öffnet am 2. Dezember. Alle Termine hängen von der Schneelage ab, ein Blick auf die Betreiberseiten lohnt sich.",
-    "en": "Ischgl opens for skiing on 26 November, followed by Kühtai and the Skicircus Fieberbrunn on 27 November. Ski Arlberg with St. Anton opens on 2 December. All dates depend on snow conditions, so check the operators’ websites.",
-    "nl": "Ischgl opent op 26 november het skiseizoen, op 27 november volgen Kühtai en de Skicircus Fieberbrunn. Ski Arlberg met St. Anton gaat op 2 december open. Alle data zijn afhankelijk van de sneeuwcondities, dus kijk even op de websites van de exploitanten.",
-    "it": "Ischgl apre la stagione il 26 novembre, il 27 novembre seguono Kühtai e lo Skicircus Fieberbrunn. Ski Arlberg con St. Anton apre il 2 dicembre. Tutte le date dipendono dall’innevamento: conviene controllare i siti dei gestori.",
-    "fr": "Ischgl ouvre la saison le 26 novembre, suivie de Kühtai et du Skicircus Fieberbrunn le 27 novembre. Ski Arlberg avec St. Anton ouvre le 2 décembre. Toutes les dates dépendent de l’enneigement, mieux vaut consulter les sites des exploitants."
+    "de": "Laut Terminliste von Österreich Werbung öffnen am 11. Dezember unter anderem Nauders, Kappl und See, am 12. Dezember folgt Igls-Patscherkofel bei Innsbruck. Viele größere Gebiete sind bereits seit Anfang Dezember in Betrieb. Die Öffnung hängt von Wetter und Schneelage ab, bitte vorab bei den Bergbahnen nachsehen.",
+    "en": "According to the Austrian tourist board’s list, Nauders, Kappl and See open on 11 December, followed by Igls-Patscherkofel near Innsbruck on 12 December. Many larger areas have already been running since early December. Openings depend on weather and snow, so please check with the lift operators first.",
+    "nl": "Volgens de lijst van Oostenrijk Toerisme openen Nauders, Kappl en See op 11 december, gevolgd door Igls-Patscherkofel bij Innsbruck op 12 december. Veel grotere gebieden zijn al sinds begin december open. De opening hangt af van weer en sneeuw; vraag het daarom vooraf na bij de liftmaatschappijen.",
+    "it": "Secondo l’elenco dell’ente turistico austriaco, l’11 dicembre aprono tra le altre Nauders, Kappl e See, il 12 dicembre segue Igls-Patscherkofel vicino a Innsbruck. Molte aree più grandi sono già in funzione dall’inizio di dicembre. L’apertura dipende da meteo e neve: informatevi prima presso gli impianti di risalita.",
+    "fr": "Selon la liste de l’office du tourisme autrichien, Nauders, Kappl et See ouvrent le 11 décembre, suivis d’Igls-Patscherkofel près d’Innsbruck le 12 décembre. De nombreux grands domaines fonctionnent déjà depuis début décembre. L’ouverture dépend de la météo et de l’enneigement ; renseignez-vous auprès des remontées mécaniques."
    },
-   "quelle": "https://www.news.at/ausflugsziele/skisaison-2026-27-tirol-starttermine-skigebiete-ischgl-st-anton-kitzbuehel",
-   "quelle_name": "news.at"
+   "quelle": "https://www.austria.info/en-us/highlights/winter-openings/",
+   "quelle_name": "Österreich Werbung"
   },
   {
-   "datum": "2026-06-14",
-   "bis": "2026-12-27",
+   "datum": "2026-11-19",
+   "bis": "",
    "titel": {
-    "de": "Bahn: Baustelle in Deutschland wirkt auf Reisen nach Westösterreich",
-    "en": "Rail: German construction affects travel to western Austria",
-    "nl": "Trein: bouwwerkzaamheden in Duitsland raken reizen naar West-Oostenrijk",
-    "it": "Treno: i lavori in Germania incidono sui viaggi verso l’Austria occidentale",
-    "fr": "Train : des travaux en Allemagne touchent les trajets vers l’ouest de l’Autriche"
+    "de": "Sisi Museum Wien: neuer Rundgang mit zwölf zusätzlichen Räumen",
+    "en": "Sisi Museum Vienna: new tour with twelve additional rooms",
+    "nl": "Sisi Museum Wenen: nieuwe rondleiding met twaalf extra zalen",
+    "it": "Sisi Museum Vienna: nuovo percorso con dodici sale in più",
+    "fr": "Sisi Museum Vienne : nouveau parcours avec douze salles supplémentaires"
    },
    "text": {
-    "de": "Wegen Bauarbeiten der Deutschen Bahn ist die Strecke Passau–Obertraubling gesperrt, die Arbeiten dauern laut ÖBB bis einschließlich 27. Dezember. Reisen von und nach Deutschland führen über Salzburg und München, einzelne Züge fallen aus oder fahren länger. Bitte die Verbindung kurz vor der Abfahrt prüfen, etwa auf oebb.at.",
-    "en": "Because of German rail works, the Passau–Obertraubling line is closed, and ÖBB says the works last through 27 December. Trips to and from Germany run via Salzburg and Munich, and some trains are cancelled or take longer. Please check your connection shortly before departure, for example on oebb.at.",
-    "nl": "Vanwege werkzaamheden van de Deutsche Bahn is het traject Passau–Obertraubling afgesloten; volgens ÖBB duren die tot en met 27 december. Reizen van en naar Duitsland lopen via Salzburg en München, en sommige treinen rijden niet of doen er langer over. Controleer je verbinding kort voor vertrek, bijvoorbeeld op oebb.at.",
-    "it": "A causa dei lavori della Deutsche Bahn la linea Passau–Obertraubling è chiusa e, secondo ÖBB, i lavori proseguono fino al 27 dicembre incluso. I viaggi da e per la Germania passano per Salisburgo e Monaco, e alcuni treni sono soppressi o impiegano più tempo. Verificate il collegamento poco prima della partenza, ad esempio su oebb.at.",
-    "fr": "En raison de travaux de la Deutsche Bahn, la ligne Passau–Obertraubling est fermée et, selon ÖBB, les travaux durent jusqu’au 27 décembre inclus. Les trajets depuis et vers l’Allemagne passent par Salzbourg et Munich, et certains trains sont supprimés ou plus longs. Vérifiez votre correspondance peu avant le départ, par exemple sur oebb.at."
+    "de": "Das Sisi Museum in Wien zeigt sich seit 19. November mit einem neu gestalteten Rundgang. Es gibt zwölf zusätzliche Räume zu entdecken. Eine schöne Idee für einen Wintertag in der Stadt.",
+    "en": "The Sisi Museum in Vienna has offered a newly designed tour since 19 November. Twelve additional rooms are now open to explore. A nice idea for a winter day in the city.",
+    "nl": "Het Sisi Museum in Wenen biedt sinds 19 november een vernieuwde rondleiding. Er zijn twaalf extra zalen te ontdekken. Een mooi idee voor een winterse dag in de stad.",
+    "it": "Il Sisi Museum di Vienna propone dal 19 novembre un percorso rinnovato. Ci sono dodici sale in più da scoprire. Un’idea piacevole per una giornata invernale in città.",
+    "fr": "Le Sisi Museum de Vienne propose depuis le 19 novembre un parcours repensé. Douze salles supplémentaires sont à découvrir. Une belle idée pour une journée d’hiver en ville."
    },
-   "quelle": "https://www.oebb.at/de/fahrplan/baustelleninformation/bauarbeiten-deutsche-bahn/bauarbeiten-deutsche-bahn-2026",
-   "quelle_name": "ÖBB"
+   "quelle": "https://b2b.austria.info/en-gb/media/newsroom/top-news-austria-winter-2026-27/",
+   "quelle_name": "Österreich Werbung"
   }
  ]
 }

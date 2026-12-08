@@ -1,115 +1,115 @@
 {
- "stand": "2026-12-01",
+ "stand": "2026-12-08",
  "items": [
   {
-   "datum": "2026-12-01",
-   "bis": "2026-12-13",
+   "datum": "2026-12-13",
+   "bis": "",
    "titel": {
-    "nb": "Julemarked på Norsk Folkemuseum i Oslo",
-    "en": "Christmas Market at the Norwegian Museum of Cultural History, Oslo",
-    "de": "Weihnachtsmarkt im Norwegischen Volksmuseum in Oslo",
-    "sv": "Julmarknad på Norsk Folkemuseum i Oslo",
-    "da": "Julemarked på Norsk Folkemuseum i Oslo",
-    "fi": "Joulutori Norsk Folkemuseumissa Oslossa"
+    "nb": "Nye rutetider for Vys tog fra 13. desember",
+    "en": "New Vy train timetables from 13 December",
+    "de": "Neue Fahrpläne bei Vy ab 13. Dezember",
+    "sv": "Nya tidtabeller för Vys tåg från 13 december",
+    "da": "Nye køreplaner for Vys tog fra 13. december",
+    "fi": "Vyn junien uudet aikataulut 13. joulukuuta alkaen"
    },
    "text": {
-    "nb": "Julemarkedet på Bygdøy holdes 5.–6. og 12.–13. desember, hver dag kl. 10–16. Det er over 100 markedsboder, julepyntede hus og folkedans. Barn under 18 år kommer gratis inn.",
-    "en": "The Christmas market on Bygdøy takes place on 5–6 and 12–13 December, daily from 10 am to 4 pm. Expect more than 100 stalls, decorated historic houses and folk dancing. Children under 18 enter for free.",
-    "de": "Der Weihnachtsmarkt auf Bygdøy findet am 5./6. und 12./13. Dezember jeweils von 10 bis 16 Uhr statt. Es erwarten Sie über 100 Marktstände, weihnachtlich geschmückte Häuser und Volkstanz. Kinder bis 17 Jahre haben freien Eintritt.",
-    "sv": "Julmarknaden på Bygdøy hålls 5–6 och 12–13 december, varje dag kl. 10–16. Där finns över 100 marknadsstånd, julpyntade hus och folkdans. Barn under 18 år kommer in gratis.",
-    "da": "Julemarkedet på Bygdøy afholdes 5.–6. og 12.–13. december, hver dag kl. 10–16. Der er over 100 markedsboder, julepyntede huse og folkedans. Børn under 18 år har gratis adgang.",
-    "fi": "Bygdøyn joulutori järjestetään 5.–6. ja 12.–13. joulukuuta joka päivä klo 10–16. Tarjolla on yli 100 myyntikojua, joulukoristeltuja taloja ja kansantanssia. Alle 18-vuotiaat pääsevät sisään ilmaiseksi."
+    "nb": "Fra søndag 13. desember gjelder nye rutetider for Vys tog. Vestfoldbanen får fem til seks minutter kortere reisetid mellom Drammen og Tønsberg, og det blir flere avganger til Malmö. Sjekk avgangstidene dine på vy.no før du reiser.",
+    "en": "New Vy train timetables apply from Sunday 13 December. The Vestfold Line gets a journey time that is five to six minutes shorter between Drammen and Tønsberg, and there are more departures to Malmö. Please check your departure times on vy.no before you travel.",
+    "de": "Ab Sonntag, dem 13. Dezember, gelten neue Fahrpläne bei den Vy-Zügen. Auf der Vestfoldbanen verkürzt sich die Fahrzeit zwischen Drammen und Tønsberg um fünf bis sechs Minuten, und es gibt mehr Abfahrten nach Malmö. Bitte prüfen Sie Ihre Abfahrtszeiten vor der Reise auf vy.no.",
+    "sv": "Från söndag 13 december gäller nya tidtabeller för Vys tåg. Vestfoldbanan får fem till sex minuter kortare restid mellan Drammen och Tønsberg, och det blir fler avgångar till Malmö. Kontrollera dina avgångstider på vy.no före resan.",
+    "da": "Fra søndag den 13. december gælder nye køreplaner for Vys tog. Vestfoldbanen får fem til seks minutters kortere rejsetid mellem Drammen og Tønsberg, og der kommer flere afgange til Malmö. Tjek dine afgangstider på vy.no, før du rejser.",
+    "fi": "Sunnuntaista 13. joulukuuta alkaen Vyn junissa on voimassa uudet aikataulut. Vestfoldbanenin matka-aika lyhenee Drammenin ja Tønsbergin välillä viidestä kuuteen minuuttia, ja Malmöhön lähtee enemmän vuoroja. Tarkista lähtöaikasi osoitteessa vy.no ennen matkaa."
    },
-   "quelle": "https://norskfolkemuseum.no/julemarked",
-   "quelle_name": "Norsk Folkemuseum"
+   "quelle": "https://www.vy.no/vygruppen/presse-og-nyheter/2026/3473646",
+   "quelle_name": "Vy"
   },
   {
-   "datum": "2026-12-01",
-   "bis": "2026-12-22",
-   "titel": {
-    "nb": "Julemarkeder i Bergen, Trondheim og Røros",
-    "en": "Christmas markets in Bergen, Trondheim and Røros",
-    "de": "Weihnachtsmärkte in Bergen, Trondheim und Røros",
-    "sv": "Julmarknader i Bergen, Trondheim och Røros",
-    "da": "Julemarkeder i Bergen, Trondheim og Røros",
-    "fi": "Joulutorit Bergenissä, Trondheimissa ja Rørosissa"
-   },
-   "text": {
-    "nb": "Bergen Julemarked på Festplassen holder åpent til 22. desember. Julemarkedet på Torvet i Trondheim åpner 3. desember og varer til 21. desember. Julemarked Røros arrangeres 3.–6. desember.",
-    "en": "Bergen Christmas Market on Festplassen is open until 22 December. The market on Torvet in Trondheim opens on 3 December and runs until 21 December. Røros hosts its Christmas market from 3 to 6 December.",
-    "de": "Der Weihnachtsmarkt auf dem Festplassen in Bergen ist bis zum 22. Dezember geöffnet. Der Markt auf dem Torvet in Trondheim startet am 3. Dezember und läuft bis zum 21. Dezember. In Røros findet der Weihnachtsmarkt vom 3. bis 6. Dezember statt.",
-    "sv": "Bergens julmarknad på Festplassen är öppen till och med 22 december. Marknaden på Torvet i Trondheim öppnar 3 december och pågår till 21 december. I Røros hålls julmarknaden 3–6 december.",
-    "da": "Bergens julemarked på Festplassen har åbent til og med 22. december. Markedet på Torvet i Trondheim åbner 3. december og kører til 21. december. I Røros holdes julemarkedet 3.–6. december.",
-    "fi": "Bergenin joulutori Festplassenilla on avoinna 22. joulukuuta asti. Trondheimin Torvetin tori avautuu 3. joulukuuta ja jatkuu 21. joulukuuta asti. Røros järjestää joulutorinsa 3.–6. joulukuuta."
-   },
-   "quelle": "https://www.strawberry.no/blog/norge/julemarkeder-i-norge-2026/",
-   "quelle_name": "Strawberry.no"
-  },
-  {
-   "datum": "2026-12-01",
+   "datum": "2026-12-08",
    "bis": "2027-01-03",
    "titel": {
-    "nb": "Jul i Vinterland i Spikersuppa, Oslo",
-    "en": "Winter Wonderland in Spikersuppa, Oslo",
-    "de": "Winterland im Spikersuppa in Oslo",
-    "sv": "Vinterland i Spikersuppa, Oslo",
-    "da": "Vinterland i Spikersuppa, Oslo",
-    "fi": "Talvimaa Spikersuppassa Oslossa"
+    "nb": "Jul i Vinterland i Oslo sentrum",
+    "en": "Winter Wonderland in central Oslo",
+    "de": "Winterzauber „Jul i Vinterland“ im Zentrum von Oslo",
+    "sv": "Jul i Vinterland i centrala Oslo",
+    "da": "Jul i Vinterland i det centrale Oslo",
+    "fi": "Jul i Vinterland Oslon keskustassa"
    },
    "text": {
-    "nb": "Vinterlandet midt i Oslo sentrum er åpent til 3. januar 2027. Det er et av Norges største julearrangementer og passer for hele familien. Åpningstidene varierer rundt jul og nyttår, så sjekk dem før du drar.",
-    "en": "The winter park in the middle of Oslo is open until 3 January 2027. It is one of Norway's biggest Christmas attractions and suits the whole family. Opening hours change around Christmas and New Year, so check before you go.",
-    "de": "Das Winterland mitten in Oslo ist bis zum 3. Januar 2027 geöffnet. Es gehört zu den größten Weihnachtsangeboten Norwegens und eignet sich für die ganze Familie. Die Öffnungszeiten ändern sich rund um Weihnachten und Neujahr, bitte vorab prüfen.",
-    "sv": "Vinterlandet mitt i centrala Oslo är öppet till 3 januari 2027. Det är en av Norges största julattraktioner och passar hela familjen. Öppettiderna ändras kring jul och nyår, så kontrollera dem innan du går.",
-    "da": "Vinterlandet midt i Oslo centrum har åbent til 3. januar 2027. Det er en af Norges største juleattraktioner og passer til hele familien. Åbningstiderne ændrer sig omkring jul og nytår, så tjek dem før besøget.",
-    "fi": "Talvimaa Oslon keskustassa on avoinna 3. tammikuuta 2027 asti. Se on yksi Norjan suurimmista joulunähtävyyksistä ja sopii koko perheelle. Aukioloajat muuttuvat joulun ja uudenvuoden aikaan, joten tarkista ne etukäteen."
+    "nb": "Julemarkedet i Spikersuppa i Oslo holder åpent til 3. januar 2027. Det er en fin pause fra byvandringen midt på Karl Johans gate. Sjekk åpningstidene for julaften og romjulen før du går.",
+    "en": "The Christmas market at Spikersuppa in Oslo is open until 3 January 2027. It is a pleasant stop in the middle of Karl Johans gate. Please check the opening hours for Christmas Eve and the days after Christmas before you go.",
+    "de": "Der Weihnachtsmarkt in Spikersuppa in Oslo ist bis zum 3. Januar 2027 geöffnet. Er liegt mitten an der Karl Johans gate und eignet sich gut für eine Pause beim Stadtbummel. Bitte prüfen Sie vorab die Öffnungszeiten für Heiligabend und die Tage danach.",
+    "sv": "Julmarknaden i Spikersuppa i Oslo är öppen till och med 3 januari 2027. Den ligger mitt på Karl Johans gate och är en trevlig paus under stadsvandringen. Kontrollera öppettiderna för julafton och dagarna efter jul innan du går.",
+    "da": "Julemarkedet i Spikersuppa i Oslo har åbent til og med 3. januar 2027. Det ligger midt på Karl Johans gate og er en dejlig pause under byvandringen. Tjek åbningstiderne for juleaften og dagene efter jul, før du tager af sted.",
+    "fi": "Joulutori Spikersuppassa Oslossa on avoinna 3. tammikuuta 2027 asti. Se sijaitsee keskellä Karl Johans gatea ja sopii hyvin tauoksi kaupunkikävelyllä. Tarkista jouluaaton ja joulun jälkeisten päivien aukioloajat ennen lähtöä."
    },
    "quelle": "https://www.visitnorway.com/typically-norwegian/christmas/some-of-norways-best-christmas-markets/",
    "quelle_name": "Visit Norway"
   },
   {
-   "datum": "2026-12-01",
-   "bis": "2026-12-07",
+   "datum": "2026-12-08",
+   "bis": "2026-12-22",
    "titel": {
-    "nb": "Buss for tog Drammen–Stokke og stengt bane Eidsvoll–Lillehammer",
-    "en": "Replacement buses Drammen–Stokke and line closure Eidsvoll–Lillehammer",
-    "de": "Schienenersatzverkehr Drammen–Stokke und Streckensperrung Eidsvoll–Lillehammer",
-    "sv": "Ersättningsbussar Drammen–Stokke och avstängd bana Eidsvoll–Lillehammer",
-    "da": "Togbusser Drammen–Stokke og lukket bane Eidsvoll–Lillehammer",
-    "fi": "Korvaavat bussit Drammen–Stokke ja suljettu rata Eidsvoll–Lillehammer"
+    "nb": "Bergen Julemarked på Festplassen",
+    "en": "Bergen Christmas Market at Festplassen",
+    "de": "Weihnachtsmarkt Bergen auf dem Festplassen",
+    "sv": "Bergens julmarknad på Festplassen",
+    "da": "Bergens julemarked på Festplassen",
+    "fi": "Bergenin joulumarkkinat Festplassenilla"
    },
    "text": {
-    "nb": "Vy kjører buss for tog mellom Drammen og Stokke til mandag 7. desember. Banen er også stengt mellom Eidsvoll og Lillehammer fra lørdag 5. desember kl. 07:10 til søndag 6. desember kl. 18:35. Sjekk Vy-appen eller vy.no før du reiser.",
-    "en": "Vy is running replacement buses between Drammen and Stokke until Monday 7 December. The railway is also closed between Eidsvoll and Lillehammer from Saturday 5 December at 07:10 until Sunday 6 December at 18:35. Please check the Vy app or vy.no before you travel.",
-    "de": "Zwischen Drammen und Stokke setzt Vy bis Montag, 7. Dezember, Ersatzbusse ein. Zwischen Eidsvoll und Lillehammer ist die Strecke zudem von Samstag, 5. Dezember, 07:10 Uhr bis Sonntag, 6. Dezember, 18:35 Uhr gesperrt. Bitte prüfen Sie vor der Fahrt die Vy-App oder vy.no.",
-    "sv": "Vy kör ersättningsbussar mellan Drammen och Stokke till och med måndag 7 december. Banan är också avstängd mellan Eidsvoll och Lillehammer från lördag 5 december kl. 07.10 till söndag 6 december kl. 18.35. Kontrollera Vy-appen eller vy.no före resan.",
-    "da": "Vy kører togbusser mellem Drammen og Stokke til og med mandag den 7. december. Banen er også lukket mellem Eidsvoll og Lillehammer fra lørdag den 5. december kl. 07.10 til søndag den 6. december kl. 18.35. Tjek Vy-appen eller vy.no før rejsen.",
-    "fi": "Vy ajaa korvaavia busseja Drammenin ja Stokken välillä maanantaihin 7. joulukuuta asti. Rata on suljettu myös Eidsvollin ja Lillehammerin väliltä lauantaista 5. joulukuuta klo 07.10 sunnuntaihin 6. joulukuuta klo 18.35. Tarkista tiedot Vy-sovelluksesta tai osoitteesta vy.no ennen matkaa."
+    "nb": "Bergen Julemarked på Festplassen er åpent til og med 22. desember 2026. Det er åpent til kl. 21 hver dag, med boder, mat og julestemning midt i byen.",
+    "en": "Bergen Christmas Market at Festplassen is open until 22 December 2026. It stays open until 9 pm every day, with stalls, food and festive atmosphere in the city centre.",
+    "de": "Der Weihnachtsmarkt Bergen auf dem Festplassen ist bis einschließlich 22. Dezember 2026 geöffnet. Er schließt täglich um 21 Uhr und bietet Buden, Essen und weihnachtliche Stimmung mitten in der Stadt.",
+    "sv": "Bergens julmarknad på Festplassen är öppen till och med 22 december 2026. Den stänger kl. 21 varje dag och erbjuder stånd, mat och julstämning mitt i staden.",
+    "da": "Bergens julemarked på Festplassen har åbent til og med 22. december 2026. Det lukker hver dag kl. 21 og byder på boder, mad og julestemning midt i byen.",
+    "fi": "Bergenin joulumarkkinat Festplassenilla ovat avoinna 22. joulukuuta 2026 asti. Markkinat sulkeutuvat joka päivä klo 21, ja tarjolla on myyntikojuja, ruokaa ja joulutunnelmaa kaupungin keskustassa."
    },
-   "quelle": "https://www.banenor.no/reise-og-trafikk/trafikkmeldinger/",
-   "quelle_name": "Bane NOR"
+   "quelle": "https://altomnorge.com/julemarked/",
+   "quelle_name": "AltomNorge"
   },
   {
-   "datum": "2026-12-13",
-   "bis": "",
+   "datum": "2026-12-08",
+   "bis": "2026-12-13",
    "titel": {
-    "nb": "Ny togruteplan fra 13. desember",
-    "en": "New train timetable from 13 December",
-    "de": "Neuer Zugfahrplan ab 13. Dezember",
-    "sv": "Ny tågtidtabell från 13 december",
-    "da": "Ny togplan fra 13. december",
-    "fi": "Uusi junaaikataulu 13. joulukuuta alkaen"
+    "nb": "Julemarked på Norsk Folkemuseum, Oslo",
+    "en": "Christmas fair at the Norwegian Museum of Cultural History, Oslo",
+    "de": "Weihnachtsmarkt im Norwegischen Folkemuseum, Oslo",
+    "sv": "Julmarknad på Norsk Folkemuseum i Oslo",
+    "da": "Julemarked på Norsk Folkemuseum i Oslo",
+    "fi": "Joulumarkkinat Norsk Folkemuseumissa, Oslo"
    },
    "text": {
-    "nb": "Fra søndag 13. desember gjelder nye rutetider for Vys tog. Reisetiden på Vestfoldbanen blir kortere, og det blir flere avganger mellom Oslo og Malmö. Det blir også mindre justeringer på Østlandet, så sjekk avgangen din på vy.no.",
-    "en": "New timetables for Vy trains apply from Sunday 13 December. Travel times on the Vestfold Line get shorter, and there are more departures between Oslo and Malmö. Some minor adjustments are made in eastern Norway, so check your departure on vy.no.",
-    "de": "Ab Sonntag, 13. Dezember, gelten neue Fahrpläne für die Vy-Züge. Auf der Vestfoldbahn verkürzt sich die Fahrzeit, und zwischen Oslo und Malmö gibt es mehr Verbindungen. Im Osten Norwegens gibt es kleinere Anpassungen, daher bitte die Abfahrt auf vy.no prüfen.",
-    "sv": "Från söndag 13 december gäller nya tidtabeller för Vys tåg. Restiden på Vestfoldbanen blir kortare och det blir fler avgångar mellan Oslo och Malmö. Det görs även mindre justeringar i östra Norge, så kontrollera din avgång på vy.no.",
-    "da": "Fra søndag den 13. december gælder nye køreplaner for Vys tog. Rejsetiden på Vestfoldbanen bliver kortere, og der kommer flere afgange mellem Oslo og Malmö. Der er også mindre justeringer i Østnorge, så tjek din afgang på vy.no.",
-    "fi": "Sunnuntaista 13. joulukuuta alkaen Vyn junissa on voimassa uudet aikataulut. Vestfold-radan matka-aika lyhenee, ja Oslon ja Malmön välille tulee lisää vuoroja. Itä-Norjassa tehdään pieniä muutoksia, joten tarkista lähtösi osoitteesta vy.no."
+    "nb": "Julemarkedet på Bygdøy arrangeres de to første helgene i desember, og siste dag er søndag 13. desember. Det er markedsboder, utstillinger og innblikk i norske juletradisjoner gjennom tidene. Neste helg er altså siste sjanse.",
+    "en": "The Christmas fair at Bygdøy is held over the first two weekends of December, and the last day is Sunday 13 December. Expect market stalls, exhibitions and a look at Norwegian Christmas traditions through the ages. This coming weekend is your last chance.",
+    "de": "Der Weihnachtsmarkt auf Bygdøy findet an den ersten beiden Dezemberwochenenden statt, letzter Tag ist Sonntag, der 13. Dezember. Es gibt Marktstände, Ausstellungen und Einblicke in norwegische Weihnachtstraditionen im Wandel der Zeit. Das kommende Wochenende ist die letzte Gelegenheit.",
+    "sv": "Julmarknaden på Bygdøy hålls de två första helgerna i december, och sista dag är söndag 13 december. Här finns marknadsstånd, utställningar och inblick i norska jultraditioner genom tiderna. Nästa helg är alltså sista chansen.",
+    "da": "Julemarkedet på Bygdøy holdes de to første weekender i december, og sidste dag er søndag den 13. december. Der er markedsboder, udstillinger og indblik i norske juletraditioner gennem tiden. Den kommende weekend er altså sidste chance.",
+    "fi": "Bygdøyn joulumarkkinat järjestetään joulukuun kahtena ensimmäisenä viikonloppuna, ja viimeinen päivä on sunnuntai 13. joulukuuta. Tarjolla on myyntikojuja, näyttelyitä ja katsaus norjalaisiin jouluperinteisiin eri aikoina. Tuleva viikonloppu on siis viimeinen tilaisuus."
    },
-   "quelle": "https://www.vy.no/vygruppen/presse-og-nyheter/2026/3473646",
-   "quelle_name": "Vy"
+   "quelle": "https://www.thelocal.no/20261201/whats-on-in-norway-the-best-events-in-december-2026",
+   "quelle_name": "The Local Norway"
+  },
+  {
+   "datum": "2026-12-12",
+   "bis": "2026-12-21",
+   "titel": {
+    "nb": "Julekonserter i Nidarosdomen, Trondheim",
+    "en": "Christmas concerts at Nidaros Cathedral, Trondheim",
+    "de": "Weihnachtskonzerte im Nidarosdom, Trondheim",
+    "sv": "Julkonserter i Nidarosdomen, Trondheim",
+    "da": "Julekoncerter i Nidarosdomen, Trondheim",
+    "fi": "Joulukonsertit Nidarosin tuomiokirkossa, Trondheim"
+   },
+   "text": {
+    "nb": "Nidarosdomens Guttekor synger flere konserter 12. og 13. desember. Nidarosdomens Jentekor følger 20. og 21. desember. Sjekk program og billetter hos arrangøren.",
+    "en": "The Nidaros Boys Choir gives several concerts on 12 and 13 December. The Nidaros Girls Choir follows on 20 and 21 December. Please check the programme and tickets with the organiser.",
+    "de": "Der Knabenchor des Nidarosdoms gibt am 12. und 13. Dezember mehrere Konzerte. Der Mädchenchor folgt am 20. und 21. Dezember. Programm und Tickets finden Sie beim Veranstalter.",
+    "sv": "Nidarosdomens gosskör ger flera konserter den 12 och 13 december. Flickkören följer den 20 och 21 december. Kontrollera program och biljetter hos arrangören.",
+    "da": "Nidarosdomens drengekor giver flere koncerter den 12. og 13. december. Pigekoret følger den 20. og 21. december. Tjek program og billetter hos arrangøren.",
+    "fi": "Nidarosin tuomiokirkon poikakuoro antaa useita konsertteja 12. ja 13. joulukuuta. Tyttökuoro seuraa 20. ja 21. joulukuuta. Tarkista ohjelma ja liput järjestäjältä."
+   },
+   "quelle": "https://www.thelocal.no/20261201/whats-on-in-norway-the-best-events-in-december-2026",
+   "quelle_name": "The Local Norway"
   }
  ]
 }

@@ -1,115 +1,115 @@
 {
- "stand": "2026-12-01",
+ "stand": "2026-12-08",
  "items": [
   {
-   "datum": "2026-12-01",
+   "datum": "2026-12-08",
+   "bis": "2026-12-13",
+   "titel": {
+    "de": "Luciahelgen: Julmärkte und Luciazüge in ganz Schweden",
+    "sv": "Luciahelgen: julmarknader och luciatåg runt om i Sverige",
+    "en": "Lucia weekend: Christmas markets and Lucia processions across Sweden",
+    "nb": "Luciahelgen: julemarkeder og luciatog over hele Sverige",
+    "da": "Luciaweekend: julemarkeder og luciaoptog i hele Sverige",
+    "fi": "Lucia-viikonloppu: joulumarkkinoita ja Lucia-kulkueita ympäri Ruotsia"
+   },
+   "text": {
+    "de": "Der Lucia-Tag fällt 2026 auf Sonntag, den 13. Dezember, zugleich dritter Advent. Am 12. und 13. Dezember öffnen Julmärkte unter anderem in Uppsala, Göteborg-Haga, Sundsvall und Halmstad, dazu gibt es Luciakonzerte und Umzüge. Am besten vorab die Zeiten des jeweiligen Ortes prüfen.",
+    "sv": "Lucia infaller söndagen den 13 december 2026, samma dag som tredje advent. Under 12–13 december ordnas julmarknader bland annat i Uppsala, Göteborg (Haga), Sundsvall och Halmstad, med luciakonserter och tåg. Kontrollera tiderna på respektive ort i förväg.",
+    "en": "Lucia falls on Sunday 13 December 2026, which is also the third Sunday of Advent. On 12 and 13 December Christmas markets open in places such as Uppsala, Gothenburg (Haga), Sundsvall and Halmstad, along with Lucia concerts and processions. Check local times beforehand.",
+    "nb": "Luciadagen er søndag 13. desember 2026, samtidig som tredje søndag i advent. 12. og 13. desember holdes julemarkeder blant annet i Uppsala, Göteborg (Haga), Sundsvall og Halmstad, med luciakonserter og tog. Sjekk tidene på stedet i forkant.",
+    "da": "Luciadag er søndag den 13. december 2026, samtidig med 3. søndag i advent. Den 12. og 13. december holdes der julemarkeder blandt andet i Uppsala, Göteborg (Haga), Sundsvall og Halmstad, med luciakoncerter og optog. Tjek tiderne på stedet på forhånd.",
+    "fi": "Lucian päivä on sunnuntaina 13. joulukuuta 2026, samalla kolmas adventtisunnuntai. Joulumarkkinat avautuvat 12.–13. joulukuuta muun muassa Uppsalassa, Göteborgin Hagassa, Sundsvallissa ja Halmstadissa, ja ohjelmassa on Lucia-konsertteja ja kulkueita. Tarkista aukioloajat etukäteen."
+   },
+   "quelle": "https://hurbra.se/julmarknader-tredje-advent-2026/",
+   "quelle_name": "Hurbra"
+  },
+  {
+   "datum": "2026-12-08",
    "bis": "2026-12-20",
    "titel": {
-    "sv": "Skansens julmarknad i Stockholm",
-    "en": "Skansen Christmas market in Stockholm",
-    "de": "Weihnachtsmarkt auf Skansen in Stockholm",
-    "nb": "Skansens julemarked i Stockholm",
-    "da": "Skansens julemarked i Stockholm",
-    "fi": "Skansenin joulumarkkinat Tukholmassa"
+    "de": "Skansens Julmarkt in Stockholm an den Wochenenden",
+    "sv": "Skansens julmarknad i Stockholm – helger fram till 20 december",
+    "en": "Skansen Christmas market in Stockholm on weekends",
+    "nb": "Skansens julemarked i Stockholm i helgene",
+    "da": "Skansens julemarked i Stockholm i weekenderne",
+    "fi": "Skansenin joulumarkkinat Tukholmassa viikonloppuisin"
    },
    "text": {
-    "sv": "Skansens julmarknad är öppen på fredagar, lördagar och söndagar till och med den 20 december. Perfekt för hantverk, julgodis och stämning i det fria. Kontrollera öppettiderna hos arrangören före besöket.",
-    "en": "The Skansen Christmas market is open on Fridays, Saturdays and Sundays until 20 December. It is a good place for crafts, festive treats and an outdoor holiday atmosphere. Please check the opening hours with the organiser before you go.",
-    "de": "Der Weihnachtsmarkt auf Skansen ist freitags, samstags und sonntags noch bis zum 20. Dezember geöffnet. Hier gibt es Kunsthandwerk, Weihnachtsleckereien und Stimmung unter freiem Himmel. Die genauen Öffnungszeiten bitte vor dem Besuch beim Veranstalter prüfen.",
-    "nb": "Skansens julemarked er åpent på fredager, lørdager og søndager til og med 20. desember. Her finner du håndverk, julegodt og julestemning utendørs. Sjekk åpningstidene hos arrangøren før du drar.",
-    "da": "Skansens julemarked har åbent fredag, lørdag og søndag til og med den 20. december. Her kan du finde håndværk, julegodter og julestemning under åben himmel. Tjek åbningstiderne hos arrangøren, før du tager af sted.",
-    "fi": "Skansenin joulumarkkinat ovat auki perjantaisin, lauantaisin ja sunnuntaisin 20. joulukuuta asti. Tarjolla on käsitöitä, jouluherkkuja ja tunnelmaa ulkoilmassa. Tarkista aukioloajat järjestäjältä ennen käyntiä."
+    "de": "Der Julmarkt auf Skansen findet noch am 11.–13. und 18.–20. Dezember statt. Am Lucia-Wochenende gibt es Auftritte auf der Sollidenscenen (jeweils 14 Uhr) und Konzerte in der Seglora-Kirche, für die ein Zusatzticket nötig ist.",
+    "sv": "Skansens julmarknad hålls fortfarande 11–13 och 18–20 december. Luciahelgen bjuder på framträdande på Sollidenscenen kl. 14 samt konserter i Seglora kyrka, där särskild konsertbiljett krävs.",
+    "en": "Skansen's Christmas market runs on the remaining weekends of 11–13 and 18–20 December. On Lucia weekend there are performances on the Solliden stage at 2 pm and concerts in Seglora church, which need a separate ticket.",
+    "nb": "Julemarkedet på Skansen holdes fortsatt 11.–13. og 18.–20. desember. I luciahelgen er det opptredener på Sollidenscenen kl. 14 og konserter i Seglora kirke, som krever egen billett.",
+    "da": "Julemarkedet på Skansen holdes stadig 11.–13. og 18.–20. december. I luciaweekenden er der optrædener på Sollidenscenen kl. 14 og koncerter i Seglora kirke, hvor der kræves en ekstra billet.",
+    "fi": "Skansenin joulumarkkinat järjestetään vielä 11.–13. ja 18.–20. joulukuuta. Lucia-viikonloppuna Sollidenin lavalla on esityksiä klo 14 ja Seglora-kirkossa konsertteja, joihin tarvitaan erillinen lippu."
    },
-   "quelle": "https://julmarknaderna.se/en/guide-basta-julmarknaderna/",
-   "quelle_name": "julmarknaderna.se"
+   "quelle": "https://hurbra.se/skansens-julmarknad-2026/",
+   "quelle_name": "Hurbra"
   },
   {
-   "datum": "2026-12-05",
-   "bis": "2026-12-13",
-   "titel": {
-    "sv": "Nobel Week Lights i Stockholm",
-    "en": "Nobel Week Lights in Stockholm",
-    "de": "Nobel Week Lights in Stockholm",
-    "nb": "Nobel Week Lights i Stockholm",
-    "da": "Nobel Week Lights i Stockholm",
-    "fi": "Nobel Week Lights Tukholmassa"
-   },
-   "text": {
-    "sv": "Från 5 till 13 december lyser en gratis ljusfestival upp Stockholm. Ljuskonstverken hyllar Nobelpristagarna och deras forskning. En trevlig kvällspromenad i vintermörkret.",
-    "en": "From 5 to 13 December, a free festival of lights brightens Stockholm. The installations celebrate the Nobel Prize laureates and their work. It makes for a pleasant evening stroll in the winter darkness.",
-    "de": "Vom 5. bis 13. Dezember erhellt ein kostenloses Lichterfestival die Stadt Stockholm. Die Lichtinstallationen würdigen die Nobelpreisträger und ihre Arbeit. Ein schöner Abendspaziergang in der dunklen Jahreszeit.",
-    "nb": "Fra 5. til 13. desember lyser en gratis lysfestival opp Stockholm. Lyskunstverkene hedrer nobelprisvinnerne og arbeidet deres. En fin kveldstur i vintermørket.",
-    "da": "Fra den 5. til den 13. december lyser en gratis lysfestival Stockholm op. Lysinstallationerne hylder nobelprismodtagerne og deres arbejde. Det er en dejlig aftentur i vintermørket.",
-    "fi": "Ilmainen valofestivaali valaisee Tukholmaa 5.–13. joulukuuta. Valotaideteokset kunnioittavat Nobel-palkittuja ja heidän työtään. Mukava iltakävely talven pimeydessä."
-   },
-   "quelle": "https://visitsweden.com/about-sweden/winter/",
-   "quelle_name": "Visit Sweden"
-  },
-  {
-   "datum": "2026-12-11",
-   "bis": "2026-12-13",
-   "titel": {
-    "sv": "Luciafirande i Stockholm",
-    "en": "Lucia celebrations in Stockholm",
-    "de": "Lucia-Feiern in Stockholm",
-    "nb": "Luciafeiring i Stockholm",
-    "da": "Luciafejring i Stockholm",
-    "fi": "Lucia-juhlat Tukholmassa"
-   },
-   "text": {
-    "sv": "Lucia firas söndag 13 december. De flesta luciakonserter i Stockholms kyrkor hålls 11–13 december, bland annat på Skansen och i Engelbrektskyrkan. Platserna är begränsade, så boka gärna i förväg.",
-    "en": "Lucia is celebrated on Sunday, 13 December. Most Lucia concerts in Stockholm churches take place between 11 and 13 December, including at Skansen and Engelbrekt Church. Seats are limited, so booking ahead is a good idea.",
-    "de": "Lucia wird am Sonntag, den 13. Dezember gefeiert. Die meisten Lucia-Konzerte in Stockholmer Kirchen finden vom 11. bis 13. Dezember statt, unter anderem auf Skansen und in der Engelbrektskyrkan. Die Plätze sind begrenzt, eine frühzeitige Buchung lohnt sich.",
-    "nb": "Lucia feires søndag 13. desember. De fleste luciakonsertene i Stockholms kirker holdes 11.–13. desember, blant annet på Skansen og i Engelbrektskyrkan. Plassene er begrenset, så bestill gjerne i forveien.",
-    "da": "Lucia fejres søndag den 13. december. De fleste luciakoncerter i Stockholms kirker finder sted den 11.–13. december, blandt andet på Skansen og i Engelbrektskyrkan. Pladserne er begrænsede, så book gerne i forvejen.",
-    "fi": "Lucia-päivää vietetään sunnuntaina 13. joulukuuta. Useimmat Lucia-konsertit Tukholman kirkoissa pidetään 11.–13. joulukuuta, muun muassa Skansenilla ja Engelbrektskyrkanissa. Paikkoja on rajoitetusti, joten ennakkovaraus kannattaa."
-   },
-   "quelle": "https://www.evenemangstockholm.se/guider/julkonserter-lucia-stockholm",
-   "quelle_name": "Evenemang Stockholm"
-  },
-  {
-   "datum": "2026-12-13",
+   "datum": "2026-12-08",
    "bis": "2026-12-18",
    "titel": {
-    "sv": "Ny tågtidtabell och banarbeten på västkusten",
-    "en": "New train timetable and track works on the west coast",
-    "de": "Neuer Bahnfahrplan und Bauarbeiten an der Westküste",
-    "nb": "Ny togtidtabell og banearbeid på vestkysten",
-    "da": "Ny togplan og banearbejde på vestkysten",
-    "fi": "Uusi junien aikataulu ja ratatöitä länsirannikolla"
+    "de": "Neuer Fahrplan ab 13. Dezember, Busse statt Öresundzüge",
+    "sv": "Ny tågplan från 13 december och bussar för vissa Öresundståg",
+    "en": "New rail timetable from 13 December, buses replace some Öresund trains",
+    "nb": "Ny togplan fra 13. desember og buss for enkelte Öresundstog",
+    "da": "Ny køreplan fra 13. december og busser for nogle Øresundstog",
+    "fi": "Uusi aikataulu 13. joulukuuta alkaen, bussit korvaavat osan Öresund-junista"
    },
    "text": {
-    "sv": "Den 13 december börjar den nya svenska tågplanen att gälla. Mellan Båstad och Halmstad ersätts vissa Öresundståg av buss 14–18 december. Kontrollera din avgång innan du reser.",
-    "en": "The new Swedish train timetable takes effect on 13 December. Between Båstad and Halmstad, some Öresund trains will be replaced by buses from 14 to 18 December. Please check your departure before you travel.",
-    "de": "Am 13. Dezember tritt der neue schwedische Fahrplan in Kraft. Zwischen Båstad und Halmstad werden vom 14. bis 18. Dezember einige Öresundzüge durch Busse ersetzt. Bitte vor der Reise die Verbindung prüfen.",
-    "nb": "Den 13. desember trer den nye svenske togplanen i kraft. Mellom Båstad og Halmstad erstattes noen Öresundtog av buss 14.–18. desember. Sjekk avgangen din før du reiser.",
-    "da": "Den 13. december træder den nye svenske togplan i kraft. Mellem Båstad og Halmstad erstattes nogle Öresundtog af busser den 14.–18. december. Tjek din afgang, før du rejser.",
-    "fi": "Uusi ruotsalainen junien aikataulu tulee voimaan 13. joulukuuta. Båstadin ja Halmstadin välillä osa Öresund-junista korvataan busseilla 14.–18. joulukuuta. Tarkista lähtösi ennen matkaa."
+    "de": "Am 13. Dezember beginnt in Schweden der neue Fahrplan T27, der bis zum 11. Dezember 2027 gilt. Zwischen Båstad und Halmstad ersetzen vom 14. bis 18. Dezember Busse einzelne Öresundzüge. Auch rund um Kopenhagen gibt es Änderungen bei einigen Zügen, vor der Reise also die Verbindung prüfen.",
+    "sv": "Den 13 december införs den nya tågplanen T27, som gäller till och med 11 december 2027. Mellan Båstad och Halmstad ersätts vissa Öresundståg av buss 14–18 december. Även kring Köpenhamn påverkas vissa tåg, så kontrollera din resa i förväg.",
+    "en": "The new Swedish timetable T27 starts on 13 December and runs until 11 December 2027. Between Båstad and Halmstad, buses replace some Öresund trains from 14 to 18 December. Some trains around Copenhagen are also affected, so check your connection before travelling.",
+    "nb": "Den nye svenske togplanen T27 starter 13. desember og gjelder til 11. desember 2027. Mellom Båstad og Halmstad erstatter buss enkelte Öresundstog 14.–18. desember. Også rundt København er noen tog berørt, så sjekk reisen før avreise.",
+    "da": "Den nye svenske køreplan T27 træder i kraft den 13. december og gælder til den 11. december 2027. Mellem Båstad og Halmstad erstatter busser nogle Øresundstog den 14.–18. december. Også omkring København er nogle tog berørt, så tjek rejsen inden afrejse.",
+    "fi": "Ruotsin uusi aikataulu T27 alkaa 13. joulukuuta ja on voimassa 11. joulukuuta 2027 asti. Båstadin ja Halmstadin välillä bussit korvaavat osan Öresund-junista 14.–18. joulukuuta. Myös Kööpenhaminan seudulla joitakin junia muutetaan, joten tarkista yhteys ennen matkaa."
    },
    "quelle": "https://hurbra.se/tag-jul-2026/",
    "quelle_name": "Hurbra"
   },
   {
-   "datum": "2026-12-01",
-   "bis": "",
+   "datum": "2026-12-08",
+   "bis": "2026-12-17",
    "titel": {
-    "sv": "Justerad tidtabell för Gotlandstrafiken 2027",
-    "en": "Adjusted Gotland ferry timetable for 2027",
-    "de": "Angepasster Fahrplan der Gotland-Fähren für 2027",
-    "nb": "Justert rutetabell for Gotlandstrafikken 2027",
-    "da": "Justeret køreplan for Gotlandstrafikken 2027",
-    "fi": "Gotlannin lauttaliikenteen aikataulu 2027 tarkentuu"
+    "de": "Snälltåget: spätere Ankunft in Hamburg Mitte Dezember",
+    "sv": "Snälltåget: senare ankomst i Hamburg mitten av december",
+    "en": "Snälltåget: later arrival in Hamburg in mid-December",
+    "nb": "Snälltåget: senere ankomst i Hamburg midt i desember",
+    "da": "Snälltåget: senere ankomst i Hamburg midt i december",
+    "fi": "Snälltåget: myöhempi saapuminen Hampuriin joulukuun puolivälissä"
    },
    "text": {
-    "sv": "Trafikverket och Destination Gotland har presenterat en uppdaterad tidtabell för Gotlandstrafiken 2027. Bland annat anländer kvällsturerna till Visby tidigare under lågsäsong. Planerar du en resa till Gotland bör du kolla tiderna i god tid.",
-    "en": "The Swedish Transport Administration and Destination Gotland have published an updated timetable for the Gotland ferries in 2027. Among other changes, evening sailings to Visby will arrive earlier in the low season. If you plan a trip to Gotland, check the times in good time.",
-    "de": "Trafikverket und Destination Gotland haben einen aktualisierten Fahrplan für den Gotland-Verkehr 2027 vorgestellt. Unter anderem kommen die Abendfähren nach Visby in der Nebensaison früher an. Wer eine Gotland-Reise plant, sollte die Zeiten rechtzeitig prüfen.",
-    "nb": "Trafikverket og Destination Gotland har lagt frem en oppdatert rutetabell for Gotlandstrafikken 2027. Blant annet ankommer kveldsavgangene til Visby tidligere i lavsesongen. Planlegger du en tur til Gotland, bør du sjekke tidene i god tid.",
-    "da": "Trafikverket og Destination Gotland har fremlagt en opdateret køreplan for Gotlandstrafikken 2027. Blandt andet ankommer aftenafgangene til Visby tidligere i lavsæsonen. Planlægger du en tur til Gotland, bør du tjekke tiderne i god tid.",
-    "fi": "Trafikverket ja Destination Gotland ovat julkaisseet päivitetyn aikataulun Gotlannin liikenteelle vuodelle 2027. Muun muassa Visbyn iltavuorot saapuvat matalan kauden aikana aiemmin. Jos suunnittelet matkaa Gotlantiin, tarkista ajat ajoissa."
+    "de": "Wegen nächtlicher Bauarbeiten nördlich von Hamburg kommt Zug 301 mit Abfahrt aus Schweden und Dänemark am 14.–16. Dezember später als üblich in Hamburg an. Die Ankunft in Berlin bleibt laut Snälltåget unverändert. Zug 300 fährt in Berlin und Hamburg früher ab.",
+    "sv": "På grund av nattliga banarbeten norr om Hamburg kommer tåg 301 med avgång 14–16 december senare än vanligt till Hamburg. Ankomsten till Berlin är oförändrad enligt Snälltåget. Tåg 300 avgår tidigare från Berlin och Hamburg.",
+    "en": "Due to night-time track works north of Hamburg, train 301 departing on 14–16 December reaches Hamburg later than usual. According to Snälltåget, the arrival time in Berlin stays the same. Train 300 leaves Berlin and Hamburg earlier.",
+    "nb": "På grunn av nattlige banearbeider nord for Hamburg kommer tog 301 med avgang 14.–16. desember senere enn vanlig til Hamburg. Ankomsten til Berlin er ifølge Snälltåget uendret. Tog 300 går tidligere fra Berlin og Hamburg.",
+    "da": "På grund af natlige banearbejder nord for Hamburg ankommer tog 301 med afgang 14.–16. december senere end normalt til Hamburg. Ankomsten til Berlin er ifølge Snälltåget uændret. Tog 300 afgår tidligere fra Berlin og Hamburg.",
+    "fi": "Hampurin pohjoispuolella tehtävien yöllisten ratatöiden vuoksi juna 301 saapuu Hampuriin tavallista myöhemmin lähdöillä 14.–16. joulukuuta. Snälltågetin mukaan saapumisaika Berliiniin pysyy ennallaan. Juna 300 lähtee Berliinistä ja Hampurista tavallista aiemmin."
    },
-   "quelle": "https://via.tt.se/pressmeddelande/4648910/justeringar-i-tidtabellen-for-gotlandstrafiken-nasta-ar?publisherId=44450&lang=sv",
-   "quelle_name": "Trafikverket / Destination Gotland (TT Pressmeddelande)"
+   "quelle": "https://www.snalltaget.se/trafikinformation",
+   "quelle_name": "Snälltåget"
+  },
+  {
+   "datum": "2026-11-23",
+   "bis": "",
+   "titel": {
+    "de": "Gotlandfähre: neue Ankunftszeiten ab 1. Februar 2027",
+    "sv": "Gotlandsfärjan: nya ankomsttider från 1 februari 2027",
+    "en": "Gotland ferry: new arrival times from 1 February 2027",
+    "nb": "Gotlandsferjen: nye ankomsttider fra 1. februar 2027",
+    "da": "Gotlandsfærgen: nye ankomsttider fra 1. februar 2027",
+    "fi": "Gotlannin lautta: uudet saapumisajat 1. helmikuuta 2027 alkaen"
+   },
+   "text": {
+    "de": "Trafikverket und Destination Gotland haben den Fahrplan 2027 angepasst. Die abendlichen Ankünfte in Visby in der Nebensaison kommen früher als zunächst geplant, ab Nynäshamn montags und dienstags um 00:30, mittwochs und donnerstags um 00:10 Uhr. Wer nach dem 1. Februar gebucht hat, sollte die Abfahrtszeit prüfen.",
+    "sv": "Trafikverket och Destination Gotland har justerat tidtabellen för 2027. Kvällsturerna till Visby under lågsäsong anländer tidigare än först planerat, från Nynäshamn måndag–tisdag 00.30 och onsdag–torsdag 00.10. Har du bokat resa efter 1 februari, kontrollera din avgång.",
+    "en": "Trafikverket and Destination Gotland have adjusted the 2027 timetable. Evening arrivals in Visby in low season will be earlier than first planned: from Nynäshamn at 00:30 on Monday and Tuesday, and 00:10 on Wednesday and Thursday. If you have booked after 1 February, please check your departure.",
+    "nb": "Trafikverket og Destination Gotland har justert rutetabellen for 2027. Kveldsturene til Visby i lavsesongen ankommer tidligere enn først planlagt, fra Nynäshamn mandag og tirsdag 00.30 og onsdag og torsdag 00.10. Har du booket etter 1. februar, sjekk avgangen din.",
+    "da": "Trafikverket og Destination Gotland har justeret køreplanen for 2027. Aftenafgangene til Visby i lavsæsonen ankommer tidligere end først planlagt, fra Nynäshamn mandag og tirsdag kl. 00.30 og onsdag og torsdag kl. 00.10. Har du booket efter 1. februar, så tjek din afgang.",
+    "fi": "Trafikverket ja Destination Gotland ovat muuttaneet vuoden 2027 aikataulua. Iltavuorot saapuvat Visbyyn matalakaudella aiemmin kuin ensin suunniteltiin: Nynäshamnista maanantaisin ja tiistaisin klo 00.30 sekä keskiviikkoisin ja torstaisin klo 00.10. Jos olet varannut matkan 1. helmikuuta jälkeen, tarkista lähtöaikasi."
+   },
+   "quelle": "https://www.svt.se/nyheter/lokalt/ost/ny-tidtabell-pa-gotlandsfarjan-efter-kritikstormen",
+   "quelle_name": "SVT Nyheter"
   }
  ]
 }

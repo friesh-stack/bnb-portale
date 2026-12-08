@@ -1,105 +1,105 @@
 {
- "stand": "2026-11-29",
+ "stand": "2026-12-08",
  "items": [
   {
-   "datum": "2026-12-05",
-   "bis": "2026-12-08",
+   "datum": "2026-12-08",
+   "bis": "2026-12-29",
    "titel": {
-    "fr": "Fête des Lumières à Lyon : quatre soirées lumineuses",
-    "en": "Festival of Lights in Lyon: four glowing evenings",
-    "de": "Lichterfest in Lyon: vier leuchtende Abende",
-    "nl": "Lichtfeest in Lyon: vier stralende avonden",
-    "es": "Fiesta de las Luces en Lyon: cuatro noches luminosas"
+    "fr": "Marchés de Noël de Colmar jusqu’au 29 décembre",
+    "en": "Colmar Christmas markets until 29 December",
+    "de": "Colmarer Weihnachtsmärkte bis 29. Dezember",
+    "nl": "Kerstmarkten in Colmar tot 29 december",
+    "es": "Mercados navideños de Colmar hasta el 29 de diciembre"
    },
    "text": {
-    "fr": "Du 5 au 8 décembre, les façades et les places de Lyon s’animent en soirée, de 19 h à 23 h environ (le dimanche de 18 h à 22 h). L’office de tourisme conseille d’anticiper son séjour et ses déplacements. Le Parc de la Tête d’Or est évacué chaque après-midi avant l’affluence.",
-    "en": "From 5 to 8 December, Lyon’s façades and squares come alive in the evenings, roughly 7 pm to 11 pm (Sunday 6 pm to 10 pm). The tourist office advises planning your stay and travel ahead. The Parc de la Tête d’Or is cleared every afternoon before the crowds arrive.",
-    "de": "Vom 5. bis 8. Dezember werden in Lyon Fassaden und Plätze abends beleuchtet, etwa von 19 bis 23 Uhr (sonntags 18 bis 22 Uhr). Das Fremdenverkehrsamt rät, Aufenthalt und Anreise frühzeitig zu planen. Der Parc de la Tête d’Or wird jeden Nachmittag vor dem Andrang geräumt.",
-    "nl": "Van 5 tot en met 8 december lichten de gevels en pleinen van Lyon ’s avonds op, ongeveer van 19.00 tot 23.00 uur (zondag 18.00 tot 22.00 uur). Het toeristenbureau raadt aan verblijf en reis ruim van tevoren te plannen. Het Parc de la Tête d’Or wordt elke middag ontruimd vóór de drukte.",
-    "es": "Del 5 al 8 de diciembre, las fachadas y plazas de Lyon se iluminan por la noche, aproximadamente de 19:00 a 23:00 (el domingo de 18:00 a 22:00). La oficina de turismo aconseja planificar con antelación la estancia y los desplazamientos. El Parc de la Tête d’Or se desaloja cada tarde antes de la afluencia."
+    "fr": "Colmar compte six marchés de Noël répartis dans la vieille ville, annoncés jusqu’au 29 décembre 2026. On passe facilement d’une place à l’autre à pied. Une belle idée de sortie dans le vignoble alsacien.",
+    "en": "Colmar has six Christmas markets spread across its old town, announced until 29 December 2026. It is easy to stroll from one square to the next. A lovely outing in the Alsace wine region.",
+    "de": "In Colmar verteilen sich sechs Weihnachtsmärkte über die Altstadt, angekündigt bis zum 29. Dezember 2026. Von Platz zu Platz gelangt man bequem zu Fuß. Ein schöner Ausflug in die elsässische Weinregion.",
+    "nl": "Colmar heeft zes kerstmarkten verspreid over de oude stad, aangekondigd tot 29 december 2026. Je loopt gemakkelijk van het ene plein naar het andere. Een mooi uitje in de Elzasser wijnstreek.",
+    "es": "Colmar cuenta con seis mercados navideños repartidos por el casco antiguo, anunciados hasta el 29 de diciembre de 2026. Se pasa fácilmente a pie de una plaza a otra. Una bonita escapada por la región vinícola de Alsacia."
    },
-   "quelle": "https://www.visiterlyon.com/sortir/les-grands-evenements/fete-des-lumieres/les-infos-pratiques-pour-la-fete-des-lumieres",
-   "quelle_name": "Office du tourisme de Lyon"
+   "quelle": "https://www.hifrance.org/blog/top-marches-de-noel-en-france/",
+   "quelle_name": "HiFrance"
   },
   {
-   "datum": "2026-12-01",
-   "bis": "2026-12-01",
-   "titel": {
-    "fr": "Grève du 1er décembre : pas d’appel national SNCF ni RATP",
-    "en": "1 December strike: no national SNCF or RATP call",
-    "de": "Streik am 1. Dezember: kein landesweiter Aufruf bei SNCF und RATP",
-    "nl": "Staking op 1 december: geen nationale oproep bij SNCF en RATP",
-    "es": "Huelga del 1 de diciembre: sin convocatoria nacional en SNCF ni RATP"
-   },
-   "text": {
-    "fr": "Huit syndicats de la fonction publique appellent à la grève le mardi 1er décembre, mais aucune journée nationale n’est annoncée à la SNCF ou à la RATP. Un préavis de la CGT-Cheminots reste ouvert jusqu’au 15 décembre. Les prévisions de trafic sont généralement publiées la veille : mieux vaut les consulter avant de partir.",
-    "en": "Eight public-sector unions are calling a strike on Tuesday 1 December, but no national strike day has been announced at SNCF or RATP. A CGT rail union notice remains open until 15 December. Traffic forecasts are usually published the day before, so check them before you travel.",
-    "de": "Acht Gewerkschaften des öffentlichen Dienstes rufen für Dienstag, den 1. Dezember, zum Streik auf. Bei SNCF und RATP ist aber kein landesweiter Streiktag angekündigt. Eine Streikankündigung der Bahngewerkschaft CGT gilt noch bis zum 15. Dezember. Die Verkehrsprognosen erscheinen meist am Vortag, bitte vor der Fahrt prüfen.",
-    "nl": "Acht vakbonden van de publieke sector roepen op dinsdag 1 december op tot staking, maar bij SNCF en RATP is geen nationale stakingsdag aangekondigd. Een stakingsaanzegging van de spoorbond CGT loopt nog tot 15 december. De verkeersvoorspellingen verschijnen meestal de dag ervoor, controleer ze dus vóór vertrek.",
-    "es": "Ocho sindicatos de la función pública convocan huelga el martes 1 de diciembre, pero no hay ninguna jornada nacional anunciada en SNCF ni RATP. Un preaviso del sindicato ferroviario CGT sigue abierto hasta el 15 de diciembre. Las previsiones de tráfico suelen publicarse el día anterior, conviene consultarlas antes de viajar."
-   },
-   "quelle": "https://mobilitycenter.fr/greve-1er-decembre-2026-fonction-publique-sncf-ratp-preavis-ouverts/",
-   "quelle_name": "Mobility Center"
-  },
-  {
-   "datum": "2026-11-27",
-   "bis": "2026-12-24",
-   "titel": {
-    "fr": "Marchés de Noël : Strasbourg, Bordeaux et Nice ont ouvert",
-    "en": "Christmas markets: Strasbourg, Bordeaux and Nice are open",
-    "de": "Weihnachtsmärkte: Straßburg, Bordeaux und Nizza sind eröffnet",
-    "nl": "Kerstmarkten: Straatsburg, Bordeaux en Nice zijn geopend",
-    "es": "Mercados de Navidad: Estrasburgo, Burdeos y Niza ya están abiertos"
-   },
-   "text": {
-    "fr": "Le 27 novembre, plusieurs grands marchés de Noël ont ouvert leurs portes, dont ceux de Strasbourg, Bordeaux et Nice. Celui de Strasbourg se tient jusqu’au 24 décembre. Le 25 décembre, la plupart des marchés sont fermés.",
-    "en": "On 27 November several major Christmas markets opened, including Strasbourg, Bordeaux and Nice. Strasbourg’s market runs until 24 December. Most markets are closed on 25 December.",
-    "de": "Am 27. November haben mehrere große Weihnachtsmärkte eröffnet, darunter Straßburg, Bordeaux und Nizza. Der Markt in Straßburg läuft bis zum 24. Dezember. Am 25. Dezember sind die meisten Märkte geschlossen.",
-    "nl": "Op 27 november openden meerdere grote kerstmarkten, waaronder Straatsburg, Bordeaux en Nice. De markt van Straatsburg loopt tot 24 december. Op 25 december zijn de meeste markten gesloten.",
-    "es": "El 27 de noviembre abrieron varios grandes mercados de Navidad, entre ellos Estrasburgo, Burdeos y Niza. El de Estrasburgo dura hasta el 24 de diciembre. El 25 de diciembre la mayoría de los mercados están cerrados."
-   },
-   "quelle": "https://bulletindescommunes.net/marches-de-noel-2026-dates-ouverture-villes/",
-   "quelle_name": "Bulletin des Communes"
-  },
-  {
-   "datum": "2026-11-26",
+   "datum": "2026-12-08",
    "bis": "2026-12-27",
    "titel": {
-    "fr": "Paris : marchés de Noël à Notre-Dame et à la gare de l’Est",
-    "en": "Paris: Christmas markets at Notre-Dame and Gare de l’Est",
-    "de": "Paris: Weihnachtsmärkte an Notre-Dame und am Gare de l’Est",
-    "nl": "Parijs: kerstmarkten bij Notre-Dame en Gare de l’Est",
-    "es": "París: mercados de Navidad en Notre-Dame y la Gare de l’Est"
+    "fr": "Marché de Noël de Notre-Dame à Paris jusqu’au 27 décembre",
+    "en": "Notre-Dame Christmas Market in Paris until 27 December",
+    "de": "Weihnachtsmarkt an Notre-Dame in Paris bis 27. Dezember",
+    "nl": "Kerstmarkt bij Notre-Dame in Parijs tot 27 december",
+    "es": "Mercado navideño de Notre-Dame en París hasta el 27 de diciembre"
    },
    "text": {
-    "fr": "Le marché de Noël de Notre-Dame, square René-Viviani, est ouvert jusqu’au 27 décembre. Le marché alsacien de la gare de l’Est suit du 2 au 18 décembre. Les Champs-Élysées sont aussi illuminés, avec un marché de chalets.",
-    "en": "The Notre-Dame Christmas market on Square René-Viviani is open until 27 December. The Alsatian market at Gare de l’Est follows from 2 to 18 December. The Champs-Élysées are also lit up, with a market of chalets.",
-    "de": "Der Weihnachtsmarkt an Notre-Dame (Square René-Viviani) ist bis zum 27. Dezember geöffnet. Der Elsässer Markt am Gare de l’Est folgt vom 2. bis 18. Dezember. Auch die Champs-Élysées sind festlich beleuchtet, mit einem Markt aus Holzhäuschen.",
-    "nl": "De kerstmarkt bij Notre-Dame (Square René-Viviani) is open tot 27 december. De Elzasser markt bij Gare de l’Est volgt van 2 tot 18 december. Ook de Champs-Élysées zijn verlicht, met een markt van chalets.",
-    "es": "El mercado de Navidad de Notre-Dame, en el Square René-Viviani, está abierto hasta el 27 de diciembre. El mercado alsaciano de la Gare de l’Est se celebra del 2 al 18 de diciembre. Los Campos Elíseos también están iluminados y cuentan con un mercado de casetas."
+    "fr": "Le marché de Noël de Notre-Dame propose artisanat et gourmandises dans le 5e arrondissement, jusqu’au 27 décembre 2026. Le marché alsacien de la gare de l’Est est ouvert jusqu’au 18 décembre.",
+    "en": "The Notre-Dame Christmas Market offers crafts and treats in the 5th arrondissement until 27 December 2026. The Alsatian market in front of Gare de l’Est runs until 18 December.",
+    "de": "Der Weihnachtsmarkt an Notre-Dame bietet Kunsthandwerk und Leckereien im 5. Arrondissement, bis zum 27. Dezember 2026. Der elsässische Markt vor dem Gare de l’Est läuft bis zum 18. Dezember.",
+    "nl": "De kerstmarkt bij Notre-Dame biedt ambachten en lekkernijen in het 5e arrondissement, tot 27 december 2026. De Elzasser markt voor Gare de l’Est loopt tot 18 december.",
+    "es": "El mercado navideño de Notre-Dame ofrece artesanía y delicias en el distrito 5, hasta el 27 de diciembre de 2026. El mercado alsaciano frente a la Gare de l’Est está abierto hasta el 18 de diciembre."
    },
-   "quelle": "https://www.voyageavecnous.fr/paris-en-decembre/",
-   "quelle_name": "Voyage avec nous"
+   "quelle": "https://www.sortiraparis.com/en/news/christmas-and-holidays/guides/34166-christmas-markets-to-discover-in-paris-and-ile-de-france-in-2026-the-best-tips",
+   "quelle_name": "Sortiraparis"
   },
   {
-   "datum": "2026-12-12",
-   "bis": "2026-12-12",
+   "datum": "2026-12-10",
+   "bis": "2026-12-14",
    "titel": {
-    "fr": "Musée d’Orsay : soirée dansante Boum 86 le 12 décembre",
-    "en": "Musée d’Orsay: Boum 86 dance night on 12 December",
-    "de": "Musée d’Orsay: Tanzabend Boum 86 am 12. Dezember",
-    "nl": "Musée d’Orsay: dansavond Boum 86 op 12 december",
-    "es": "Museo de Orsay: noche de baile Boum 86 el 12 de diciembre"
+    "fr": "Préavis de grève local sur le TGV Sud-Est du 10 au 14 décembre",
+    "en": "Local strike notice on TGV Sud-Est, 10 to 14 December",
+    "de": "Lokaler Streikaufruf beim TGV Sud-Est vom 10. bis 14. Dezember",
+    "nl": "Lokale stakingsaanzegging bij TGV Sud-Est van 10 tot 14 december",
+    "es": "Preaviso de huelga local en el TGV Sud-Est del 10 al 14 de diciembre"
    },
    "text": {
-    "fr": "Le samedi 12 décembre, à partir de 19 h, la nef du musée d’Orsay devient une grande piste de danse lors de la soirée Boum 86. Elle clôt une semaine de célébrations, avec notamment la réouverture des galeries d’arts décoratifs. Tarif : 40 € (25 € pour les moins de 25 ans).",
-    "en": "On Saturday 12 December from 7 pm, the nave of the Musée d’Orsay turns into a giant dance floor for the Boum 86 party. It closes a week of celebrations, including the reopening of the decorative arts galleries. Tickets cost 40 € (25 € for under-25s).",
-    "de": "Am Samstag, den 12. Dezember, wird das Hauptschiff des Musée d’Orsay ab 19 Uhr bei der Party Boum 86 zur riesigen Tanzfläche. Sie beschließt eine Festwoche, unter anderem mit der Wiedereröffnung der Galerien für Kunstgewerbe. Eintritt: 40 € (25 € für unter 25-Jährige).",
-    "nl": "Op zaterdag 12 december verandert de middenbeuk van het Musée d’Orsay vanaf 19.00 uur tijdens het feest Boum 86 in een enorme dansvloer. Het sluit een feestweek af, onder meer met de heropening van de galerijen voor decoratieve kunst. Entree: 40 € (25 € voor onder-25-jarigen).",
-    "es": "El sábado 12 de diciembre, a partir de las 19:00, la nave del Museo de Orsay se convierte en una gran pista de baile con la fiesta Boum 86. Cierra una semana de celebraciones, que incluye la reapertura de las galerías de artes decorativas. Entrada: 40 € (25 € para menores de 25 años)."
+    "fr": "Aucune grève nationale SNCF n’est annoncée cette semaine. Un préavis local de SUD-Rail Lyon couvre toutefois le secteur TGV Sud-Est du jeudi 10 décembre à 19 h au lundi 14 décembre à 9 h. Consultez SNCF Connect avant de partir entre Paris, Lyon et la Méditerranée.",
+    "en": "No national SNCF strike is announced this week. A local SUD-Rail Lyon notice does cover the TGV Sud-Est area from Thursday 10 December at 7 pm to Monday 14 December at 9 am. Check SNCF Connect before travelling between Paris, Lyon and the Mediterranean.",
+    "de": "Ein landesweiter SNCF-Streik ist diese Woche nicht angekündigt. Ein lokaler Aufruf von SUD-Rail Lyon betrifft jedoch den TGV Sud-Est von Donnerstag, 10. Dezember, 19 Uhr bis Montag, 14. Dezember, 9 Uhr. Bitte vor Fahrten zwischen Paris, Lyon und dem Mittelmeer bei SNCF Connect nachsehen.",
+    "nl": "Er is deze week geen nationale SNCF-staking aangekondigd. Een lokale aanzegging van SUD-Rail Lyon geldt wel voor de TGV Sud-Est van donderdag 10 december 19.00 uur tot maandag 14 december 9.00 uur. Controleer SNCF Connect voor je reist tussen Parijs, Lyon en de Middellandse Zee.",
+    "es": "Esta semana no hay huelga nacional de SNCF anunciada. Sin embargo, un preaviso local de SUD-Rail Lyon afecta al TGV Sud-Est desde el jueves 10 de diciembre a las 19 h hasta el lunes 14 de diciembre a las 9 h. Consulte SNCF Connect antes de viajar entre París, Lyon y el Mediterráneo."
    },
-   "quelle": "https://www.yonder.fr/destinations/grand-angle/que-faire-paris-decembre-2026",
-   "quelle_name": "Yonder"
+   "quelle": "https://infostourisme.com/greve/greves-transports-perturbations-7-13-decembre-2026/2026/",
+   "quelle_name": "Infos Tourisme"
+  },
+  {
+   "datum": "2026-12-13",
+   "bis": "",
+   "titel": {
+    "fr": "Nouvel horaire SNCF le 13 décembre : règles vélo plus strictes",
+    "en": "New SNCF timetable on 13 December: stricter bike rules",
+    "de": "Neuer SNCF-Fahrplan am 13. Dezember: strengere Fahrradregeln",
+    "nl": "Nieuwe SNCF-dienstregeling op 13 december: strengere fietsregels",
+    "es": "Nuevo horario SNCF el 13 de diciembre: normas más estrictas para bicicletas"
+   },
+   "text": {
+    "fr": "Le 13 décembre 2026, le service annuel change et de nouvelles règles s’appliquent aux vélos dans les TGV INOUI et les Intercités. Les fatbikes, les vélos de plus de deux roues, les gyropodes et les hoverboards ne seront plus acceptés. Les vélos classiques restent admis, avec réservation.",
+    "en": "On 13 December 2026 the annual timetable changes, and new bike rules apply on TGV INOUI and Intercités trains. Fatbikes, bikes with more than two wheels, gyropods and hoverboards will no longer be accepted. Standard bikes are still allowed, with a reservation.",
+    "de": "Am 13. Dezember 2026 beginnt der neue Jahresfahrplan, und in TGV INOUI und Intercités gelten neue Fahrradregeln. Fatbikes, Räder mit mehr als zwei Rädern, Gyropods und Hoverboards werden nicht mehr mitgenommen. Normale Fahrräder bleiben mit Reservierung erlaubt.",
+    "nl": "Op 13 december 2026 gaat de nieuwe jaardienstregeling in en gelden nieuwe fietsregels in TGV INOUI en Intercités. Fatbikes, fietsen met meer dan twee wielen, gyropods en hoverboards worden niet meer toegelaten. Gewone fietsen mogen nog mee, met reservering.",
+    "es": "El 13 de diciembre de 2026 cambia el horario anual y se aplican nuevas normas para bicicletas en los TGV INOUI e Intercités. Ya no se admitirán fatbikes, bicicletas de más de dos ruedas, gyropodos ni hoverboards. Las bicicletas normales siguen permitidas, con reserva."
+   },
+   "quelle": "https://www.service-public.gouv.fr/particuliers/actualites/A19110?lang=en",
+   "quelle_name": "Service-Public.fr"
+  },
+  {
+   "datum": "2026-12-17",
+   "bis": "2026-12-20",
+   "titel": {
+    "fr": "Préavis de grève aux aéroports Roissy et Orly du 17 au 20 décembre",
+    "en": "Strike notice at Roissy and Orly airports, 17 to 20 December",
+    "de": "Streikaufruf an den Flughäfen Roissy und Orly vom 17. bis 20. Dezember",
+    "nl": "Stakingsaanzegging op Roissy en Orly van 17 tot 20 december",
+    "es": "Preaviso de huelga en los aeropuertos de Roissy y Orly del 17 al 20 de diciembre"
+   },
+   "text": {
+    "fr": "Les syndicats CGT et FO d’Aéroports de Paris ont déposé des préavis du jeudi 17 décembre à 5 h au dimanche 20 décembre à minuit. Aucune annulation massive n’est annoncée à ce stade, et un accord reste possible avant le 17. Vérifiez l’état de votre vol avant de partir.",
+    "en": "The CGT and FO unions at Aéroports de Paris have filed strike notices from Thursday 17 December, 5 am, to Sunday 20 December at midnight. No mass cancellations have been announced so far, and an agreement is still possible before the 17th. Please check your flight status before leaving.",
+    "de": "Die Gewerkschaften CGT und FO von Aéroports de Paris haben Streikaufrufe von Donnerstag, 17. Dezember, 5 Uhr bis Sonntag, 20. Dezember, Mitternacht eingereicht. Massenhafte Flugausfälle sind bisher nicht angekündigt, und eine Einigung vor dem 17. ist noch möglich. Bitte prüfen Sie vor der Abreise den Status Ihres Fluges.",
+    "nl": "De vakbonden CGT en FO van Aéroports de Paris hebben stakingsaanzeggingen ingediend van donderdag 17 december 5.00 uur tot zondag 20 december middernacht. Er zijn tot nu toe geen massale annuleringen aangekondigd en een akkoord vóór de 17e is nog mogelijk. Controleer de status van je vlucht voor vertrek.",
+    "es": "Los sindicatos CGT y FO de Aéroports de Paris han presentado preavisos de huelga desde el jueves 17 de diciembre a las 5 h hasta el domingo 20 de diciembre a medianoche. Por ahora no se han anunciado cancelaciones masivas y aún es posible un acuerdo antes del 17. Compruebe el estado de su vuelo antes de salir."
+   },
+   "quelle": "https://fr.finance.yahoo.com/actualites/vacances-no%C3%ABl-menac%C3%A9es-gr%C3%A8ve-pr%C3%A9pare-082516677.html",
+   "quelle_name": "Yahoo Finance France"
   }
  ]
 }

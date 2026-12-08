@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-01",
+ "stand": "2026-12-08",
  "items": [
   {
-   "datum": "2026-12-01",
+   "datum": "2026-12-08",
    "bis": "2026-12-24",
    "titel": {
-    "de": "Christkindlmarkt am Marienplatz hat geöffnet",
-    "en": "Christkindlmarkt at Marienplatz is open"
+    "de": "Christkindlmarkt am Marienplatz: täglich geöffnet",
+    "en": "Christkindlmarkt at Marienplatz: open daily"
    },
    "text": {
-    "de": "Der traditionelle Münchner Christkindlmarkt rund um den Marienplatz läuft noch bis zum 24. Dezember. Die Stände sind montags bis samstags von 10 bis 21 Uhr und sonntags von 10 bis 20 Uhr geöffnet. Am 24. Dezember schließt der Markt bereits um 14 Uhr.",
-    "en": "The traditional Munich Christkindlmarkt around Marienplatz continues until 24 December. Stalls are open Monday to Saturday from 10 am to 9 pm and on Sundays from 10 am to 8 pm. On 24 December the market closes at 2 pm."
+    "de": "Münchens traditioneller Weihnachtsmarkt im Herzen der Altstadt läuft noch bis zum 24. Dezember. Geöffnet ist er Montag bis Samstag von 10 bis 21 Uhr und sonntags von 10 bis 20 Uhr. Am 24. Dezember schließt er schon um 14 Uhr.",
+    "en": "Munich's traditional Christmas market in the heart of the old town runs until 24 December. It is open Monday to Saturday from 10 am to 9 pm and on Sundays from 10 am to 8 pm. On 24 December it closes at 2 pm."
    },
-   "quelle": "https://www.christkindlmarkt-muenchen.de/",
-   "quelle_name": "christkindlmarkt-muenchen.de"
+   "quelle": "https://www.muenchen.travel/pois/maerkte-feste/christkindlmarkt-marienplatz",
+   "quelle_name": "München Tourismus (muenchen.travel)"
   },
   {
-   "datum": "2026-12-01",
-   "bis": "2026-12-22",
+   "datum": "2026-12-08",
+   "bis": "2026-12-23",
    "titel": {
-    "de": "Weihnachtsdorf im Kaiserhof der Residenz",
-    "en": "Christmas Village in the Residenz Kaiserhof"
+    "de": "Tollwood Winterfestival auf der Theresienwiese",
+    "en": "Tollwood Winter Festival at Theresienwiese"
    },
    "text": {
-    "de": "Im Kaiserhof der Münchner Residenz lädt das Weihnachtsdorf täglich von 11 bis 21 Uhr zum Bummeln ein. Es ist noch bis zum 22. Dezember geöffnet und liegt nur wenige Gehminuten vom Marienplatz entfernt.",
-    "en": "The Christmas Village in the Kaiserhof of the Munich Residenz invites you to stroll around daily from 11 am to 9 pm. It stays open until 22 December and is only a few minutes' walk from Marienplatz."
+    "de": "Der alternative Weihnachtsmarkt bietet einen Markt der Ideen, Bio-Gastronomie sowie Kultur und Artistik im Grand Chapiteau. Das Festival läuft noch bis zum 23. Dezember.",
+    "en": "This alternative Christmas market offers a market of ideas, organic food, and culture and acrobatics in the Grand Chapiteau. The festival runs until 23 December."
    },
-   "quelle": "https://www.muenchen.de/veranstaltungen/dezember",
-   "quelle_name": "muenchen.de"
+   "quelle": "https://www.in-muenchen.de/veranstaltungen/wochenende-in-muenchen",
+   "quelle_name": "IN München"
   },
   {
-   "datum": "2026-12-01",
-   "bis": "2026-12-24",
+   "datum": "2026-12-13",
+   "bis": "",
    "titel": {
-    "de": "Adventsmusik vom Rathausbalkon",
-    "en": "Advent music from the town hall balcony"
+    "de": "Krampuslauf über den Christkindlmarkt",
+    "en": "Krampus run across the Christkindlmarkt"
    },
    "text": {
-    "de": "Jeden Abend um 17.15 Uhr erklingt auf dem Marienplatz live Adventsmusik vom Balkon des Rathauses. Das kurze Konzert dauert etwa eine halbe Stunde und passt gut zu einem Rundgang über den Christkindlmarkt. Es ist noch bis zum 24. Dezember zu hören.",
-    "en": "Every evening at 5:15 pm, live Advent music is played from the town hall balcony above Marienplatz. The short concert lasts about half an hour and fits nicely with a walk around the Christkindlmarkt. It runs until 24 December."
+    "de": "Am Sonntag, 13. Dezember, zieht der traditionelle Krampuslauf über den Christkindlmarkt am Marienplatz. Ein stimmungsvoller Programmpunkt für Familien und alle, die alte Adventsbräuche erleben möchten.",
+    "en": "On Sunday, 13 December, the traditional Krampus run passes through the Christkindlmarkt at Marienplatz. It is an atmospheric event for families and anyone curious about old Advent customs."
    },
-   "quelle": "https://www.muenchen.de/veranstaltungen/event/konzerte",
-   "quelle_name": "muenchen.de"
+   "quelle": "https://www.christkindlmarkt-muenchen.de/fragen-und-antworten",
+   "quelle_name": "Christkindlmarkt München"
   },
   {
-   "datum": "2026-12-01",
-   "bis": "2026-12-07",
+   "datum": "2026-12-10",
+   "bis": "2026-12-15",
    "titel": {
-    "de": "S-Bahn: Bauarbeiten auf der S2 und der Stammstrecke",
-    "en": "S-Bahn: construction work on the S2 and the main trunk line"
+    "de": "S-Bahn: nächtliche Bauarbeiten auf der Stammstrecke",
+    "en": "S-Bahn: night-time construction work on the main route"
    },
    "text": {
-    "de": "Zwischen Allach und Laim fahren bis 7. Dezember (3 Uhr) keine S-Bahnen, stattdessen sind Ersatzbusse im Einsatz. Von Freitagabend, 4. Dezember, 22.10 Uhr bis Montag, 7. Dezember, 4.40 Uhr gibt es zusätzlich Einschränkungen auf der Stammstrecke, auch bei S1, S2, S4 und S6. Bitte mehr Reisezeit einplanen, vor allem bei Fahrten zum Flughafen, und die Verbindung vorab prüfen.",
-    "en": "Between Allach and Laim there are no S-Bahn trains until 7 December (3 am); replacement buses run instead. From Friday evening, 4 December, 10:10 pm until Monday, 7 December, 4:40 am, further restrictions apply on the main trunk line, including the S1, S2, S4 and S6. Please allow extra travel time, especially for trips to the airport, and check your connection beforehand."
+    "de": "In der Nacht vom 10. auf den 11. Dezember fahren zwischen Isartor und dem Ostbahnhof nur eingeschränkt S-Bahnen. Berg am Laim, Leuchtenbergring und St.-Martin-Straße werden dann nicht angefahren. In der Nacht vom 14. auf den 15. Dezember gibt es zwischen Ostbahnhof und Trudering Busersatzverkehr. Bitte vorab die Verbindung prüfen.",
+    "en": "On the night of 10 to 11 December, S-Bahn services between Isartor and Ostbahnhof are limited. Berg am Laim, Leuchtenbergring and St.-Martin-Straße stations are not served then. On the night of 14 to 15 December, replacement buses run between Ostbahnhof and Trudering. Please check your connection in advance."
    },
-   "quelle": "https://www.muenchen.de/verkehr/oeffentlicher-nahverkehr/s-bahn-muenchen-fahrplaene-strecken-sperrungen",
-   "quelle_name": "muenchen.de"
+   "quelle": "https://www.s-bahn-muenchen.de/de/fahren/baustellen/s3",
+   "quelle_name": "S-Bahn München"
   },
   {
-   "datum": "2026-12-01",
-   "bis": "2026-12-04",
+   "datum": "2026-12-08",
+   "bis": "2026-12-28",
    "titel": {
-    "de": "Winterwetter: trüb und kalt, Glätte möglich",
-    "en": "Winter weather: grey and cold, possible icy patches"
+    "de": "Märchenbazar im Olympiapark Süd",
+    "en": "Märchenbazar at Olympiapark Süd"
    },
    "text": {
-    "de": "In den nächsten Tagen bleibt es in München bedeckt, meist aber trocken. Am Mittwoch sind bis zu 3 Grad möglich, am Donnerstag und Freitag liegen die Temperaturen um den Gefrierpunkt. Bis in die Morgenstunden kann es glatt werden, daher am besten feste Schuhe tragen und warm anziehen.",
-    "en": "Over the next few days Munich stays overcast but mostly dry. Wednesday reaches up to 3 degrees, while Thursday and Friday hover around freezing. Surfaces can be slippery until the early morning, so sturdy shoes and warm clothing are a good idea."
+    "de": "Der Märchenbazar im Olympiapark Süd ist noch bis zum 28. Dezember geöffnet. Es gibt freien Eintritt, Livemusik und ein Kinderprogramm. Zum Jahresende folgt eine Silvesterparty.",
+    "en": "The Märchenbazar at Olympiapark Süd is open until 28 December. Admission is free, with live music and a children's programme. A New Year's Eve party follows at the end of the year."
    },
-   "quelle": "https://www.muenchen.de/freizeit/wetter-aktuell-muenchen",
-   "quelle_name": "muenchen.de"
+   "quelle": "https://www.in-muenchen.de/veranstaltungen",
+   "quelle_name": "IN München"
   }
  ]
 }

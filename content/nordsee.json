@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-03",
+ "stand": "2026-12-08",
  "items": [
   {
-   "datum": "2026-12-04",
-   "bis": "2027-01-02",
-   "titel": {
-    "de": "Sylter Wintermarkt in Westerland startet",
-    "en": "Sylt Winter Market opens in Westerland"
-   },
-   "text": {
-    "de": "Ab Freitag, 4. Dezember, öffnet in Westerland der Sylter Wintermarkt. Er läuft bis zum 2. Januar und ist montags bis donnerstags von 12 bis 20 Uhr, freitags bis sonntags von 12 bis 22 Uhr geöffnet. An Heiligabend und Silvester schließt er schon um 16 Uhr.",
-    "en": "The Sylt Winter Market opens in Westerland on Friday, 4 December, and runs until 2 January. It is open 12 to 8 pm Monday to Thursday and 12 to 10 pm Friday to Sunday. On Christmas Eve and New Year's Eve it closes at 4 pm."
-   },
-   "quelle": "https://nordfriesland-online.de/weihnachtsmaerkte-schleswig-holstein",
-   "quelle_name": "Nordfriesland Online"
-  },
-  {
-   "datum": "2026-12-05",
-   "bis": "2026-12-06",
-   "titel": {
-    "de": "Adventsmärkte auf Föhr und Amrum am 2. Adventswochenende",
-    "en": "Advent markets on Föhr and Amrum this weekend"
-   },
-   "text": {
-    "de": "Auf Föhr öffnet am 5. und 6. Dezember der Adventsmarkt im Friesen-Museum in Wyk, der Eintritt ist frei. Auf Amrum gibt es am 5. Dezember ab 13 Uhr den kleinen Winterzauber auf der Terrasse des Seeblick Resorts in Norddorf. Die Fähren starten in Dagebüll.",
-    "en": "On Föhr, the Advent market at the Friesen Museum in Wyk is open on 5 and 6 December, with free admission. On Amrum, the small Winterzauber market takes place on 5 December from 1 pm on the terrace of the Seeblick resort in Norddorf. Ferries depart from Dagebüll."
-   },
-   "quelle": "https://www.moin.de/norddeutschland/nordsee/weihnachtsmaerkte-foehr-amrum-pellworm-faehre-id300897099.html",
-   "quelle_name": "moin.de"
-  },
-  {
-   "datum": "2026-12-03",
+   "datum": "2026-12-08",
    "bis": "2026-12-09",
    "titel": {
-    "de": "Spiekeroog: Fahrplanänderungen wegen Werftzeit des Frachtschiffs",
-    "en": "Spiekeroog: timetable changes due to cargo ship shipyard stay"
+    "de": "Spiekeroog: Geänderte Abfahrten wegen verlängerter Werftzeit",
+    "en": "Spiekeroog: Changed sailings due to extended shipyard stay"
    },
    "text": {
-    "de": "Das Frachtschiff Spiekeroog IV ist länger in der Werft als geplant und soll voraussichtlich am 9. Dezember zurückkehren. Bis dahin übernimmt die Spiekeroog I seine Abfahrten. Für den 7. und 8. Dezember sind einzelne Änderungen im Fahrplan aufgeführt, bitte vor der Anreise dort nachsehen.",
-    "en": "The cargo ship Spiekeroog IV is spending longer in the shipyard than planned and is expected back around 9 December. Until then, Spiekeroog I covers its departures. Individual changes are listed for 7 and 8 December, so please check the timetable before you travel."
+    "de": "Das Frachtschiff Spiekeroog IV bleibt länger in der Werft und soll voraussichtlich am 09.12. wieder fahren. Bis dahin übernimmt die Spiekeroog I die Abfahrten. Einzelne Fahrten am 08.12. wurden auf den WattnExpress umgebucht, die Fahrkarten behalten ihre Gültigkeit.",
+    "en": "The cargo ship Spiekeroog IV is staying longer at the shipyard and is expected back in service on 9 December. Until then, Spiekeroog I covers its sailings. Some trips on 8 December were rebooked onto the WattnExpress, and tickets remain valid."
    },
    "quelle": "https://www.spiekeroog.de/informieren/anreise/fahrplan",
    "quelle_name": "Nordseebad Spiekeroog"
   },
   {
-   "datum": "2026-12-03",
-   "bis": "2027-01-31",
-   "titel": {
-    "de": "Norderney: Winterfahrplan der Inselfähre",
-    "en": "Norderney: winter ferry timetable"
-   },
-   "text": {
-    "de": "Die Inselfähre Norddeich–Norderney fährt im Winterfahrplan bis zum 31. Januar 2027 täglich neunmal pro Richtung, zwischen 6:15 und 18:15 Uhr. Die Überfahrt dauert rund 60 Minuten. Die Schnellfähre ist im Dezember nicht im Einsatz.",
-    "en": "The Norddeich–Norderney ferry runs on its winter timetable until 31 January 2027, with nine daily sailings in each direction between 6:15 am and 6:15 pm. The crossing takes about 60 minutes. The fast ferry is not in service in December."
-   },
-   "quelle": "https://www.norderney.org/dezember/",
-   "quelle_name": "Norderney.org"
-  },
-  {
-   "datum": "2026-12-03",
+   "datum": "2026-12-08",
    "bis": "2026-12-10",
    "titel": {
-    "de": "Borkum: Musikabende im Dezember",
-    "en": "Borkum: music evenings in December"
+    "de": "Anreise nach Juist: Busse statt Züge zwischen Oldenburg und Leer",
+    "en": "Getting to Juist: buses replace trains between Oldenburg and Leer"
    },
    "text": {
-    "de": "Der Borkumer Shantychor Oldtimer lädt heute, am 3. Dezember, zum Programm Wie Pech und Schwefel ein. Am 10. Dezember folgt der Abend Sing man tau mit dem Musikzug der Freiwilligen Feuerwehr. Beginn und Orte stehen auf der Veranstaltungsseite von Borkum.",
-    "en": "The Borkum shanty choir Oldtimer performs its programme Wie Pech und Schwefel today, 3 December. On 10 December, the evening Sing man tau follows with the fire brigade's music corps. Start times and venues are listed on Borkum's event pages."
+    "de": "Auf der Linie RE 1 fahren voraussichtlich noch bis zum 10.12. keine Züge zwischen Oldenburg Hbf und Leer. Die Deutsche Bahn setzt dort Ersatzbusse ein. Wer nach Norddeich-Mole zur Juist-Fähre reist, sollte etwas mehr Zeit einplanen.",
+    "en": "Trains on the RE 1 line are expected not to run between Oldenburg Hbf and Leer until 10 December. Deutsche Bahn is running replacement buses on that section. If you travel to Norddeich-Mole for the Juist ferry, allow some extra time."
    },
-   "quelle": "https://lokalklick.eu/2026/11/30/weihnachten-in-ostfriesland-2026-maerkte-braeuche-und-silvester",
-   "quelle_name": "LokalKlick.eu"
+   "quelle": "https://www.juist.de/juisturlaub-planen/anreise/faehre",
+   "quelle_name": "Juist Tourismus"
+  },
+  {
+   "datum": "2026-12-13",
+   "bis": "",
+   "titel": {
+    "de": "Föhr und Amrum: Neuer Fährfahrplan ab 13. Dezember",
+    "en": "Föhr and Amrum: new ferry timetable from 13 December"
+   },
+   "text": {
+    "de": "Die Wyker Dampfschiffs-Reederei ändert am 13.12. ihren Fahrplan zwischen Dagebüll, Föhr und Amrum. Einige Direktfahrten entfallen, andere legen zunächst auf Föhr an. Zwischen etwa 10:35 und 16 Uhr gibt es von Föhr keine Verbindung nach Amrum, daher lohnt ein Blick in den aktuellen Fahrplan.",
+    "en": "The Wyker Dampfschiffs-Reederei changes its timetable between Dagebüll, Föhr and Amrum on 13 December. Some direct sailings are dropped, while others call at Föhr first. There is no connection from Föhr to Amrum between roughly 10:35 and 16:00, so please check the current timetable."
+   },
+   "quelle": "https://kuestenforum.de/viewtopic.php?t=1385",
+   "quelle_name": "kuestenforum.de (Bericht nach Amrum News)"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "2027-01-02",
+   "titel": {
+    "de": "Sylter Wintermarkt in Westerland",
+    "en": "Sylt Winter Market in Westerland"
+   },
+   "text": {
+    "de": "Der Sylter Wintermarkt in Westerland hat täglich von 12 bis 20 Uhr geöffnet. Er läuft noch bis zum 2. Januar 2027 und bietet auch an Heiligabend nachmittags Glühwein.",
+    "en": "The Sylt Winter Market in Westerland is open daily from 12 to 8 pm. It runs until 2 January 2027 and serves mulled wine even on the afternoon of Christmas Eve."
+   },
+   "quelle": "https://www.moin.de/norddeutschland/nordsee/nordsee-inseln-weihnachten-silvester-ausflugsziele-oeffnungszeiten-id300897976.html",
+   "quelle_name": "moin.de"
+  },
+  {
+   "datum": "2026-12-12",
+   "bis": "2027-01-03",
+   "titel": {
+    "de": "Sylt: Indoor-Eisfläche im Saal am Kliff in Wenningstedt",
+    "en": "Sylt: indoor ice rink at Saal am Kliff in Wenningstedt"
+   },
+   "text": {
+    "de": "Ab dem 12. Dezember entsteht im Saal am Kliff in Wenningstedt eine Indoor-Eisfläche aus Kunststoff. Sie ist bis zum 3. Januar 2027 täglich von 15 bis 20 Uhr geöffnet, an den Hauptfeiertagen pausiert sie.",
+    "en": "From 12 December, a synthetic indoor ice rink opens at the Saal am Kliff in Wenningstedt. It is open daily from 3 to 8 pm until 3 January 2027, with a break on the main public holidays."
+   },
+   "quelle": "https://www.moin.de/norddeutschland/nordsee/nordsee-inseln-weihnachten-silvester-ausflugsziele-oeffnungszeiten-id300897976.html",
+   "quelle_name": "moin.de"
   }
  ]
 }

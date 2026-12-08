@@ -1,105 +1,105 @@
 {
- "stand": "2026-11-26",
+ "stand": "2026-12-08",
  "items": [
   {
-   "datum": "2026-11-13",
-   "bis": "2027-01-01",
-   "titel": {
-    "hu": "Advent Bazilika: karácsonyi vásár a Szent István téren",
-    "en": "Advent Basilica: Christmas market on St. Stephen’s Square",
-    "de": "Advent Bazilika: Weihnachtsmarkt am Stephansplatz",
-    "it": "Advent Bazilika: mercatino di Natale in Piazza Santo Stefano",
-    "fr": "Advent Bazilika : marché de Noël place Saint-Étienne"
-   },
-   "text": {
-    "hu": "A budapesti Advent Bazilika idén 2027. január 1-ig várja a látogatókat a Szent István téren. A szervezők több mint száz kiállítót, új látványelemeket és bővülő élőzenei programot ígérnek.",
-    "en": "Budapest’s Advent Basilica market is open on St. Stephen’s Square until 1 January 2027. The organisers promise more than 100 exhibitors, new visual features and an expanded live music programme.",
-    "de": "Der Budapester Advent Bazilika ist noch bis zum 1. Januar 2027 am Stephansplatz geöffnet. Die Veranstalter versprechen über 100 Aussteller, neue Lichtelemente und mehr Livemusik.",
-    "it": "Il mercatino Advent Bazilika di Budapest in Piazza Santo Stefano resta aperto fino al 1° gennaio 2027. Gli organizzatori annunciano oltre 100 espositori, nuovi elementi scenografici e più musica dal vivo.",
-    "fr": "Le marché Advent Bazilika de Budapest reste ouvert place Saint-Étienne jusqu’au 1er janvier 2027. Les organisateurs annoncent plus de 100 exposants, de nouveaux décors lumineux et davantage de musique live."
-   },
-   "quelle": "https://adventbazilika.hu/",
-   "quelle_name": "Advent Bazilika"
-  },
-  {
-   "datum": "2026-11-27",
-   "bis": "2027-01-03",
-   "titel": {
-    "hu": "Budavári Adventi Vásár nyit a Mátyás-templomnál",
-    "en": "Buda Castle Advent Market opens at Matthias Church",
-    "de": "Budaer Adventsmarkt öffnet an der Matthiaskirche",
-    "it": "Il mercatino dell’Avvento del Castello di Buda apre vicino alla Chiesa di Mattia",
-    "fr": "Le marché de l’Avent du Château de Buda ouvre près de l’église Matthias"
-   },
-   "text": {
-    "hu": "A Budavári Adventi Vásár november 27-én nyílik a Szentháromság téren, a Mátyás-templom előtt, és 2027. január 3-ig tart. A megnyitón felkapcsolják a díszkivilágítást, a következő hétvégéken pedig kulturális együttesek lépnek fel.",
-    "en": "The Buda Castle Advent Market opens on 27 November on Holy Trinity Square in front of Matthias Church and runs until 3 January 2027. The festive lights are switched on at the opening, and cultural groups perform on the following weekends.",
-    "de": "Der Adventsmarkt im Budaer Burgviertel öffnet am 27. November auf dem Dreifaltigkeitsplatz vor der Matthiaskirche und dauert bis 3. Januar 2027. Zur Eröffnung wird die Festbeleuchtung eingeschaltet, an den folgenden Wochenenden treten Kulturgruppen auf.",
-    "it": "Il mercatino dell’Avvento del Castello di Buda apre il 27 novembre in Piazza della Santissima Trinità, davanti alla Chiesa di Mattia, e dura fino al 3 gennaio 2027. All’inaugurazione si accendono le luci festive e nei weekend successivi si esibiscono gruppi culturali.",
-    "fr": "Le marché de l’Avent du Château de Buda ouvre le 27 novembre sur la place de la Sainte-Trinité, devant l’église Matthias, et dure jusqu’au 3 janvier 2027. Les illuminations sont allumées à l’ouverture, puis des groupes culturels se produisent les week-ends suivants."
-   },
-   "quelle": "https://csodalatosbudapest.hu/programok/unnep/budavari-adventi-vasar-2026-budapest/",
-   "quelle_name": "Csodálatos Budapest"
-  },
-  {
-   "datum": "2026-11-28",
-   "bis": "2027-01-31",
-   "titel": {
-    "hu": "Téli menetrend a balatoni kompon, visszatér a fénykomp",
-    "en": "Winter timetable on the Balaton ferry, light ferry returns",
-    "de": "Winterfahrplan auf der Balaton-Fähre, Lichterfähre kehrt zurück",
-    "it": "Orario invernale del traghetto del Balaton, torna il traghetto illuminato",
-    "fr": "Horaires d’hiver du bac du Balaton, retour du bac illuminé"
-   },
-   "text": {
-    "hu": "A Szántód és Tihany közötti komp téli menetrend szerint, hétköznap is félóránként jár, Szántódról 7 és 17 óra között. November 28-tól ismét közlekedik a kivilágított fénykomp január 31-ig, külön jegy nélkül, a rendes járatok részeként.",
-    "en": "The Szántód–Tihany ferry now runs on its winter timetable, still every 30 minutes on weekdays, from Szántód between 7:00 and 17:00. From 28 November the festively lit ferry sails again until 31 January, as part of the regular service without a separate ticket.",
-    "de": "Die Fähre zwischen Szántód und Tihany fährt nach Winterfahrplan weiterhin auch werktags alle 30 Minuten, ab Szántód zwischen 7 und 17 Uhr. Ab dem 28. November verkehrt bis 31. Januar wieder die festlich beleuchtete Lichterfähre im regulären Betrieb, ohne Extra-Ticket.",
-    "it": "Il traghetto tra Szántód e Tihany segue l’orario invernale e parte ogni 30 minuti anche nei giorni feriali, da Szántód tra le 7 e le 17. Dal 28 novembre fino al 31 gennaio torna il traghetto illuminato, nel servizio regolare e senza biglietto aggiuntivo.",
-    "fr": "Le bac entre Szántód et Tihany suit l’horaire d’hiver et part toujours toutes les 30 minutes en semaine, de Szántód entre 7 h et 17 h. Du 28 novembre au 31 janvier, le bac illuminé reprend du service dans le cadre des traversées régulières, sans billet supplémentaire."
-   },
-   "quelle": "https://csodalatosbalaton.hu/hirek/hajozas/telen-is-felorankent-jar-a-balatoni-komp-szantod-es-tihany-kozott/",
-   "quelle_name": "Csodálatos Balaton"
-  },
-  {
    "datum": "2026-12-13",
-   "bis": "",
+   "bis": "2027-12-11",
    "titel": {
     "hu": "Új MÁV-menetrend december 13-tól: több vonat Kelenföldről indul",
-    "en": "New MÁV timetable from 13 December: more trains depart from Kelenföld",
-    "de": "Neuer MÁV-Fahrplan ab 13. Dezember: mehr Züge ab Kelenföld",
-    "it": "Nuovo orario MÁV dal 13 dicembre: più treni partono da Kelenföld",
-    "fr": "Nouvel horaire MÁV dès le 13 décembre : plus de trains depuis Kelenföld"
+    "en": "New MÁV timetable from 13 December: several trains depart from Kelenföld",
+    "de": "Neuer MÁV-Fahrplan ab 13. Dezember: mehrere Züge fahren ab Kelenföld",
+    "it": "Nuovo orario MÁV dal 13 dicembre: diversi treni partono da Kelenföld",
+    "fr": "Nouvel horaire MÁV dès le 13 décembre : plusieurs trains partent de Kelenföld"
    },
    "text": {
-    "hu": "December 13-án életbe lép a 2026–2027-es vasúti menetrend. Több népszerű vonat, például a soproni és a szombathelyi InterCity, a Keleti helyett Kelenföldről indul, a pécsi és szegedi vonalon pedig néhány perccel hosszabb az út. Érdemes előre ellenőrizni az időpontokat a MÁVPlusz alkalmazásban.",
-    "en": "The 2026–2027 rail timetable takes effect on 13 December. Several popular trains, including the Sopron and Szombathely InterCity services, will use Kelenföld instead of Keleti station, and journeys to Pécs and Szeged take a few minutes longer. Please check your times in advance in the MÁVPlusz app.",
-    "de": "Am 13. Dezember tritt der Bahnfahrplan 2026/2027 in Kraft. Mehrere beliebte Züge, etwa die InterCity nach Sopron und Szombathely, fahren statt ab Keleti ab Kelenföld, und auf den Strecken nach Pécs und Szeged dauert die Fahrt einige Minuten länger. Bitte Abfahrtszeiten vorab in der App MÁVPlusz prüfen.",
-    "it": "Il 13 dicembre entra in vigore l’orario ferroviario 2026–2027. Diversi treni molto usati, tra cui gli InterCity per Sopron e Szombathely, partiranno da Kelenföld invece che da Keleti, e sulle linee per Pécs e Szeged il viaggio dura qualche minuto in più. Conviene controllare gli orari in anticipo nell’app MÁVPlusz.",
-    "fr": "L’horaire ferroviaire 2026–2027 entre en vigueur le 13 décembre. Plusieurs trains très utilisés, dont les InterCity vers Sopron et Szombathely, partiront de Kelenföld au lieu de Keleti, et les trajets vers Pécs et Szeged durent quelques minutes de plus. Vérifiez vos horaires à l’avance dans l’application MÁVPlusz."
+    "hu": "December 13-tól új vasúti menetrend lép életbe, amely 2027. december 11-ig érvényes. Több vonat a Keleti helyett Budapest-Kelenföldről indul. A balatoni vonalon a Déliből esténként közlekedő Balaton IC egy órával később, 21:35-kor indul Keszthelyig, a korábbi időpontban pedig új InterRégió megy Siófokra.",
+    "en": "A new rail timetable takes effect on 13 December and runs until 11 December 2027. Several trains will start from Budapest-Kelenföld instead of Keleti station. On the Balaton line, the evening Balaton IC from Déli now leaves an hour later, at 21:35, for Keszthely, while a new InterRegio to Siófok takes the earlier slot.",
+    "de": "Am 13. Dezember tritt der neue Bahnfahrplan in Kraft, der bis 11. Dezember 2027 gilt. Mehrere Züge starten statt am Keleti-Bahnhof in Budapest-Kelenföld. Auf der Balaton-Strecke fährt der abendliche Balaton IC ab Déli eine Stunde später, um 21:35 Uhr, bis Keszthely; zur früheren Zeit verkehrt ein neuer InterRegio nach Siófok.",
+    "it": "Il 13 dicembre entra in vigore il nuovo orario ferroviario, valido fino all11 dicembre 2027. Diversi treni partiranno da Budapest-Kelenföld anziché dalla stazione Keleti. Sulla linea del Balaton il Balaton IC serale da Déli parte un’ora più tardi, alle 21:35, fino a Keszthely, mentre nella fascia precedente circola un nuovo InterRegio per Siófok.",
+    "fr": "Un nouvel horaire ferroviaire entre en vigueur le 13 décembre et reste valable jusquau 11 décembre 2027. Plusieurs trains partiront de Budapest-Kelenföld au lieu de la gare Keleti. Sur la ligne du Balaton, le Balaton IC du soir quitte Déli une heure plus tard, à 21h35, jusquà Keszthely, tandis quun nouvel InterRegio dessert Siófok à lhoraire précédent."
    },
-   "quelle": "https://www.origo.hu/itthon/2026/11/mav-tobb-vonat-masik-palyaudvarrol-indul-december-13",
-   "quelle_name": "Origo"
+   "quelle": "https://hovege.hu/sporolj/2026/11/29/mav-menetrend-valtozas/",
+   "quelle_name": "Hóvége"
   },
   {
-   "datum": "2026-11-29",
-   "bis": "2026-12-06",
+   "datum": "2026-12-12",
+   "bis": "2026-12-12",
    "titel": {
-    "hu": "Adventi koncertek Budapesten: Müpa és Liszt Akadémia",
-    "en": "Advent concerts in Budapest: Müpa and Liszt Academy",
-    "de": "Adventskonzerte in Budapest: Müpa und Liszt-Akademie",
-    "it": "Concerti d’Avvento a Budapest: Müpa e Accademia Liszt",
-    "fr": "Concerts de l’Avent à Budapest : Müpa et Académie Liszt"
+    "hu": "Balatoni Advent: karácsonyi vásárok hajóval összekötve",
+    "en": "Balaton Advent: Christmas markets linked by boat",
+    "de": "Balaton-Advent: Weihnachtsmärkte per Schiff verbunden",
+    "it": "Avvento sul Balaton: mercatini di Natale collegati in battello",
+    "fr": "Avent au Balaton : marchés de Noël reliés par bateau"
    },
    "text": {
-    "hu": "A budapesti karácsonyi koncertszezon november 29-én kezdődik a Müpa adventi koncertjével. December 6-án 19 órakor a Liszt Akadémián Bach adventi kantátái csendülnek fel korhű hangszereken.",
-    "en": "Budapest’s Christmas concert season opens on 29 November with Müpa’s Advent concert. On 6 December at 19:00, the Liszt Academy presents Bach’s Advent cantatas on period instruments.",
-    "de": "Die Budapester Weihnachtskonzertsaison beginnt am 29. November mit dem Adventskonzert im Müpa. Am 6. Dezember um 19 Uhr erklingen in der Liszt-Akademie Bachs Adventskantaten auf historischen Instrumenten.",
-    "it": "La stagione dei concerti natalizi di Budapest inizia il 29 novembre con il concerto d’Avvento al Müpa. Il 6 dicembre alle 19:00 l’Accademia Liszt propone le cantate d’Avvento di Bach su strumenti d’epoca.",
-    "fr": "La saison des concerts de Noël à Budapest débute le 29 novembre avec le concert de l’Avent du Müpa. Le 6 décembre à 19 h, l’Académie Liszt présente les cantates de l’Avent de Bach sur instruments d’époque."
+    "hu": "December 12-én, szombaton Balatonlelle, Fonyód és Badacsony karácsonyi vásárait ünnepi hajójáratok kötik össze. Balatonlellén és Fonyódon műjégpálya is várja a vendégeket, a hajókon pedig kompkoncertek is lesznek.",
+    "en": "On Saturday, 12 December, the Christmas markets of Balatonlelle, Fonyód and Badacsony are connected by festive boat services. Ice rinks are open in Balatonlelle and Fonyód, and there are also concerts on board the ferries.",
+    "de": "Am Samstag, den 12. Dezember, verbinden festliche Schiffsverbindungen die Weihnachtsmärkte von Balatonlelle, Fonyód und Badacsony. In Balatonlelle und Fonyód gibt es außerdem Kunsteisbahnen, und an Bord der Fähren finden Konzerte statt.",
+    "it": "Sabato 12 dicembre i mercatini di Natale di Balatonlelle, Fonyód e Badacsony sono collegati da corse festive in battello. A Balatonlelle e Fonyód sono aperte anche piste di pattinaggio e a bordo dei traghetti sono previsti concerti.",
+    "fr": "Le samedi 12 décembre, des liaisons maritimes festives relient les marchés de Noël de Balatonlelle, Fonyód et Badacsony. Des patinoires sont ouvertes à Balatonlelle et Fonyód, et des concerts sont proposés à bord des bacs."
    },
-   "quelle": "https://hungaryunlocked.com/budapest-christmas-concerts/",
-   "quelle_name": "Hungary Unlocked"
+   "quelle": "https://balatoni-hirek.hu/2026/11/29/balatoni-advent-2026-hajozas-menetrend-jegyarak/",
+   "quelle_name": "Balatoni Hírek"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "2027-01-01",
+   "titel": {
+    "hu": "Advent Bazilika és Vörösmarty tér: a nagy budapesti vásárok még nyitva",
+    "en": "Advent Basilica and Vörösmarty Square: Budapest’s big Christmas markets are open",
+    "de": "Advent Basilika und Vörösmarty tér: Budapests große Weihnachtsmärkte haben geöffnet",
+    "it": "Advent Bazilika e Vörösmarty tér: i grandi mercatini di Budapest sono aperti",
+    "fr": "Advent Bazilika et place Vörösmarty : les grands marchés de Noël de Budapest sont ouverts"
+   },
+   "text": {
+    "hu": "Az Advent Bazilika a Szent István téren 2027. január 1-ig tart nyitva, a Vörösmarty téri vásár december 31-ig, a szilveszteri programokkal újév hajnaláig. A Szent István téren január 1-jén is nyitva lesznek a standok.",
+    "en": "The Advent Basilica market at St Stephen’s Square is open until 1 January 2027, and the Vörösmarty Square market runs until 31 December, with New Year’s Eve events lasting into the early hours. The stalls on St Stephen’s Square will also be open on 1 January.",
+    "de": "Der Markt Advent Basilika am Szent-István-Platz ist bis 1. Januar 2027 geöffnet, der Markt am Vörösmarty tér bis 31. Dezember, mit Silvesterprogramm bis in die Neujahrsnacht. Auf dem Szent-István-Platz sind die Stände auch am 1. Januar geöffnet.",
+    "it": "Il mercatino Advent Bazilika in piazza Santo Stefano resta aperto fino al 1° gennaio 2027, quello di Vörösmarty tér fino al 31 dicembre, con eventi di Capodanno fino alle prime ore del nuovo anno. Le bancarelle in piazza Santo Stefano saranno aperte anche il 1° gennaio.",
+    "fr": "Le marché Advent Bazilika, place Saint-Étienne, reste ouvert jusquau 1er janvier 2027 et celui de la place Vörösmarty jusquau 31 décembre, avec des animations de la Saint-Sylvestre jusquau petit matin. Les stands de la place Saint-Étienne seront aussi ouverts le 1er janvier."
+   },
+   "quelle": "https://budappest.hu/karacsonyi-vasarok-budapesten-2026-ban-november-13-an-indul-az-adventi-szezon/",
+   "quelle_name": "BudAPPest"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "2027-01-10",
+   "titel": {
+    "hu": "Budapest Karácsony a Városháza parkban, bővített jégpályával",
+    "en": "Budapest Christmas at the City Hall Park, with an enlarged ice rink",
+    "de": "Budapest Karácsony im Városháza-Park mit vergrößerter Eisbahn",
+    "it": "Natale a Budapest nel Városháza Park con pista di ghiaccio ampliata",
+    "fr": "Noël à Budapest au parc Városháza, avec patinoire agrandie"
+   },
+   "text": {
+    "hu": "A fővárosi adventi és karácsonyi vásár a Városháza parkban január 10-ig várja a látogatókat. A megnagyobbított jégpályán január 31-ig lehet korcsolyázni.",
+    "en": "The city’s Advent and Christmas market in the Városháza Park welcomes visitors until 10 January. The enlarged ice rink is open for skating until 31 January.",
+    "de": "Der Advents- und Weihnachtsmarkt der Hauptstadt im Városháza-Park ist bis 10. Januar geöffnet. Auf der vergrößerten Eisbahn kann man bis 31. Januar Schlittschuh laufen.",
+    "it": "Il mercatino di Avvento e Natale della capitale nel Városháza Park accoglie i visitatori fino al 10 gennaio. Sulla pista di ghiaccio ampliata si può pattinare fino al 31 gennaio.",
+    "fr": "Le marché de lAvent et de Noël de la capitale, au parc Városháza, accueille les visiteurs jusquau 10 janvier. La patinoire agrandie reste ouverte jusquau 31 janvier."
+   },
+   "quelle": "https://10perc.hu/hir/kultura/2026/11/16/kedden-nyit-a-budapest-karacsony-2026-vasar-a-varoshaza-parkban",
+   "quelle_name": "10perc.hu"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "2026-12-23",
+   "titel": {
+    "hu": "Téli Varázs Siófokon: advent a Fő téren",
+    "en": "Winter Magic in Siófok: Advent on Fő Square",
+    "de": "Winterzauber in Siófok: Advent auf dem Fő tér",
+    "it": "Magia invernale a Siófok: Avvento in piazza Fő",
+    "fr": "Magie dhiver à Siófok : lAvent sur la place Fő"
+   },
+   "text": {
+    "hu": "Siófok december 23-ig ünnepi fényekkel és adventi programokkal várja a vendégeket. A rendezvények központja a Fő tér, ahol gyertyagyújtások, koncertek és családi programok követik egymást.",
+    "en": "Siófok welcomes visitors with festive lights and Advent events until 23 December. The programme centres on Fő Square, with candle-lighting ceremonies, concerts and family activities.",
+    "de": "Siófok empfängt Gäste noch bis 23. Dezember mit festlichen Lichtern und Adventsprogramm. Zentrum ist der Fő tér mit Kerzenzünden, Konzerten und Familienprogrammen.",
+    "it": "Siófok accoglie i visitatori fino al 23 dicembre con luci festive e eventi dell’Avvento. Il centro delle attività è piazza Fő, con accensione delle candele, concerti e programmi per famiglie.",
+    "fr": "Siófok accueille les visiteurs jusquau 23 décembre avec illuminations et animations de lAvent. Les événements se concentrent sur la place Fő, avec allumage des bougies, concerts et activités familiales."
+   },
+   "quelle": "https://welovebalaton.hu/toplista/decemberi-programok-balaton-2026",
+   "quelle_name": "We Love Balaton"
   }
  ]
 }

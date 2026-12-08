@@ -1,94 +1,6 @@
 {
- "stand": "2026-11-30",
+ "stand": "2026-12-08",
  "items": [
-  {
-   "datum": "2026-11-30",
-   "bis": "2026-12-21",
-   "titel": {
-    "da": "Julemarkeder i København: Nytorv, Højbro Plads og Rådhuspladsen",
-    "en": "Christmas markets in Copenhagen: Nytorv, Højbro Plads and City Hall Square",
-    "de": "Weihnachtsmärkte in Kopenhagen: Nytorv, Højbro Plads und Rathausplatz",
-    "sv": "Julmarknader i Köpenhamn: Nytorv, Højbro Plads och Rådhuspladsen",
-    "nb": "Julemarkeder i København: Nytorv, Højbro Plads og Rådhuspladsen",
-    "fi": "Joulutorit Kööpenhaminassa: Nytorv, Højbro Plads ja Rådhuspladsen"
-   },
-   "text": {
-    "da": "Julemarkedet på Nytorv og Gammeltorv har åbent til og med den 21. december. Fra den 11. til 20. december kommer et nyt julemarked på Rådhuspladsen, og julemarkedet på Højbro Plads kører til den 20. december.",
-    "en": "The Christmas market at Nytorv and Gammeltorv is open until 21 December. A new market on City Hall Square runs from 11 to 20 December, and the one at Højbro Plads continues until 20 December.",
-    "de": "Der Weihnachtsmarkt auf Nytorv und Gammeltorv hat noch bis einschließlich 21. Dezember geöffnet. Vom 11. bis 20. Dezember gibt es zusätzlich einen neuen Markt auf dem Rathausplatz, und der Markt am Højbro Plads läuft bis zum 20. Dezember.",
-    "sv": "Julmarknaden på Nytorv och Gammeltorv har öppet till och med den 21 december. Den 11–20 december tillkommer en ny marknad på Rådhuspladsen, och marknaden på Højbro Plads pågår till den 20 december.",
-    "nb": "Julemarkedet på Nytorv og Gammeltorv har åpent til og med 21. desember. Fra 11. til 20. desember kommer et nytt julemarked på Rådhuspladsen, og markedet på Højbro Plads varer til 20. desember.",
-    "fi": "Nytorvin ja Gammeltorvin joulutori on avoinna 21. joulukuuta asti. Rådhuspladsenilla on uusi joulutori 11.–20. joulukuuta, ja Højbro Plads -tori jatkuu 20. joulukuuta asti."
-   },
-   "quelle": "https://migogkbh.dk/julemarked-i-koebenhavn/",
-   "quelle_name": "Mig og KBH"
-  },
-  {
-   "datum": "2026-11-30",
-   "bis": "2026-12-31",
-   "titel": {
-    "da": "Jul i Den Gamle By i Aarhus",
-    "en": "Christmas in Den Gamle By, Aarhus",
-    "de": "Weihnachten in Den Gamle By, Aarhus",
-    "sv": "Jul i Den Gamle By i Aarhus",
-    "nb": "Jul i Den Gamle By i Aarhus",
-    "fi": "Joulu Den Gamle By -museossa Aarhusissa"
-   },
-   "text": {
-    "da": "Friluftsmuseet Den Gamle By i Aarhus har juleprogram til og med den 31. december. Man kan køre med hestevogn, besøge julepyntede butikker og boder og kigge ind i Julehuset med de mange nisser.",
-    "en": "The open-air museum Den Gamle By in Aarhus has its Christmas programme until 31 December. Visitors can take a horse-drawn carriage ride, browse decorated shops and stalls, and visit the Christmas House full of elves.",
-    "de": "Das Freilichtmuseum Den Gamle By in Aarhus bietet noch bis zum 31. Dezember sein Weihnachtsprogramm. Besucher können eine Pferdekutschfahrt machen, weihnachtlich geschmückte Läden und Stände besuchen und das Weihnachtshaus voller Wichtel entdecken.",
-    "sv": "Friluftsmuseet Den Gamle By i Aarhus har julprogram till och med den 31 december. Man kan åka hästvagn, besöka julpyntade butiker och stånd och titta in i Julhuset fullt av tomtar.",
-    "nb": "Friluftsmuseet Den Gamle By i Aarhus har juleprogram til og med 31. desember. Man kan kjøre hestevogn, besøke julepyntede butikker og boder og kikke inn i Julehuset med alle nissene.",
-    "fi": "Aarhusin ulkoilmamuseossa Den Gamle By on jouluohjelmaa 31. joulukuuta asti. Vierailija voi ajella hevosvaunuilla, tutustua jouluisiin kauppoihin ja myyntikojuihin sekä käydä tonttujen Joulutalossa."
-   },
-   "quelle": "https://www.visitdenmark.com/denmark/events/event-calendar/events-october-november-december",
-   "quelle_name": "VisitDenmark"
-  },
-  {
-   "datum": "2026-12-04",
-   "bis": "2026-12-06",
-   "titel": {
-    "da": "Julemarked på Sønderborg Slot",
-    "en": "Christmas market at Sønderborg Castle",
-    "de": "Weihnachtsmarkt auf Schloss Sønderborg",
-    "sv": "Julmarknad på Sønderborg slott",
-    "nb": "Julemarked på Sønderborg Slot",
-    "fi": "Joulutori Sønderborgin linnassa"
-   },
-   "text": {
-    "da": "Fra den 4. til 6. december holdes der julemarked på Sønderborg Slot, i slotsgården, de historiske sale og foran slottet. Mere end 80 udstillere viser julepynt, kunsthåndværk, delikatesser og julegodter.",
-    "en": "From 4 to 6 December, Sønderborg Castle hosts a Christmas market in the courtyard, the historic halls and the area in front of the castle. More than 80 exhibitors offer decorations, crafts, delicacies and Christmas treats.",
-    "de": "Vom 4. bis 6. Dezember findet auf Schloss Sønderborg ein Weihnachtsmarkt statt, im Schlosshof, in den historischen Sälen und vor dem Schloss. Mehr als 80 Aussteller zeigen Weihnachtsschmuck, Kunsthandwerk, Delikatessen und Süßes.",
-    "sv": "Den 4–6 december hålls julmarknad på Sønderborg slott, på slottsgården, i de historiska salarna och framför slottet. Över 80 utställare visar julpynt, konsthantverk, delikatesser och julgodis.",
-    "nb": "Fra 4. til 6. desember holdes det julemarked på Sønderborg Slot, i slottsgården, de historiske salene og foran slottet. Mer enn 80 utstillere viser julepynt, kunsthåndverk, delikatesser og julegodt.",
-    "fi": "Sønderborgin linnassa järjestetään joulutori 4.–6. joulukuuta linnan pihalla, historiallisissa saleissa ja linnan edustalla. Yli 80 näytteilleasettajaa tarjoaa joulukoristeita, käsitöitä, herkkuja ja jouluherkkuja."
-   },
-   "quelle": "https://www.kvindeguiden.dk/artikel/julemarkeder",
-   "quelle_name": "Kvindeguiden"
-  },
-  {
-   "datum": "2026-12-13",
-   "bis": "2026-12-13",
-   "titel": {
-    "da": "Santa Lucia Kayak Parade i København",
-    "en": "Santa Lucia Kayak Parade in Copenhagen",
-    "de": "Santa-Lucia-Kajakparade in Kopenhagen",
-    "sv": "Santa Lucia-kajakparad i Köpenhamn",
-    "nb": "Santa Lucia-kajakkparade i København",
-    "fi": "Santa Lucia -kajakkiparaati Kööpenhaminassa"
-   },
-   "text": {
-    "da": "Søndag den 13. december er der Santa Lucia Kayak Parade i København, hvor Lucia-traditionen kommer ud på vandet. Tjek gerne arrangørernes sider for præcist tidspunkt og mødested.",
-    "en": "On Sunday 13 December, Copenhagen hosts the Santa Lucia Kayak Parade, bringing the Lucia tradition out onto the water. Please check the organisers for the exact time and meeting point.",
-    "de": "Am Sonntag, dem 13. Dezember, findet in Kopenhagen die Santa-Lucia-Kajakparade statt, bei der die Lucia-Tradition aufs Wasser kommt. Genaue Uhrzeit und Treffpunkt bitte beim Veranstalter prüfen.",
-    "sv": "Söndagen den 13 december arrangeras Santa Lucia-kajakparaden i Köpenhamn, där luciatraditionen tar sig ut på vattnet. Kontrollera exakt tid och mötesplats hos arrangören.",
-    "nb": "Søndag 13. desember er det Santa Lucia-kajakkparade i København, hvor luciatradisjonen kommer ut på vannet. Sjekk arrangørens sider for nøyaktig tid og oppmøtested.",
-    "fi": "Sunnuntaina 13. joulukuuta Kööpenhaminassa järjestetään Santa Lucia -kajakkiparaati, jossa lucia-perinne siirtyy vesille. Tarkka aika ja kokoontumispaikka kannattaa tarkistaa järjestäjältä."
-   },
-   "quelle": "https://www.visitdenmark.com/denmark/events/event-calendar/events-october-november-december",
-   "quelle_name": "VisitDenmark"
-  },
   {
    "datum": "2026-12-13",
    "bis": "",
@@ -101,15 +13,103 @@
     "fi": "DSB:n uusi aikataulu 13. joulukuuta alkaen"
    },
    "text": {
-    "da": "DSB skifter køreplan søndag den 13. december 2026, så afgangstiderne kan ændre sig. Tjek din rejse i Rejseplanen eller DSB App, især hvis du kører til og fra Tyskland, hvor sporarbejde giver ændringer resten af året.",
-    "en": "DSB switches to its new timetable on Sunday 13 December 2026, so departure times may change. Check your journey in Rejseplanen or the DSB app, especially for trips to and from Germany, where track works cause changes for the rest of the year.",
-    "de": "Die DSB wechselt am Sonntag, dem 13. Dezember 2026, auf den neuen Fahrplan, daher können sich Abfahrtszeiten ändern. Bitte prüfen Sie Ihre Reise in der Rejseplanen oder der DSB-App, besonders bei Fahrten von und nach Deutschland, wo Gleisarbeiten bis Jahresende Änderungen verursachen.",
-    "sv": "DSB byter tidtabell söndagen den 13 december 2026, så avgångstiderna kan ändras. Kontrollera din resa i Rejseplanen eller DSB-appen, särskilt vid resor till och från Tyskland, där spårarbeten ger ändringar året ut.",
-    "nb": "DSB bytter rutetabell søndag 13. desember 2026, så avgangstidene kan endre seg. Sjekk reisen i Rejseplanen eller DSB-appen, særlig ved reiser til og fra Tyskland, hvor sporarbeid gir endringer ut året.",
-    "fi": "DSB siirtyy uuteen aikatauluun sunnuntaina 13. joulukuuta 2026, joten lähtöajat voivat muuttua. Tarkista matkasi Rejseplanenista tai DSB-sovelluksesta, erityisesti Saksan-matkoilla, joissa ratatyöt aiheuttavat muutoksia vuoden loppuun."
+    "da": "Fra søndag den 13. december gælder en ny køreplan for InterCity-, regional- og S-tog. Der kommer flere direkte tog mellem København og Struer via Herning, og der kører ikke længere direkte tog mellem Aalborg og Esbjerg. Fredag og lørdag aften kommer der desuden flere afgange mellem København og Helsingør.",
+    "en": "A new timetable for InterCity, regional and S-trains applies from Sunday 13 December. There will be more direct trains between Copenhagen and Struer via Herning, while the direct service between Aalborg and Esbjerg ends. On Friday and Saturday evenings there are also extra departures between Copenhagen and Helsingør.",
+    "de": "Ab Sonntag, dem 13. Dezember, gilt ein neuer Fahrplan für InterCity-, Regional- und S-Bahn-Züge. Zwischen Kopenhagen und Struer über Herning gibt es mehr durchgehende Züge, dagegen entfällt die direkte Verbindung zwischen Aalborg und Esbjerg. Freitag- und samstagabends fahren außerdem zusätzliche Züge zwischen Kopenhagen und Helsingør.",
+    "sv": "Från söndag 13 december gäller en ny tidtabell för InterCity-, regional- och S-tåg. Det blir fler direkta tåg mellan Köpenhamn och Struer via Herning, medan den direkta förbindelsen mellan Aalborg och Esbjerg försvinner. Fredag- och lördagskvällar går dessutom fler avgångar mellan Köpenhamn och Helsingør.",
+    "nb": "Fra søndag 13. desember gjelder en ny rutetabell for InterCity-, regional- og S-tog. Det blir flere direkte tog mellom København og Struer via Herning, mens den direkte forbindelsen mellom Aalborg og Esbjerg forsvinner. Fredag og lørdag kveld går det i tillegg flere avganger mellom København og Helsingør.",
+    "fi": "Sunnuntaista 13. joulukuuta alkaen voimassa on uusi aikataulu InterCity-, alue- ja S-junille. Kööpenhaminan ja Struerin välillä Herningin kautta liikennöi enemmän suoria junia, mutta suora yhteys Aalborgin ja Esbjergin välillä päättyy. Perjantai- ja lauantai-iltaisin Kööpenhaminan ja Helsingørin välillä on lisäksi enemmän vuoroja."
    },
-   "quelle": "https://www.dsb.dk/trafikinformation/",
-   "quelle_name": "DSB Trafikinformation"
+   "quelle": "https://www.dsb.dk/trafikinformation/sporfornyelse/k27/",
+   "quelle_name": "DSB"
+  },
+  {
+   "datum": "2026-12-13",
+   "bis": "2026-12-13",
+   "titel": {
+    "da": "Santa Lucia-kajakparade i Københavns kanaler",
+    "en": "Santa Lucia kayak parade in Copenhagen",
+    "de": "Lucia-Kajakparade in Kopenhagen",
+    "sv": "Lucia-kajakparad i Köpenhamn",
+    "nb": "Lucia-kajakkparade i København",
+    "fi": "Lucia-melontaparaati Kööpenhaminassa"
+   },
+   "text": {
+    "da": "Søndag den 13. december glider pyntede kajakker gennem Københavns kanaler i en lysende Lucia-parade. Deltagere og publikum langs kanalerne synger Lucia- og julesange. Tag varmt tøj og kamera med.",
+    "en": "On 13 December, decorated kayaks glide through Copenhagen's canals in a glowing Lucia parade. Paddlers and spectators along the waterside sing Lucia songs and Christmas carols. Bring warm clothes and a camera.",
+    "de": "Am 13. Dezember gleiten geschmückte Kajaks in einer leuchtenden Lucia-Parade durch die Kanäle Kopenhagens. Paddler und Zuschauer am Ufer singen Lucia- und Weihnachtslieder. Warme Kleidung und eine Kamera sind empfehlenswert.",
+    "sv": "Den 13 december glider dekorerade kajaker genom Köpenhamns kanaler i en glittrande luciaparad. Paddlare och publik längs kanalerna sjunger lucia- och julsånger. Ta med varma kläder och kamera.",
+    "nb": "Den 13. desember glir pyntede kajakker gjennom Københavns kanaler i en lysende luciaparade. Padlere og publikum langs kanalene synger lucia- og julesanger. Ta med varme klær og kamera.",
+    "fi": "13. joulukuuta koristellut kajakit liukuvat Kööpenhaminan kanavilla hehkuvassa Lucia-kulkueessa. Melojat ja yleisö kanavien varrella laulavat Lucia- ja joululauluja. Ota mukaan lämpimät vaatteet ja kamera."
+   },
+   "quelle": "https://www.visitdenmark.com/denmark/events/event-calendar/events-october-november-december",
+   "quelle_name": "VisitDenmark"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "2026-12-21",
+   "titel": {
+    "da": "Julemarked på Nytorv og Gammeltorv i København",
+    "en": "Christmas market at Nytorv and Gammeltorv, Copenhagen",
+    "de": "Weihnachtsmarkt am Nytorv und Gammeltorv in Kopenhagen",
+    "sv": "Julmarknad på Nytorv och Gammeltorv i Köpenhamn",
+    "nb": "Julemarked på Nytorv og Gammeltorv i København",
+    "fi": "Joulutori Nytorvilla ja Gammeltorvilla Kööpenhaminassa"
+   },
+   "text": {
+    "da": "Julemarkedet midt i København har åbent til og med den 21. december. Der er gratis adgang samt en gratis skøjtebane med gratis skøjteudlejning. Julemanden kigger forbi hver dag.",
+    "en": "The Christmas market in the heart of Copenhagen is open until 21 December. Entry is free, and there is a free ice rink with free skate rental. Santa also visits every day.",
+    "de": "Der Weihnachtsmarkt im Herzen Kopenhagens ist noch bis einschließlich 21. Dezember geöffnet. Der Eintritt ist frei, dazu gibt es eine kostenlose Eisbahn mit kostenlosem Schlittschuhverleih. Der Weihnachtsmann schaut täglich vorbei.",
+    "sv": "Julmarknaden i centrala Köpenhamn är öppen till och med den 21 december. Inträdet är gratis, och det finns en gratis skridskobana med gratis uthyrning av skridskor. Tomten kommer på besök varje dag.",
+    "nb": "Julemarkedet midt i København har åpent til og med 21. desember. Det er gratis inngang og en gratis skøytebane med gratis utleie av skøyter. Julenissen kommer innom hver dag.",
+    "fi": "Kööpenhaminan keskustan joulutori on avoinna 21. joulukuuta asti. Sisäänpääsy on ilmainen, ja mukana on ilmainen luistinrata ja ilmainen luistinvuokraus. Joulupukki käy paikalla joka päivä."
+   },
+   "quelle": "https://julemarked.dk/en/",
+   "quelle_name": "Julemarked Nytorv & Gammeltorv"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "2026-12-31",
+   "titel": {
+    "da": "Jul i Den Gamle By i Aarhus",
+    "en": "Christmas at Den Gamle By in Aarhus",
+    "de": "Weihnachten in Den Gamle By in Aarhus",
+    "sv": "Jul i Den Gamle By i Aarhus",
+    "nb": "Jul i Den Gamle By i Aarhus",
+    "fi": "Joulu Den Gamle By -museossa Aarhusissa"
+   },
+   "text": {
+    "da": "Frilandsmuseet Den Gamle By i Aarhus holder juleåbent til og med den 31. december. Man kan blandt andet køre med hestevogn, besøge julepyntede butikker og markedsboder og kigge forbi Julehuset med julenisser.",
+    "en": "The open-air museum Den Gamle By in Aarhus is decked out for Christmas until 31 December. Visitors can take a horse-drawn carriage ride, browse decorated shops and market stalls, and visit the Christmas House full of elves.",
+    "de": "Das Freilichtmuseum Den Gamle By in Aarhus ist noch bis zum 31. Dezember weihnachtlich geschmückt. Besucher können mit der Pferdekutsche fahren, weihnachtlich dekorierte Läden und Marktstände besuchen und das Weihnachtshaus mit den Wichteln entdecken.",
+    "sv": "Friluftsmuseet Den Gamle By i Aarhus är julpyntat till och med den 31 december. Man kan åka hästvagn, besöka julpyntade butiker och marknadsstånd och titta in i Julhuset med tomtar.",
+    "nb": "Friluftsmuseet Den Gamle By i Aarhus er julepyntet til og med 31. desember. Man kan kjøre hestevogn, besøke julepyntede butikker og markedsboder og kikke innom Julehuset med nisser.",
+    "fi": "Aarhusin ulkoilmamuseo Den Gamle By on joulukoristeltu 31. joulukuuta asti. Vierailija voi ajaa hevosvaunuilla, tutustua jouluisiin kauppoihin ja markkinakojuihin sekä käydä tonttujen Joulutalossa."
+   },
+   "quelle": "https://www.visitdenmark.com/denmark/events/event-calendar/events-october-november-december",
+   "quelle_name": "VisitDenmark"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "2027-01-03",
+   "titel": {
+    "da": "Jul i Tivoli i København",
+    "en": "Christmas at Tivoli Gardens, Copenhagen",
+    "de": "Weihnachten im Tivoli in Kopenhagen",
+    "sv": "Jul i Tivoli i Köpenhamn",
+    "nb": "Jul i Tivoli i København",
+    "fi": "Joulu Tivolissa Kööpenhaminassa"
+   },
+   "text": {
+    "da": "Tivoli holder juleåbent til og med den 3. januar 2027. Tjek gerne åbningstider og billetter på forhånd, inden du besøger haven.",
+    "en": "Tivoli Gardens is open for the Christmas season until 3 January 2027. It is a good idea to check opening hours and tickets before you visit.",
+    "de": "Der Tivoli ist noch bis zum 3. Januar 2027 in der Weihnachtssaison geöffnet. Öffnungszeiten und Tickets sollten Sie vor dem Besuch vorab prüfen.",
+    "sv": "Tivoli har julöppet till och med den 3 januari 2027. Kontrollera gärna öppettider och biljetter i förväg innan du besöker parken.",
+    "nb": "Tivoli har juleåpent til og med 3. januar 2027. Sjekk gjerne åpningstider og billetter på forhånd før du besøker parken.",
+    "fi": "Tivoli on avoinna jouluaikaan 3. tammikuuta 2027 asti. Tarkista aukioloajat ja liput etukäteen ennen vierailua."
+   },
+   "quelle": "https://www.visitcopenhagen.com/explore/events-cid58/events-cid59?sort=DATE",
+   "quelle_name": "Wonderful Copenhagen"
   }
  ]
 }

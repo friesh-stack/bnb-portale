@@ -1,61 +1,61 @@
 {
- "stand": "2026-11-29",
+ "stand": "2026-12-08",
  "items": [
   {
-   "datum": "2026-11-29",
+   "datum": "2026-12-08",
    "bis": "",
    "titel": {
-    "de": "Lebendiger Adventskalender 2026 auf Wangerooge",
-    "en": "Living Advent Calendar 2026 on Wangerooge"
+    "de": "Fähre nach Wangerooge: Fahrzeiten richten sich nach der Tide",
+    "en": "Ferry to Wangerooge: Sailing times depend on the tide"
    },
    "text": {
-    "de": "Auf der Insel gibt es auch in diesem Jahr einen Lebendigen Adventskalender. Zuletzt waren dabei Vereine, Betriebe und Kirchengemeinden mit adventlichen Treffen und kleinen Aktionen beteiligt. Die einzelnen Termine für 2026 finden Sie über den Link.",
-    "en": "Wangerooge is again hosting a Living Advent Calendar this year. In the past, clubs, local businesses and church communities have taken part with festive gatherings and small events. Please follow the link for the individual 2026 dates."
-   },
-   "quelle": "https://wangerooge-aktuell.de/leute/27-11-2026-lebendiger-adventskalender-2026/",
-   "quelle_name": "wangerooge-aktuell.de"
-  },
-  {
-   "datum": "2026-11-29",
-   "bis": "",
-   "titel": {
-    "de": "Fährfahrplan: Abfahrtszeiten wechseln täglich mit der Tide",
-    "en": "Ferry timetable: departure times change daily with the tide"
-   },
-   "text": {
-    "de": "Die Schiffe nach Wangerooge fahren nach einem Fahrplan, der sich täglich ändert. Wind und Wetter können zu Änderungen führen. Prüfen Sie deshalb vor der An- oder Abreise den aktuellen Fahrplan von Schifffahrt und Inselbahn.",
-    "en": "The ferries to Wangerooge run on a timetable that changes every day. Wind and weather can lead to changes. Please check the current timetable of the shipping and island railway company before you travel."
+    "de": "Die Schiffe zwischen Harlesiel und Wangerooge fahren nach einem täglich wechselnden Fahrplan, der sich an den Gezeiten orientiert. Bitte prüfen Sie vor Ihrer An- oder Abreise die aktuellen Abfahrtszeiten im Wangerooge-Fahrplan 2026 der Schifffahrt und Inselbahn.",
+    "en": "The ships between Harlesiel and Wangerooge run on a timetable that changes daily and follows the tides. Before you arrive or depart, please check the current sailing times in the 2026 Wangerooge timetable from Schifffahrt und Inselbahn."
    },
    "quelle": "https://www.siw-wangerooge.de/siw-de/Linienverkehr",
-   "quelle_name": "Schifffahrt und Inselbahn Wangerooge (SIW)"
+   "quelle_name": "Schifffahrt und Inselbahn Wangerooge"
   },
   {
-   "datum": "2026-11-29",
+   "datum": "2026-12-08",
+   "bis": "2026-12-22",
+   "titel": {
+    "de": "Winterwetter: kühl, Frost möglich",
+    "en": "Winter weather: cool, with a chance of frost"
+   },
+   "text": {
+    "de": "Für die kommenden zwei Wochen erwartet die Wettervorhersage auf Wangerooge Temperaturen zwischen etwa minus 2 und 8 Grad, dazu im Schnitt nur gut 2 Sonnenstunden pro Tag. Warme Kleidung und winddichte Jacken sind für Spaziergänge am Strand empfehlenswert.",
+    "en": "The forecast for Wangerooge over the next two weeks shows temperatures between about minus 2 and 8 degrees, with only a little over 2 hours of sunshine a day on average. Warm clothing and a windproof jacket are a good idea for walks on the beach."
+   },
+   "quelle": "https://wetter.de/deutschland/wetter-wangerooge-18220467/wetterbericht-aktuell.html",
+   "quelle_name": "wetter.de"
+  },
+  {
+   "datum": "2026-12-29",
+   "bis": "2026-12-29",
+   "titel": {
+    "de": "Führung „Wangerooge bei Nacht“ (ab 12 Jahren)",
+    "en": "Guided tour „Wangerooge by Night“ (ages 12 and up)"
+   },
+   "text": {
+    "de": "Am 29. Dezember lädt der Nationalpark Wattenmeer von 17:00 bis 18:30 Uhr zu einer Abendführung über die Insel ein. Sie ist für Teilnehmende ab 12 Jahren gedacht, Karten gibt es über wangerooge.de.",
+    "en": "On 29 December, the Wadden Sea National Park offers an evening guided tour of the island from 5:00 to 6:30 pm. It is suitable for ages 12 and up, and tickets are available via wangerooge.de."
+   },
+   "quelle": "https://www.nationalpark-wattenmeer.de/event/wangerooge-bei-nacht-ab-12-jahren-77/",
+   "quelle_name": "Nationalpark Wattenmeer"
+  },
+  {
+   "datum": "2026-12-31",
    "bis": "2026-12-31",
    "titel": {
-    "de": "Inselbahn fährt täglich bis Jahresende",
-    "en": "Island railway runs daily until the end of the year"
+    "de": "Jahres-Abbaden der DLRG am Silvestertag",
+    "en": "DLRG New Year's Eve dip in the North Sea"
    },
    "text": {
-    "de": "Die Wangerooger Inselbahn verkehrt im Linienverkehr täglich, und zwar nach den Gezeiten. Das gilt laut Veranstaltungsübersicht für die kommenden Tage im Dezember bis zum 31. Dezember 2026. Planen Sie Ihre Anreise am besten nach dem aktuellen Fahrplan.",
-    "en": "The Wangerooge island railway runs a scheduled service every day, depending on the tides. According to the event listing, this applies to the coming days in December up to 31 December 2026. It is best to plan your trip with the current timetable."
+    "de": "Am 31. Dezember verabschieden mutige Schwimmerinnen und Schwimmer das alte Jahr mit dem traditionellen Abbaden der DLRG in der Nordsee. Zuschauen ist ein schöner Programmpunkt zum Jahresende. Uhrzeit und Treffpunkt finden Sie auf wangerooge.de.",
+    "en": "On 31 December, brave swimmers say goodbye to the old year with the traditional DLRG dip in the North Sea. Watching is a nice way to spend the end of the year. Time and meeting point are listed on wangerooge.de."
    },
-   "quelle": "https://dampfundschiene.de/verein/inselbahn-wangerooge",
-   "quelle_name": "Dampf und Schiene"
-  },
-  {
-   "datum": "2026-11-29",
-   "bis": "",
-   "titel": {
-    "de": "Winterliche Auszeit mit Atem- und Entspannungsübungen am Meer",
-    "en": "Winter break with breathing and relaxation exercises by the sea"
-   },
-   "text": {
-    "de": "Ein aktueller Reisebericht beschreibt Wangerooge im Winter als ruhige Insel, auf der Gezeiten und Wind den Tag bestimmen. Die Kurverwaltung bietet laut dem Bericht ein Programm mit einer Thalasso-Therapeutin an, mit Atem-, Bewegungs- und Entspannungsübungen vor den Wellen. Aktuelle Termine erfragen Sie bitte bei der Kurverwaltung.",
-    "en": "A recent travel feature describes Wangerooge in winter as a quiet island where tides and wind shape the day. According to the article, the Kurverwaltung offers a programme with a thalasso therapist, including breathing, movement and relaxation exercises by the waves. Please ask the Kurverwaltung for current dates."
-   },
-   "quelle": "https://reise-stories.de/raue-kueste-weite-sicht-winterliche-auszeit-auf-der-nordseeinsel-wangerooge/",
-   "quelle_name": "Reise-Stories.de"
+   "quelle": "https://ostfriesische-inseln.de/Veranstaltungshighlights",
+   "quelle_name": "Ostfriesische Inseln"
   }
  ]
 }

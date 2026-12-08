@@ -1,75 +1,75 @@
 {
- "stand": "2026-11-29",
+ "stand": "2026-12-08",
  "items": [
   {
-   "datum": "2026-11-29",
-   "bis": "2026-12-20",
-   "titel": {
-    "de": "Mittelalter-Advent am Schloss Strünkede in Herne",
-    "en": "Medieval Advent market at Strünkede Castle, Herne"
-   },
-   "text": {
-    "de": "Seit dem ersten Advent verwandelt sich das Schloss Strünkede in einen Mittelalter-Weihnachtsmarkt. Es gibt Handwerkskunst, Livemusik, Gaukler und eine beleuchtete Schlossfassade. Geöffnet ist an allen vier Adventswochenenden jeweils Donnerstag bis Sonntag, der Eintritt beginnt bei 3 Euro.",
-    "en": "Since the first Advent weekend, Strünkede Castle has been turned into a medieval-style Christmas market. Visitors can expect crafts, live music, jugglers and an illuminated castle façade. It is open Thursday to Sunday on all four Advent weekends, with entry from 3 euros."
-   },
-   "quelle": "https://antenne.nrw/nrw/mittelalter-feeling-zum-1-advent-diese-burgen-und-schloesser-in-nrw-laden-zur-zeitreise-ein/",
-   "quelle_name": "ANTENNE NRW"
-  },
-  {
-   "datum": "2026-11-27",
-   "bis": "2026-12-24",
-   "titel": {
-    "de": "Nürnberger Christkindlesmarkt hat geöffnet",
-    "en": "Nuremberg Christkindlesmarkt is open"
-   },
-   "text": {
-    "de": "Der Nürnberger Christkindlesmarkt ist am 27. November gestartet und läuft bis Heiligabend. Er gehört zu den bekanntesten Weihnachtsmärkten in Deutschland und wird traditionell vom Christkind eröffnet.",
-    "en": "The Nuremberg Christkindlesmarkt opened on 27 November and runs until Christmas Eve. It is one of the best-known Christmas markets in Germany and is traditionally opened by the Christkind."
-   },
-   "quelle": "https://ratgeberheute.de/weihnachtsmaerkte-deutschland/",
-   "quelle_name": "Ratgeber Heute"
-  },
-  {
    "datum": "2026-12-13",
-   "bis": "2026-12-13",
+   "bis": "2027-12-31",
    "titel": {
-    "de": "Münchner Krampuslauf am 13. Dezember",
-    "en": "Munich Krampus run on 13 December"
+    "de": "Neuer Bahn-Fahrplan: Umleitung zwischen Hannover und Berlin",
+    "en": "New rail timetable: diversion between Hanover and Berlin"
    },
    "text": {
-    "de": "Am Sonntag, 13. Dezember, ziehen die Krampusse mit Masken und Glocken durch die Münchner Altstadt. Der Lauf findet von 15 bis 17 Uhr statt und zeigt die wilde Seite des Münchner Advents.",
-    "en": "On Sunday, 13 December, masked Krampus figures with bells parade through Munich's old town. The run takes place from 3 to 5 pm and shows the wilder side of Advent in Munich."
-   },
-   "quelle": "https://www.nachrichten-muenchen.com/1-advent-2026-in-muenchen-gottesdienste-kirchenmusik-und-adventskonzerte-im-ueberblick/231700/",
-   "quelle_name": "Nachrichten München"
-  },
-  {
-   "datum": "2026-12-03",
-   "bis": "2027-05-16",
-   "titel": {
-    "de": "Helmut-Newton-Schau im Museum für Fotografie Berlin",
-    "en": "Helmut Newton show at the Museum für Fotografie, Berlin"
-   },
-   "text": {
-    "de": "Im Berliner Museum für Fotografie startet am 3. Dezember eine neue Ausstellung der Newton Foundation. Die Eröffnung ist am Abend des 2. Dezember. Zu sehen ist die Schau bis zum 16. Mai 2027.",
-    "en": "A new exhibition by the Newton Foundation starts at Berlin's Museum für Fotografie on 3 December. The opening evening is on 2 December. The show runs until 16 May 2027."
-   },
-   "quelle": "https://www.tip-berlin.de/kultur/kunst/kunst-ausstellungen-dezember-2026-eroeffnungen/",
-   "quelle_name": "tip Berlin"
-  },
-  {
-   "datum": "2026-12-13",
-   "bis": "",
-   "titel": {
-    "de": "Bahn: Hannover–Berlin ab 13. Dezember gesperrt",
-    "en": "Rail: Hannover–Berlin line closed from 13 December"
-   },
-   "text": {
-    "de": "Mit dem neuen Fahrplanjahr ab 13. Dezember wird die Strecke zwischen Hannover und Berlin für längere Zeit gesperrt. Der Fernverkehr fährt dann über Braunschweig und Magdeburg und braucht rund 80 Minuten länger. Reisende sollten ihre Verbindung vorab prüfen und mehr Zeit einplanen.",
-    "en": "With the new timetable year from 13 December, the line between Hannover and Berlin will be closed for an extended period. Long-distance trains will be rerouted via Braunschweig and Magdeburg and take about 80 minutes longer. Travellers should check their connection in advance and allow extra time."
+    "de": "Mit dem Fahrplanwechsel am 13. Dezember läuft der Fernverkehr zwischen Hannover und Berlin über Braunschweig und Magdeburg. Die Fahrt dauert dadurch etwa 80 Minuten länger. Bitte vor der Reise die Verbindung prüfen und etwas mehr Zeit einplanen. Die Umleitung gilt laut Quelle bis Dezember 2027, ein genaues Enddatum nennt sie nicht, daher ist der 31.12.2027 als Näherung gesetzt.",
+    "en": "With the timetable change on 13 December, long-distance trains between Hanover and Berlin will run via Braunschweig and Magdeburg. This adds roughly 80 minutes to the journey. Please check your connection before travelling and allow extra time. According to the source the diversion lasts until December 2027 without a precise end date, so 31 Dec 2027 is used as an approximation."
    },
    "quelle": "https://www.bahndampf.de/deutsche-bahn/baustellen",
    "quelle_name": "Bahndampf"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "2026-12-27",
+   "titel": {
+    "de": "Bahnstrecke Passau–Regensburg bleibt bis 27. Dezember gesperrt",
+    "en": "Passau–Regensburg rail line stays closed until 27 December"
+   },
+   "text": {
+    "de": "Die Bauarbeiten zwischen Passau und Regensburg dauern länger als geplant und enden erst am 27. Dezember 2026. Reisende zwischen Deutschland und Österreich können über Salzburg und München fahren. Gültige Tickets lassen sich für die ausgefallenen Züge auf dieser Route nutzen, Reservierungen müssen neu gebucht werden.",
+    "en": "Construction work between Passau and Regensburg is taking longer than planned and now ends on 27 December 2026. Travellers between Germany and Austria can go via Salzburg and Munich. Valid tickets for the cancelled trains can be used on that route, but seat reservations must be rebooked."
+   },
+   "quelle": "https://www.oebb.at/de/fahrplan/baustelleninformation/bauarbeiten-deutsche-bahn/bauarbeiten-deutsche-bahn-2026",
+   "quelle_name": "ÖBB"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "2026-12-24",
+   "titel": {
+    "de": "Weihnachtsmärkte: Die meisten schließen um den 23. Dezember",
+    "en": "Christmas markets: most close around 23 December"
+   },
+   "text": {
+    "de": "Viele große Weihnachtsmärkte, etwa in Köln, Hamburg, Aachen und Bonn, laden noch bis zum 23. Dezember ein. Der Nürnberger Christkindlesmarkt läuft sogar bis zum 24. Dezember. Wer noch Glühwein und Budenzauber genießen möchte, sollte die Öffnungszeiten vor Ort prüfen.",
+    "en": "Many major Christmas markets, for example in Cologne, Hamburg, Aachen and Bonn, are open until 23 December. The Nuremberg Christkindlesmarkt runs until 24 December. If you would like to enjoy mulled wine and festive stalls, check the opening hours locally."
+   },
+   "quelle": "https://wirparken.de/parkhaeuser/weihnachtsmaerkte",
+   "quelle_name": "wirparken.de"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "2026-12-23",
+   "titel": {
+    "de": "Tollwood Winterfestival in München",
+    "en": "Tollwood Winter Festival in Munich"
+   },
+   "text": {
+    "de": "Das Tollwood Winterfestival in München bietet noch bis zum 23. Dezember ein Programm mit zahlreichen Veranstaltungen. Eine gute Gelegenheit für einen Besuch abseits der klassischen Weihnachtsmärkte. Aktuelle Termine finden sich in der Veranstaltungsübersicht.",
+    "en": "The Tollwood Winter Festival in Munich offers a programme of numerous events until 23 December. It is a good option for a visit beyond the classic Christmas markets. Current dates are listed in the event overview."
+   },
+   "quelle": "https://eventfrog.de/de/events/de/festivals/wochenende.html",
+   "quelle_name": "Eventfrog"
+  },
+  {
+   "datum": "2026-12-21",
+   "bis": "",
+   "titel": {
+    "de": "Weihnachtsferien starten: Reisetrubel ab 21. Dezember",
+    "en": "Christmas holidays begin: expect busier travel from 21 December"
+   },
+   "text": {
+    "de": "Am Montag, 21. Dezember, beginnen die Weihnachtsferien in Hamburg, Mecklenburg-Vorpommern, im Saarland, in Sachsen-Anhalt und in Schleswig-Holstein. Die meisten übrigen Länder folgen am 23. Dezember, Bayern am 24. Dezember. Auf Straßen und in Zügen kann es voller werden, daher lohnt sich eine frühzeitige Planung.",
+    "en": "On Monday, 21 December, the Christmas holidays begin in Hamburg, Mecklenburg-Western Pomerania, Saarland, Saxony-Anhalt and Schleswig-Holstein. Most other states follow on 23 December, Bavaria on 24 December. Roads and trains may get busier, so it pays to plan ahead."
+   },
+   "quelle": "https://www.adac.de/news/reise-weihnachten-ferien-2026/",
+   "quelle_name": "ADAC"
   }
  ]
 }

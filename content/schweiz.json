@@ -1,105 +1,105 @@
 {
- "stand": "2026-11-26",
+ "stand": "2026-12-08",
  "items": [
   {
-   "datum": "2026-11-26",
-   "bis": "2027-01-03",
-   "titel": {
-    "de": "Basel: Weihnachtsmärkte starten",
-    "fr": "Bâle : les marchés de Noël ouvrent",
-    "it": "Basilea: aprono i mercatini di Natale",
-    "en": "Basel: Christmas markets open",
-    "nl": "Basel: kerstmarkten gaan open"
-   },
-   "text": {
-    "de": "Am 26. November beginnt in Basel der klassische Weihnachtsmarkt auf Barfüsserplatz und Münsterplatz. Er dauert bis zum 23. Dezember. Das Basler Wienachtsdorf auf dem Theaterplatz ist sogar bis zum 3. Januar 2027 geöffnet.",
-    "fr": "Le 26 novembre, le marché de Noël traditionnel de Bâle ouvre ses portes sur la Barfüsserplatz et la Münsterplatz. Il se tient jusqu'au 23 décembre. Le village de Noël sur la Theaterplatz reste ouvert jusqu'au 3 janvier 2027.",
-    "it": "Il 26 novembre a Basilea inizia il classico mercatino di Natale sulla Barfüsserplatz e sulla Münsterplatz, aperto fino al 23 dicembre. Il villaggio natalizio sulla Theaterplatz resta aperto fino al 3 gennaio 2027.",
-    "en": "On 26 November, Basel's classic Christmas market opens on Barfüsserplatz and Münsterplatz and runs until 23 December. The Christmas village on Theaterplatz stays open until 3 January 2027.",
-    "nl": "Op 26 november opent in Basel de klassieke kerstmarkt op de Barfüsserplatz en de Münsterplatz, die tot 23 december duurt. Het kerstdorp op de Theaterplatz is zelfs tot 3 januari 2027 open."
-   },
-   "quelle": "https://www.nume.ch/weihnachtsmaerkte-2026-schweiz/",
-   "quelle_name": "nume.ch"
-  },
-  {
-   "datum": "2026-11-27",
-   "bis": "2026-12-20",
-   "titel": {
-    "de": "Weihnachtsmärkte in Einsiedeln, Gruyères und Olten",
-    "fr": "Marchés de Noël à Einsiedeln, Gruyères et Olten",
-    "it": "Mercatini di Natale a Einsiedeln, Gruyères e Olten",
-    "en": "Christmas markets in Einsiedeln, Gruyères and Olten",
-    "nl": "Kerstmarkten in Einsiedeln, Gruyères en Olten"
-   },
-   "text": {
-    "de": "Am 27. November öffnen die Weihnachtsmärkte in Einsiedeln (bis 6. Dezember) und in der Altstadt von Gruyères. Dort sind die Stände bis 20. Dezember jeweils von Freitag bis Sonntag da. In Olten startet am 28. November das Adventsdorf, das ebenfalls bis 20. Dezember dauert.",
-    "fr": "Le 27 novembre, les marchés de Noël ouvrent à Einsiedeln (jusqu'au 6 décembre) et dans la vieille ville de Gruyères. Ce dernier a lieu du vendredi au dimanche jusqu'au 20 décembre. À Olten, le village de l'Avent commence le 28 novembre et dure aussi jusqu'au 20 décembre.",
-    "it": "Il 27 novembre aprono i mercatini di Natale a Einsiedeln (fino al 6 dicembre) e nel centro storico di Gruyères, dove restano aperti da venerdì a domenica fino al 20 dicembre. A Olten il villaggio dell'Avvento parte il 28 novembre e dura anch'esso fino al 20 dicembre.",
-    "en": "On 27 November, Christmas markets open in Einsiedeln (until 6 December) and in the old town of Gruyères, where stalls are open Friday to Sunday until 20 December. In Olten, the Advent village starts on 28 November and also runs until 20 December.",
-    "nl": "Op 27 november openen de kerstmarkten in Einsiedeln (tot 6 december) en in de oude stad van Gruyères, waar de kraampjes tot 20 december van vrijdag tot en met zondag open zijn. In Olten start op 28 november het adventsdorp, dat eveneens tot 20 december duurt."
-   },
-   "quelle": "https://www.nume.ch/weihnachtsmaerkte-2026-schweiz/",
-   "quelle_name": "nume.ch"
-  },
-  {
-   "datum": "2026-11-28",
+   "datum": "2026-12-13",
    "bis": "",
    "titel": {
-    "de": "Adelboden-Lenk: Skisaison beginnt am Wochenende",
-    "fr": "Adelboden-Lenk : début de la saison de ski ce week-end",
-    "it": "Adelboden-Lenk: la stagione sciistica parte nel weekend",
-    "en": "Adelboden-Lenk: ski season starts this weekend",
-    "nl": "Adelboden-Lenk: skiseizoen start dit weekend"
+    "de": "Neuer SBB-Fahrplan ab 13. Dezember",
+    "fr": "Nouvel horaire CFF dès le 13 décembre",
+    "it": "Nuovo orario FFS dal 13 dicembre",
+    "en": "New SBB timetable from 13 December",
+    "nl": "Nieuwe SBB-dienstregeling vanaf 13 december"
    },
    "text": {
-    "de": "Das Hauptgebiet Adelboden-Lenk startet am 28./29. November mit reduziertem Angebot in die Wintersaison. Ab dem 5. Dezember ist täglicher Skibetrieb vorgesehen. Aktuelle Infos zu Öffnungszeiten finden Sie bei den Bergbahnen Lenk.",
-    "fr": "Le domaine principal d'Adelboden-Lenk ouvre la saison d'hiver les 28 et 29 novembre avec une offre réduite. À partir du 5 décembre, le ski est prévu tous les jours. Les horaires actuels sont disponibles auprès des remontées mécaniques de Lenk.",
-    "it": "Il comprensorio principale di Adelboden-Lenk apre la stagione invernale il 28 e 29 novembre con un'offerta ridotta. Dal 5 dicembre è previsto lo sci tutti i giorni. Gli orari aggiornati sono disponibili presso gli impianti di risalita di Lenk.",
-    "en": "The main Adelboden-Lenk ski area opens the winter season on 28/29 November with a reduced offer. Daily skiing is planned from 5 December. Current opening hours are available from the Lenk mountain railways.",
-    "nl": "Het hoofdgebied Adelboden-Lenk start op 28/29 november met een beperkt aanbod het winterseizoen. Vanaf 5 december is dagelijks skiën gepland. Actuele openingstijden vindt u bij de bergbanen van Lenk."
+    "de": "Am 13. Dezember 2026 tritt der Fahrplan 2027 in Kraft. Er bringt Verbesserungen bei nationalen und internationalen Verbindungen, wegen Baustellen sind aber teils Einschränkungen möglich. Vor der Reise lohnt sich ein Blick in den Online-Fahrplan.",
+    "fr": "Le 13 décembre 2026, l’horaire 2027 entre en vigueur. Il améliore certaines liaisons nationales et internationales, mais des chantiers peuvent entraîner des restrictions. Il est conseillé de consulter l’horaire en ligne avant le départ.",
+    "it": "Il 13 dicembre 2026 entra in vigore l’orario 2027. Porta miglioramenti su collegamenti nazionali e internazionali, ma i cantieri possono causare alcune limitazioni. Prima di partire conviene consultare l’orario online.",
+    "en": "The 2027 timetable takes effect on 13 December 2026. It improves some domestic and international connections, although construction work may cause restrictions in places. It is worth checking the online journey planner before you travel.",
+    "nl": "Op 13 december 2026 gaat de dienstregeling 2027 in. Er zijn verbeteringen voor binnenlandse en internationale verbindingen, maar door bouwwerkzaamheden kunnen er beperkingen zijn. Check vóór vertrek de online reisplanner."
    },
-   "quelle": "https://lenk-simmental.ch/unser-simmental/gut-zu-wissen/bergbahnen",
-   "quelle_name": "Lenk-Simmental Tourismus"
+   "quelle": "https://news.sbb.ch/de/01a18d12-662c-7ede-9038-01740abe96d4/sbb-fahrplan-2027-die-wichtigsten-aenderungen",
+   "quelle_name": "SBB News"
   },
   {
-   "datum": "2026-11-18",
-   "bis": "2026-12-06",
+   "datum": "2026-12-11",
+   "bis": "2026-12-13",
    "titel": {
-    "de": "Zauberpark am Flughafen Zürich",
-    "fr": "Parc enchanté à l'aéroport de Zurich",
-    "it": "Parco incantato all'aeroporto di Zurigo",
-    "en": "Magic Park at Zurich Airport",
-    "nl": "Betoverend lichtpark op Zürich Airport"
+    "de": "Fête de l’Escalade in Genf",
+    "fr": "Fête de l’Escalade à Genève",
+    "it": "Fête de l’Escalade a Ginevra",
+    "en": "Fête de l’Escalade in Geneva",
+    "nl": "Fête de l’Escalade in Genève"
    },
    "text": {
-    "de": "Der Flughafenpark in Zürich leuchtet noch bis zum 6. Dezember. Auf dem Programm stehen 17 Konzerte und Shows, 16 Lichtkunstwerke und jeden Abend ein Kinderprogramm.",
-    "fr": "Le parc de l'aéroport de Zurich est illuminé jusqu'au 6 décembre. Au programme : 17 concerts et spectacles, 16 œuvres lumineuses et un programme pour enfants chaque soir.",
-    "it": "Il parco dell'aeroporto di Zurigo resta illuminato fino al 6 dicembre. In programma ci sono 17 concerti e spettacoli, 16 opere di luce e ogni sera un programma per bambini.",
-    "en": "The airport park in Zurich is lit up until 6 December. The programme includes 17 concerts and shows, 16 light artworks and a children's programme every evening.",
-    "nl": "Het luchthavenpark bij Zürich Airport is nog tot 6 december verlicht. Op het programma staan 17 concerten en shows, 16 lichtkunstwerken en elke avond een kinderprogramma."
+    "de": "Vom 11. bis 13. Dezember erinnert Genf mit dem historischen Fest an das Jahr 1602. Die Compagnie de 1602 zeigt in der Altstadt Umzüge mit Musikgruppen, Musketieren und Reitern. Der Eintritt ist frei.",
+    "fr": "Du 11 au 13 décembre, Genève commémore l’année 1602 avec sa fête historique. La Compagnie de 1602 anime la vieille ville avec des cortèges, des fifres, des tambours, des arquebusiers et des cavaliers. L’entrée est gratuite.",
+    "it": "Dall’11 al 13 dicembre Ginevra ricorda il 1602 con la sua festa storica. La Compagnie de 1602 anima il centro storico con cortei, musici, archibugieri e cavalieri. L’ingresso è gratuito.",
+    "en": "From 11 to 13 December, Geneva marks its 1602 history with a traditional festival. The Compagnie de 1602 fills the Old Town with processions, musicians, arquebusiers and riders. It is free to attend.",
+    "nl": "Van 11 tot 13 december herdenkt Genève het jaar 1602 met een historisch feest. De Compagnie de 1602 brengt de oude stad tot leven met optochten, muzikanten, boogschutters en ruiters. Gratis toegang."
    },
-   "quelle": "https://tourismus.ch/",
-   "quelle_name": "tourismus.ch"
+   "quelle": "https://www.myswitzerland.com/en-us/experiences/events/la-fete-de-lescalade-2026/",
+   "quelle_name": "Schweiz Tourismus (MySwitzerland)"
   },
   {
-   "datum": "2026-11-24",
-   "bis": "2026-12-03",
+   "datum": "2026-12-08",
+   "bis": "2026-12-27",
    "titel": {
-    "de": "Zürich–München: Bauarbeiten bis 3. Dezember",
-    "fr": "Zurich–Munich : travaux jusqu'au 3 décembre",
-    "it": "Zurigo–Monaco: lavori fino al 3 dicembre",
-    "en": "Zurich–Munich: engineering works until 3 December",
-    "nl": "Zürich–München: werkzaamheden tot 3 december"
+    "de": "Weihnachtsmärkte in Luzern, Bern und Biel",
+    "fr": "Marchés de Noël à Lucerne, Berne et Bienne",
+    "it": "Mercatini di Natale a Lucerna, Berna e Bienne",
+    "en": "Christmas markets in Lucerne, Bern and Biel",
+    "nl": "Kerstmarkten in Luzern, Bern en Biel"
    },
    "text": {
-    "de": "Zwischen Lindau-Reutin und München finden bis zum 3. Dezember Bauarbeiten statt. Davon ist die Bahnstrecke Zürich–München betroffen. Wer in dieser Zeit nach München reist, sollte die Verbindung vorab im SBB-Fahrplan prüfen.",
-    "fr": "Des travaux ont lieu jusqu'au 3 décembre entre Lindau-Reutin et Munich, ce qui concerne la ligne Zurich–Munich. Si vous voyagez vers Munich durant cette période, vérifiez votre liaison à l'avance dans l'horaire CFF.",
-    "it": "Fino al 3 dicembre sono in corso lavori tra Lindau-Reutin e Monaco, che interessano la linea Zurigo–Monaco. Chi viaggia verso Monaco in questo periodo dovrebbe controllare prima la connessione nell'orario FFS.",
-    "en": "Engineering works are taking place between Lindau-Reutin and Munich until 3 December, affecting the Zurich–Munich rail route. If you travel to Munich in this period, please check your connection in the SBB timetable beforehand.",
-    "nl": "Tot 3 december vinden er werkzaamheden plaats tussen Lindau-Reutin en München, wat de treinverbinding Zürich–München raakt. Wie in deze periode naar München reist, controleert de verbinding vooraf in de SBB-dienstregeling."
+    "de": "Der Luzerner Weihnachtsmarkt läuft noch bis 21. Dezember, der Bieler Weihnachtsmarkt bis 24. Dezember. Der Berner Sternenmarkt dauert bis 27. Dezember und ist am 24. Dezember nur von 11 bis 16 Uhr offen, am 25. Dezember bleibt er geschlossen.",
+    "fr": "Le marché de Noël de Lucerne se tient jusqu’au 21 décembre, celui de Bienne jusqu’au 24 décembre. Le Sternenmarkt de Berne dure jusqu’au 27 décembre, avec une ouverture de 11 h à 16 h le 24 décembre et une fermeture le 25.",
+    "it": "Il mercatino di Natale di Lucerna prosegue fino al 21 dicembre, quello di Bienne fino al 24 dicembre. Lo Sternenmarkt di Berna dura fino al 27 dicembre, il 24 dicembre è aperto dalle 11 alle 16 e il 25 dicembre è chiuso.",
+    "en": "The Lucerne Christmas market runs until 21 December and the Biel market until 24 December. Bern’s Sternenmarkt continues until 27 December, with reduced hours of 11 am to 4 pm on 24 December and closed on 25 December.",
+    "nl": "De kerstmarkt van Luzern loopt tot 21 december, die van Biel tot 24 december. De Sternenmarkt in Bern duurt tot 27 december; op 24 december is hij open van 11 tot 16 uur, op 25 december is hij gesloten."
    },
-   "quelle": "https://www.sbb.ch/de/reiseinformationen/bahnverkehrsinfo/fahrplanaenderungen-europa.html",
-   "quelle_name": "SBB"
+   "quelle": "https://news.sbb.ch/de/019d7b77-6f5f-7533-b8c2-97f128aa7169/schoene-weihnachtsmaerkte-in-der-schweiz-2026-klassiker-und-geheimtipps",
+   "quelle_name": "SBB News"
+  },
+  {
+   "datum": "2026-12-12",
+   "bis": "",
+   "titel": {
+    "de": "Weitere Skigebiete starten in die Wintersaison",
+    "fr": "D’autres domaines skiables ouvrent leur saison",
+    "it": "Altre aree sciistiche aprono la stagione",
+    "en": "More ski areas open for the winter season",
+    "nl": "Meer skigebieden openen het winterseizoen"
+   },
+   "text": {
+    "de": "Laut Saisonstart-Übersicht öffnen Bivio (GR) und die Bergbahnen Diemtigtal (BE) am 12. Dezember. Nax (VS) und Nara/Leontica (TI) folgen am 19. Dezember. Termine können sich je nach Schneelage ändern, daher kurz auf der Website des Skigebiets prüfen.",
+    "fr": "Selon l’aperçu des ouvertures, Bivio (GR) et les remontées du Diemtigtal (BE) démarrent le 12 décembre. Nax (VS) et Nara/Leontica (TI) suivent le 19 décembre. Les dates peuvent varier selon l’enneigement, mieux vaut vérifier sur le site de la station.",
+    "it": "Secondo il riepilogo delle aperture, Bivio (GR) e gli impianti del Diemtigtal (BE) partono il 12 dicembre. Nax (VS) e Nara/Leontica (TI) seguono il 19 dicembre. Le date possono cambiare con l’innevamento, meglio controllare il sito dell’area.",
+    "en": "According to the season-start overview, Bivio (GR) and the Diemtigtal lifts (BE) open on 12 December. Nax (VS) and Nara/Leontica (TI) follow on 19 December. Dates may shift with snow conditions, so check the resort’s website first.",
+    "nl": "Volgens het overzicht van seizoensstarts openen Bivio (GR) en de liften van het Diemtigtal (BE) op 12 december. Nax (VS) en Nara/Leontica (TI) volgen op 19 december. Data kunnen met de sneeuwcondities veranderen; controleer daarom de website van het skigebied."
+   },
+   "quelle": "https://ski-now.ch/saisonstart",
+   "quelle_name": "ski-now.ch"
+  },
+  {
+   "datum": "2026-12-13",
+   "bis": "",
+   "titel": {
+    "de": "Neue Ausflugszüge Bern–Frutigen am Samstag",
+    "fr": "Nouveaux trains de loisirs Berne–Frutigen le samedi",
+    "it": "Nuovi treni per il tempo libero Berna–Frutigen il sabato",
+    "en": "New Saturday leisure trains Bern–Frutigen",
+    "nl": "Nieuwe zaterdagse uitstapjestreinen Bern–Frutigen"
+   },
+   "text": {
+    "de": "Mit dem Fahrplanwechsel testet die SBB an Samstagen im Herbst und Winter neue Direktzüge von Bern nach Frutigen. Das Angebot richtet sich an Freizeitreisende ins Berner Oberland.",
+    "fr": "Avec le changement d’horaire, les CFF testent des trains directs entre Berne et Frutigen les samedis d’automne et d’hiver. L’offre s’adresse aux voyageurs de loisirs dans l’Oberland bernois.",
+    "it": "Con il cambio d’orario le FFS provano nuovi treni diretti da Berna a Frutigen il sabato in autunno e in inverno. L’offerta è pensata per chi viaggia nel tempo libero verso l’Oberland bernese.",
+    "en": "With the timetable change, SBB is trialling direct trains from Bern to Frutigen on Saturdays in autumn and winter. The service is aimed at leisure travellers heading to the Bernese Oberland.",
+    "nl": "Met de dienstregelingswissel test SBB op zaterdagen in herfst en winter nieuwe directe treinen van Bern naar Frutigen. Het aanbod is bedoeld voor vrijetijdsreizigers naar het Berner Oberland."
+   },
+   "quelle": "https://www.polizeinews.ch/2026/12/03/fahrplanwechsel-bringt-mehr-sitzplaetze-neue-direktzuege-und-umbau-beim-gueterverkehr/",
+   "quelle_name": "Polizeinews.ch"
   }
  ]
 }

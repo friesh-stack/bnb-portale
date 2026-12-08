@@ -1,105 +1,105 @@
 {
- "stand": "2026-11-29",
+ "stand": "2026-12-08",
  "items": [
   {
-   "datum": "2026-12-04",
-   "bis": "2026-12-08",
-   "titel": {
-    "es": "Paros parciales de Ouigo los días 4 y 8 de diciembre",
-    "en": "Ouigo partial strikes on 4 and 8 December",
-    "de": "Teilstreiks bei Ouigo am 4. und 8. Dezember",
-    "fr": "Grèves partielles chez Ouigo les 4 et 8 décembre",
-    "it": "Scioperi parziali di Ouigo il 4 e l’8 dicembre"
-   },
-   "text": {
-    "es": "Ouigo tiene convocados paros parciales el 4 y el 8 de diciembre, en pleno puente. Según un medio, los horarios definitivos aún no estaban cerrados, y otro apunta a franjas de 6:00 a 12:00 y de 18:00 a 23:59. Conviene comprobar el estado de su billete antes de viajar.",
-    "en": "Ouigo has partial strikes called for 4 and 8 December, right in the holiday weekend. One outlet said the final hours were not yet set, another points to windows of 06:00–12:00 and 18:00–23:59. Please check your ticket status before travelling.",
-    "de": "Ouigo hat für den 4. und 8. Dezember Teilstreiks angekündigt, mitten im verlängerten Feiertagswochenende. Ein Medium nennt noch keine endgültigen Zeiten, ein anderes spricht von 6:00–12:00 und 18:00–23:59 Uhr. Bitte prüfen Sie vor der Reise den Status Ihres Tickets.",
-    "fr": "Ouigo a annoncé des grèves partielles les 4 et 8 décembre, en plein pont. Selon un média, les horaires définitifs n’étaient pas encore fixés, un autre évoque les plages 6h00–12h00 et 18h00–23h59. Vérifiez l’état de votre billet avant de voyager.",
-    "it": "Ouigo ha indetto scioperi parziali il 4 e l’8 dicembre, in pieno ponte. Secondo una testata gli orari definitivi non erano ancora fissati, un’altra indica le fasce 6:00–12:00 e 18:00–23:59. Controllate lo stato del biglietto prima di partire."
-   },
-   "quelle": "https://www.que.es/2026/10/27/huelga-trenes-renfe-ouigo-fechas/",
-   "quelle_name": "Qué.es"
-  },
-  {
-   "datum": "2026-11-28",
-   "bis": "2026-12-23",
-   "titel": {
-    "es": "Fira de Santa Llúcia en Barcelona",
-    "en": "Santa Llúcia Christmas Fair in Barcelona",
-    "de": "Weihnachtsmarkt Fira de Santa Llúcia in Barcelona",
-    "fr": "Fira de Santa Llúcia à Barcelone",
-    "it": "Fira de Santa Llúcia a Barcellona"
-   },
-   "text": {
-    "es": "El histórico mercado navideño frente a la Catedral abrió el 28 de noviembre y sigue hasta el 23 de diciembre. Hay figuras de belén, artesanía y productos de tradición catalana. Un buen plan para la mañana, antes de pasear entre luces y escaparates.",
-    "en": "The historic Christmas market in front of the Cathedral opened on 28 November and runs until 23 December. You will find nativity figures, crafts and Catalan traditional items. A nice morning plan before strolling past the lights and shop windows.",
-    "de": "Der traditionsreiche Weihnachtsmarkt vor der Kathedrale hat am 28. November eröffnet und läuft bis zum 23. Dezember. Es gibt Krippenfiguren, Kunsthandwerk und katalanische Traditionsartikel. Ein schöner Vormittagsplan, bevor es abends zu Lichtern und Schaufenstern geht.",
-    "fr": "Le marché de Noël historique devant la cathédrale a ouvert le 28 novembre et dure jusqu’au 23 décembre. On y trouve des santons de crèche, de l’artisanat et des produits traditionnels catalans. Idéal pour une matinée, avant de flâner parmi les lumières.",
-    "it": "Lo storico mercatino davanti alla Cattedrale ha aperto il 28 novembre e prosegue fino al 23 dicembre. Si trovano figure del presepe, artigianato e prodotti della tradizione catalana. Ottimo per la mattina, prima di una passeggiata tra luci e vetrine."
-   },
-   "quelle": "https://www.fotocasa.es/fotocasa-life/curiosidades/eventos-de-diciembre-2026/",
-   "quelle_name": "Fotocasa"
-  },
-  {
-   "datum": "2026-11-29",
+   "datum": "2026-12-08",
    "bis": "2026-12-31",
    "titel": {
-    "es": "Navidad en Madrid: mercado de la Plaza Mayor y novedades de luces",
-    "en": "Christmas in Madrid: Plaza Mayor market and new lights",
-    "de": "Weihnachten in Madrid: Markt an der Plaza Mayor und neue Lichter",
-    "fr": "Noël à Madrid : marché de la Plaza Mayor et nouvelles lumières",
-    "it": "Natale a Madrid: mercatino in Plaza Mayor e nuove luci"
+    "es": "Mercadillos navideños en Madrid y Barcelona",
+    "en": "Christmas markets in Madrid and Barcelona",
+    "de": "Weihnachtsmärkte in Madrid und Barcelona",
+    "fr": "Marchés de Noël à Madrid et Barcelone",
+    "it": "Mercatini di Natale a Madrid e Barcellona"
    },
    "text": {
-    "es": "El mercado de Navidad de la Plaza Mayor tiene 104 casetas con figuras de belén, adornos y juguetes, y está previsto hasta el 31 de diciembre. Este año destaca un árbol de 37 metros en la Puerta del Sol. La Navideña de la plaza de España se prolonga hasta el 7 de enero.",
-    "en": "The Plaza Mayor Christmas market has 104 stalls with nativity figures, decorations and toys, and is planned to run until 31 December. This year’s highlights include a 37-metre tree at Puerta del Sol. La Navideña at Plaza de España continues until 7 January.",
-    "de": "Der Weihnachtsmarkt an der Plaza Mayor hat 104 Buden mit Krippenfiguren, Schmuck und Spielzeug und ist bis zum 31. Dezember geplant. Neu in diesem Jahr ist ein 37 Meter hoher Baum an der Puerta del Sol. La Navideña an der Plaza de España läuft bis zum 7. Januar.",
-    "fr": "Le marché de Noël de la Plaza Mayor compte 104 stands de santons, décorations et jouets, prévu jusqu’au 31 décembre. Parmi les nouveautés : un sapin de 37 mètres à la Puerta del Sol. La Navideña de la Plaza de España se poursuit jusqu’au 7 janvier.",
-    "it": "Il mercatino di Natale di Plaza Mayor conta 104 casette con figure del presepe, decorazioni e giocattoli ed è previsto fino al 31 dicembre. Tra le novità, un albero di 37 metri a Puerta del Sol. La Navideña di Plaza de España continua fino al 7 gennaio."
+    "es": "El mercado de la Plaza Mayor de Madrid está abierto hasta el 31 de diciembre. La Fira de Santa Llúcia, junto a la catedral de Barcelona, dura hasta el 23 de diciembre. Ideal para figuras de belén, adornos y regalos artesanales.",
+    "en": "Madrid's Plaza Mayor market is open until 31 December. Barcelona's Fira de Santa Llúcia, next to the cathedral, runs until 23 December. A good place for nativity figurines, decorations and handmade gifts.",
+    "de": "Der Markt auf der Plaza Mayor in Madrid ist bis zum 31. Dezember geöffnet. Die Fira de Santa Llúcia neben der Kathedrale von Barcelona läuft bis zum 23. Dezember. Ein schöner Ort für Krippenfiguren, Dekoration und handgemachte Geschenke.",
+    "fr": "Le marché de la Plaza Mayor à Madrid est ouvert jusqu'au 31 décembre. La Fira de Santa Llúcia, près de la cathédrale de Barcelone, dure jusqu'au 23 décembre. Idéal pour les figurines de crèche, les décorations et les cadeaux artisanaux.",
+    "it": "Il mercatino di Plaza Mayor a Madrid è aperto fino al 31 dicembre. La Fira de Santa Llúcia, accanto alla cattedrale di Barcellona, dura fino al 23 dicembre. Ideale per figure del presepe, decorazioni e regali artigianali."
    },
    "quelle": "https://www.fotocasa.es/fotocasa-life/curiosidades/eventos-de-diciembre-2026/",
    "quelle_name": "Fotocasa"
   },
   {
-   "datum": "2026-12-04",
-   "bis": "2026-12-08",
+   "datum": "2026-12-10",
+   "bis": "2026-12-13",
    "titel": {
-    "es": "Catedral de Sevilla: visita limitada del 4 al 8 de diciembre",
-    "en": "Seville Cathedral: limited visits 4–8 December",
-    "de": "Kathedrale von Sevilla: eingeschränkte Besuche vom 4. bis 8. Dezember",
-    "fr": "Cathédrale de Séville : visites limitées du 4 au 8 décembre",
-    "it": "Cattedrale di Siviglia: visite limitate dal 4 all’8 dicembre"
+    "es": "Finales del Premier Padel en Barcelona",
+    "en": "Premier Padel Finals in Barcelona",
+    "de": "Premier-Padel-Finale in Barcelona",
+    "fr": "Finales du Premier Padel à Barcelone",
+    "it": "Finali del Premier Padel a Barcellona"
    },
    "text": {
-    "es": "Según la web oficial de la Catedral, del 4 al 7 de diciembre la visita se limita a la Giralda y a una exposición vinculada a un congreso de hermandades. El 8 de diciembre no hay visita cultural. Si lo tiene en su lista, planifique otro día.",
-    "en": "According to the Cathedral’s official website, from 4 to 7 December visits are limited to the Giralda and an exhibition tied to a brotherhoods congress. There is no cultural visit on 8 December. If it is on your list, plan another day.",
-    "de": "Laut offizieller Website der Kathedrale ist der Besuch vom 4. bis 7. Dezember auf die Giralda und eine Ausstellung zu einem Bruderschaftskongress beschränkt. Am 8. Dezember gibt es keine Kulturbesichtigung. Planen Sie Ihren Besuch am besten für einen anderen Tag.",
-    "fr": "Selon le site officiel de la cathédrale, du 4 au 7 décembre la visite se limite à la Giralda et à une exposition liée à un congrès de confréries. Le 8 décembre, il n’y a pas de visite culturelle. Prévoyez plutôt un autre jour.",
-    "it": "Secondo il sito ufficiale della Cattedrale, dal 4 al 7 dicembre la visita è limitata alla Giralda e a una mostra legata a un congresso di confraternite. L’8 dicembre non c’è visita culturale. Meglio pianificare un altro giorno."
+    "es": "Del 10 al 13 de diciembre Barcelona acoge las finales del circuito Premier Padel. Las semifinales del sábado se juegan en el Palau Sant Jordi. Conviene reservar entradas con antelación.",
+    "en": "From 10 to 13 December, Barcelona hosts the Premier Padel Tour Finals. The Saturday semi-finals take place at the Palau Sant Jordi. It is worth booking tickets in advance.",
+    "de": "Vom 10. bis 13. Dezember finden in Barcelona die Finals der Premier-Padel-Tour statt. Die Halbfinals am Samstag werden im Palau Sant Jordi ausgetragen. Tickets sollten rechtzeitig gebucht werden.",
+    "fr": "Du 10 au 13 décembre, Barcelone accueille les finales du circuit Premier Padel. Les demi-finales du samedi se jouent au Palau Sant Jordi. Mieux vaut réserver ses billets à l'avance.",
+    "it": "Dal 10 al 13 dicembre Barcellona ospita le finali del circuito Premier Padel. Le semifinali di sabato si giocano al Palau Sant Jordi. Conviene prenotare i biglietti in anticipo."
    },
-   "quelle": "https://estonoesloquepareze.com/que-ver-espana-diciembre/",
-   "quelle_name": "Esto no es lo que parece"
+   "quelle": "https://quetickets.es/agenda/diciembre-2026/",
+   "quelle_name": "QueTickets"
   },
   {
-   "datum": "2026-12-01",
-   "bis": "2027-01-06",
+   "datum": "2026-12-08",
+   "bis": "2026-12-13",
    "titel": {
-    "es": "Mercadillo navideño de San Sebastián desde el 1 de diciembre",
-    "en": "San Sebastián Christmas market from 1 December",
-    "de": "Weihnachtsmarkt in San Sebastián ab 1. Dezember",
-    "fr": "Marché de Noël de Saint-Sébastien dès le 1er décembre",
-    "it": "Mercatino di Natale di San Sebastián dal 1° dicembre"
+    "es": "Tiempo frío, niebla y nieve en el norte",
+    "en": "Cold weather, fog and snow in the north",
+    "de": "Kalt, neblig und Schnee im Norden",
+    "fr": "Temps froid, brouillard et neige au nord",
+    "it": "Freddo, nebbia e neve al nord"
    },
    "text": {
-    "es": "El mercadillo navideño se instala junto al río Urumea y la plaza Ramón Labayen del 1 de diciembre al 6 de enero. La tradicional Feria de Santo Tomás se celebra el lunes 21 de diciembre.",
-    "en": "The Christmas market is set up beside the Urumea river and Plaza Ramón Labayen from 1 December to 6 January. The traditional Santo Tomás fair takes place on Monday 21 December.",
-    "de": "Der Weihnachtsmarkt steht vom 1. Dezember bis zum 6. Januar am Fluss Urumea und an der Plaza Ramón Labayen. Die traditionelle Feria de Santo Tomás findet am Montag, 21. Dezember, statt.",
-    "fr": "Le marché de Noël s’installe près du fleuve Urumea et de la place Ramón Labayen du 1er décembre au 6 janvier. La traditionnelle Feria de Santo Tomás a lieu le lundi 21 décembre.",
-    "it": "Il mercatino di Natale è allestito vicino al fiume Urumea e a Plaza Ramón Labayen dal 1° dicembre al 6 gennaio. La tradizionale Feria de Santo Tomás si svolge lunedì 21 dicembre."
+    "es": "Según la Aemet, la semana será estable, con bancos de niebla y ambiente frío en buena parte del país. El viernes y el fin de semana llegan precipitaciones al extremo norte, con nieve en la cordillera Cantábrica y los Pirineos. Si viaja por carretera, planifique con margen.",
+    "en": "According to AEMET, the week will be mostly stable, with patches of fog and cold conditions across much of the country. On Friday and over the weekend, rain reaches the far north, with snow in the Cantabrian Mountains and the Pyrenees. If driving, allow extra time.",
+    "de": "Laut Aemet bleibt das Wetter diese Woche meist stabil, mit Nebelfeldern und kühlen Temperaturen in weiten Teilen des Landes. Am Freitag und am Wochenende gibt es im äußersten Norden Niederschläge, in den Kantabrischen Bergen und den Pyrenäen als Schnee. Wer mit dem Auto unterwegs ist, sollte etwas mehr Zeit einplanen.",
+    "fr": "Selon l'Aemet, la semaine sera globalement stable, avec du brouillard et un temps froid dans une grande partie du pays. Vendredi et ce week-end, des précipitations touchent l'extrême nord, avec de la neige dans la cordillère Cantabrique et les Pyrénées. En voiture, prévoyez une marge de temps.",
+    "it": "Secondo l'Aemet la settimana sarà stabile, con banchi di nebbia e clima freddo in gran parte del paese. Venerdì e nel fine settimana arrivano precipitazioni nell'estremo nord, con neve sulla Cordigliera Cantabrica e sui Pirenei. Se viaggiate in auto, prevedete tempi più ampi."
    },
-   "quelle": "https://www.laguiago.com/espana/las-mejores-ciudades-de-espana-para-vivir-la-navidad-en-2026-luces-mercados-y-planes-imprescindibles/",
-   "quelle_name": "LaGuiaGO"
+   "quelle": "https://www.infobae.com/espana/2026/12/08/la-aemet-preve-una-semana-de-niebla-y-calima-el-ambiente-sera-frio-en-buena-parte-de-espana-y-solo-llovera-en-algunos-puntos-del-pais/",
+   "quelle_name": "Infobae"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "",
+   "titel": {
+    "es": "Navidad en Los Pueblos Más Bonitos de España",
+    "en": "Christmas in Spain's Most Beautiful Villages",
+    "de": "Weihnachten in den schönsten Dörfern Spaniens",
+    "fr": "Noël dans Les Plus Beaux Villages d'Espagne",
+    "it": "Natale nei Borghi più belli di Spagna"
+   },
+   "text": {
+    "es": "La asociación de Los Pueblos Más Bonitos de España organiza 338 actividades navideñas en 48 municipios. Hay encendidos de luces, mercadillos como los de Ciudad Rodrigo o Chinchón y un belén monumental en Lerma. Un buen plan para una escapada rural.",
+    "en": "The association Los Pueblos Más Bonitos de España is running 338 Christmas activities in 48 municipalities. Highlights include light switch-ons, markets such as those in Ciudad Rodrigo or Chinchón, and a monumental nativity scene in Lerma. A nice idea for a rural getaway.",
+    "de": "Der Verband Los Pueblos Más Bonitos de España bietet 338 weihnachtliche Aktivitäten in 48 Gemeinden. Dazu gehören Lichterglanz-Eröffnungen, Märkte wie in Ciudad Rodrigo oder Chinchón und eine monumentale Krippe in Lerma. Eine schöne Idee für einen Ausflug aufs Land.",
+    "fr": "L'association Los Pueblos Más Bonitos de España propose 338 activités de Noël dans 48 communes. Au programme : illuminations, marchés comme à Ciudad Rodrigo ou Chinchón, et une crèche monumentale à Lerma. Une belle idée d'escapade à la campagne.",
+    "it": "L'associazione Los Pueblos Más Bonitos de España organizza 338 attività natalizie in 48 comuni. Ci sono accensioni delle luci, mercatini come a Ciudad Rodrigo o Chinchón e un presepe monumentale a Lerma. Un'ottima idea per una gita in campagna."
+   },
+   "quelle": "https://www.eldiariodemadrid.es/sociedad/pueblos-mas-bonitos-espana-puente-diciembre-navidad-2026/20261205110508148916.html",
+   "quelle_name": "El Diario de Madrid"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "",
+   "titel": {
+    "es": "Trenes: sin huelgas de Renfe anunciadas",
+    "en": "Trains: no Renfe strikes announced",
+    "de": "Bahn: Keine Renfe-Streiks angekündigt",
+    "fr": "Trains : aucune grève Renfe annoncée",
+    "it": "Treni: nessuno sciopero Renfe annunciato"
+   },
+   "text": {
+    "es": "Según las fuentes consultadas a 1 de diciembre, no hay huelga ferroviaria convocada para el 23 y 24 de diciembre en Renfe. Aun así, conviene comprobar el estado de su tren en la web de Renfe antes de salir.",
+    "en": "According to sources checked on 1 December, no rail strike is called at Renfe for 23 and 24 December. Even so, please check your train's status on the Renfe website before you travel.",
+    "de": "Nach den Quellen, die am 1. Dezember geprüft wurden, ist für den 23. und 24. Dezember kein Bahnstreik bei Renfe angekündigt. Trotzdem lohnt sich vor der Abreise ein Blick auf die Renfe-Website zum Status Ihres Zuges.",
+    "fr": "Selon les sources consultées le 1er décembre, aucune grève ferroviaire n'est annoncée chez Renfe pour les 23 et 24 décembre. Vérifiez tout de même l'état de votre train sur le site de Renfe avant de partir.",
+    "it": "Secondo le fonti consultate il 1° dicembre, non è indetto alcuno sciopero ferroviario Renfe per il 23 e 24 dicembre. È comunque utile controllare lo stato del treno sul sito Renfe prima di partire."
+   },
+   "quelle": "https://pixidia.com/en/spain-strike-renfe-aena-refunds/",
+   "quelle_name": "Pixidia"
   }
  ]
 }

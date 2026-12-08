@@ -1,75 +1,75 @@
 {
- "stand": "2026-11-29",
+ "stand": "2026-12-08",
  "items": [
   {
-   "datum": "2026-11-29",
-   "bis": "2026-11-29",
+   "datum": "2026-12-13",
+   "bis": "2027-03-12",
    "titel": {
-    "de": "Adventsmärkte in Wrixum und Nieblum: letzter Tag",
-    "en": "Advent markets in Wrixum and Nieblum: last day"
+    "de": "Neuer Fährfahrplan der W.D.R. ab 13. Dezember",
+    "en": "New W.D.R. ferry timetable from 13 December"
    },
    "text": {
-    "de": "Heute, am 29.11., findet von 11 bis 16 Uhr der Weihnachtsmarkt im Forst in Wrixum statt. Gegen 15 Uhr schaut der Weihnachtsmann vorbei. Der Adventsmarkt im Haus des Gastes in Nieblum hat heute noch von 12 bis 17 Uhr geöffnet.",
-    "en": "Today, 29 November, the Christmas market in the Forst in Wrixum runs from 11 am to 4 pm. Santa Claus is expected around 3 pm. The Advent market at the Haus des Gastes in Nieblum is also open today until 5 pm."
+    "de": "Am 13. Dezember 2026 wechselt die Wyker Dampfschiffs-Reederei auf den neuen Fahrplan zwischen Dagebüll, Föhr und Amrum. Einige Direktfahrten entfallen, und manche Verbindungen machen einen Zwischenstopp auf Föhr. Bitte vor der Abreise den aktuellen Fahrplan prüfen. Der Winterfahrplan gilt laut Fahrplanflyer bis 12. März 2027.",
+    "en": "On 13 December 2026 the Wyker Dampfschiffs-Reederei switches to a new timetable between Dagebüll, Föhr and Amrum. Some direct sailings are dropped, and some connections now stop at Föhr on the way. Please check the current timetable before you travel. According to the timetable flyer, the winter schedule runs until 12 March 2027."
    },
-   "quelle": "https://www.foehr.de/jahreswechsel",
-   "quelle_name": "Föhr Tourismus (foehr.de)"
+   "quelle": "https://www.amrum-news.de/2026/11/27/weniger-direktfaehren-laengere-ueberfahrten/",
+   "quelle_name": "Amrum News"
   },
   {
-   "datum": "2026-11-26",
-   "bis": "2027-01-03",
+   "datum": "2026-12-10",
+   "bis": "2026-12-12",
    "titel": {
-    "de": "HüttenZauber: Glühweinhütte am Südstrand",
-    "en": "HüttenZauber: mulled wine hut at Südstrand"
+    "de": "HüttenZauber an der Glühweinhütte in Wyk",
+    "en": "HüttenZauber mulled wine hut in Wyk"
    },
    "text": {
-    "de": "Die Glühweinhütte am Südstrand in Wyk ist bis zum 3. Januar donnerstags bis sonntags von 15 bis 19 Uhr geöffnet. Zusätzlich gibt es Öffnungszeiten am 25. und 26.12. Am 24.12., 29.12. und 31.12. bleibt sie geschlossen.",
-    "en": "The mulled wine hut at Südstrand in Wyk is open Thursday to Sunday from 3 to 7 pm until 3 January. It also opens on 25 and 26 December. It is closed on 24, 29 and 31 December."
+    "de": "Die Glühweinhütte HüttenZauber am Upstalsboom Wyk auf Föhr öffnet laut Veranstaltungskalender am 10., 11. und 12. Dezember jeweils von 15 bis 19 Uhr. Ein schöner Ort, um sich an kalten Tagen aufzuwärmen und den Winter zu genießen.",
+    "en": "According to the events calendar, the HüttenZauber mulled wine hut at the Upstalsboom Wyk auf Föhr is open on 10, 11 and 12 December from 3 pm to 7 pm each day. It is a pleasant place to warm up on cold days and enjoy the winter."
    },
-   "quelle": "https://www.foehr.de/huettenzauber-2026",
+   "quelle": "https://www.foehr.de/veranstaltungskalender",
    "quelle_name": "Föhr Tourismus (foehr.de)"
-  },
-  {
-   "datum": "2026-12-05",
-   "bis": "2026-12-06",
-   "titel": {
-    "de": "Festlicher Adventsmarkt im Friesen-Museum",
-    "en": "Festive Advent market at the Friesen Museum"
-   },
-   "text": {
-    "de": "Am 5. und 6. Dezember öffnen die historischen Gebäude und das Außengelände des Friesen-Museums in Wyk für den Adventsmarkt, täglich von 11 bis 18 Uhr. Über 40 Handwerker und Kunstschaffende bieten ihre Waren an, dazu gibt es Kaffee, Kuchen und Punsch. Der Eintritt ist frei.",
-    "en": "On 5 and 6 December the historic buildings and grounds of the Friesen Museum in Wyk host the Advent market, daily from 11 am to 6 pm. More than 40 craftspeople and artists offer their wares, along with coffee, cake and punch. Admission is free."
-   },
-   "quelle": "https://www.moin.de/norddeutschland/nordsee/weihnachtsmaerkte-foehr-amrum-pellworm-faehre-id300897099.html",
-   "quelle_name": "moin.de"
   },
   {
    "datum": "2026-12-13",
    "bis": "2026-12-13",
    "titel": {
     "de": "Kleiner Weihnachtsmarkt im Wyker Gewerbegebiet",
-    "en": "Small Christmas market in Wyk"
+    "en": "Small Christmas market in the Wyk commercial area"
    },
    "text": {
-    "de": "Am 13. Dezember von 14 bis 17 Uhr laden die Gebäude im Kohharder Weg 20 und 20a in Wyk zum Weihnachtsmarkt ein. Aussteller von der Insel zeigen ihre Produkte, draußen gibt es Punsch, Wurst vom Grill und Weihnachtsbäume.",
-    "en": "On 13 December from 2 to 5 pm, the buildings at Kohharder Weg 20 and 20a in Wyk host a Christmas market. Island exhibitors present their products, and outside there is punch, grilled sausages and Christmas trees for sale."
+    "de": "Am Sonntag, 13. Dezember, findet von 14 bis 17 Uhr im Kohharder Weg 20 und 20a in Wyk ein kleiner Weihnachtsmarkt statt. Inselaussteller zeigen ihre Produkte, draußen gibt es Punsch, Wurst vom Grill und Weihnachtsbäume.",
+    "en": "On Sunday 13 December, a small Christmas market takes place from 2 pm to 5 pm at Kohharder Weg 20 and 20a in Wyk. Island exhibitors present their products, and outside there is punch, grilled sausage and Christmas trees."
    },
    "quelle": "https://www.nordseetourismus.de/kleiner-weihnachtsmarkt",
    "quelle_name": "Nordsee-Tourismus"
   },
   {
-   "datum": "2026-12-13",
-   "bis": "",
+   "datum": "2026-12-19",
+   "bis": "2027-01-04",
    "titel": {
-    "de": "Neuer Fährfahrplan ab 13. Dezember",
-    "en": "New ferry timetable from 13 December"
+    "de": "Föhrer Festmeile am Wyker Sandwall startet",
+    "en": "Föhr Festmeile starts on the Wyk Sandwall"
    },
    "text": {
-    "de": "Mit dem Fahrplanwechsel am 13.12. ändert die W.D.R. ihre Verbindungen zwischen Dagebüll, Föhr und Amrum. Einige Direktfähren entfallen, die Abfahrt um 13 Uhr ab Dagebüll legt zunächst auf Föhr an. Von dort geht es um 13.55 Uhr weiter nach Amrum. Den vollständigen Plan gibt es auf der Website der Reederei.",
-    "en": "The W.D.R. changes its Dagebüll, Föhr and Amrum connections with the timetable change on 13 December. Some direct ferries are dropped, and the 1 pm departure from Dagebüll now calls at Föhr first. From there, a ferry continues to Amrum at 1:55 pm. The full timetable is available on the ferry company's website."
+    "de": "Vom 19. Dezember 2026 bis 4. Januar 2027 lädt die Festmeile täglich von 11 bis 22 Uhr zum Bummeln am Sandwall ein. Es gibt Kunsthandwerk, Leckereien und warme Getränke. Am 22. Dezember kommen der Weihnachtsmann und sein Wichtel Alva zu Besuch.",
+    "en": "From 19 December 2026 to 4 January 2027, the Festmeile invites you to stroll along the Sandwall daily from 11 am to 10 pm. You will find handcrafts, treats and warm drinks. On 22 December, Santa Claus and his elf Alva will drop by."
    },
-   "quelle": "https://www.amrum-news.de/2026/11/27/weniger-direktfaehren-laengere-ueberfahrten/",
-   "quelle_name": "Amrum News"
+   "quelle": "https://www.nordseetourismus.de/aktuelle-nordsee-news/weihnachtszeit-an-der-kueste/weihnachtszeit-auf-foehr",
+   "quelle_name": "Nordsee-Tourismus"
+  },
+  {
+   "datum": "2026-12-19",
+   "bis": "2026-12-19",
+   "titel": {
+    "de": "Adventszauber beim Gasthaus Knudsen in Utersum",
+    "en": "Advent magic at Gasthaus Knudsen in Utersum"
+   },
+   "text": {
+    "de": "Am 19. Dezember gibt es in Utersum den Adventszauber beim Gasthaus Knudsen. Er ist Teil der Märkte und Punschbuden auf Föhr in der Adventszeit.",
+    "en": "On 19 December, Advent magic takes place at Gasthaus Knudsen in Utersum. It is one of the Advent markets and punch stalls on Föhr."
+   },
+   "quelle": "https://www.foehr.de/jahreswechsel",
+   "quelle_name": "Föhr Tourismus (foehr.de)"
   }
  ]
 }

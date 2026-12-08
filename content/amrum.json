@@ -1,74 +1,60 @@
 {
- "stand": "2026-11-29",
+ "stand": "2026-12-08",
  "items": [
   {
-   "datum": "2026-11-29",
-   "bis": "2027-01-03",
+   "datum": "2026-12-12",
+   "bis": "2026-12-12",
    "titel": {
     "de": "Amrumer Winterzauber in Norddorf",
-    "en": "Amrumer Winterzauber Christmas market in Norddorf"
+    "en": "Amrum Winterzauber Christmas Market in Norddorf"
    },
    "text": {
-    "de": "Der kleine Weihnachtsmarkt auf der Terrasse des Seeblick Genuss und Spa Resorts startet jeweils um 13 Uhr. Im Zeitraum der nächsten 14 Tage sind laut Bericht der 29.11. sowie der 5., 6., 12. und 13.12. angekündigt. Der Markt endet um 18 Uhr, die Glühweinbude hat etwas länger geöffnet. Weitere Termine gibt es bis zum 3. Januar 2027.",
-    "en": "The small Christmas market on the terrace of the Seeblick Genuss und Spa Resort opens at 1 pm. Within the next 14 days it is announced for 29 Nov and for 5, 6, 12 and 13 Dec. The market closes at 6 pm, and the mulled wine stand stays open a little longer. Further dates run until 3 January 2027."
+    "de": "Am Samstag, 12. Dezember, lädt der kleine Weihnachtsmarkt auf der Terrasse des Seeblick Resorts in Norddorf ein. Ab 13 Uhr gibt es Buden zum Stöbern und Klönen sowie Glühwein. Die Stände sind bis 18 Uhr geöffnet, die Glühweinbude bis etwa 19 Uhr.",
+    "en": "On Saturday, 12 December, the small Christmas market on the terrace of the Seeblick Resort in Norddorf is open. From 1 pm you can browse the stalls, chat and enjoy mulled wine. The stalls stay open until 6 pm, and the mulled wine stand until about 7 pm."
    },
-   "quelle": "https://www.moin.de/norddeutschland/nordsee/weihnachtsmaerkte-foehr-amrum-pellworm-faehre-id300897099.html",
-   "quelle_name": "moin.de"
+   "quelle": "https://www.nordseetourismus.de/15-amrumer-winterzauber-4",
+   "quelle_name": "Nordsee Tourismus"
   },
   {
    "datum": "2026-12-13",
-   "bis": "2027-03-12",
+   "bis": "",
    "titel": {
-    "de": "Neuer Winterfahrplan der Fähre ab 13. Dezember",
-    "en": "New winter ferry timetable from 13 December"
+    "de": "Neuer Fährfahrplan ab 13. Dezember",
+    "en": "New ferry timetable from 13 December"
    },
    "text": {
-    "de": "Am 13.12.2026 beginnt bei der W.D.R. der neue Fahrplanabschnitt für Föhr, Amrum und Dagebüll. Im Winter gibt es eine längere Lücke: Zwischen 9.35 und 15.05 Uhr legt in Dagebüll keine Fähre Richtung Amrum ab. Bitte vor der Anreise den aktuellen Fahrplan prüfen.",
-    "en": "The new W.D.R. timetable period for Föhr, Amrum and Dagebüll starts on 13 December 2026. In winter there is a longer gap: no ferry leaves Dagebüll for Amrum between 9:35 am and 3:05 pm. Please check the current timetable before you travel."
+    "de": "Mit dem Fahrplanwechsel am 13. Dezember gibt es im Winter längere Lücken zwischen den Fahrten. Zwischen 9.35 und 15.05 Uhr fährt in Dagebüll keine Fähre Richtung Amrum. Die Freitagsfahrt um 12.05 Uhr ab Amrum hält künftig zunächst auf Föhr. Bitte vorab den Fahrplan der Reederei prüfen.",
+    "en": "A new timetable starts on 13 December, with longer gaps between sailings this winter. Between 9:35 am and 3:05 pm no ferry leaves Dagebüll for Amrum. The Friday 12:05 pm sailing from Amrum will now stop at Föhr first. Please check the operator's timetable before you travel."
    },
    "quelle": "https://www.amrum-news.de/2026/11/27/weniger-direktfaehren-laengere-ueberfahrten/",
    "quelle_name": "Amrum News"
   },
   {
    "datum": "2026-12-08",
-   "bis": "2026-12-08",
+   "bis": "2026-12-24",
    "titel": {
-    "de": "Bildervortrag Nordsee-Mordsee in Norddorf",
-    "en": "Illustrated talk Nordsee-Mordsee in Norddorf"
+    "de": "Kunstausstellung Huth.Amrum im Öömrang Hüs",
+    "en": "Huth.Amrum art exhibition at the Öömrang Hüs"
    },
    "text": {
-    "de": "Kai Quedens erzählt am 8.12.2026 im Seeheim in Norddorf von großen Sturmfluten, Strandungsfällen und Rettungsfahrten. Der Eintritt kostet für Erwachsene 10 Euro und für Kinder 5 Euro. Karten gibt es im Vorverkauf bei der AmrumTouristik oder an der Abendkasse.",
-    "en": "On 8 December 2026 Kai Quedens gives an illustrated talk at the Seeheim in Norddorf about great storm surges, shipwrecks and rescue missions. Admission is 10 euros for adults and 5 euros for children. Tickets are available in advance from AmrumTouristik or at the door."
-   },
-   "quelle": "https://www.amrum.de/",
-   "quelle_name": "Amrum.de"
-  },
-  {
-   "datum": "2026-12-09",
-   "bis": "2026-12-09",
-   "titel": {
-    "de": "Kunstausstellung HUTH. Amrum im Öömrang Hüs",
-    "en": "HUTH. Amrum art exhibition at the Öömrang Hüs"
-   },
-   "text": {
-    "de": "Die Bunte Kapelle zeigt im Öömrang Hüs in Nebel eine Sonderausstellung mit Werken des Malers W.R. Huth, der in den 1950er-Jahren auf Amrum arbeitete. Am 9.12.2026 gibt es von 11 bis 13 Uhr eine Präsentation mit Führung. Der Eintritt beträgt 4 Euro.",
-    "en": "The Bunte Kapelle presents a special exhibition at the Öömrang Hüs in Nebel with works by the painter W.R. Huth, who worked on Amrum in the 1950s. On 9 December 2026, from 11 am to 1 pm, there is a presentation with a guided tour. Admission is 4 euros."
+    "de": "Im Öömrang Hüs in Nebel zeigt die Bunte Kapelle eine Sonderausstellung mit Werken des Malers W.R. Huth, der in den 1950er Jahren Sommer auf Amrum verbrachte. Geöffnet ist an ausgewählten Tagen, meist nachmittags von 14 bis 18 Uhr, der Eintritt beträgt 4 Euro. Die Termine laufen bis zum 24. Dezember.",
+    "en": "At the Öömrang Hüs in Nebel, the Bunte Kapelle presents a special exhibition of works by the painter W.R. Huth, who spent summers on Amrum in the 1950s. It is open on selected days, mostly from 2 to 6 pm, and admission is 4 euros. Dates run until 24 December."
    },
    "quelle": "https://amrumer-verein.de/veranstaltungen/3689-2/2026-12-09/",
    "quelle_name": "Amrumer Verein"
   },
   {
-   "datum": "2026-11-27",
-   "bis": "2026-12-31",
+   "datum": "2026-12-08",
+   "bis": "2026-12-27",
    "titel": {
-    "de": "Der Pottwal von Amrum im Naturzentrum",
-    "en": "The Sperm Whale of Amrum at the nature centre"
+    "de": "Wanderung durch die dunklen Dünen",
+    "en": "Guided walk through the dark dunes"
    },
    "text": {
-    "de": "Der Öömrang Ferian lädt noch bis zum 31.12.2026 zu einem Programm mit Geschichten und Wissenswertem rund um den Pottwal von Amrum ein. Eine Anmeldung per E-Mail an das Naturzentrum Amrum ist erwünscht. Ein schönes Angebot für Regentage.",
-    "en": "Until 31 December 2026 the Öömrang Ferian invites visitors to a programme of stories and facts about the sperm whale of Amrum. Registration by email to the Naturzentrum Amrum is requested. A nice idea for rainy days."
+    "de": "Bei der Führung Dark Dunes geht es abends durch die Dünen, mit Geschichten rund um Leuchttürme und Seezeichen. Termine gibt es bis zum 27. Dezember. Eine Anmeldung ist erforderlich, und zwar über die Website von Dark Sky Amrum.",
+    "en": "The Dark Dunes tour leads through the dunes after dark, with stories about lighthouses and sea marks. Dates are offered until 27 December. Registration is required through the Dark Sky Amrum website."
    },
-   "quelle": "https://www.nordfrieslandkalender.de/Veranstaltungskalender-in-eigene-Webseite-einbinden.htm/Veranstaltungen?keyword=6&eps=24&form_keyword=6&az=all&page=2",
+   "quelle": "https://www.nordfrieslandkalender.de/Veranstaltungen&gsessionid=Axp16i-qoXbajX_68BIkT0KTSsYStMm2lbBARBdVXDOfAW5k3_wXww",
    "quelle_name": "Nordfriesland Kalender"
   }
  ]

@@ -1,105 +1,105 @@
 {
- "stand": "2026-11-26",
+ "stand": "2026-12-08",
  "items": [
   {
-   "datum": "2026-11-23",
-   "bis": "2026-11-27",
-   "titel": {
-    "pt": "Greve dos maquinistas da CP: ainda há supressões até sexta-feira",
-    "en": "CP train drivers’ strike: cancellations continue until Friday",
-    "de": "Lokführerstreik bei CP: Zugausfälle noch bis Freitag",
-    "es": "Huelga de maquinistas de CP: cancelaciones hasta el viernes",
-    "fr": "Grève des conducteurs de la CP : suppressions de trains jusqu’à vendredi"
-   },
-   "text": {
-    "pt": "A greve dos maquinistas da CP prolonga-se até sexta-feira, 27 de novembro, com paralisação parcial hoje e amanhã. Ao início da tarde de hoje, cerca de 29 % dos comboios previstos estavam suprimidos, sobretudo no longo curso e nos regionais. Consulte os avisos da CP antes de viajar e reserve tempo extra.",
-    "en": "The CP train drivers’ strike runs until Friday, 27 November, with partial strike action today and tomorrow. By midday today, about 29 % of scheduled trains had been cancelled, mainly long-distance and regional services. Check the CP notices before travelling and allow extra time.",
-    "de": "Der Streik der CP-Lokführer dauert bis Freitag, den 27. November, heute und morgen wird nur teilweise gestreikt. Bis Mittag waren heute rund 29 % der geplanten Züge ausgefallen, vor allem im Fernverkehr und bei den Regionalzügen. Bitte vor der Fahrt die CP-Hinweise prüfen und mehr Zeit einplanen.",
-    "es": "La huelga de maquinistas de CP se prolonga hasta el viernes 27 de noviembre, con paros parciales hoy y mañana. A mediodía de hoy se habían suprimido cerca del 29 % de los trenes previstos, sobre todo de largo recorrido y regionales. Consulte los avisos de CP antes de viajar y cuente con más tiempo.",
-    "fr": "La grève des conducteurs de la CP se poursuit jusqu’au vendredi 27 novembre, avec un arrêt partiel aujourd’hui et demain. À midi, environ 29 % des trains prévus étaient supprimés, surtout en grandes lignes et en régional. Consultez les avis de la CP avant de partir et prévoyez plus de temps."
-   },
-   "quelle": "https://dinheirovivo.dn.pt/empresas/greve-dos-maquinistas-da-cp-suprime-quase-30-dos-comboios-at-ao-meio-dia",
-   "quelle_name": "Dinheiro Vivo"
-  },
-  {
-   "datum": "2026-11-27",
+   "datum": "2026-12-08",
    "bis": "2027-01-03",
    "titel": {
-    "pt": "Lisboa: Wonderland abre e luzes de Natal acendem-se a 29 de novembro",
-    "en": "Lisbon: Wonderland opens and Christmas lights go on 29 November",
-    "de": "Lissabon: Wonderland öffnet, Weihnachtsbeleuchtung startet am 29. November",
-    "es": "Lisboa: abre Wonderland y se encienden las luces de Navidad el 29 de noviembre",
-    "fr": "Lisbonne : ouverture de Wonderland et illuminations de Noël le 29 novembre"
+    "pt": "Wonderland Lisboa e Mercado de Natal do Rossio",
+    "en": "Wonderland Lisbon and the Rossio Christmas Market",
+    "de": "Wonderland Lissabon und Weihnachtsmarkt am Rossio",
+    "es": "Wonderland Lisboa y el Mercado de Navidad del Rossio",
+    "fr": "Wonderland Lisbonne et marché de Noël du Rossio"
    },
    "text": {
-    "pt": "O Wonderland Lisboa decorre no Parque Eduardo VII de 27 de novembro a 3 de janeiro, com entrada gratuita. A inauguração oficial das luzes de Natal é a 29 de novembro, às 18h30, na Praça do Comércio, com música ao vivo e pirotecnia.",
-    "en": "Wonderland Lisboa takes place in Parque Eduardo VII from 27 November to 3 January, with free entry. The official Christmas lights switch-on is on 29 November at 6:30 pm in Praça do Comércio, with live music and pyrotechnics.",
-    "de": "Der Wonderland Lisboa im Parque Eduardo VII läuft vom 27. November bis 3. Januar bei freiem Eintritt. Die offizielle Einschaltung der Weihnachtsbeleuchtung findet am 29. November um 18:30 Uhr auf der Praça do Comércio statt, mit Livemusik und Pyrotechnik.",
-    "es": "Wonderland Lisboa se celebra en el Parque Eduardo VII del 27 de noviembre al 3 de enero, con entrada gratuita. El encendido oficial de las luces de Navidad es el 29 de noviembre a las 18:30 en la Praça do Comércio, con música en directo y pirotecnia.",
-    "fr": "Wonderland Lisboa a lieu au Parque Eduardo VII du 27 novembre au 3 janvier, entrée gratuite. L’inauguration officielle des illuminations de Noël est le 29 novembre à 18h30 sur la Praça do Comércio, avec musique live et pyrotechnie."
+    "pt": "O Wonderland Lisboa, no Parque Eduardo VII, está na 11.ª edição e funciona até 3 de janeiro de 2027. Tem roda-gigante, pista de gelo, carrossel, Casa do Pai Natal e chalés com comida e presentes. O Mercado de Natal do Rossio, na Baixa, decorre até 21 de dezembro.",
+    "en": "Wonderland Lisbon in Eduardo VII Park is now in its 11th edition and runs until 3 January 2027. It offers a Ferris wheel, an ice rink, a carousel, Santa's house and chalets with food and gifts. The Rossio Christmas Market in the Baixa district is open until 21 December.",
+    "de": "Der Wonderland Lissabon im Parque Eduardo VII findet zum 11. Mal statt und läuft bis zum 3. Januar 2027. Es gibt ein Riesenrad, eine Eisbahn, ein Karussell, ein Haus des Weihnachtsmanns sowie Hütten mit Essen und Geschenken. Der Weihnachtsmarkt am Rossio in der Baixa ist bis zum 21. Dezember geöffnet.",
+    "es": "El Wonderland Lisboa, en el Parque Eduardo VII, celebra su 11.ª edición y está abierto hasta el 3 de enero de 2027. Hay noria, pista de hielo, carrusel, casa de Papá Noel y casetas con comida y regalos. El Mercado de Navidad del Rossio, en la Baixa, dura hasta el 21 de diciembre.",
+    "fr": "Le Wonderland Lisbonne, au parc Eduardo VII, en est à sa 11e édition et dure jusqu’au 3 janvier 2027. On y trouve une grande roue, une patinoire, un carrousel, la maison du Père Noël et des chalets de restauration et de cadeaux. Le marché de Noël du Rossio, dans la Baixa, est ouvert jusqu’au 21 décembre."
    },
-   "quelle": "https://www.idealista.pt/news/imobiliario/habitacao/2026/11/25/79105-ferias-de-natal-em-lisboa-ve-estas-atividades-a-nao-perder-em-2026",
-   "quelle_name": "idealista/news"
+   "quelle": "https://enjoyiberia.com/pt/natal-em-portugal",
+   "quelle_name": "Enjoy Iberia"
   },
   {
-   "datum": "2026-11-28",
-   "bis": "2027-01-10",
-   "titel": {
-    "pt": "Porto: luzes de Natal e espetáculo de drones a 28 de novembro",
-    "en": "Porto: Christmas lights and drone show on 28 November",
-    "de": "Porto: Weihnachtslichter und Drohnenshow am 28. November",
-    "es": "Oporto: luces de Navidad y espectáculo de drones el 28 de noviembre",
-    "fr": "Porto : illuminations de Noël et spectacle de drones le 28 novembre"
-   },
-   "text": {
-    "pt": "O Natal do Porto arranca a 28 de novembro, às 18h00, na Avenida dos Aliados, com concertos gratuitos e programação até 10 de janeiro. Nessa noite, às 21h30, há ainda um espetáculo gratuito de drones na zona da Ribeira.",
-    "en": "Porto’s Christmas programme starts on 28 November at 6 pm on Avenida dos Aliados, with free concerts and events running until 10 January. That evening at 9:30 pm there is also a free drone show over the Ribeira area.",
-    "de": "Das Weihnachtsprogramm in Porto beginnt am 28. November um 18:00 Uhr auf der Avenida dos Aliados, mit kostenlosen Konzerten und Veranstaltungen bis 10. Januar. Am selben Abend um 21:30 Uhr gibt es außerdem eine kostenlose Drohnenshow an der Ribeira.",
-    "es": "La Navidad de Oporto arranca el 28 de noviembre a las 18:00 en la Avenida dos Aliados, con conciertos gratuitos y programación hasta el 10 de enero. Esa noche, a las 21:30, hay además un espectáculo gratuito de drones en la Ribeira.",
-    "fr": "Les festivités de Noël de Porto commencent le 28 novembre à 18h00 sur l’Avenida dos Aliados, avec des concerts gratuits et un programme jusqu’au 10 janvier. Le même soir à 21h30, un spectacle de drones gratuit a lieu à la Ribeira."
-   },
-   "quelle": "https://agendaculturalporto.org/natal-no-porto-2026-tera-concertos-gratis-nos-aliados-e-pista-de-gelo-na-boavista/",
-   "quelle_name": "Agenda Cultural Porto"
-  },
-  {
-   "datum": "2026-11-27",
-   "bis": "2026-12-27",
-   "titel": {
-    "pt": "Mercado de Natal na Praça da Batalha, no Porto",
-    "en": "Christmas market at Praça da Batalha, Porto",
-    "de": "Weihnachtsmarkt auf der Praça da Batalha in Porto",
-    "es": "Mercado de Navidad en la Praça da Batalha, Oporto",
-    "fr": "Marché de Noël sur la Praça da Batalha, à Porto"
-   },
-   "text": {
-    "pt": "O mercado de Natal da Praça da Batalha funciona de 27 de novembro a 27 de dezembro, com entrada gratuita. Um bom local para ver artesanato e design e fazer compras de Natal no centro do Porto.",
-    "en": "The Christmas market on Praça da Batalha runs from 27 November to 27 December, with free entry. A good place to browse crafts and design and do some Christmas shopping in central Porto.",
-    "de": "Der Weihnachtsmarkt auf der Praça da Batalha läuft vom 27. November bis 27. Dezember bei freiem Eintritt. Ein schöner Ort für Kunsthandwerk, Design und Weihnachtseinkäufe mitten in Porto.",
-    "es": "El mercado de Navidad de la Praça da Batalha está abierto del 27 de noviembre al 27 de diciembre, con entrada gratuita. Un buen lugar para ver artesanía y diseño y hacer compras navideñas en el centro de Oporto.",
-    "fr": "Le marché de Noël de la Praça da Batalha se tient du 27 novembre au 27 décembre, entrée libre. Un bon endroit pour découvrir artisanat et design et faire ses achats de Noël en plein centre de Porto."
-   },
-   "quelle": "https://www.timeout.pt/porto/pt/coisas-para-fazer/melhores-mercados-natal-porto",
-   "quelle_name": "Time Out Porto"
-  },
-  {
-   "datum": "2026-11-26",
+   "datum": "2026-12-08",
    "bis": "2026-12-20",
    "titel": {
-    "pt": "Linha do Norte: transbordo rodoviário em alguns comboios até 20 de dezembro",
-    "en": "Linha do Norte: replacement buses on some trains until 20 December",
-    "de": "Linha do Norte: Busersatz bei einzelnen Zügen bis 20. Dezember",
-    "es": "Línea del Norte: transbordo por carretera en algunos trenes hasta el 20 de diciembre",
-    "fr": "Ligne du Nord : correspondance routière pour certains trains jusqu’au 20 décembre"
+    "pt": "Natal no Porto: concertos nos Aliados e São Silvestre",
+    "en": "Christmas in Porto: concerts at the Aliados and the São Silvestre run",
+    "de": "Weihnachten in Porto: Konzerte an den Aliados und São-Silvestre-Lauf",
+    "es": "Navidad en Oporto: conciertos en los Aliados y San Silvestre",
+    "fr": "Noël à Porto : concerts aux Aliados et course São Silvestre"
    },
    "text": {
-    "pt": "Segundo os avisos da CP, o Intercidades 723 e o Alfa Pendular 180 têm transbordo rodoviário na Linha do Norte até 20 de dezembro. O Intercidades 529 tem o mesmo regime até 13 de dezembro. Confirme o seu comboio em cp.pt antes da viagem.",
-    "en": "According to CP notices, Intercidades 723 and Alfa Pendular 180 use a road transfer on the Linha do Norte until 20 December. Intercidades 529 has the same arrangement until 13 December. Please check your train on cp.pt before travelling.",
-    "de": "Laut CP-Hinweisen gibt es beim Intercidades 723 und beim Alfa Pendular 180 auf der Linha do Norte bis 20. Dezember einen Umstieg auf Busse. Beim Intercidades 529 gilt das bis 13. Dezember. Bitte den eigenen Zug vor der Reise auf cp.pt prüfen.",
-    "es": "Según los avisos de CP, el Intercidades 723 y el Alfa Pendular 180 tienen transbordo por carretera en la Línea del Norte hasta el 20 de diciembre. El Intercidades 529 lo tiene hasta el 13 de diciembre. Compruebe su tren en cp.pt antes de viajar.",
-    "fr": "Selon les avis de la CP, l’Intercidades 723 et l’Alfa Pendular 180 sont remplacés par un transfert routier sur la ligne du Nord jusqu’au 20 décembre. L’Intercidades 529 est concerné jusqu’au 13 décembre. Vérifiez votre train sur cp.pt avant le départ."
+    "pt": "Na Avenida dos Aliados há concertos gratuitos às 18h00: Anabela a 8 de dezembro, Samuel Úria a 12 e Sétima Legião a 13. A 20 de dezembro, às 18h00, realiza-se a São Silvestre do Porto, com corrida de 10 km e caminhada de 5 km, mediante inscrição.",
+    "en": "Free concerts take place on Avenida dos Aliados at 6 pm: Anabela on 8 December, Samuel Úria on 12 December and Sétima Legião on 13 December. On 20 December at 6 pm, the São Silvestre do Porto offers a 10 km run and a 5 km walk, with prior registration.",
+    "de": "Auf der Avenida dos Aliados gibt es um 18 Uhr kostenlose Konzerte: Anabela am 8. Dezember, Samuel Úria am 12. und Sétima Legião am 13. Dezember. Am 20. Dezember um 18 Uhr findet der São-Silvestre-Lauf von Porto mit 10-km-Lauf und 5-km-Walk statt, Anmeldung erforderlich.",
+    "es": "En la Avenida dos Aliados hay conciertos gratuitos a las 18:00: Anabela el 8 de diciembre, Samuel Úria el 12 y Sétima Legião el 13. El 20 de diciembre a las 18:00 se celebra la São Silvestre de Oporto, con carrera de 10 km y marcha de 5 km, con inscripción previa.",
+    "fr": "Des concerts gratuits ont lieu à 18 h sur l’Avenida dos Aliados : Anabela le 8 décembre, Samuel Úria le 12 et Sétima Legião le 13. Le 20 décembre à 18 h, la São Silvestre de Porto propose une course de 10 km et une marche de 5 km, sur inscription."
+   },
+   "quelle": "https://agendaculturalporto.org/natal-no-porto-programacao/",
+   "quelle_name": "Agenda Cultural do Porto"
+  },
+  {
+   "datum": "2026-12-09",
+   "bis": "2026-12-13",
+   "titel": {
+    "pt": "Tribeca Festival Lisboa na Avenida da Liberdade",
+    "en": "Tribeca Festival Lisbon on Avenida da Liberdade",
+    "de": "Tribeca Festival Lissabon an der Avenida da Liberdade",
+    "es": "Tribeca Festival Lisboa en la Avenida da Liberdade",
+    "fr": "Tribeca Festival Lisbonne sur l’Avenida da Liberdade"
+   },
+   "text": {
+    "pt": "De 9 a 13 de dezembro, o Tribeca Festival Lisboa dedica-se ao cinema e ao vídeo na zona da Avenida da Liberdade. Quem gosta de cinema pode consultar o programa e os locais antes de planear a visita.",
+    "en": "From 9 to 13 December, the Tribeca Festival Lisbon brings film and video events to the Avenida da Liberdade area. Film fans should check the programme and venues before planning a visit.",
+    "de": "Vom 9. bis 13. Dezember widmet sich das Tribeca Festival Lissabon rund um die Avenida da Liberdade Film und Video. Filmfreunde sollten vor der Planung Programm und Spielorte prüfen.",
+    "es": "Del 9 al 13 de diciembre, el Tribeca Festival Lisboa ofrece cine y vídeo en la zona de la Avenida da Liberdade. Conviene consultar el programa y las sedes antes de planificar la visita.",
+    "fr": "Du 9 au 13 décembre, le Tribeca Festival Lisbonne propose cinéma et vidéo dans le quartier de l’Avenida da Liberdade. Consultez le programme et les lieux avant de planifier votre visite."
+   },
+   "quelle": "https://www.viralagenda.com/pt/festivals",
+   "quelle_name": "Viral Agenda"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "2027-03-24",
+   "titel": {
+    "pt": "Comboios: Linha do Douro suspensa e transbordos na Linha do Norte",
+    "en": "Trains: Douro Line suspended and road transfers on the Northern Line",
+    "de": "Bahn: Douro-Linie unterbrochen, Busersatz auf der Linha do Norte",
+    "es": "Trenes: Línea del Duero suspendida y trasbordos en la Línea del Norte",
+    "fr": "Trains : ligne du Douro suspendue et transbordements sur la ligne du Nord"
+   },
+   "text": {
+    "pt": "Segundo a CP, a circulação na Linha do Douro está suspensa entre Marco de Canaveses e Régua até 24 de março de 2027. Na Linha do Norte, alguns comboios Intercidades e Alfa Pendular têm transbordo rodoviário até 20 de dezembro. Convém verificar os avisos da CP antes de viajar.",
+    "en": "According to CP, trains on the Douro Line are suspended between Marco de Canaveses and Régua until 24 March 2027. On the Northern Line, some Intercidades and Alfa Pendular services use road transfers until 20 December. Please check the CP notices before travelling.",
+    "de": "Laut CP ruht der Zugverkehr auf der Douro-Linie zwischen Marco de Canaveses und Régua bis zum 24. März 2027. Auf der Linha do Norte gibt es bei einigen Intercidades- und Alfa-Pendular-Zügen bis zum 20. Dezember Busersatz. Bitte vor der Reise die Hinweise der CP prüfen.",
+    "es": "Según CP, la circulación en la Línea del Duero está suspendida entre Marco de Canaveses y Régua hasta el 24 de marzo de 2027. En la Línea del Norte, algunos trenes Intercidades y Alfa Pendular tienen trasbordo por carretera hasta el 20 de diciembre. Conviene consultar los avisos de CP antes de viajar.",
+    "fr": "Selon la CP, la circulation sur la ligne du Douro est suspendue entre Marco de Canaveses et Régua jusqu’au 24 mars 2027. Sur la ligne du Nord, certains trains Intercidades et Alfa Pendular sont remplacés par des bus jusqu’au 20 décembre. Consultez les avis de la CP avant de voyager."
    },
    "quelle": "https://www.cp.pt/pt/avisos",
    "quelle_name": "CP – Comboios de Portugal"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "",
+   "titel": {
+    "pt": "Possível nova greve de maquinistas da CP em dezembro",
+    "en": "Possible new CP train drivers’ strike in December",
+    "de": "Mögliche neue Lokführer-Streiks bei der CP im Dezember",
+    "es": "Posible nueva huelga de maquinistas de CP en diciembre",
+    "fr": "Nouvelle grève possible des conducteurs de la CP en décembre"
+   },
+   "text": {
+    "pt": "O sindicato SMAQ admite uma nova greve na CP ainda em dezembro, se a empresa não negociar. Por agora não há data anunciada, e a greve de finais de novembro já terminou. Antes de viajar de comboio, vale a pena confirmar o estado das ligações.",
+    "en": "The SMAQ union says a new CP strike could still happen in December if the company does not negotiate. No date has been announced so far, and the late-November strike has ended. Before travelling by train, it is worth checking the status of your connection.",
+    "de": "Die Gewerkschaft SMAQ schließt einen neuen Streik bei der CP noch im Dezember nicht aus, falls das Unternehmen nicht verhandelt. Bisher ist kein Termin bekannt, der Streik Ende November ist beendet. Vor Bahnreisen lohnt sich ein Blick auf den Status der Verbindung.",
+    "es": "El sindicato SMAQ no descarta una nueva huelga en CP todavía en diciembre si la empresa no negocia. Por ahora no hay fecha anunciada y la huelga de finales de noviembre ya terminó. Antes de viajar en tren conviene comprobar el estado de la conexión.",
+    "fr": "Le syndicat SMAQ n’exclut pas une nouvelle grève à la CP en décembre si l’entreprise ne négocie pas. Aucune date n’est annoncée pour l’instant et la grève de fin novembre est terminée. Avant un trajet en train, vérifiez l’état de votre liaison."
+   },
+   "quelle": "https://www.jn.pt/nacional/artigo/maquinistas-da-comboios-de-portugal-ameacam-com-nova-greve-em-dezembro/18152919",
+   "quelle_name": "Jornal de Notícias"
   }
  ]
 }

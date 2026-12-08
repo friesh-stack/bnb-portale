@@ -1,74 +1,74 @@
 {
- "stand": "2026-12-01",
+ "stand": "2026-12-08",
  "items": [
   {
-   "datum": "2026-12-01",
+   "datum": "2026-12-08",
    "bis": "2026-12-23",
    "titel": {
     "de": "Historischer Weihnachtsmarkt auf dem Rathausmarkt",
     "en": "Historic Christmas Market at Rathausmarkt"
    },
    "text": {
-    "de": "Der Weihnachtsmarkt vor dem Rathaus läuft noch bis zum 23. Dezember. Eine Besonderheit ist der fliegende Weihnachtsmann, der dreimal täglich mit seinem Schlitten über den Markt schwebt.",
-    "en": "The Christmas market in front of City Hall runs until 23 December. A highlight is the flying Santa Claus, who glides over the market on his sleigh three times a day."
+    "de": "Der Weihnachtsmarkt vor dem Rathaus ist noch bis zum 23. Dezember täglich von 11 bis 21 Uhr geöffnet. Ein Besuch lässt sich gut mit einem Spaziergang durch die Innenstadt verbinden.",
+    "en": "The Christmas market in front of City Hall is open daily from 11 am to 9 pm until 23 December. It fits well into a stroll through the city centre."
+   },
+   "quelle": "https://www.erlebe-hamburg.de/ratgeber/weihnachtsmarkt-hamburg/",
+   "quelle_name": "erlebe-hamburg.de"
+  },
+  {
+   "datum": "2026-12-08",
+   "bis": "2026-12-30",
+   "titel": {
+    "de": "Weihnachtsmärkte, die länger geöffnet bleiben",
+    "en": "Christmas markets staying open longer"
+   },
+   "text": {
+    "de": "Einige Märkte haben auch über Weihnachten hinaus auf. Der Harburger Weihnachtsmarkt läuft bis zum 28. Dezember. Die Märkte in der HafenCity, in Barmbek, Eppendorf, Bergedorf und an der Osterstraße sind bis zum 30. Dezember geöffnet.",
+    "en": "Some markets stay open beyond Christmas. The Harburg Christmas market runs until 28 December. The markets in HafenCity, Barmbek, Eppendorf, Bergedorf and Osterstraße are open until 30 December."
    },
    "quelle": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
    "quelle_name": "hamburg.de"
   },
   {
-   "datum": "2026-12-01",
-   "bis": "2026-12-06",
+   "datum": "2026-12-11",
+   "bis": "2026-12-13",
    "titel": {
-    "de": "Winterdom auf dem Heiligengeistfeld",
-    "en": "Winterdom at Heiligengeistfeld"
+    "de": "Hito Steyerl in den Deichtorhallen: Führungen und Kunstlabor",
+    "en": "Hito Steyerl at Deichtorhallen: tours and art lab"
    },
    "text": {
-    "de": "Der Winterdom in St. Pauli ist noch bis zum 6. Dezember geöffnet. Wer Fahrgeschäfte und Volksfestatmosphäre mag, hat in dieser Woche noch die letzte Gelegenheit.",
-    "en": "The Winterdom funfair in St. Pauli is open until 6 December. If you enjoy rides and a fairground atmosphere, this week is your last chance."
+    "de": "Zur Ausstellung von Hito Steyerl in der Halle für aktuelle Kunst gibt es am Freitag, 11. Dezember, eine Kuratorinnenführung von 16 bis 17 Uhr. Am Samstag, 12. Dezember, wird von 13 bis 15 Uhr das Kunstlabor #31 eröffnet. Am Sonntag, 13. Dezember, folgt um 11:30 Uhr eine Familienführung.",
+    "en": "On Friday, 11 December, a curator-led tour of the Hito Steyerl exhibition takes place from 4 to 5 pm. The Kunstlabor #31 opens on Saturday, 12 December, from 1 to 3 pm. A family tour follows on Sunday, 13 December, at 11:30 am."
    },
-   "quelle": "https://www.weihnachtszeit-hamburg.de/weihnachtsmaerkte-in-hamburg/",
-   "quelle_name": "weihnachtszeit-hamburg.de"
+   "quelle": "https://www.deichtorhallen.de/de/kalender",
+   "quelle_name": "Deichtorhallen Hamburg"
   },
   {
-   "datum": "2026-12-05",
-   "bis": "2026-12-07",
+   "datum": "2026-12-08",
+   "bis": "2026-12-12",
    "titel": {
-    "de": "S-Bahn: Ersatzbusse am Wochenende und am Montagabend",
-    "en": "S-Bahn: replacement buses at the weekend and on Monday evening"
+    "de": "AKN A1: Ersatzverkehr zwischen Ulzburg Süd und Quickborn",
+    "en": "AKN A1: replacement buses between Ulzburg Süd and Quickborn"
    },
    "text": {
-    "de": "Am 5. und 6. Dezember fahren zwischen Altona und Sternschanze auf den Linien S2, S5 und S7 Ersatzbusse. Am Montag, 7. Dezember, gilt ab etwa 21 Uhr bis Betriebsende ein Busersatzverkehr auf der S1 zwischen Blankenese und Othmarschen. Bitte vorab in der HVV-App oder Fahrplanauskunft prüfen.",
-    "en": "On 5 and 6 December, replacement buses run between Altona and Sternschanze on lines S2, S5 and S7. On Monday, 7 December, buses replace the S1 between Blankenese and Othmarschen from about 9 pm until the end of service. Please check the HVV app or journey planner beforehand."
+    "de": "Wegen Bauarbeiten und Instandhaltung fahren auf der Linie A1 zwischen Ulzburg Süd und Quickborn bis zum 12. Dezember Ersatzbusse. Wer in Richtung Norden unterwegs ist, sollte etwas mehr Zeit einplanen. Alle aktuellen Fahrplanabweichungen stehen auf hamburg.de.",
+    "en": "Due to construction and maintenance work, replacement buses run on line A1 between Ulzburg Süd and Quickborn until 12 December. If you are travelling north, allow some extra time. All current timetable changes are listed on hamburg.de."
    },
-   "quelle": "https://ms-aktuell.de/welt/s1-sperrung-hamburg-28-11-2026/",
-   "quelle_name": "ms-aktuell.de"
+   "quelle": "https://www.hamburg.de/verkehr/hvv/fahrplanabweichungen-409300",
+   "quelle_name": "hamburg.de"
   },
   {
-   "datum": "2026-12-05",
-   "bis": "2026-12-08",
+   "datum": "2026-12-12",
+   "bis": "2026-12-12",
    "titel": {
-    "de": "Adventssingen in St. Nikolai und im Michel",
-    "en": "Advent singing at St. Nikolai and the Michel"
+    "de": "Flohdom auf der Trabrennbahn Bahrenfeld",
+    "en": "Flohdom flea market at Trabrennbahn Bahrenfeld"
    },
    "text": {
-    "de": "Am Samstag, 5. Dezember, gibt es in der Hauptkirche St. Nikolai ein offenes Adventssingen. Am 8. Dezember folgt im Hamburger Michel ein Weihnachtskonzert zum Mitsingen.",
-    "en": "On Saturday, 5 December, the Hauptkirche St. Nikolai hosts an open Advent singalong. On 8 December, the Hamburger Michel follows with a Christmas concert where everyone can join in."
+    "de": "Am Samstag, 12. Dezember, findet ab 6 Uhr der Flohmarkt Flohdom auf der Trabrennbahn Bahrenfeld statt. Zum Stöbern und Entdecken eignet er sich am besten am Vormittag. Veranstaltungen können kurzfristig ausfallen, daher lohnt ein kurzer Blick in den Kalender vorab.",
+    "en": "The Flohdom flea market takes place at Trabrennbahn Bahrenfeld on Saturday, 12 December, starting at 6 am. Mornings are the best time to browse. Events can be cancelled at short notice, so check the calendar beforehand."
    },
-   "quelle": "https://hhguide.de/weihnachtskonzerte-in-hamburg-mal-froehlich-mal-festlich",
-   "quelle_name": "Hamburg Guide"
-  },
-  {
-   "datum": "2026-12-06",
-   "bis": "2026-12-06",
-   "titel": {
-    "de": "Sonntagmorgen-Spezial zum Fischmarkt",
-    "en": "Sunday morning special at the Fish Market"
-   },
-   "text": {
-    "de": "Am Sonntag, 6. Dezember, startet um 5 Uhr ein Fischmarkt-Spezial. Treffpunkt ist der U-Bahnhof St. Pauli am Ausgang Millerntorplatz/Reeperbahn. Details stehen im Veranstaltungskalender.",
-    "en": "On Sunday, 6 December, a Fish Market special starts at 5 am. The meeting point is St. Pauli underground station, exit Millerntorplatz/Reeperbahn. Details are in the events calendar."
-   },
-   "quelle": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/",
+   "quelle": "https://www.hamburg-travel.com/see-explore/events/events-calendar/",
    "quelle_name": "Hamburg Tourismus"
   }
  ]
