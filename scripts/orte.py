@@ -433,7 +433,7 @@ def main():
             if (datetime.date.today() - datetime.date.fromisoformat(alt)).days < 7:
                 print(f"{p['slug']}: aktuell (Stand {alt})")
                 d = json.loads(f.read_text(encoding="utf-8"))
-                if "bw" not in d:
+                if not d.get("bw"):
                     try:
                         d["bw"] = badewasser(sp)
                         f.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
