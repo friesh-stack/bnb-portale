@@ -19,7 +19,7 @@ GRENZE = {"bus": 8000, "shop": 6000, "garden": 4000, "ita": 3000, "gre": 2000, "
 # ---------------- Städte: Geofabrik + osmium ----------------
 FILTER = ["nwr/tourism=attraction,museum,gallery,theme_park,zoo,aquarium,viewpoint", "nwr/historic=castle,monument,ruins,city_gate,fort",
           "nwr/railway=station,halt", "n/highway=bus_stop", "nwr/shop=mall,department_store,supermarket", "w/highway=pedestrian",
-          "nwr/leisure=water_park,stadium,garden,park", "nwr/man_made=tower", "nwr/amenity=theatre,arts_centre,restaurant"]
+          "nwr/leisure=water_park,stadium,garden,park", "nwr/man_made=tower", "nwr/amenity=theatre,arts_centre,restaurant", "nwr/natural=beach"]
 
 
 import re
@@ -36,6 +36,8 @@ def kat(t):
             return None
         c = t.get("cuisine", "")
         return "ita" if K_ITA.search(c) else "gre" if K_GRE.search(c) else "asia" if K_ASIA.search(c) else "ger" if K_GER.search(c) else "food"
+    if t.get("natural") == "beach":
+        return "beach" if n else None
     if t.get("highway") == "bus_stop":
         return "bus" if n else None
     if t.get("railway") in ("station", "halt"):

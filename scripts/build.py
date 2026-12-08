@@ -122,6 +122,26 @@ FB_UI = {
 }
 
 
+
+# Entdecken-Karte als Hauptangebot für Gäste (Dez 2026): Orte stehen vorn, das Spiel ist nur ein Zusatz
+ENTDECKEN_UI = {
+    "nav": {"de": "Urlaubskarte", "en": "Travel map", "fr": "Carte voyage", "es": "Mapa de viaje", "it": "Mappa viaggio", "nl": "Reiskaart", "sv": "Resekarta", "nb": "Reisekart", "da": "Rejsekort", "fi": "Matkakartta", "pt": "Mapa de viagem", "hu": "Úti térkép", "el": "Ταξιδιωτικός χάρτης"},
+    "hero": {"de": "Sehenswürdigkeiten & Restaurants", "en": "Sights & restaurants", "fr": "Sites & restaurants", "es": "Monumentos y restaurantes", "it": "Monumenti e ristoranti", "nl": "Bezienswaardigheden & restaurants", "sv": "Sevärdheter & restauranger", "nb": "Severdigheter og restauranter", "da": "Seværdigheder & restauranter", "fi": "Nähtävyydet ja ravintolat", "pt": "Monumentos e restaurantes", "hu": "Látnivalók és éttermek", "el": "Αξιοθέατα & εστιατόρια"},
+    "titel": {"de": "Alles für Ihren Urlaub – auf einer Karte", "en": "Everything for your holiday – on one map", "fr": "Tout pour vos vacances – sur une carte", "es": "Todo para sus vacaciones – en un mapa", "it": "Tutto per la vostra vacanza – su una mappa", "nl": "Alles voor uw vakantie – op één kaart", "sv": "Allt för din semester – på en karta", "nb": "Alt for ferien – på ett kart", "da": "Alt til din ferie – på ét kort", "fi": "Kaikki lomaasi varten – yhdellä kartalla", "pt": "Tudo para as suas férias – num mapa", "hu": "Minden a nyaraláshoz – egy térképen", "el": "Όλα για τις διακοπές σας – σε έναν χάρτη"},
+}
+ENTDECKEN_KARTEN = [
+    ("🏛", {"de": "Sehenswürdigkeiten", "en": "Sights", "fr": "Sites à voir", "es": "Monumentos", "it": "Monumenti", "nl": "Bezienswaardigheden", "sv": "Sevärdheter", "nb": "Severdigheter", "da": "Seværdigheder", "fi": "Nähtävyydet", "pt": "Monumentos", "hu": "Látnivalók", "el": "Αξιοθέατα"}),
+    ("🍽", {"de": "Restaurants", "en": "Restaurants", "fr": "Restaurants", "es": "Restaurantes", "it": "Ristoranti", "nl": "Restaurants", "sv": "Restauranger", "nb": "Restauranter", "da": "Restauranter", "fi": "Ravintolat", "pt": "Restaurantes", "hu": "Éttermek", "el": "Εστιατόρια"}),
+    ("🖼", {"de": "Museen", "en": "Museums", "fr": "Musées", "es": "Museos", "it": "Musei", "nl": "Musea", "sv": "Museer", "nb": "Museer", "da": "Museer", "fi": "Museot", "pt": "Museus", "hu": "Múzeumok", "el": "Μουσεία"}),
+    ("🏖", {"de": "Badestrände", "en": "Beaches", "fr": "Plages", "es": "Playas", "it": "Spiagge", "nl": "Stranden", "sv": "Badstränder", "nb": "Badestrender", "da": "Badestrande", "fi": "Uimarannat", "pt": "Praias", "hu": "Strandok", "el": "Παραλίες"}),
+    ("🚌", {"de": "Bushaltestellen & Bahn", "en": "Bus stops & trains", "fr": "Arrêts de bus & trains", "es": "Paradas de bus y tren", "it": "Fermate bus e treni", "nl": "Bushaltes & treinen", "sv": "Busshållplatser & tåg", "nb": "Bussholdeplasser og tog", "da": "Busstoppesteder & tog", "fi": "Bussipysäkit ja junat", "pt": "Paragens de autocarro e comboios", "hu": "Buszmegállók és vonatok", "el": "Στάσεις λεωφορείων & τρένα"}),
+    ("🔭", {"de": "Aussichtspunkte & Parks", "en": "Viewpoints & parks", "fr": "Points de vue & parcs", "es": "Miradores y parques", "it": "Panorami e parchi", "nl": "Uitzichtpunten & parken", "sv": "Utsiktsplatser & parker", "nb": "Utsiktspunkter og parker", "da": "Udsigtspunkter & parker", "fi": "Näköalapaikat ja puistot", "pt": "Miradouros e parques", "hu": "Kilátók és parkok", "el": "Θέα & πάρκα"}),
+    ("🛍", {"de": "Einkaufen", "en": "Shopping", "fr": "Shopping", "es": "Compras", "it": "Shopping", "nl": "Winkelen", "sv": "Shopping", "nb": "Shopping", "da": "Shopping", "fi": "Ostokset", "pt": "Compras", "hu": "Vásárlás", "el": "Αγορές"}),
+    ("🌡", {"de": "Wetter", "en": "Weather", "fr": "Météo", "es": "Tiempo", "it": "Meteo", "nl": "Weer", "sv": "Väder", "nb": "Vær", "da": "Vejr", "fi": "Sää", "pt": "Tempo", "hu": "Időjárás", "el": "Καιρός"}),
+]
+ENTDECKEN_TEXT = {"de": "Antippen – die Karte zeigt alle Orte in der Nähe, mit Route.", "en": "Tap – the map shows every place nearby, with directions.", "fr": "Touchez – la carte montre tous les lieux à proximité, avec itinéraire.", "es": "Toque – el mapa muestra todos los lugares cercanos, con ruta.", "it": "Tocca – la mappa mostra tutti i luoghi vicini, con percorso.", "nl": "Tik – de kaart toont alle plekken in de buurt, met route.", "sv": "Tryck – kartan visar alla platser i närheten, med vägbeskrivning.", "nb": "Trykk – kartet viser alle steder i nærheten, med rute.", "da": "Tryk – kortet viser alle steder i nærheden, med rute.", "fi": "Napauta – kartta näyttää lähellä olevat paikat ja reitin.", "pt": "Toque – o mapa mostra todos os locais por perto, com percurso.", "hu": "Koppintson – a térkép megmutatja a közeli helyeket útvonallal.", "el": "Πατήστε – ο χάρτης δείχνει όλα τα κοντινά σημεία, με διαδρομή."}
+
+
 class Seite:
     def __init__(self, cfg, p, alle):
         self.cfg, self.p, self.alle = cfg, p, alle
@@ -177,7 +197,7 @@ class Seite:
         if p["modus"] == "neu" and aktiv == "index":
             nav += f'<a href="#entdecken">{self.ui("entdecken")}</a><a href="#unterkuenfte">{self.ui("unterkuenfte")}</a>'
         if p.get("spiel"):  # Strategiespiel als eigene Seite (Datei liegt in extra/<repo>/)
-            nav += f'<a href="{E(p["spiel"]["datei"])}">{self.t(p["spiel"]["nav"])}</a>'
+            nav += f'<a href="{E(p["spiel"]["datei"])}#entdecken">{self.t(p["spiel"]["nav"] if p["spiel"].get("features") else ENTDECKEN_UI["nav"])}</a>'
         nav += f'<a class="nav-cta" href="{"#gastgeber" if aktiv != "recht" else start + "#gastgeber"}">{self.ui("gastgeber", vermieter=True)}</a>'
         return f"""<!DOCTYPE html>
 <html lang="{self.sp[0]}" translate="no" class="notranslate">
@@ -202,15 +222,25 @@ class Seite:
 """
 
     def angebot_block(self):
-        """Was die Plattform Touristen bietet (Karten mit Funktionen, führen in die Entdecken-Karte)."""
+        """Was die Plattform Touristen bietet: Orte auf der Urlaubskarte (Sehenswürdigkeiten, Restaurants, Strände, Bus …)."""
         sp = self.p.get("spiel") or {}
-        f = sp.get("features")
-        if not f:
+        if not sp:
             return ""
-        karten = "".join(f'<a class="feat" href="{E(sp.get("datei", "spiel.html"))}"><span class="feat-i">{E(x["i"])}</span>'
-                         f'<h3>{self.t(x["titel"])}</h3><p>{self.t(x["text"])}</p></a>' for x in f)
+        ziel = E(sp.get("datei", "spiel.html")) + "#entdecken"
+        f = sp.get("features")
+        if f:
+            karten = "".join(f'<a class="feat" href="{ziel}"><span class="feat-i">{E(x["i"])}</span>'
+                             f'<h3>{self.t(x["titel"])}</h3><p>{self.t(x["text"])}</p></a>' for x in f)
+            titel = self.t(sp["features_titel"])
+        else:
+            stadt = self.p["slug"] in ("hamburg", "muenchen")
+            kat = {"🏛": "sight", "🍽": "food", "🖼": "museum", "🏖": "beach", "🚌": "bus", "🔭": "view", "🛍": "shop", "🌡": "weather"}
+            karten = "".join(f'<a class="feat" href="{ziel}={kat[i]}"><span class="feat-i">{i}</span><h3>{self.t(t)}</h3></a>'
+                             for i, t in ENTDECKEN_KARTEN if not (stadt and i == "🏖"))
+            titel = self.t(ENTDECKEN_UI["titel"])
         return f"""<section id="angebot" class="block">
-  <h2>{self.t(sp["features_titel"])}</h2>
+  <h2>{titel}</h2>
+  <p class="hinweis">{self.t(ENTDECKEN_TEXT)}</p>
   <div class="feat-grid">{karten}</div>
 </section>
 """
@@ -218,9 +248,9 @@ class Seite:
     def hero_spiel(self):
         """Erster Knopf im Kopfbild: die Entdecken-Karte (nur wo das Portal sie als Hauptangebot führt)."""
         sp = self.p.get("spiel") or {}
-        if not sp.get("hero"):
+        if not sp:
             return ""
-        return f'<a class="btn" href="{E(sp.get("datei", "spiel.html"))}">🧭 {self.t(sp["hero"])}</a>'
+        return f'<a class="btn" href="{E(sp.get("datei", "spiel.html"))}#entdecken">🧭 {self.t(sp.get("hero") or ENTDECKEN_UI["hero"])}</a>'
 
     def news_block(self):
         daten = lade_json(ROOT / "content" / f"{self.p['slug']}.json", {"items": []})
@@ -345,11 +375,11 @@ class Seite:
   <h2>{self.ui("entdecken_titel")}</h2>
   <div class="hl-grid">{"".join(hl)}</div>
 </section>
-""" + self.spiel_block() + f"""<section id="unterkuenfte" class="block">
+""" + f"""<section id="unterkuenfte" class="block">
   <h2>{self.ui("unterk_titel")}</h2>
   <div class="frei-grid">{frei}</div>
 </section>
-""" + self.gastgeber_block() + "</main>\n" + self.fuss(fotos))
+""" + self.gastgeber_block() + self.spiel_block() + "</main>\n" + self.fuss(fotos))
 
     def spiel_block(self):
         sp = self.p.get("spiel")
