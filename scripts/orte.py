@@ -12,14 +12,14 @@ socket.getaddrinfo = lambda h, p, f=0, *a, **k: _gai(h, p, socket.AF_INET, *a, *
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "content" / "orte"
 UA = "friesh-stack-portale/1.0 (+https://github.com/friesh-stack)"
-KEEP = ("cuisine", "website", "contact:website", "opening_hours", "addr:street", "addr:housenumber", "addr:city", "surface", "fee", "charge", "supervised")
+KEEP = ("cuisine", "website", "contact:website", "opening_hours", "addr:street", "addr:housenumber", "addr:city", "surface", "fee", "charge", "supervised", "nudism", "dog", "sport", "leisure", "access")
 GRENZE = {"bus": 8000, "shop": 6000, "garden": 4000, "ita": 3000, "gre": 2000, "asia": 3000, "ger": 3000, "food": 4000}
 
 
 # ---------------- Städte: Geofabrik + osmium ----------------
 FILTER = ["nwr/tourism=attraction,museum,gallery,theme_park,zoo,aquarium,viewpoint", "nwr/historic=castle,monument,ruins,city_gate,fort",
           "nwr/railway=station,halt", "n/highway=bus_stop", "nwr/shop=mall,department_store,supermarket", "w/highway=pedestrian",
-          "nwr/leisure=water_park,stadium,garden,park", "nwr/man_made=tower", "nwr/amenity=theatre,arts_centre,restaurant", "nwr/natural=beach"]
+          "nwr/leisure=water_park,stadium,garden,park", "nwr/man_made=tower", "nwr/amenity=theatre,arts_centre,restaurant", "nwr/natural=beach", "nwr/leisure=beach_resort", "nwr/sport=kitesurfing"]
 
 
 import re
@@ -36,8 +36,8 @@ def kat(t):
             return None
         c = t.get("cuisine", "")
         return "ita" if K_ITA.search(c) else "gre" if K_GRE.search(c) else "asia" if K_ASIA.search(c) else "ger" if K_GER.search(c) else "food"
-    if t.get("natural") == "beach":
-        return "beach" if n else None
+    if t.get("natural") == "beach" or t.get("leisure") == "beach_resort" or "kitesurf" in (t.get("sport") or ""):
+        return "beach"  # auch ohne Namen: viele Strandabschnitte sind in OSM unbenannt
     if t.get("highway") == "bus_stop":
         return "bus" if n else None
     if t.get("railway") in ("station", "halt"):
@@ -122,6 +122,14 @@ def stadt(sp):
             if ex:
                 row.append(ex)
             erg.setdefault(k, []).append(row)
+        if "beach" in erg:  # osmium liefert Wege und Flächen doppelt – je Name/Ort nur einmal
+            neu, gs = [], set()
+            for r in erg["beach"]:
+                key = (r[2], round(r[0], 3), round(r[1], 3))
+                if key in gs:
+                    continue
+                gs.add(key); neu.append(r)
+            erg["beach"] = neu
         return {k: v[:GRENZE.get(k, 3000)] for k, v in erg.items()}
 
 
