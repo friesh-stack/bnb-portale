@@ -322,6 +322,14 @@ BW_TXT = {"excellent": 1, "good": 2, "sufficient": 3, "poor": 4}
 
 
 def badewasser(sp):
+    try:
+        return badewasser_arc(sp)
+    except Exception as e:
+        print("  Kartendienst Badegewässer:", e, "– versuche Discodata")
+        return badewasser_dd(sp)
+
+
+def badewasser_arc(sp):
     """Liste [lat, lon, name, klasse 1–4] der EU-Badestellen im Kartenausschnitt (1 = ausgezeichnet)."""
     S, W, N, E = sp["bbox"]
     erg, off = [], 0
@@ -355,6 +363,58 @@ def badewasser(sp):
             break
         off += len(fs)
     print(f"  Badegewässer: {len(erg)} Stellen, davon {sum(1 for e in erg if e[3])} mit Bewertung")
+    return erg
+
+
+DD = "https://discodata.eea.europa.eu/sql"
+
+
+def dd(sql):
+    q = urllib.parse.urlencode({"query": sql, "p": 1, "nrOfHits": 50000})
+    req = urllib.request.Request(DD + "?" + q, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=180) as r:
+        return json.loads(r.read().decode("utf-8")).get("results", [])
+
+
+def badewasser_dd(sp):
+    """Ersatzweg über EEA Discodata (SQL), falls der Kartendienst nicht antwortet."""
+    S, W, N, E = sp["bbox"]
+    k1 = dd("SELECT TOP 1 * FROM [WISE_BWD].[latest].[spatial_SpatialProtected]")
+    k2 = dd("SELECT TOP 1 * FROM [WISE_BWD].[latest].[assessment_BathingWaterStatus]")
+    print("  Discodata Spalten Orte:", list(k1[0].keys()) if k1 else "-")
+    print("  Discodata Spalten Status:", list(k2[0].items())[:30] if k2 else "-")
+    if not k1 or not k2:
+        return []
+    c1 = list(k1[0].keys()); c2 = list(k2[0].keys())
+    f = lambda cols, *ws: next((c for c in cols if all(w in c.lower() for w in ws)), None)
+    lat, lon = f(c1, "lat"), f(c1, "lon")
+    idc1 = f(c1, "bathingwateridentifier") or f(c1, "identifier")
+    name = f(c1, "name")
+    idc2 = f(c2, "bathingwateridentifier") or f(c2, "identifier")
+    qual = f(c2, "qualit") or f(c2, "status")
+    jahr = f(c2, "season") or f(c2, "year")
+    if not all([lat, lon, idc1, idc2, qual]):
+        print("  Discodata: Spalten nicht erkannt"); return []
+    orte = dd(f"SELECT [{idc1}],[{lat}],[{lon}]" + (f",[{name}]" if name else "") +
+              f" FROM [WISE_BWD].[latest].[spatial_SpatialProtected] WHERE [{lat}] BETWEEN {S} AND {N} AND [{lon}] BETWEEN {W} AND {E}")
+    if not orte:
+        return []
+    ids = list({o[idc1] for o in orte})
+    stat = {}
+    for i in range(0, len(ids), 400):
+        teil = ",".join("'" + str(x).replace("'", "") + "'" for x in ids[i:i + 400])
+        for r in dd(f"SELECT [{idc2}],[{qual}]" + (f",[{jahr}]" if jahr else "") +
+                    f" FROM [WISE_BWD].[latest].[assessment_BathingWaterStatus] WHERE [{idc2}] IN ({teil})"):
+            j = str(r.get(jahr, "")) if jahr else ""
+            alt = stat.get(r[idc2])
+            if not alt or j > alt[0]:
+                stat[r[idc2]] = (j, r[qual])
+    erg = []
+    for o in orte:
+        v = str((stat.get(o[idc1]) or ("", ""))[1]).strip().lower()
+        kl = BW_TXT.get(v) or (int(v) if v.isdigit() and 1 <= int(v) <= 4 else 0)
+        erg.append([round(float(o[lat]), 5), round(float(o[lon]), 5), str(o.get(name, "") or ""), kl])
+    print(f"  Badegewässer (Discodata): {len(erg)} Stellen, {sum(1 for e in erg if e[3])} mit Bewertung, Beispielwerte: {list(stat.values())[:5]}")
     return erg
 
 
