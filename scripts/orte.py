@@ -12,7 +12,7 @@ socket.getaddrinfo = lambda h, p, f=0, *a, **k: _gai(h, p, socket.AF_INET, *a, *
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "content" / "orte"
 UA = "friesh-stack-portale/1.0 (+https://github.com/friesh-stack)"
-KEEP = ("cuisine", "website", "contact:website", "opening_hours", "addr:street", "addr:housenumber", "addr:city")
+KEEP = ("cuisine", "website", "contact:website", "opening_hours", "addr:street", "addr:housenumber", "addr:city", "surface", "fee", "charge", "supervised")
 GRENZE = {"bus": 8000, "shop": 6000, "garden": 4000, "ita": 3000, "gre": 2000, "asia": 3000, "ger": 3000, "food": 4000}
 
 
@@ -316,6 +316,48 @@ def top_restaurants(sp, sprachen, slug):
             ((next(k for k, x in it.items() if x is e), e) for e in kand[:10])]
 
 
+# ---------------- Badegewässer: EU-Bewertung der EEA (letzte Badesaison) ----------------
+BW_URL = "https://water.discomap.eea.europa.eu/arcgis/rest/services/BathingWater/BathingWater_Dyna_WM/MapServer/0/query"
+BW_TXT = {"excellent": 1, "good": 2, "sufficient": 3, "poor": 4}
+
+
+def badewasser(sp):
+    """Liste [lat, lon, name, klasse 1–4] der EU-Badestellen im Kartenausschnitt (1 = ausgezeichnet)."""
+    S, W, N, E = sp["bbox"]
+    erg, off = [], 0
+    while True:
+        q = urllib.parse.urlencode({"where": "1=1", "geometry": f"{W},{S},{E},{N}", "geometryType": "esriGeometryEnvelope",
+                                    "inSR": 4326, "outSR": 4326, "spatialRel": "esriSpatialRelIntersects", "outFields": "*",
+                                    "returnGeometry": "true", "f": "json", "resultOffset": off, "resultRecordCount": 1000})
+        req = urllib.request.Request(BW_URL + "?" + q, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=120) as r:
+            j = json.loads(r.read().decode("utf-8"))
+        fs = j.get("features") or []
+        if off == 0 and fs:
+            print("  Badegewässer-Felder:", {k: v for k, v in list(fs[0]["attributes"].items())[:25]})
+        for ft in fs:
+            a, g = ft.get("attributes") or {}, ft.get("geometry") or {}
+            if "y" not in g:
+                continue
+            name = next((str(v) for k, v in a.items() if v and "name" in k.lower()), "")
+            kl = 0
+            for k, v in a.items():
+                kk = k.lower()
+                if v is None or not any(x in kk for x in ("qualit", "status", "class")):
+                    continue
+                vs = str(v).strip().lower()
+                if vs in BW_TXT:
+                    kl = BW_TXT[vs]; break
+                if vs.isdigit() and 1 <= int(vs) <= 4:
+                    kl = int(vs); break
+            erg.append([round(g["y"], 5), round(g["x"], 5), name, kl])
+        if not j.get("exceededTransferLimit") or not fs:
+            break
+        off += len(fs)
+    print(f"  Badegewässer: {len(erg)} Stellen, davon {sum(1 for e in erg if e[3])} mit Bewertung")
+    return erg
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     neu = "--neu" in sys.argv
@@ -329,7 +371,15 @@ def main():
         if f.exists() and not neu:
             alt = json.loads(f.read_text(encoding="utf-8")).get("stand", "2000-01-01")
             if (datetime.date.today() - datetime.date.fromisoformat(alt)).days < 7:
-                print(f"{p['slug']}: aktuell (Stand {alt})"); continue
+                print(f"{p['slug']}: aktuell (Stand {alt})")
+                d = json.loads(f.read_text(encoding="utf-8"))
+                if "bw" not in d:
+                    try:
+                        d["bw"] = badewasser(sp)
+                        f.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+                    except Exception as e:
+                        print("  Badegewässer Fehler:", e)
+                continue
         print(f"{p['slug']}: hole Orte …")
         try:
             if sp.get("stadt"):
@@ -359,8 +409,12 @@ def main():
         if f.exists():  # Listen, die diesmal nicht geladen werden konnten (Wikidata-Zeitüberschreitung), aus der alten Datei behalten
             for k, v in (json.loads(f.read_text(encoding="utf-8")).get("top") or {}).items():
                 top.setdefault(k, v)
+        try:
+            bw = badewasser(sp)
+        except Exception as e:
+            print("  Badegewässer Fehler:", e); bw = (json.loads(f.read_text(encoding="utf-8")).get("bw") if f.exists() else None) or []
         f.write_text(json.dumps({"stand": datetime.date.today().isoformat(), "stadt": bool(sp.get("stadt")),
-                                 "quelle": "osm" if sp.get("stadt") else "wikidata", "c": erg, "top": top},
+                                 "quelle": "osm" if sp.get("stadt") else "wikidata", "c": erg, "top": top, "bw": bw},
                                 ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"{p['slug']}: " + ", ".join(f"{k} {len(v)}" for k, v in erg.items()) + f" – {f.stat().st_size // 1024} KB")
 
