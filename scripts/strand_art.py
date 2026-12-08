@@ -17,7 +17,7 @@ A={
 JS=r'''
 const SART=__A__;const saT=()=>SART[(typeof LG!=='undefined'&&SART[LG])?LG:'de']||SART.de;
 function strandArt(t){const a=saT(),n=(t.name||'').toLowerCase(),nu=(t.nudism||'').toLowerCase(),r=[];
-if(/fkk|nudist|naturis/.test(n)||nu==='yes'||nu==='designated')r.push('🌿 '+a[1]);else if(nu==='customary'||nu==='permissive'||nu==='partial')r.push(a[3]);else if(nu==='no'||/textil/.test(n))r.push(a[2]);
+if(/fkk|nudist|naturis/.test(n)||nu==='yes'||nu==='designated'||nu==='obligatory')r.push('🌿 '+a[1]);else if(nu==='customary'||nu==='permissive'||nu==='partial')r.push(a[3]);else if(nu==='no'||/textil/.test(n))r.push(a[2]);
 if(/hund|dog|hunde/.test(n)||t.dog==='yes'||t.dog==='designated')r.push('🐕 '+a[4]);
 if(/kite|surf|sportstrand/.test(n)||/kitesurf|windsurf/.test(t.sport||''))r.push('🪁 '+a[5]);
 if(t.supervised==='yes'||t.supervised==='seasonal')r.push('🛟 '+a[6]);
