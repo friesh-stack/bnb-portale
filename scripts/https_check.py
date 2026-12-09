@@ -39,5 +39,7 @@ for r in sorted(repos, key=lambda x: x["name"].lower()):
     if not ok and erzwingen:
         x = gh("PUT", f"/repos/{r['full_name']}/pages", {"cname": p["cname"], "https_enforced": True})
         st = "✅ jetzt eingeschaltet" if "_fehler" not in x else f"❌ geht noch nicht ({x['_text'][:80]})"
-    zeilen.append(f"| {p['cname']} | {r['name']} | {cert} | {st} |")
-print("| Domain | Repo | Zertifikat | Enforce HTTPS |\n|---|---|---|---|\n" + "\n".join(zeilen))
+    b = gh("GET", f"/repos/{r['full_name']}/pages/builds/latest")
+    bs = (b.get("status","–") + " " + (b.get("created_at","") or "")[:16] + (" " + str((b.get("error") or {}).get("message") or "") if (b.get("error") or {}).get("message") else ""))
+    zeilen.append(f"| {p['cname']} | {r['name']} | {cert} | {st} | {bs} |")
+print("| Domain | Repo | Zertifikat | Enforce HTTPS | Letzter Build |\n|---|---|---|---|---|\n" + "\n".join(zeilen))
