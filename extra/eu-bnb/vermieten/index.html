@@ -1191,6 +1191,9 @@ label.chk{display:flex;gap:8px;align-items:flex-start;margin:6px 0;font-weight:5
 .bleg{display:flex;gap:12px;flex-wrap:wrap;font-size:.8rem;margin-top:8px}.bleg span:before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:4px;vertical-align:-1px;background:var(--c)}
 .erw{background:linear-gradient(135deg,#eaf3f6,#fdf6e6);border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:16px}.erw h3{margin:0 0 4px;font-family:Fraunces,serif}
 
+
+/* Belegungsplan im Unterkunfts-Fenster: Breite des Fensters entscheidet über 1 oder 2 Monate nebeneinander */
+.bkwrap{container-type:inline-size;margin:6px 0}.bkwrap .bkal.two{grid-template-columns:1fr!important}@container (min-width:620px){.bkwrap .bkal.two{grid-template-columns:1fr 1fr!important}}
 /* Belegungsplan im D-Buchung-Stil */
 .bkal{display:grid;grid-template-columns:1fr;gap:18px}@media(min-width:760px){.bkal.two{grid-template-columns:1fr 1fr}}
 .bkal h5{font-family:Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--sea);font-size:1rem;margin:0 0 8px;font-weight:700}
@@ -2163,7 +2166,7 @@ function fillDetail(id){
    '<div class="facts"><span>'+esc(l.typ||"")+'</span>'+(l.qm?'<span>'+l.qm+' m²</span>':'')+'<span>bis '+l.max+' Personen</span>'+(l.zimmer?'<span>'+esc(l.zimmer)+'</span>':'')+(l.strand?'<span>🏖️ '+esc(l.strand)+'</span>':'')+(l.hund?'<span>🐕 Hunde willkommen</span>':'')+'</div>'+
    '<div class="two"><div><p>'+esc(l.kurz||"")+'</p>'+(l.feat&&l.feat.length?'<ul class="feat">'+l.feat.map(function(f){return"<li>"+esc(f)+"</li>"}).join("")+'</ul>':'')+
    '<h3>Preise pro Nacht</h3><table class="ptab"><tr><th>Saison</th><th>Zeitraum</th><th>Preis</th></tr>'+SAISONS.map(function(s){return'<tr><td><span class="dot" style="background:'+s.col+'"></span>'+s.name+'</td><td style="font-size:.82rem">'+s.zeit+'</td><td>'+(p[s.k]>0?p[s.k]+" €":"auf Anfrage")+'</td></tr>'}).join("")+(l.reinigung?'<tr><td>Endreinigung</td><td></td><td>'+l.reinigung+' €</td></tr>':'')+'</table>'+
-   (l.belegt?'<h3>Belegung</h3><div class="cal" id="dCal"></div>':'')+
+   (l.belegt?'<h3>Belegung</h3><div class="bkwrap" id="dCal"></div>':'')+
    (function(){var o=ortInfo(l.ort);return o&&o.t?'<h3>Umgebung: '+esc(o.n)+'</h3><p>'+esc(o.t)+'</p>'+(o.tags&&o.tags.length?'<div class="facts">'+o.tags.map(function(t){return"<span>"+esc(t)+"</span>"}).join("")+'</div>':''):''})()+
    '<button class="btn small ghost" onclick="showOnMap(\''+l.id+'\')">📍 Auf der Karte zeigen</button>'+
    '<p class="legal" style="font-size:.82rem;margin-top:14px"><a href="#impressum" onclick="return openInfo(\'impressum\')">Impressum</a> · <a href="#datenschutz" onclick="return openInfo(\'datenschutz\')">Datenschutz</a> · <a href="#agb" onclick="return openInfo(\'agb\')">AGB &amp; Mietbedingungen</a></p></div>'+
