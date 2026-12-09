@@ -1,74 +1,74 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "items": [
   {
-   "datum": "2026-12-08",
+   "datum": "2026-12-09",
    "bis": "2026-12-24",
    "titel": {
-    "de": "Christkindlmarkt am Marienplatz: täglich geöffnet",
-    "en": "Christkindlmarkt at Marienplatz: open daily"
+    "de": "Christkindlmarkt am Marienplatz noch bis Heiligabend",
+    "en": "Christkindlmarkt at Marienplatz open until Christmas Eve"
    },
    "text": {
-    "de": "Münchens traditioneller Weihnachtsmarkt im Herzen der Altstadt läuft noch bis zum 24. Dezember. Geöffnet ist er Montag bis Samstag von 10 bis 21 Uhr und sonntags von 10 bis 20 Uhr. Am 24. Dezember schließt er schon um 14 Uhr.",
-    "en": "Munich's traditional Christmas market in the heart of the old town runs until 24 December. It is open Monday to Saturday from 10 am to 9 pm and on Sundays from 10 am to 8 pm. On 24 December it closes at 2 pm."
+    "de": "Der traditionsreiche Christkindlmarkt rund um den Marienplatz läuft noch bis 24. Dezember. Geöffnet ist Montag bis Samstag von 10 bis 21 Uhr und sonntags von 10 bis 20 Uhr. An Heiligabend ist von 10 bis 14 Uhr geöffnet.",
+    "en": "The traditional Christkindlmarkt around Marienplatz continues until 24 December. It is open Monday to Saturday from 10 am to 9 pm and on Sundays from 10 am to 8 pm. On Christmas Eve it opens from 10 am to 2 pm."
    },
-   "quelle": "https://www.muenchen.travel/pois/maerkte-feste/christkindlmarkt-marienplatz",
-   "quelle_name": "München Tourismus (muenchen.travel)"
+   "quelle": "https://www.christkindlmarkt-muenchen.de/en/informationen/munchner-christkindlmarkt-2026-opening-hours-and-how-get-there",
+   "quelle_name": "christkindlmarkt-muenchen.de"
   },
   {
-   "datum": "2026-12-08",
+   "datum": "2026-12-13",
+   "bis": "2026-12-13",
+   "titel": {
+    "de": "Krampuslauf in der Altstadt am Sonntag",
+    "en": "Krampus run in the Old Town on Sunday"
+   },
+   "text": {
+    "de": "Am Sonntag, 13. Dezember, ziehen zwischen 15 und 17 Uhr Krampusse, Perchten und Klausen durch die Münchner Altstadt. Der Brauchtumslauf ist ein Spektakel für die ganze Familie, und niemand muss sich fürchten.",
+    "en": "On Sunday, 13 December, Krampus figures, Perchten and Klausen will parade through Munich's Old Town between 3 and 5 pm. The traditional run is a spectacle for the whole family, and nobody needs to be afraid."
+   },
+   "quelle": "https://www.christkindlmarkt-muenchen.de/en/home",
+   "quelle_name": "christkindlmarkt-muenchen.de"
+  },
+  {
+   "datum": "2026-12-24",
    "bis": "2026-12-23",
    "titel": {
     "de": "Tollwood Winterfestival auf der Theresienwiese",
     "en": "Tollwood Winter Festival at Theresienwiese"
    },
    "text": {
-    "de": "Der alternative Weihnachtsmarkt bietet einen Markt der Ideen, Bio-Gastronomie sowie Kultur und Artistik im Grand Chapiteau. Das Festival läuft noch bis zum 23. Dezember.",
-    "en": "This alternative Christmas market offers a market of ideas, organic food, and culture and acrobatics in the Grand Chapiteau. The festival runs until 23 December."
+    "de": "Der alternative Weihnachtsmarkt auf der Theresienwiese läuft noch bis 23. Dezember. Es gibt einen Markt der Ideen, Bio-Gastronomie sowie viel kostenlose Kultur und Artistik im Grand Chapiteau.",
+    "en": "The alternative Christmas market at Theresienwiese continues until 23 December. Expect a market of ideas, organic food and plenty of free culture and acrobatics in the Grand Chapiteau."
    },
    "quelle": "https://www.in-muenchen.de/veranstaltungen/wochenende-in-muenchen",
    "quelle_name": "IN München"
   },
   {
-   "datum": "2026-12-13",
-   "bis": "",
-   "titel": {
-    "de": "Krampuslauf über den Christkindlmarkt",
-    "en": "Krampus run across the Christkindlmarkt"
-   },
-   "text": {
-    "de": "Am Sonntag, 13. Dezember, zieht der traditionelle Krampuslauf über den Christkindlmarkt am Marienplatz. Ein stimmungsvoller Programmpunkt für Familien und alle, die alte Adventsbräuche erleben möchten.",
-    "en": "On Sunday, 13 December, the traditional Krampus run passes through the Christkindlmarkt at Marienplatz. It is an atmospheric event for families and anyone curious about old Advent customs."
-   },
-   "quelle": "https://www.christkindlmarkt-muenchen.de/fragen-und-antworten",
-   "quelle_name": "Christkindlmarkt München"
-  },
-  {
    "datum": "2026-12-10",
    "bis": "2026-12-15",
    "titel": {
-    "de": "S-Bahn: nächtliche Bauarbeiten auf der Stammstrecke",
-    "en": "S-Bahn: night-time construction work on the main route"
+    "de": "S-Bahn: nächtliche Einschränkungen auf der Stammstrecke",
+    "en": "S-Bahn: night-time restrictions on the Stammstrecke"
    },
    "text": {
-    "de": "In der Nacht vom 10. auf den 11. Dezember fahren zwischen Isartor und dem Ostbahnhof nur eingeschränkt S-Bahnen. Berg am Laim, Leuchtenbergring und St.-Martin-Straße werden dann nicht angefahren. In der Nacht vom 14. auf den 15. Dezember gibt es zwischen Ostbahnhof und Trudering Busersatzverkehr. Bitte vorab die Verbindung prüfen.",
-    "en": "On the night of 10 to 11 December, S-Bahn services between Isartor and Ostbahnhof are limited. Berg am Laim, Leuchtenbergring and St.-Martin-Straße stations are not served then. On the night of 14 to 15 December, replacement buses run between Ostbahnhof and Trudering. Please check your connection in advance."
+    "de": "In der Nacht von Donnerstag auf Freitag (10./11.12., 21:20 bis 5 Uhr) wegen Stellwerksarbeiten und in der Nacht von Montag auf Dienstag (14./15.12., 21:20 bis 4:40 Uhr) wegen Bauarbeiten zur 2. Stammstrecke gibt es Einschränkungen. Zwischen Ostbahnhof und Isartor sowie Ostbahnhof und Johanneskirchen fährt in der ersten Nacht ein Ersatzverkehr mit Bussen. Bitte vor später Rückfahrt die aktuelle Verbindung prüfen.",
+    "en": "There will be restrictions on the night of Thursday to Friday (10/11 Dec, 9:20 pm to 5 am) due to signalling work, and on the night of Monday to Tuesday (14/15 Dec, 9:20 pm to 4:40 am) due to construction work for the second trunk line. In the first night, replacement buses run between Ostbahnhof and Isartor and between Ostbahnhof and Johanneskirchen. Please check your connection before travelling late in the evening."
    },
-   "quelle": "https://www.s-bahn-muenchen.de/de/fahren/baustellen/s3",
-   "quelle_name": "S-Bahn München"
+   "quelle": "https://www.mvv-muenchen.de/fahrt-planen/fahrtinformationen/fahrplanaenderungen-/-stoerungen/",
+   "quelle_name": "MVV"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "2026-12-28",
+   "datum": "2026-12-09",
+   "bis": "2026-12-23",
    "titel": {
-    "de": "Märchenbazar im Olympiapark Süd",
-    "en": "Märchenbazar at Olympiapark Süd"
+    "de": "Weihnachtsmarkt am Chinesischen Turm im Englischen Garten",
+    "en": "Christmas market at the Chinese Tower in the English Garden"
    },
    "text": {
-    "de": "Der Märchenbazar im Olympiapark Süd ist noch bis zum 28. Dezember geöffnet. Es gibt freien Eintritt, Livemusik und ein Kinderprogramm. Zum Jahresende folgt eine Silvesterparty.",
-    "en": "The Märchenbazar at Olympiapark Süd is open until 28 December. Admission is free, with live music and a children's programme. A New Year's Eve party follows at the end of the year."
+    "de": "Rund um die Pagode im Englischen Garten gibt es Handwerk, Schmankerl und Turmbläser. Der Markt hat noch bis 23. Dezember jeweils von Mittwoch bis Sonntag geöffnet.",
+    "en": "Around the pagoda in the English Garden you can find crafts, regional treats and tower brass musicians. The market is open Wednesday to Sunday until 23 December."
    },
-   "quelle": "https://www.in-muenchen.de/veranstaltungen",
+   "quelle": "https://www.in-muenchen.de/veranstaltungen/wochenende-in-muenchen",
    "quelle_name": "IN München"
   }
  ]

@@ -1,30 +1,30 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "items": [
   {
    "datum": "2026-12-04",
    "bis": "2027-01-02",
    "titel": {
-    "de": "Sylter Wintermarkt in Westerland",
-    "en": "Sylt Winter Market in Westerland"
+    "de": "Sylter Wintermarkt in der Neuen Mitte Westerland",
+    "en": "Sylt Winter Market in Westerland’s Neue Mitte"
    },
    "text": {
-    "de": "In der Neuen Mitte in Westerland läuft noch bis zum 2. Januar der Sylter Wintermarkt. Es gibt Buden mit Kulinarischem und Kunsthandwerk, außerdem ein Karussell und ein beheiztes Markt-Stadl. Geöffnet ist täglich meist von 12 bis 20 Uhr. Am 24. und 31. Dezember schließt er schon um 16 Uhr.",
-    "en": "The Sylt Winter Market in Westerland's Neue Mitte runs until 2 January. It has food and craft stalls, a small carousel and a heated market lodge. It is usually open daily from 12 to 8 pm, and closes at 4 pm on 24 and 31 December."
+    "de": "Der Sylter Wintermarkt in der Neuen Mitte in Westerland hat noch bis zum 2. Januar 2027 täglich von 12 bis 20 Uhr geöffnet. Am Heiligabend und an Silvester schließt er schon um 16 Uhr. Ein Besuch lohnt sich auch bei kaltem Wetter.",
+    "en": "The Sylt Winter Market in Westerland’s Neue Mitte is open daily from 12 to 8 pm until 2 January 2027. On Christmas Eve and New Year’s Eve it closes at 4 pm. It is a pleasant stop even on chilly days."
    },
-   "quelle": "https://sylt1.tv/sylter-wintermarkt-2026-warum-er-fuer-uns-immer-der-weihnachtsmarkt-bleibt/",
-   "quelle_name": "SYLT1"
+   "quelle": "https://www.insel-sylt.de/weihnachtsmaerkte-auf-sylt/",
+   "quelle_name": "Insel Sylt Tourismus-Service"
   },
   {
    "datum": "2026-12-13",
    "bis": "",
    "titel": {
-    "de": "Fahrplanwechsel am 13. Dezember: neue Zeiten für Autozüge und Marschbahn",
+    "de": "Fahrplanwechsel am 13. Dezember: neue Zeiten bei Autozügen und Marschbahn",
     "en": "Timetable change on 13 December: new times for car trains and Marschbahn"
    },
    "text": {
-    "de": "Am Sonntag, 13. Dezember, gelten neue Fahrpläne. Der rote Sylt Shuttle und der blaue Autozug fahren dann zu geänderten Zeiten. Auf der Marschbahn soll außerdem der angekündigte Trassentausch zwischen Regionalzügen und Autozügen beginnen. Wer über die Feiertage anreist, sollte die Abfahrtszeiten vorher prüfen.",
-    "en": "New timetables apply from Sunday, 13 December. The red Sylt Shuttle and the blue car train will run at changed times. The planned slot swap between regional trains and car trains on the Marschbahn is also due to start. If you are travelling over the holidays, please check your departure times beforehand."
+    "de": "Am 13. Dezember fahren der rote Sylt Shuttle und der blaue Autozug zu neuen Zeiten. Auf der Marschbahn soll zudem der angekündigte Trassentausch zwischen Regional- und Autozügen starten. Wer an- oder abreist, sollte vorher die aktuellen Zeiten prüfen.",
+    "en": "On 13 December the red Sylt Shuttle and the blue car train switch to new departure times. The announced swap of train paths between regional and car trains on the Marschbahn is also due to begin. Please check the current times before you travel."
    },
    "quelle": "https://sylt1.tv/fahrplanwechsel-13-dezember-2026-sylt-marschbahn-autozug/",
    "quelle_name": "SYLT1"
@@ -33,43 +33,43 @@
    "datum": "2026-12-12",
    "bis": "2026-12-13",
    "titel": {
-    "de": "Adventsmärkte in Hörnum, Keitum und Westerland",
-    "en": "Advent markets in Hörnum, Keitum and Westerland"
+    "de": "Adventsmärkte am Wochenende: Hörnum, Keitum und Westerland",
+    "en": "Advent markets this weekend: Hörnum, Keitum and Westerland"
    },
    "text": {
-    "de": "Am Wochenende 12. und 13. Dezember findet der Weihnachtsmarkt in der Hörnumer Fußgängerzone statt. In Keitum gibt es an beiden Tagen den Kunsthandwerkermarkt. Am Sonntag, 13. Dezember, öffnet zusätzlich der Adventsmarkt auf dem Gelände der Asklepios Nordseeklinik in Westerland.",
-    "en": "The Christmas market in Hörnum's pedestrian zone takes place on the weekend of 12 and 13 December. Keitum hosts its craft market on both days. On Sunday, 13 December, the Advent market at the Asklepios Nordseeklinik grounds in Westerland also opens."
+    "de": "Am 12. und 13. Dezember findet der Weihnachtsmarkt in Hörnum statt, ebenso der Kunsthandwerkermarkt in Keitum. Am 13. Dezember gibt es außerdem den Adventsmarkt auf dem Gelände der Asklepios Nordseeklinik.",
+    "en": "On 12 and 13 December, Hörnum holds its Christmas market, and Keitum hosts a handicraft market. On 13 December there is also an Advent market at the Asklepios Nordseeklinik grounds."
    },
    "quelle": "https://www.sylt.de/veranstaltungen/weihnachtsmaerkte",
    "quelle_name": "Sylt Marketing (sylt.de)"
   },
   {
-   "datum": "2026-12-09",
-   "bis": "2026-12-09",
-   "titel": {
-    "de": "Wetter: Mittwoch regnerisch und windig",
-    "en": "Weather: rainy and windy on Wednesday"
-   },
-   "text": {
-    "de": "Heute ist es mit 4 bis 8 Grad und schwachem Wind noch recht ruhig. Am Mittwoch, 9. Dezember, kommen Westwind mit Böen bis etwa 50 km/h und rund 13 mm Regen in Westerland. Für Strandspaziergänge ist der Dienstag der freundlichere Tag.",
-    "en": "Today is fairly calm, with 4 to 8 degrees and light wind. On Wednesday, 9 December, expect westerly wind with gusts up to about 50 km/h and around 13 mm of rain in Westerland. A beach walk is best today, the calmer day of the week."
-   },
-   "quelle": "https://sylt1.tv/sylt-wetter-bis-donnerstag-heute-strand-mittwoch-128-mm-regen/",
-   "quelle_name": "SYLT1"
-  },
-  {
    "datum": "2026-12-12",
    "bis": "2026-12-12",
    "titel": {
-    "de": "Komödie im Alten Kursaal Westerland",
-    "en": "Comedy at the Alter Kursaal in Westerland"
+    "de": "Komödie im Alten Kursaal: „Es ist nur eine Phase, Hase“",
+    "en": "Comedy at the Alter Kursaal: „Es ist nur eine Phase, Hase“"
    },
    "text": {
-    "de": "Am Samstag, 12. Dezember, um 20 Uhr steht im Alten Kursaal am Rathausplatz die Komödie Es ist nur eine Phase, Hase auf dem Programm. Auf der Bühne stehen unter anderem Götz Otto und Katja Studt.",
-    "en": "On Saturday, 12 December, at 8 pm, the Alter Kursaal at Rathausplatz presents the comedy Es ist nur eine Phase, Hase. The cast includes Götz Otto and Katja Studt."
+    "de": "Am Samstag, 12. Dezember, steht im Alten Kursaal die Komödie „Es ist nur eine Phase, Hase“ auf dem Programm. Beginn ist um 20 Uhr am Rathausplatz in Westerland. Ein Abend für Theaterfans, wenn das Wetter nicht zum Strandspaziergang einlädt.",
+    "en": "On Saturday, 12 December, the Alter Kursaal stages the German-language comedy „Es ist nur eine Phase, Hase“. It starts at 8 pm at Rathausplatz in Westerland. A good evening option if the weather is not made for a beach walk."
    },
    "quelle": "https://syltexklusiv.com/wintermarkt-westerland-kultur-sylt-4-dezember-2026/",
-   "quelle_name": "Sylt Exklusiv"
+   "quelle_name": "SyltExklusiv"
+  },
+  {
+   "datum": "2026-12-09",
+   "bis": "2026-12-10",
+   "titel": {
+    "de": "Wetter: Mittwoch regnerisch und windig, mild für Dezember",
+    "en": "Weather: rainy and windy Wednesday, mild for December"
+   },
+   "text": {
+    "de": "Bis Donnerstag bleibt es mit 4 bis 8 Grad mild. Am Mittwoch bringt Westwind in Westerland 12,8 Millimeter Regen und Böen bis 50 km/h. Für Strandspaziergänge empfiehlt sich winddichte Kleidung, ein Besuch in den Museen oder auf dem Wintermarkt passt gut.",
+    "en": "Temperatures stay mild at 4 to 8 degrees until Thursday. On Wednesday, westerly wind brings 12.8 mm of rain and gusts up to 50 km/h to Westerland. Windproof clothing is advised for beach walks, and a museum or the winter market makes a good alternative."
+   },
+   "quelle": "https://sylt1.tv/sylt-wetter-bis-donnerstag-heute-strand-mittwoch-128-mm-regen/",
+   "quelle_name": "SYLT1"
   }
  ]
 }

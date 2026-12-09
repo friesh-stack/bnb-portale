@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "items": [
   {
-   "datum": "2026-12-08",
-   "bis": "2027-01-03",
+   "datum": "2026-12-10",
+   "bis": "2026-12-13",
    "titel": {
-    "de": "Weihnachts- und Neujahrsmarkt auf dem Kirchenplatz Warnemünde",
-    "en": "Christmas and New Year market on Warnemünde Kirchenplatz"
+    "de": "Binzer Weihnachtsmarkt „Engel, Licht & Meer“ im Kurpark",
+    "en": "Binz Christmas market „Engel, Licht & Meer“ in the Kurpark"
    },
    "text": {
-    "de": "Der kleine Markt im Ortskern von Warnemünde läuft noch bis zum 3. Januar 2027. Laut Veranstalter ist am 13. Dezember um 15.30 Uhr der Weihnachtsmann zu Gast, und Silvester gibt es ein eigenes Programm.",
-    "en": "The small market in the heart of Warnemünde continues until 3 January 2027. According to the organisers, Santa Claus visits on 13 December at 3:30 pm, and there is a separate programme on New Year's Eve."
+    "de": "Von Donnerstag bis Sonntag wird der Binzer Kurpark zum Weihnachtsmarkt. Es gibt Livemusik, Geschichten und skandinavische Spiele. Der Markt öffnet am Donnerstag um 16 Uhr und von Freitag bis Sonntag jeweils um 12 Uhr.",
+    "en": "From Thursday to Sunday, the Kurpark in Binz turns into a Christmas market. Live music, stories and Scandinavian games are on offer. It opens at 4 pm on Thursday and at noon on Friday to Sunday."
+   },
+   "quelle": "https://www.binz.m-vp.de/veranstaltungen/binzer-weihnachtsmarkt/",
+   "quelle_name": "Ostseebad Binz (Veranstaltungskalender)"
+  },
+  {
+   "datum": "2026-12-09",
+   "bis": "2027-01-03",
+   "titel": {
+    "de": "Warnemünder Weihnachtsmarkt auf dem Kirchenplatz",
+    "en": "Warnemünde Christmas market on Kirchenplatz"
+   },
+   "text": {
+    "de": "Der kleine Weihnachtsmarkt am Kirchenplatz läuft noch bis zum 3. Januar 2027. Am Sonntag, 13. Dezember, steht um 15:30 Uhr ein Nachmittag für Kinder auf dem Programm. Bitte vorab die Öffnungszeiten prüfen, es gibt einzelne Ruhetage.",
+    "en": "The small Christmas market on Kirchenplatz runs until 3 January 2027. On Sunday, 13 December, an afternoon for children starts at 3:30 pm. Please check the opening hours beforehand, as there are some rest days."
    },
    "quelle": "https://weihnachtsmarkt-warnemuende.de/",
    "quelle_name": "Weihnachtsmarkt Warnemünde"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "2026-12-22",
+   "datum": "2026-12-09",
+   "bis": "2026-12-19",
    "titel": {
-    "de": "Rostocker Weihnachtsmarkt noch bis 22. Dezember",
-    "en": "Rostock Christmas market until 22 December"
+    "de": "Mit dem Schiff von Warnemünde zum Rostocker Weihnachtsmarkt",
+    "en": "By boat from Warnemünde to the Rostock Christmas market"
    },
    "text": {
-    "de": "Der größte Weihnachtsmarkt im Norden lockt in der Rostocker Innenstadt mit Lichterglanz, Glühweinduft und Karussells. Er ist ein schöner Ausflug von Warnemünde aus und läuft bis zum 22. Dezember.",
-    "en": "The largest Christmas market in northern Germany fills Rostock's city centre with lights, mulled wine and fairground rides. It makes a nice day trip from Warnemünde and runs until 22 December."
+    "de": "Die Warnow-Personenschifffahrt bietet Fahrten von Warnemünde zum Stadthafen Rostock an. Laut Buchungsseite gibt es Termine am 9., 12., 16. und 19. Dezember, meist um 11 und 14 Uhr, an einigen Tagen auch um 16:30 Uhr.",
+    "en": "Warnow passenger boats run from Warnemünde to the Rostock city harbour. According to the booking page, trips are listed for 9, 12, 16 and 19 December, mostly at 11 am and 2 pm, on some days also at 4:30 pm."
    },
-   "quelle": "https://www.hotel-am-alten-strom.de/de/region-warnemuende/veranstaltungen-in-der-region/",
-   "quelle_name": "Hotel Am Alten Strom"
-  },
-  {
-   "datum": "2026-12-10",
-   "bis": "2026-12-13",
-   "titel": {
-    "de": "Binzer Weihnachtsmarkt Engel, Licht & Meer im Kurpark",
-    "en": "Binz Christmas market Engel, Licht & Meer in the Kurpark"
-   },
-   "text": {
-    "de": "Vom 10. bis 13. Dezember öffnet im Binzer Kurpark der Weihnachtsmarkt am dritten Adventswochenende. Angekündigt sind nordische Spezialitäten, Musik, Weihnachtsmannsprechstunde, Karussell und Kutschfahrten.",
-    "en": "From 10 to 13 December, the Binz Christmas market opens in the Kurpark on the third Advent weekend. Nordic food, music, a Santa Claus hour for children, a carousel and carriage rides are announced."
-   },
-   "quelle": "https://www.ruegen-abc.de/blog/weihnachtsmaerkte-ruegen-2026-termine-und-unsere-tipps/",
-   "quelle_name": "Rügen Blog (ruegen-abc.de)"
+   "quelle": "https://warnow-personenschifffahrt.de/shop/produktkategorie/weihnachtsmarkt/",
+   "quelle_name": "Warnow-Personenschifffahrt"
   },
   {
    "datum": "2026-12-11",
    "bis": "2026-12-13",
    "titel": {
-    "de": "Weihnachtsmärkte in Bansin und Koserow auf Usedom",
-    "en": "Christmas markets in Bansin and Koserow on Usedom"
+    "de": "Weihnachtsmarkt in Bansin auf Usedom",
+    "en": "Christmas market in Bansin on Usedom"
    },
    "text": {
-    "de": "In Bansin findet der Weihnachtsmarkt vom 11. bis 13. Dezember statt. Am 13. Dezember folgt der Markt in Koserow, der von 14 bis 20 Uhr angekündigt ist.",
-    "en": "The Christmas market in Bansin takes place from 11 to 13 December. On 13 December, the market in Koserow follows, announced for 2 pm to 8 pm."
+    "de": "Am Wochenende vom 11. bis 13. Dezember findet in Bansin ein Weihnachtsmarkt statt. Er gehört zum Winterprogramm der Kaiserbäder auf Usedom, das noch bis Ende Januar läuft.",
+    "en": "A Christmas market takes place in Bansin from 11 to 13 December. It is part of the winter programme in the Kaiserbäder on Usedom, which continues until the end of January."
    },
-   "quelle": "https://www.upstalsboom-heringsdorf.de/entdecken/events/weihnachtsmaerkte-auf-usedom/buchen",
-   "quelle_name": "Upstalsboom Hotel Heringsdorf"
+   "quelle": "https://ostseemagazin.net/de-ostsee/de-veranstaltungen/",
+   "quelle_name": "Ostseemagazin"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "2026-12-12",
+   "datum": "2026-12-12",
+   "bis": "2026-12-13",
    "titel": {
-    "de": "Rügen: Bahn-Ersatzverkehr zwischen Bergen und Sassnitz",
-    "en": "Rügen: Replacement buses between Bergen and Sassnitz"
+    "de": "Kleine Adventsmärkte auf Rügen am Wochenende",
+    "en": "Small Advent markets on Rügen this weekend"
    },
    "text": {
-    "de": "Wegen Bauarbeiten fahren auf der Linie RE9 zwischen Lietzow und Sassnitz bis zum Ende des 12. Dezember keine Züge. Zwischen Bergen auf Rügen und Sassnitz sind Busse eingesetzt, umgestiegen wird in Bergen. Bitte etwas mehr Reisezeit einplanen.",
-    "en": "Due to construction work, no RE9 trains run between Lietzow and Sassnitz until the end of 12 December. Replacement buses operate between Bergen auf Rügen and Sassnitz, with the change in Bergen. Please allow some extra travel time."
+    "de": "Am Samstag, 12. Dezember, gibt es Adventsmärkte in Gingst und beim Mönchguter Adventszauber in Thiessow. Am Sonntag, 13. Dezember, folgt der Sagarder Adventsmarkt. In Ralswiek findet am selben Wochenende ebenfalls ein Weihnachtsmarkt statt.",
+    "en": "On Saturday, 12 December, Advent markets take place in Gingst and at the Mönchguter Adventszauber in Thiessow. On Sunday, 13 December, the Sagard Advent market follows. A Christmas market is also held in Ralswiek the same weekend."
    },
-   "quelle": "https://www.odeg.de/linien-fahrplaene/fahrplanabweichungen",
-   "quelle_name": "ODEG"
+   "quelle": "https://makerbude.com/weihnachtsmarkt/ruegen",
+   "quelle_name": "Makerbude (Weihnachtsmärkte Rügen)"
   }
  ]
 }

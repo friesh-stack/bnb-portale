@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "items": [
   {
-   "datum": "2026-12-08",
-   "bis": "2026-12-09",
-   "titel": {
-    "de": "Spiekeroog: Geänderte Abfahrten wegen verlängerter Werftzeit",
-    "en": "Spiekeroog: Changed sailings due to extended shipyard stay"
-   },
-   "text": {
-    "de": "Das Frachtschiff Spiekeroog IV bleibt länger in der Werft und soll voraussichtlich am 09.12. wieder fahren. Bis dahin übernimmt die Spiekeroog I die Abfahrten. Einzelne Fahrten am 08.12. wurden auf den WattnExpress umgebucht, die Fahrkarten behalten ihre Gültigkeit.",
-    "en": "The cargo ship Spiekeroog IV is staying longer at the shipyard and is expected back in service on 9 December. Until then, Spiekeroog I covers its sailings. Some trips on 8 December were rebooked onto the WattnExpress, and tickets remain valid."
-   },
-   "quelle": "https://www.spiekeroog.de/informieren/anreise/fahrplan",
-   "quelle_name": "Nordseebad Spiekeroog"
-  },
-  {
-   "datum": "2026-12-08",
+   "datum": "2026-12-09",
    "bis": "2026-12-10",
    "titel": {
-    "de": "Anreise nach Juist: Busse statt Züge zwischen Oldenburg und Leer",
-    "en": "Getting to Juist: buses replace trains between Oldenburg and Leer"
+    "de": "Bahn-Ersatzverkehr nach Norddeich: Busse zwischen Oldenburg und Leer",
+    "en": "Rail replacement buses between Oldenburg and Leer for Norddeich ferries"
    },
    "text": {
-    "de": "Auf der Linie RE 1 fahren voraussichtlich noch bis zum 10.12. keine Züge zwischen Oldenburg Hbf und Leer. Die Deutsche Bahn setzt dort Ersatzbusse ein. Wer nach Norddeich-Mole zur Juist-Fähre reist, sollte etwas mehr Zeit einplanen.",
-    "en": "Trains on the RE 1 line are expected not to run between Oldenburg Hbf and Leer until 10 December. Deutsche Bahn is running replacement buses on that section. If you travel to Norddeich-Mole for the Juist ferry, allow some extra time."
+    "de": "Auf der Linie RE 1 fahren zwischen Oldenburg Hbf und Leer voraussichtlich noch bis zum 10. Dezember Busse statt Züge. Wer mit Bahn und Fähre nach Juist oder zu den anderen Ostfriesischen Inseln reist, sollte etwas mehr Zeit einplanen. Auf den Abschnitten Leer–Norddeich Mole und Hannover–Oldenburg fahren weiterhin Züge.",
+    "en": "Buses are expected to replace RE 1 trains between Oldenburg Hbf and Leer until 10 December. If you travel by train and ferry to Juist or the other East Frisian islands, allow some extra time. Trains still run on the Leer–Norddeich Mole and Hannover–Oldenburg sections."
    },
    "quelle": "https://www.juist.de/juisturlaub-planen/anreise/faehre",
-   "quelle_name": "Juist Tourismus"
+   "quelle_name": "Kurverwaltung Juist"
   },
   {
-   "datum": "2026-12-13",
-   "bis": "",
-   "titel": {
-    "de": "Föhr und Amrum: Neuer Fährfahrplan ab 13. Dezember",
-    "en": "Föhr and Amrum: new ferry timetable from 13 December"
-   },
-   "text": {
-    "de": "Die Wyker Dampfschiffs-Reederei ändert am 13.12. ihren Fahrplan zwischen Dagebüll, Föhr und Amrum. Einige Direktfahrten entfallen, andere legen zunächst auf Föhr an. Zwischen etwa 10:35 und 16 Uhr gibt es von Föhr keine Verbindung nach Amrum, daher lohnt ein Blick in den aktuellen Fahrplan.",
-    "en": "The Wyker Dampfschiffs-Reederei changes its timetable between Dagebüll, Föhr and Amrum on 13 December. Some direct sailings are dropped, while others call at Föhr first. There is no connection from Föhr to Amrum between roughly 10:35 and 16:00, so please check the current timetable."
-   },
-   "quelle": "https://kuestenforum.de/viewtopic.php?t=1385",
-   "quelle_name": "kuestenforum.de (Bericht nach Amrum News)"
-  },
-  {
-   "datum": "2026-12-08",
+   "datum": "2026-12-09",
    "bis": "2027-01-02",
    "titel": {
     "de": "Sylter Wintermarkt in Westerland",
     "en": "Sylt Winter Market in Westerland"
    },
    "text": {
-    "de": "Der Sylter Wintermarkt in Westerland hat täglich von 12 bis 20 Uhr geöffnet. Er läuft noch bis zum 2. Januar 2027 und bietet auch an Heiligabend nachmittags Glühwein.",
-    "en": "The Sylt Winter Market in Westerland is open daily from 12 to 8 pm. It runs until 2 January 2027 and serves mulled wine even on the afternoon of Christmas Eve."
+    "de": "Der Sylter Wintermarkt in der Neuen Mitte in Westerland hat noch bis zum 2. Januar 2027 geöffnet. Es erwarten Sie Handwerkskunst, Leckereien und winterliche Stimmung. Geöffnet ist laut Veranstalterinfo täglich ab 12 Uhr, am Wochenende zum Teil länger.",
+    "en": "The Sylt Winter Market in Westerland's Neue Mitte is open until 2 January 2027. Expect handcrafts, treats and a cosy winter atmosphere. According to the organiser, it opens daily from noon, with longer hours at weekends."
    },
-   "quelle": "https://www.moin.de/norddeutschland/nordsee/nordsee-inseln-weihnachten-silvester-ausflugsziele-oeffnungszeiten-id300897976.html",
-   "quelle_name": "moin.de"
+   "quelle": "https://www.sylt.de/veranstaltungen/weihnachtsmaerkte",
+   "quelle_name": "Sylt.de"
   },
   {
    "datum": "2026-12-12",
    "bis": "2027-01-03",
    "titel": {
-    "de": "Sylt: Indoor-Eisfläche im Saal am Kliff in Wenningstedt",
-    "en": "Sylt: indoor ice rink at Saal am Kliff in Wenningstedt"
+    "de": "Indoor-Eisfläche im Saal am Kliff in Wenningstedt",
+    "en": "Indoor ice rink at Saal am Kliff in Wenningstedt"
    },
    "text": {
-    "de": "Ab dem 12. Dezember entsteht im Saal am Kliff in Wenningstedt eine Indoor-Eisfläche aus Kunststoff. Sie ist bis zum 3. Januar 2027 täglich von 15 bis 20 Uhr geöffnet, an den Hauptfeiertagen pausiert sie.",
-    "en": "From 12 December, a synthetic indoor ice rink opens at the Saal am Kliff in Wenningstedt. It is open daily from 3 to 8 pm until 3 January 2027, with a break on the main public holidays."
+    "de": "Ab dem 12. Dezember entsteht im Saal am Kliff in Wenningstedt auf Sylt eine Indoor-Eisfläche. Sie ist bis zum 3. Januar 2027 täglich von 15 bis 20 Uhr geöffnet, an den Hauptfeiertagen ist Pause. Ein guter Tipp für Familien bei ungemütlichem Wetter.",
+    "en": "From 12 December, an indoor ice rink opens at the Saal am Kliff in Wenningstedt on Sylt. It runs daily from 3 to 8 pm until 3 January 2027, with a break on the main public holidays. A good idea for families on a rainy day."
    },
    "quelle": "https://www.moin.de/norddeutschland/nordsee/nordsee-inseln-weihnachten-silvester-ausflugsziele-oeffnungszeiten-id300897976.html",
    "quelle_name": "moin.de"
+  },
+  {
+   "datum": "2026-12-13",
+   "bis": "2026-12-13",
+   "titel": {
+    "de": "Kleiner Weihnachtsmarkt in Wyk auf Föhr",
+    "en": "Small Christmas market in Wyk on Föhr"
+   },
+   "text": {
+    "de": "Am 13. Dezember laden Insel-Aussteller in Wyk von 14 bis 17 Uhr zu einem kleinen Weihnachtsmarkt im Kohharder Weg 20 und 20a ein. Draußen gibt es Punsch, Grillwurst und Weihnachtsbäume zu kaufen.",
+    "en": "On 13 December, local exhibitors host a small Christmas market in Wyk from 2 to 5 pm at Kohharder Weg 20 and 20a. Outside you can find punch, grilled sausages and Christmas trees for sale."
+   },
+   "quelle": "https://www.moin.de/norddeutschland/nordsee/weihnachtsmaerkte-foehr-amrum-pellworm-faehre-id300897099.html",
+   "quelle_name": "moin.de"
+  },
+  {
+   "datum": "2026-12-13",
+   "bis": "",
+   "titel": {
+    "de": "Neuer Fährfahrplan für Föhr und Amrum ab 13. Dezember",
+    "en": "New ferry timetable for Föhr and Amrum from 13 December"
+   },
+   "text": {
+    "de": "Mit dem Fahrplanwechsel am 13. Dezember ändern sich die Verbindungen der W.D.R. zwischen Dagebüll, Föhr und Amrum. Einige Direktfähren entfallen, andere legen zuerst auf Föhr an. Tagsüber gibt es zudem eine längere Lücke bei den Abfahrten von Dagebüll nach Amrum, daher lohnt ein Blick in den Fahrplan.",
+    "en": "The W.D.R. ferry timetable between Dagebüll, Föhr and Amrum changes on 13 December. Some direct sailings are dropped, and others call at Föhr first. There is also a longer midday gap in departures from Dagebüll to Amrum, so check the timetable before you travel."
+   },
+   "quelle": "https://www.amrum-news.de/2026/11/27/weniger-direktfaehren-laengere-ueberfahrten/",
+   "quelle_name": "Amrum News"
   }
  ]
 }

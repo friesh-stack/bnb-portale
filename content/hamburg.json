@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "items": [
   {
-   "datum": "2026-12-13",
-   "bis": "",
-   "titel": {
-    "de": "Fahrplanwechsel am 13. Dezember: neue ICE-Sprinter, S1 mit Änderungen",
-    "en": "Timetable change on 13 December: new ICE Sprinters, changes on the S1"
-   },
-   "text": {
-    "de": "Zum Fahrplanwechsel am Sonntag, 13. Dezember, starten ab Hamburg neue ICE-Sprinter nach München, die rund 20 Minuten schneller sind. Auf der S1 zwischen Hasselbrook und Poppenbüttel fährt die Bahn morgens und nachmittags nur noch alle zehn Minuten. Wer nach Poppenbüttel will, steigt in Ohlsdorf um. Der Flughafen bleibt aus der Innenstadt weiter ohne Umstieg erreichbar.",
-    "en": "With the timetable change on Sunday, 13 December, new ICE Sprinter trains from Hamburg to Munich start running, about 20 minutes faster than before. On the S1 between Hasselbrook and Poppenbüttel, trains run every ten minutes in the morning and afternoon. If you are going to Poppenbüttel, change trains at Ohlsdorf. The airport can still be reached from the city centre without changing."
-   },
-   "quelle": "https://www.boerse.de/nachrichten/Vor-dem-Fahrplanwechsel-das-aendert-sich-fuer-die-Hamburger/38758711",
-   "quelle_name": "boerse.de (dpa-AFX)"
-  },
-  {
-   "datum": "2026-12-08",
+   "datum": "2026-12-09",
    "bis": "2026-12-23",
    "titel": {
-    "de": "Weihnachtsmärkte: Rathausmarkt und viele weitere noch geöffnet",
-    "en": "Christmas markets: Rathausmarkt and many others still open"
+    "de": "Historischer Weihnachtsmarkt am Rathausmarkt",
+    "en": "Historic Christmas Market at Rathausmarkt"
    },
    "text": {
-    "de": "Der Historische Weihnachtsmarkt am Rathausmarkt hat noch bis zum 23. Dezember geöffnet, ebenso der Weiße Zauber am Jungfernstieg und der Winter Pride in St. Georg. Länger bleiben einige Märkte offen: Harburg bis 28. Dezember, die HafenCity bis 30. Dezember und der Wandsbeker Winterzauber bis 1. Januar.",
-    "en": "The Historic Christmas Market at the Rathausmarkt is open until 23 December, as are the Weißer Zauber at Jungfernstieg and Winter Pride in St. Georg. Some markets stay open longer: Harburg until 28 December, HafenCity until 30 December and the Wandsbeker Winterzauber until 1 January."
+    "de": "Der Weihnachtsmarkt vor dem Rathaus ist noch bis zum 23. Dezember geöffnet. Laut Reisemagazin ist er täglich von 11 bis 21 Uhr offen, ein schöner Programmpunkt für den Nachmittag oder Abend in der Innenstadt.",
+    "en": "The Christmas market in front of City Hall is open until 23 December. According to a travel magazine, it runs daily from 11 am to 9 pm, which makes it a nice stop for an afternoon or evening in the city centre."
    },
-   "quelle": "https://hamburg.t-online.de/region/hamburg/id_100987186/hamburg-weihnachtsmarkt-2026-alle-termine-und-winter-maerkte-im-ueberblick.html",
-   "quelle_name": "t-online Hamburg"
+   "quelle": "https://www.dertour.de/reisemagazin/weihnachtsmaerkte-hamburg",
+   "quelle_name": "DERTOUR Reisemagazin"
   },
   {
-   "datum": "2026-12-12",
-   "bis": "2026-12-12",
+   "datum": "2026-12-09",
+   "bis": "2026-12-23",
    "titel": {
-    "de": "Flohdom auf der Trabrennbahn Bahrenfeld",
-    "en": "Flohdom flea market at Trabrennbahn Bahrenfeld"
+    "de": "Märchenschiffe am Jungfernstieg",
+    "en": "Fairytale Ships at Jungfernstieg"
    },
    "text": {
-    "de": "Am Samstag, 12. Dezember, findet auf der Trabrennbahn Bahrenfeld der Flohmarkt Flohdom statt. Die Einträge im Veranstaltungskalender nennen 6 Uhr als Beginn. Wer stöbern möchte, sollte sich also früh auf den Weg machen.",
-    "en": "The Flohdom flea market takes place at the Trabrennbahn Bahrenfeld on Saturday, 12 December. The events calendar lists a 6 am start. If you like to browse, plan to head there early."
+    "de": "In der Adventszeit liegen die Märchenschiffe am Jungfernstieg und machen den Nachmittag für Kinder zum kleinen Abenteuer. Sie sind noch bis zum 23. Dezember da.",
+    "en": "During Advent the fairytale ships are moored at Jungfernstieg and turn an afternoon into a little adventure for children. They stay until 23 December."
    },
-   "quelle": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/",
-   "quelle_name": "Hamburg Tourismus"
+   "quelle": "https://hamburgtourist.info/hamburg-im-winter/",
+   "quelle_name": "Hamburg Tourist Info"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "2027-01-10",
+   "datum": "2026-12-09",
+   "bis": "2026-12-30",
    "titel": {
-    "de": "MK&G: Fotoausstellung Fürsorge von Sara Sallam",
-    "en": "MK&G: Sara Sallam photography exhibition on care"
+    "de": "Weihnachtsmärkte, die über die Feiertage geöffnet bleiben",
+    "en": "Christmas markets open beyond the holidays"
    },
    "text": {
-    "de": "Das Museum für Kunst und Gewerbe zeigt noch bis zum 10. Januar 2027 die Fotoausstellung Fürsorge von Sara Sallam. Geöffnet ist dienstags bis sonntags von 10 bis 18 Uhr, donnerstags bis 21 Uhr. Das reguläre Ticket kostet 14 Euro.",
-    "en": "The Museum für Kunst und Gewerbe (MK&G) is showing the photography exhibition Fürsorge by Sara Sallam until 10 January 2027. It is open Tuesday to Sunday from 10 am to 6 pm, and until 9 pm on Thursdays. A regular ticket costs 14 euros."
+    "de": "Einige Märkte öffnen auch nach Weihnachten noch. Der Harburger Weihnachtsmarkt läuft bis 28. Dezember. Bergedorf, Barmbek, Osterstraße, Eppendorf und HafenCity haben bis 30. Dezember geöffnet.",
+    "en": "Several markets stay open after Christmas. The Harburg market runs until 28 December. Bergedorf, Barmbek, Osterstraße, Eppendorf and HafenCity are open until 30 December."
    },
-   "quelle": "https://hamburg.mitvergnuegen.com/2026/ausstellungen-hamburg-2026/",
-   "quelle_name": "Mitvergnügen Hamburg"
+   "quelle": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
+   "quelle_name": "hamburg.de"
   },
   {
-   "datum": "2026-12-08",
+   "datum": "2026-12-09",
    "bis": "2026-12-31",
    "titel": {
-    "de": "S3/S5 Stade–Neugraben: abends Bauarbeiten",
-    "en": "S3/S5 Stade–Neugraben: evening construction work"
+    "de": "S3 und S5 zwischen Stade und Neugraben: Abendliche Bauarbeiten",
+    "en": "S3 and S5 between Stade and Neugraben: evening track works"
    },
    "text": {
-    "de": "Wegen Gleisbauarbeiten kommt es auf der Strecke Stade–Neugraben bis Ende Dezember abends vereinzelt zu Fahrplanänderungen und Ausfällen. Wer abends in Richtung Stade unterwegs ist, prüft vorher die aktuellen Fahrplanabweichungen des HVV.",
-    "en": "Due to track works, there are occasional evening timetable changes and cancellations between Stade and Neugraben until the end of December. If you are travelling towards Stade in the evening, check the current HVV service disruptions beforehand."
+    "de": "Wegen Gleisbauarbeiten kann es auf der Strecke zwischen Stade und Neugraben abends vereinzelt zu geänderten Fahrzeiten und Ausfällen kommen. Das gilt noch bis zum 31. Dezember. Wer abends Richtung Stade unterwegs ist, sollte vorher die Verbindung prüfen.",
+    "en": "Track works between Stade and Neugraben can cause occasional timetable changes and cancellations in the evening. This applies until 31 December. If you are travelling towards Stade in the evening, check your connection beforehand."
    },
    "quelle": "https://www.hamburg.de/verkehr/hvv/fahrplanabweichungen-409300",
-   "quelle_name": "hamburg.de"
+   "quelle_name": "hamburg.de (hvv Fahrplanabweichungen)"
+  },
+  {
+   "datum": "2026-12-09",
+   "bis": "",
+   "titel": {
+    "de": "Der Teufel trägt Prada – Das Musical in der Neuen Flora",
+    "en": "The Devil Wears Prada – The Musical at Neue Flora"
+   },
+   "text": {
+    "de": "Seit Dezember steht das Musical Der Teufel trägt Prada im Theater Neue Flora auf dem Programm. Es steht in der Liste der Veranstaltungshighlights von Hamburg Tourismus. Spieltermine und Tickets finden Sie beim Veranstalter.",
+    "en": "The musical The Devil Wears Prada is on the programme at Theater Neue Flora from December. It is listed among the event highlights of Hamburg Tourismus. Please check show dates and tickets with the organiser."
+   },
+   "quelle": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/jahreshighlights-in-hamburg/",
+   "quelle_name": "Hamburg Tourismus"
   }
  ]
 }
