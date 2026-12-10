@@ -1,0 +1,27 @@
+name: Domain auf GitHub Pages richten
+
+on:
+  workflow_dispatch:
+    inputs:
+      domain:
+        description: "Domain, z. B. eu-b2r.com"
+        required: true
+      modus:
+        description: "probelauf oder anwenden"
+        type: choice
+        options: [probelauf, anwenden]
+        default: probelauf
+
+jobs:
+  dns:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: All-Inkl DNS
+        env:
+          KAS_LOGIN: ${{ secrets.KAS_LOGIN }}
+          KAS_PASSWORT: ${{ secrets.KAS_PASSWORT }}
+        run: python scripts/domain_dns.py ${{ inputs.domain }} ${{ inputs.modus == 'anwenden' && '--anwenden' || '' }} | tee -a "$GITHUB_STEP_SUMMARY"
