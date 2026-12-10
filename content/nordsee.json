@@ -1,44 +1,58 @@
 {
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "items": [
   {
-   "datum": "2026-12-09",
-   "bis": "2026-12-10",
+   "datum": "2026-12-13",
+   "bis": "",
    "titel": {
-    "de": "Bahn-Ersatzverkehr nach Norddeich: Busse zwischen Oldenburg und Leer",
-    "en": "Rail replacement buses between Oldenburg and Leer for Norddeich ferries"
+    "de": "Neuer Fahrplan der Föhr-Amrum-Fähren ab 13. Dezember",
+    "en": "New Föhr–Amrum ferry timetable from 13 December"
    },
    "text": {
-    "de": "Auf der Linie RE 1 fahren zwischen Oldenburg Hbf und Leer voraussichtlich noch bis zum 10. Dezember Busse statt Züge. Wer mit Bahn und Fähre nach Juist oder zu den anderen Ostfriesischen Inseln reist, sollte etwas mehr Zeit einplanen. Auf den Abschnitten Leer–Norddeich Mole und Hannover–Oldenburg fahren weiterhin Züge.",
-    "en": "Buses are expected to replace RE 1 trains between Oldenburg Hbf and Leer until 10 December. If you travel by train and ferry to Juist or the other East Frisian islands, allow some extra time. Trains still run on the Leer–Norddeich Mole and Hannover–Oldenburg sections."
+    "de": "Die Wyker Dampfschiffs-Reederei stellt am 13. Dezember 2026 ihren Fahrplan zwischen Dagebüll, Föhr und Amrum um. Einige Direktfahrten entfallen, andere legen zuerst auf Föhr an, und zwischen 10.35 und 16 Uhr fährt ab Föhr keine Fähre nach Amrum. Bitte prüfen Sie vor der Reise Ihre Abfahrtszeit.",
+    "en": "On 13 December 2026 the Wyker Dampfschiffs-Reederei changes its timetable between Dagebüll, Föhr and Amrum. Some direct sailings are dropped and others call at Föhr first. From Föhr there is no ferry to Amrum between 10:35 and 16:00. Please check your departure time before you travel."
    },
-   "quelle": "https://www.juist.de/juisturlaub-planen/anreise/faehre",
-   "quelle_name": "Kurverwaltung Juist"
+   "quelle": "https://kuestenforum.de/viewtopic.php?p=2961",
+   "quelle_name": "Küstenforum (mit Verweis auf amrum-news.de)"
   },
   {
-   "datum": "2026-12-09",
+   "datum": "2026-12-13",
+   "bis": "",
+   "titel": {
+    "de": "Bahn-Fahrplanwechsel am 13. Dezember",
+    "en": "Rail timetable change on 13 December"
+   },
+   "text": {
+    "de": "Am 13. Dezember 2026 tritt der neue Bahn-Fahrplan in Kraft. Auf einigen Strecken Richtung Nordsee ändern sich Fahrzeiten und Verbindungen, teils mit längeren Reisezeiten. Wer mit dem Zug zur Fähre anreist, sollte die Verbindung vorab prüfen.",
+    "en": "The new rail timetable takes effect on 13 December 2026. On some routes towards the North Sea, times and connections change, in part with longer journeys. If you travel by train to the ferry, check your connection in advance."
+   },
+   "quelle": "https://www.moin.de/norddeutschland/nordsee/nordsee-ostsee-deutsche-bahn-fahrplan-sperrung-news-id300894288.html",
+   "quelle_name": "moin.de"
+  },
+  {
+   "datum": "2026-12-11",
+   "bis": "2026-12-20",
+   "titel": {
+    "de": "Kleiner Winterzauber auf dem Juister Kurplatz",
+    "en": "Little Winter Magic on the Juist Kurplatz"
+   },
+   "text": {
+    "de": "Vom 11. bis 20. Dezember 2026 gibt es auf dem Kurplatz in Juist einen kleinen Weihnachtsmarkt mit Winterzauber-Konzerten. Am 13. Dezember spielt Andy Siefkes, am 18. Dezember Helge Plavenieks.",
+    "en": "From 11 to 20 December 2026 the Kurplatz in Juist hosts a small Christmas market with Winterzauber concerts. Andy Siefkes plays on 13 December and Helge Plavenieks on 18 December."
+   },
+   "quelle": "https://www.unowli.app/weihnachtsmaerkte/norden",
+   "quelle_name": "unowli"
+  },
+  {
+   "datum": "2026-12-04",
    "bis": "2027-01-02",
    "titel": {
     "de": "Sylter Wintermarkt in Westerland",
     "en": "Sylt Winter Market in Westerland"
    },
    "text": {
-    "de": "Der Sylter Wintermarkt in der Neuen Mitte in Westerland hat noch bis zum 2. Januar 2027 geöffnet. Es erwarten Sie Handwerkskunst, Leckereien und winterliche Stimmung. Geöffnet ist laut Veranstalterinfo täglich ab 12 Uhr, am Wochenende zum Teil länger.",
-    "en": "The Sylt Winter Market in Westerland's Neue Mitte is open until 2 January 2027. Expect handcrafts, treats and a cosy winter atmosphere. According to the organiser, it opens daily from noon, with longer hours at weekends."
-   },
-   "quelle": "https://www.sylt.de/veranstaltungen/weihnachtsmaerkte",
-   "quelle_name": "Sylt.de"
-  },
-  {
-   "datum": "2026-12-12",
-   "bis": "2027-01-03",
-   "titel": {
-    "de": "Indoor-Eisfläche im Saal am Kliff in Wenningstedt",
-    "en": "Indoor ice rink at Saal am Kliff in Wenningstedt"
-   },
-   "text": {
-    "de": "Ab dem 12. Dezember entsteht im Saal am Kliff in Wenningstedt auf Sylt eine Indoor-Eisfläche. Sie ist bis zum 3. Januar 2027 täglich von 15 bis 20 Uhr geöffnet, an den Hauptfeiertagen ist Pause. Ein guter Tipp für Familien bei ungemütlichem Wetter.",
-    "en": "From 12 December, an indoor ice rink opens at the Saal am Kliff in Wenningstedt on Sylt. It runs daily from 3 to 8 pm until 3 January 2027, with a break on the main public holidays. A good idea for families on a rainy day."
+    "de": "Der Sylter Wintermarkt in Westerland ist noch bis zum 2. Januar 2027 täglich von 12 bis 20 Uhr geöffnet. Selbst an Heiligabend gibt es nachmittags Glühwein. Ein Bummel bietet sich auch an kühlen Dezembertagen an.",
+    "en": "The Sylt Winter Market in Westerland stays open daily from 12:00 to 20:00 until 2 January 2027. Even on Christmas Eve, mulled wine is served in the afternoon. It makes a nice stroll on a chilly December day."
    },
    "quelle": "https://www.moin.de/norddeutschland/nordsee/nordsee-inseln-weihnachten-silvester-ausflugsziele-oeffnungszeiten-id300897976.html",
    "quelle_name": "moin.de"
@@ -47,29 +61,15 @@
    "datum": "2026-12-13",
    "bis": "2026-12-13",
    "titel": {
-    "de": "Kleiner Weihnachtsmarkt in Wyk auf Föhr",
-    "en": "Small Christmas market in Wyk on Föhr"
+    "de": "Norderney: Plattdeutsche Weihnachtsgeschichten bei Ostfriesentee",
+    "en": "Norderney: Low German Christmas stories with East Frisian tea"
    },
    "text": {
-    "de": "Am 13. Dezember laden Insel-Aussteller in Wyk von 14 bis 17 Uhr zu einem kleinen Weihnachtsmarkt im Kohharder Weg 20 und 20a ein. Draußen gibt es Punsch, Grillwurst und Weihnachtsbäume zu kaufen.",
-    "en": "On 13 December, local exhibitors host a small Christmas market in Wyk from 2 to 5 pm at Kohharder Weg 20 and 20a. Outside you can find punch, grilled sausages and Christmas trees for sale."
+    "de": "Am Sonntag, 13. Dezember 2026, laden der Heimatverein ab 15.30 Uhr ins Teehuus an der Weststrandstraße 1 ein. Es gibt plattdeutsche Weihnachtsgeschichten bei Ostfriesentee, der Eintritt kostet 10 Euro. Das bade:haus ist noch bis zum 25. Dezember geschlossen.",
+    "en": "On Sunday, 13 December 2026, the local heritage society welcomes guests from 3:30 pm to its Teehuus at Weststrandstraße 1. Low German Christmas stories are told over East Frisian tea, and admission is 10 euros. Please note that the bade:haus remains closed until 25 December."
    },
-   "quelle": "https://www.moin.de/norddeutschland/nordsee/weihnachtsmaerkte-foehr-amrum-pellworm-faehre-id300897099.html",
-   "quelle_name": "moin.de"
-  },
-  {
-   "datum": "2026-12-13",
-   "bis": "",
-   "titel": {
-    "de": "Neuer Fährfahrplan für Föhr und Amrum ab 13. Dezember",
-    "en": "New ferry timetable for Föhr and Amrum from 13 December"
-   },
-   "text": {
-    "de": "Mit dem Fahrplanwechsel am 13. Dezember ändern sich die Verbindungen der W.D.R. zwischen Dagebüll, Föhr und Amrum. Einige Direktfähren entfallen, andere legen zuerst auf Föhr an. Tagsüber gibt es zudem eine längere Lücke bei den Abfahrten von Dagebüll nach Amrum, daher lohnt ein Blick in den Fahrplan.",
-    "en": "The W.D.R. ferry timetable between Dagebüll, Föhr and Amrum changes on 13 December. Some direct sailings are dropped, and others call at Föhr first. There is also a longer midday gap in departures from Dagebüll to Amrum, so check the timetable before you travel."
-   },
-   "quelle": "https://www.amrum-news.de/2026/11/27/weniger-direktfaehren-laengere-ueberfahrten/",
-   "quelle_name": "Amrum News"
+   "quelle": "https://www.norderney.org/dezember/",
+   "quelle_name": "Norderney.org"
   }
  ]
 }

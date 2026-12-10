@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "items": [
   {
-   "datum": "2026-12-09",
-   "bis": "2026-12-23",
+   "datum": "2026-12-10",
+   "bis": "2027-01-10",
    "titel": {
-    "de": "Historischer Weihnachtsmarkt am Rathausmarkt",
-    "en": "Historic Christmas Market at Rathausmarkt"
+    "de": "Christmas Garden im Loki-Schmidt-Garten",
+    "en": "Christmas Garden at Loki-Schmidt-Garten"
    },
    "text": {
-    "de": "Der Weihnachtsmarkt vor dem Rathaus ist noch bis zum 23. Dezember geöffnet. Laut Reisemagazin ist er täglich von 11 bis 21 Uhr offen, ein schöner Programmpunkt für den Nachmittag oder Abend in der Innenstadt.",
-    "en": "The Christmas market in front of City Hall is open until 23 December. According to a travel magazine, it runs daily from 11 am to 9 pm, which makes it a nice stop for an afternoon or evening in the city centre."
+    "de": "Im Botanischen Garten in Klein Flottbek führt ein Lichterrundweg durch den winterlichen Garten. Geöffnet ist ab 16:30 Uhr, sonntags bis donnerstags bis 21:30 Uhr, freitags und samstags bis 22 Uhr. Am 24. und 31. Dezember bleibt der Garten geschlossen.",
+    "en": "A illuminated trail leads through the Botanical Garden in Klein Flottbek. It opens at 4:30 p.m. and closes at 9:30 p.m. Sunday to Thursday and at 10 p.m. on Friday and Saturday. The garden is closed on 24 and 31 December."
    },
-   "quelle": "https://www.dertour.de/reisemagazin/weihnachtsmaerkte-hamburg",
-   "quelle_name": "DERTOUR Reisemagazin"
+   "quelle": "https://www.hamburg.com/visitors/holidays/christmas/christmas-garden-999584",
+   "quelle_name": "hamburg.com"
   },
   {
-   "datum": "2026-12-09",
-   "bis": "2026-12-23",
-   "titel": {
-    "de": "Märchenschiffe am Jungfernstieg",
-    "en": "Fairytale Ships at Jungfernstieg"
-   },
-   "text": {
-    "de": "In der Adventszeit liegen die Märchenschiffe am Jungfernstieg und machen den Nachmittag für Kinder zum kleinen Abenteuer. Sie sind noch bis zum 23. Dezember da.",
-    "en": "During Advent the fairytale ships are moored at Jungfernstieg and turn an afternoon into a little adventure for children. They stay until 23 December."
-   },
-   "quelle": "https://hamburgtourist.info/hamburg-im-winter/",
-   "quelle_name": "Hamburg Tourist Info"
-  },
-  {
-   "datum": "2026-12-09",
+   "datum": "2026-12-10",
    "bis": "2026-12-30",
    "titel": {
-    "de": "Weihnachtsmärkte, die über die Feiertage geöffnet bleiben",
-    "en": "Christmas markets open beyond the holidays"
+    "de": "Weihnachtsmärkte öffnen auch noch nach den Feiertagen",
+    "en": "Christmas markets stay open after the holidays"
    },
    "text": {
-    "de": "Einige Märkte öffnen auch nach Weihnachten noch. Der Harburger Weihnachtsmarkt läuft bis 28. Dezember. Bergedorf, Barmbek, Osterstraße, Eppendorf und HafenCity haben bis 30. Dezember geöffnet.",
-    "en": "Several markets stay open after Christmas. The Harburg market runs until 28 December. Bergedorf, Barmbek, Osterstraße, Eppendorf and HafenCity are open until 30 December."
+    "de": "Mehr als 20 Weihnachtsmärkte sind in Hamburg aktuell geöffnet. Einige davon laufen länger als bis Weihnachten: Der Markt in Harburg läuft bis 28. Dezember, die Märkte in der HafenCity, in Barmbek, Eppendorf, an der Osterstraße und in Bergedorf bis 30. Dezember.",
+    "en": "More than 20 Christmas markets are open in Hamburg right now. Some run beyond Christmas: Harburg until 28 December, and the markets in HafenCity, Barmbek, Eppendorf, Osterstraße and Bergedorf until 30 December."
    },
    "quelle": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
    "quelle_name": "hamburg.de"
   },
   {
-   "datum": "2026-12-09",
-   "bis": "2026-12-31",
+   "datum": "2026-12-10",
+   "bis": "2026-12-12",
    "titel": {
-    "de": "S3 und S5 zwischen Stade und Neugraben: Abendliche Bauarbeiten",
-    "en": "S3 and S5 between Stade and Neugraben: evening track works"
+    "de": "S-Bahn: Sperrung zwischen Berliner Tor und Barmbek",
+    "en": "S-Bahn: closure between Berliner Tor and Barmbek"
    },
    "text": {
-    "de": "Wegen Gleisbauarbeiten kann es auf der Strecke zwischen Stade und Neugraben abends vereinzelt zu geänderten Fahrzeiten und Ausfällen kommen. Das gilt noch bis zum 31. Dezember. Wer abends Richtung Stade unterwegs ist, sollte vorher die Verbindung prüfen.",
-    "en": "Track works between Stade and Neugraben can cause occasional timetable changes and cancellations in the evening. This applies until 31 December. If you are travelling towards Stade in the evening, check your connection beforehand."
+    "de": "Wegen Brückenbauarbeiten fährt die S-Bahn laut hvv-Fahrplanabweichungen derzeit nicht zwischen Berliner Tor und Barmbek. Die Einschränkung gilt bis Samstag, 12. Dezember, 23:59 Uhr. Bitte vor der Fahrt die aktuelle Auskunft prüfen.",
+    "en": "Due to bridge works, the hvv timetable notices list no S-Bahn service between Berliner Tor and Barmbek. The restriction lasts until Saturday, 12 December, 23:59. Please check the live journey planner before you travel."
    },
    "quelle": "https://www.hamburg.de/verkehr/hvv/fahrplanabweichungen-409300",
-   "quelle_name": "hamburg.de (hvv Fahrplanabweichungen)"
+   "quelle_name": "hamburg.de"
   },
   {
-   "datum": "2026-12-09",
-   "bis": "",
+   "datum": "2026-12-11",
+   "bis": "2026-12-13",
    "titel": {
-    "de": "Der Teufel trägt Prada – Das Musical in der Neuen Flora",
-    "en": "The Devil Wears Prada – The Musical at Neue Flora"
+    "de": "Deichtorhallen: Führungen zur Ausstellung von Hito Steyerl",
+    "en": "Deichtorhallen: tours of the Hito Steyerl exhibition"
    },
    "text": {
-    "de": "Seit Dezember steht das Musical Der Teufel trägt Prada im Theater Neue Flora auf dem Programm. Es steht in der Liste der Veranstaltungshighlights von Hamburg Tourismus. Spieltermine und Tickets finden Sie beim Veranstalter.",
-    "en": "The musical The Devil Wears Prada is on the programme at Theater Neue Flora from December. It is listed among the event highlights of Hamburg Tourismus. Please check show dates and tickets with the organiser."
+    "de": "In der Halle für aktuelle Kunst gibt es am Freitag, 11. Dezember, um 16 Uhr eine Kuratorinnenführung. Am Samstag, 12. Dezember, eröffnet dort das Kunstlabor #31, am Sonntag um 11:30 Uhr folgt eine Familienführung.",
+    "en": "At the Halle für aktuelle Kunst, a curator-led tour takes place on Friday, 11 December, at 4 p.m. The Kunstlabor #31 opens there on Saturday, 12 December, and a family tour follows on Sunday at 11:30 a.m."
    },
-   "quelle": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/jahreshighlights-in-hamburg/",
-   "quelle_name": "Hamburg Tourismus"
+   "quelle": "https://www.deichtorhallen.de/de/kalender",
+   "quelle_name": "Deichtorhallen Hamburg"
+  },
+  {
+   "datum": "2026-12-10",
+   "bis": "",
+   "titel": {
+    "de": "Wetter: mild und nass, zum Wochenende glatte Stellen",
+    "en": "Weather: mild and wet, slippery spots by the weekend"
+   },
+   "text": {
+    "de": "Für Hamburg meldet der Wetterdienst wechselhaftes Wetter mit Regen und Höchstwerten von etwa vier bis sechs Grad. Gegen Ende der Woche kann es örtlich durch Schneematsch glatt werden. Wetterfeste Schuhe und etwas mehr Zeit für Wege einplanen.",
+    "en": "The weather service reports changeable conditions for Hamburg, with rain and highs of around 4 to 6 degrees. Towards the end of the week, slush may make some spots slippery. Pack waterproof shoes and allow extra time for getting around."
+   },
+   "quelle": "https://nordkurier.de/regional/mecklenburg-vorpommern/winterlicher-wetterumschwung-bringt-glaettegefahr-5071846",
+   "quelle_name": "Nordkurier"
   }
  ]
 }

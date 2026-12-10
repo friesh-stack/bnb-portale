@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "items": [
   {
    "datum": "2026-12-10",
    "bis": "2026-12-13",
    "titel": {
-    "de": "Binzer Weihnachtsmarkt „Engel, Licht & Meer“ im Kurpark",
-    "en": "Binz Christmas market „Engel, Licht & Meer“ in the Kurpark"
+    "de": "Binzer Weihnachtsmarkt im Kurpark",
+    "en": "Binz Christmas market in the Kurpark"
    },
    "text": {
-    "de": "Von Donnerstag bis Sonntag wird der Binzer Kurpark zum Weihnachtsmarkt. Es gibt Livemusik, Geschichten und skandinavische Spiele. Der Markt öffnet am Donnerstag um 16 Uhr und von Freitag bis Sonntag jeweils um 12 Uhr.",
-    "en": "From Thursday to Sunday, the Kurpark in Binz turns into a Christmas market. Live music, stories and Scandinavian games are on offer. It opens at 4 pm on Thursday and at noon on Friday to Sunday."
+    "de": "Unter dem Motto „Engel, Licht & Meer“ findet im Kurpark von Binz noch bis Sonntag der Weihnachtsmarkt statt. Es gibt nordische Spezialitäten, Musik und Geschichten an der Feuerschale. Zu den Öffnungszeiten lohnt ein Blick ins Programm vor Ort.",
+    "en": "The Binz Christmas market, themed Engel, Licht & Meer (Angels, Light & Sea), runs in the Kurpark until Sunday. Expect Nordic specialties, music and stories around the fire bowl. Please check the programme on site for opening hours."
    },
-   "quelle": "https://www.binz.m-vp.de/veranstaltungen/binzer-weihnachtsmarkt/",
-   "quelle_name": "Ostseebad Binz (Veranstaltungskalender)"
-  },
-  {
-   "datum": "2026-12-09",
-   "bis": "2027-01-03",
-   "titel": {
-    "de": "Warnemünder Weihnachtsmarkt auf dem Kirchenplatz",
-    "en": "Warnemünde Christmas market on Kirchenplatz"
-   },
-   "text": {
-    "de": "Der kleine Weihnachtsmarkt am Kirchenplatz läuft noch bis zum 3. Januar 2027. Am Sonntag, 13. Dezember, steht um 15:30 Uhr ein Nachmittag für Kinder auf dem Programm. Bitte vorab die Öffnungszeiten prüfen, es gibt einzelne Ruhetage.",
-    "en": "The small Christmas market on Kirchenplatz runs until 3 January 2027. On Sunday, 13 December, an afternoon for children starts at 3:30 pm. Please check the opening hours beforehand, as there are some rest days."
-   },
-   "quelle": "https://weihnachtsmarkt-warnemuende.de/",
-   "quelle_name": "Weihnachtsmarkt Warnemünde"
-  },
-  {
-   "datum": "2026-12-09",
-   "bis": "2026-12-19",
-   "titel": {
-    "de": "Mit dem Schiff von Warnemünde zum Rostocker Weihnachtsmarkt",
-    "en": "By boat from Warnemünde to the Rostock Christmas market"
-   },
-   "text": {
-    "de": "Die Warnow-Personenschifffahrt bietet Fahrten von Warnemünde zum Stadthafen Rostock an. Laut Buchungsseite gibt es Termine am 9., 12., 16. und 19. Dezember, meist um 11 und 14 Uhr, an einigen Tagen auch um 16:30 Uhr.",
-    "en": "Warnow passenger boats run from Warnemünde to the Rostock city harbour. According to the booking page, trips are listed for 9, 12, 16 and 19 December, mostly at 11 am and 2 pm, on some days also at 4:30 pm."
-   },
-   "quelle": "https://warnow-personenschifffahrt.de/shop/produktkategorie/weihnachtsmarkt/",
-   "quelle_name": "Warnow-Personenschifffahrt"
+   "quelle": "https://www.ruegen-abc.de/blog/weihnachtsmaerkte-ruegen-2026-termine-und-unsere-tipps/",
+   "quelle_name": "Rügen Blog (ruegen-abc.de)"
   },
   {
    "datum": "2026-12-11",
    "bis": "2026-12-13",
    "titel": {
-    "de": "Weihnachtsmarkt in Bansin auf Usedom",
-    "en": "Christmas market in Bansin on Usedom"
+    "de": "Bansiner Weihnachtsmarkt auf der Promenade",
+    "en": "Bansin Christmas market on the promenade"
    },
    "text": {
-    "de": "Am Wochenende vom 11. bis 13. Dezember findet in Bansin ein Weihnachtsmarkt statt. Er gehört zum Winterprogramm der Kaiserbäder auf Usedom, das noch bis Ende Januar läuft.",
-    "en": "A Christmas market takes place in Bansin from 11 to 13 December. It is part of the winter programme in the Kaiserbäder on Usedom, which continues until the end of January."
+    "de": "Am dritten Adventswochenende lädt Bansin zu einem kleinen, regionalen Weihnachtsmarkt auf die Promenade ein. Kunsthandwerker, lokale Händler und Vereine zeigen, was Usedom und das Umland zu bieten haben.",
+    "en": "On the third Advent weekend, Bansin hosts a small regional Christmas market on its promenade. Craftspeople, local traders and clubs present what Usedom and the surrounding area have to offer."
    },
-   "quelle": "https://ostseemagazin.net/de-ostsee/de-veranstaltungen/",
-   "quelle_name": "Ostseemagazin"
+   "quelle": "https://www.kaiserbaeder-auf-usedom.de/va-highlights/bansiner-weihnachtsmarkt/",
+   "quelle_name": "Kaiserbäder Usedom"
   },
   {
    "datum": "2026-12-12",
-   "bis": "2026-12-13",
+   "bis": "2026-12-12",
    "titel": {
-    "de": "Kleine Adventsmärkte auf Rügen am Wochenende",
-    "en": "Small Advent markets on Rügen this weekend"
+    "de": "Erster UBB-Weihnachtsmarkt im Bahnhof Heringsdorf",
+    "en": "First UBB Christmas market at Heringsdorf station"
    },
    "text": {
-    "de": "Am Samstag, 12. Dezember, gibt es Adventsmärkte in Gingst und beim Mönchguter Adventszauber in Thiessow. Am Sonntag, 13. Dezember, folgt der Sagarder Adventsmarkt. In Ralswiek findet am selben Wochenende ebenfalls ein Weihnachtsmarkt statt.",
-    "en": "On Saturday, 12 December, Advent markets take place in Gingst and at the Mönchguter Adventszauber in Thiessow. On Sunday, 13 December, the Sagard Advent market follows. A Christmas market is also held in Ralswiek the same weekend."
+    "de": "Die Usedomer Bäderbahn lädt am Samstag, 12. Dezember, von 11 bis 18 Uhr zum ersten Weihnachtsmarkt im Bahnhof Heringsdorf ein. Es gibt Glühwein, regionale Produkte, Kunsthandwerk und den Weihnachtsmann. Für Kinder sind Gartenbahn-Mitfahrten, Basteln und Kinderschminken geplant.",
+    "en": "Usedom's Bäderbahn railway invites visitors to its first Christmas market at Heringsdorf station on Saturday, 12 December, from 11 am to 6 pm. There will be mulled wine, regional products, crafts and a visit from Santa. Children can enjoy garden railway rides, crafts and face painting."
    },
-   "quelle": "https://makerbude.com/weihnachtsmarkt/ruegen",
-   "quelle_name": "Makerbude (Weihnachtsmärkte Rügen)"
+   "quelle": "https://usedomlotse.de/event/ubb-weihnachtsmarkt-2026-im-bahnhof-heringsdorf/",
+   "quelle_name": "Usedomlotse"
+  },
+  {
+   "datum": "2026-12-10",
+   "bis": "2027-01-03",
+   "titel": {
+    "de": "Warnemünder Weihnachts- und Neujahrsmarkt am Kirchenplatz",
+    "en": "Warnemünde Christmas and New Year market at the Kirchenplatz"
+   },
+   "text": {
+    "de": "Der kleine Markt vor der Warnemünder Kirche ist noch bis zum 3. Januar 2027 geöffnet. Bis einschließlich 15. Dezember sind Ruhetage angegeben, ab dem 17. Dezember ist täglich geöffnet. Am Sonntag, 13. Dezember, kommt um 15.30 Uhr der Weihnachtsmann zur Sprechstunde.",
+    "en": "The small market in front of Warnemünde church is open until 3 January 2027. Rest days are listed until 15 December, and from 17 December it opens daily. On Sunday, 13 December, Santa holds his meet-and-greet at 3:30 pm."
+   },
+   "quelle": "https://wmnde.de/weihnachtsmarkt-warnemuende-2026/",
+   "quelle_name": "WMNDE"
+  },
+  {
+   "datum": "2026-10-23",
+   "bis": "2027-03-31",
+   "titel": {
+    "de": "Hiddensee: Fähranleger Vitte wird erneuert",
+    "en": "Hiddensee: Vitte ferry pier under renovation"
+   },
+   "text": {
+    "de": "Der Fähranleger in Vitte wird bis Ende März 2027 erneuert, im Hafen kann es zeitweise zu Einschränkungen kommen. Ab Anfang April 2027 soll der reguläre Fährbetrieb wieder laufen. Aktuelle Verbindungen bitte vorab auf der Seite der Gemeinde prüfen.",
+    "en": "The ferry pier in Vitte is being renewed until the end of March 2027, and the harbour area may be restricted at times. Regular ferry service is expected to resume in early April 2027. Please check current connections on the municipality's website before travelling."
+   },
+   "quelle": "https://www.seebad-hiddensee.de/aktuelle-faehrverbindung/",
+   "quelle_name": "Seebad Hiddensee"
   }
  ]
 }
