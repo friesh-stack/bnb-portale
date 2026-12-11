@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-10",
+ "stand": "2026-12-11",
  "items": [
   {
-   "datum": "2026-12-10",
+   "datum": "2026-12-11",
    "bis": "2026-12-24",
    "titel": {
-    "de": "Christkindlmarkt am Marienplatz",
-    "en": "Christkindlmarkt at Marienplatz"
+    "de": "Christkindlmarkt am Marienplatz noch bis Heiligabend",
+    "en": "Christkindlmarkt at Marienplatz open until Christmas Eve"
    },
    "text": {
-    "de": "Der große Münchner Christkindlmarkt rund um den Marienplatz hat noch bis Heiligabend geöffnet. Die Stände sind montags bis samstags von 10 bis 21 Uhr und sonntags von 10 bis 20 Uhr offen, am 24. Dezember nur bis 14 Uhr.",
-    "en": "Munich's main Christkindlmarkt around Marienplatz runs until Christmas Eve. Stalls are open Monday to Saturday from 10 am to 9 pm and Sundays from 10 am to 8 pm. On December 24 they close at 2 pm."
+    "de": "Der traditionsreiche Christkindlmarkt rund um den Marienplatz läuft noch bis zum 24. Dezember. Geöffnet ist er Montag bis Samstag von 10 bis 21 Uhr und sonntags von 10 bis 20 Uhr. Am 24. Dezember schließt er bereits um 14 Uhr.",
+    "en": "The traditional Christkindlmarkt around Marienplatz runs until 24 December. It is open Monday to Saturday from 10 am to 9 pm and on Sundays from 10 am to 8 pm. On 24 December it closes at 2 pm."
    },
-   "quelle": "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
-   "quelle_name": "muenchen.de"
-  },
-  {
-   "datum": "2026-12-10",
-   "bis": "2026-12-15",
-   "titel": {
-    "de": "S-Bahn: nächtliche Einschränkungen auf der Stammstrecke",
-    "en": "S-Bahn: night-time restrictions on the Stammstrecke"
-   },
-   "text": {
-    "de": "In der Nacht auf Freitag (10./11.12., 21:20 bis 5 Uhr) gibt es wegen Stellwerksarbeiten umfangreiche Einschränkungen, mit Ersatzverkehr per Bus. Auch in der Nacht von Montag auf Dienstag (14./15.12., 21:20 bis 4:40 Uhr) fahren wegen Bauarbeiten weniger Bahnen. Bitte vor später Rückfahrt die aktuellen Infos prüfen.",
-    "en": "Signal box works cause major S-Bahn restrictions on the night of December 10 to 11 (9:20 pm to 5 am), with replacement buses. Further construction work affects the night of December 14 to 15 (9:20 pm to 4:40 am). Please check current information before a late journey back."
-   },
-   "quelle": "https://www.s-bahn-muenchen.de/de/fahren/baustellen/stammstrecke",
-   "quelle_name": "S-Bahn München"
+   "quelle": "https://www.christkindlmarkt-muenchen.de/en/informationen/munchner-christkindlmarkt-2026-opening-hours-and-how-get-there",
+   "quelle_name": "Münchner Christkindlmarkt"
   },
   {
    "datum": "2026-12-13",
    "bis": "2026-12-13",
    "titel": {
-    "de": "Krampuslauf in der Altstadt",
-    "en": "Krampus run in the Old Town"
+    "de": "Krampuslauf am Sonntag auf dem Christkindlmarkt",
+    "en": "Krampus run on Sunday at the Christkindlmarkt"
    },
    "text": {
-    "de": "Am Sonntag, 13. Dezember, ziehen Krampusse und Perchten von 15 bis 17 Uhr durch die Münchner Altstadt. Ein stimmungsvolles Spektakel für alle, die den alpenländischen Advent erleben möchten.",
-    "en": "On Sunday, December 13, Krampus and Perchten figures parade through Munich's Old Town from 3 to 5 pm. It is a atmospheric spectacle for anyone wanting to experience Alpine Advent traditions."
+    "de": "Am Sonntag, 13. Dezember, ziehen von 15 bis 17 Uhr Krampusse, Perchten und Klause beim großen Schaulauf über den Christkindlmarkt. Das Brauchtum ist spektakulär, aber für Besucher ungefährlich.",
+    "en": "On Sunday, 13 December, from 3 to 5 pm, Krampus figures, Perchten and Klause take part in the big show run at the Christkindlmarkt. It is a spectacular tradition, and nobody needs to be afraid."
    },
-   "quelle": "https://muc-blog.com/veranstaltungen-muenchen-kw50-7-13-dezember-2026/",
-   "quelle_name": "muc-blog.com"
+   "quelle": "https://www.christkindlmarkt-muenchen.de/en/home",
+   "quelle_name": "Münchner Christkindlmarkt"
   },
   {
-   "datum": "2026-12-10",
-   "bis": "2026-12-20",
+   "datum": "2026-12-11",
+   "bis": "2027-01-10",
    "titel": {
-    "de": "Pink Christmas am Stephansplatz",
-    "en": "Pink Christmas at Stephansplatz"
+    "de": "Münchner Eiszauber am Karlsplatz (Stachus)",
+    "en": "Münchner Eiszauber ice rink at Karlsplatz (Stachus)"
    },
    "text": {
-    "de": "Der bunte Weihnachtsmarkt Pink Christmas ist noch bis zum 20. Dezember am Stephansplatz zu Gast. Sonntags ist er laut Veranstaltungskalender von 14 bis 22 Uhr geöffnet.",
-    "en": "The colourful Pink Christmas market is at Stephansplatz until December 20. According to the events calendar, it is open on Sundays from 2 pm to 10 pm."
+    "de": "Seit heute lockt der Münchner Eiszauber am Stachus mit winterlichem Eislaufvergnügen mitten in der Stadt. Er ist täglich von 10:30 bis 22 Uhr geöffnet und läuft bis zum 10. Januar.",
+    "en": "The Münchner Eiszauber opens today at Stachus and offers winter ice skating right in the city centre. It is open daily from 10:30 am to 10 pm and runs until 10 January."
    },
-   "quelle": "https://www.muenchen.de/veranstaltungen/dezember",
+   "quelle": "https://www.muenchen.de/veranstaltungen/event/wochenende",
    "quelle_name": "muenchen.de"
   },
   {
-   "datum": "2026-12-10",
-   "bis": "2026-12-20",
+   "datum": "2026-12-11",
+   "bis": "2026-12-18",
    "titel": {
-    "de": "Christkindltram: Weihnachtsfahrt durch München",
-    "en": "Christkindltram: a festive ride through Munich"
+    "de": "S-Bahn: Einschränkungen rund um die Stammstrecke bis 18. Dezember",
+    "en": "S-Bahn: Stammstrecke-related restrictions until 18 December"
    },
    "text": {
-    "de": "Die Christkindltram fährt auch in diesem Jahr durch die weihnachtlich geschmückte Stadt. Sie ist freitags, samstags und sonntags unterwegs, noch bis zum 20. Dezember.",
-    "en": "The Christkindltram is again touring the festively decorated city. It runs on Fridays, Saturdays and Sundays until December 20."
+    "de": "Wegen Arbeiten an der zweiten Stammstrecke gibt es noch bis 18. Dezember Einschränkungen im S-Bahn-Verkehr, vor allem auf den Linien S2, S5 und S8. Die nächste Stufe betrifft laut DB die Nacht vom 14. auf den 15. Dezember. Einzelne Züge enden früher, teils fahren Busse. Bitte vor der Fahrt die aktuellen Auskünfte prüfen.",
+    "en": "Due to work on the second Stammstrecke, S-Bahn services are restricted until 18 December, mainly on lines S2, S5 and S8. According to DB, the next stage falls on the night of 14 to 15 December. Some trains terminate early and buses replace trains on certain sections. Please check current travel information before you set off."
    },
-   "quelle": "https://www.christkindlmarkt-muenchen.de/fragen-und-antworten",
-   "quelle_name": "christkindlmarkt-muenchen.de"
+   "quelle": "https://munchen.news/en/munich/s-bahn-in-december/",
+   "quelle_name": "On Duty of Munich"
+  },
+  {
+   "datum": "2026-12-11",
+   "bis": "2026-12-13",
+   "titel": {
+    "de": "Wetter am Wochenende: kalt, windig und nass",
+    "en": "Weekend weather: cold, windy and wet"
+   },
+   "text": {
+    "de": "Der Freitag wird wechselhaft mit Temperaturen bis etwa 3 Grad am Abend. Am Samstag ist es bei 1 bis 3 Grad ruhiger, mit Sonne und Wolken. Am Sonntag kehrt der Regen bei bis zu 6 Grad zurück. Warme Kleidung und ein Schirm sind empfehlenswert. In der Nacht zu Samstag kann es örtlich glatt werden.",
+    "en": "Friday will be changeable, with temperatures dropping to about 3 degrees by evening. Saturday is calmer at 1 to 3 degrees, with a mix of sun and clouds. Rain returns on Sunday with highs of up to 6 degrees. Warm clothing and an umbrella are a good idea. Some slippery spots are possible overnight into Saturday."
+   },
+   "quelle": "https://www.muenchen.de/freizeit/wetter-aktuell-muenchen",
+   "quelle_name": "muenchen.de"
   }
  ]
 }

@@ -1,75 +1,61 @@
 {
- "stand": "2026-12-10",
+ "stand": "2026-12-11",
  "items": [
   {
-   "datum": "2026-12-10",
+   "datum": "2026-12-11",
    "bis": "2027-01-10",
    "titel": {
     "de": "Christmas Garden im Loki-Schmidt-Garten",
-    "en": "Christmas Garden at Loki-Schmidt-Garten"
+    "en": "Christmas Garden at the Loki-Schmidt Garden"
    },
    "text": {
-    "de": "Im Botanischen Garten in Klein Flottbek führt ein Lichterrundweg durch den winterlichen Garten. Geöffnet ist ab 16:30 Uhr, sonntags bis donnerstags bis 21:30 Uhr, freitags und samstags bis 22 Uhr. Am 24. und 31. Dezember bleibt der Garten geschlossen.",
-    "en": "A illuminated trail leads through the Botanical Garden in Klein Flottbek. It opens at 4:30 p.m. and closes at 9:30 p.m. Sunday to Thursday and at 10 p.m. on Friday and Saturday. The garden is closed on 24 and 31 December."
+    "de": "Im Botanischen Garten in Klein Flottbek führt ein Rundweg mit Lichtinstallationen durch den Abend. Geöffnet ist Sonntag bis Donnerstag von 16:30 bis 21:30 Uhr, freitags und samstags bis 22 Uhr. Am 24. und 31. Dezember bleibt der Garten geschlossen.",
+    "en": "A illuminated trail with light installations leads through the Botanical Garden in Klein Flottbek in the evenings. It is open Sunday to Thursday from 4:30 to 9:30 pm, and on Fridays and Saturdays until 10 pm. It is closed on 24 and 31 December."
    },
    "quelle": "https://www.hamburg.com/visitors/holidays/christmas/christmas-garden-999584",
    "quelle_name": "hamburg.com"
   },
   {
-   "datum": "2026-12-10",
+   "datum": "2026-12-11",
    "bis": "2026-12-30",
    "titel": {
-    "de": "Weihnachtsmärkte öffnen auch noch nach den Feiertagen",
-    "en": "Christmas markets stay open after the holidays"
+    "de": "Weihnachtsmärkte: Einige öffnen auch nach Weihnachten",
+    "en": "Christmas markets: some stay open after Christmas"
    },
    "text": {
-    "de": "Mehr als 20 Weihnachtsmärkte sind in Hamburg aktuell geöffnet. Einige davon laufen länger als bis Weihnachten: Der Markt in Harburg läuft bis 28. Dezember, die Märkte in der HafenCity, in Barmbek, Eppendorf, an der Osterstraße und in Bergedorf bis 30. Dezember.",
-    "en": "More than 20 Christmas markets are open in Hamburg right now. Some run beyond Christmas: Harburg until 28 December, and the markets in HafenCity, Barmbek, Eppendorf, Osterstraße and Bergedorf until 30 December."
+    "de": "In Hamburg haben mehr als 20 Weihnachtsmärkte geöffnet. Der Markt in Harburg läuft bis zum 28. Dezember. Märkte in Bergedorf, Barmbek, Eimsbüttel (Osterstraße), Eppendorf und in der HafenCity sind bis zum 30. Dezember geöffnet.",
+    "en": "More than 20 Christmas markets are open in Hamburg. The Harburg market runs until 28 December. Markets in Bergedorf, Barmbek, Eimsbüttel (Osterstraße), Eppendorf and HafenCity stay open until 30 December."
    },
    "quelle": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
    "quelle_name": "hamburg.de"
   },
   {
-   "datum": "2026-12-10",
-   "bis": "2026-12-12",
+   "datum": "2026-12-11",
+   "bis": "2026-12-31",
    "titel": {
-    "de": "S-Bahn: Sperrung zwischen Berliner Tor und Barmbek",
-    "en": "S-Bahn: closure between Berliner Tor and Barmbek"
+    "de": "S3/S5 Stade–Neugraben: Gleisbauarbeiten am Abend",
+    "en": "S3/S5 Stade–Neugraben: evening track works"
    },
    "text": {
-    "de": "Wegen Brückenbauarbeiten fährt die S-Bahn laut hvv-Fahrplanabweichungen derzeit nicht zwischen Berliner Tor und Barmbek. Die Einschränkung gilt bis Samstag, 12. Dezember, 23:59 Uhr. Bitte vor der Fahrt die aktuelle Auskunft prüfen.",
-    "en": "Due to bridge works, the hvv timetable notices list no S-Bahn service between Berliner Tor and Barmbek. The restriction lasts until Saturday, 12 December, 23:59. Please check the live journey planner before you travel."
+    "de": "Wegen Gleisbauarbeiten kann es auf der Strecke zwischen Stade und Neugraben abends vereinzelt zu Fahrplanänderungen und Ausfällen kommen. Das betrifft vor allem Ausflüge ins Alte Land und nach Stade. Bitte vor der Rückfahrt die aktuelle Fahrplanauskunft prüfen.",
+    "en": "Track works can cause occasional timetable changes and cancellations in the evenings between Stade and Neugraben. This mainly affects day trips to the Altes Land region and Stade. Please check the live journey planner before your return trip."
    },
    "quelle": "https://www.hamburg.de/verkehr/hvv/fahrplanabweichungen-409300",
    "quelle_name": "hamburg.de"
   },
   {
    "datum": "2026-12-11",
-   "bis": "2026-12-13",
-   "titel": {
-    "de": "Deichtorhallen: Führungen zur Ausstellung von Hito Steyerl",
-    "en": "Deichtorhallen: tours of the Hito Steyerl exhibition"
-   },
-   "text": {
-    "de": "In der Halle für aktuelle Kunst gibt es am Freitag, 11. Dezember, um 16 Uhr eine Kuratorinnenführung. Am Samstag, 12. Dezember, eröffnet dort das Kunstlabor #31, am Sonntag um 11:30 Uhr folgt eine Familienführung.",
-    "en": "At the Halle für aktuelle Kunst, a curator-led tour takes place on Friday, 11 December, at 4 p.m. The Kunstlabor #31 opens there on Saturday, 12 December, and a family tour follows on Sunday at 11:30 a.m."
-   },
-   "quelle": "https://www.deichtorhallen.de/de/kalender",
-   "quelle_name": "Deichtorhallen Hamburg"
-  },
-  {
-   "datum": "2026-12-10",
    "bis": "",
    "titel": {
-    "de": "Wetter: mild und nass, zum Wochenende glatte Stellen",
-    "en": "Weather: mild and wet, slippery spots by the weekend"
+    "de": "Familienausstellung „Zeitreise Hamburg“ in Harburg",
+    "en": "Family exhibition “Zeitreise Hamburg” in Harburg"
    },
    "text": {
-    "de": "Für Hamburg meldet der Wetterdienst wechselhaftes Wetter mit Regen und Höchstwerten von etwa vier bis sechs Grad. Gegen Ende der Woche kann es örtlich durch Schneematsch glatt werden. Wetterfeste Schuhe und etwas mehr Zeit für Wege einplanen.",
-    "en": "The weather service reports changeable conditions for Hamburg, with rain and highs of around 4 to 6 degrees. Towards the end of the week, slush may make some spots slippery. Pack waterproof shoes and allow extra time for getting around."
+    "de": "Das Archäologische Museum Hamburg am Museumsplatz 2 zeigt die Familienausstellung „Zeitreise Hamburg“. Sie ist dienstags bis sonntags von 10 bis 17 Uhr zu sehen. Unter 18 Jahren ist der Eintritt frei.",
+    "en": "The Archaeological Museum Hamburg at Museumsplatz 2 presents the family exhibition “Zeitreise Hamburg”. It is open Tuesday to Sunday from 10 am to 5 pm. Admission is free for visitors under 18."
    },
-   "quelle": "https://nordkurier.de/regional/mecklenburg-vorpommern/winterlicher-wetterumschwung-bringt-glaettegefahr-5071846",
-   "quelle_name": "Nordkurier"
+   "quelle": "https://scharnberg.de/veranstaltungstipps-der-region-von-donnerstag-10-dezember-bis-mittwoch-16-dezember-2026",
+   "quelle_name": "Scharnberg Veranstaltungstipps"
   }
  ]
 }

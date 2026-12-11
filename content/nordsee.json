@@ -1,48 +1,6 @@
 {
- "stand": "2026-12-10",
+ "stand": "2026-12-11",
  "items": [
-  {
-   "datum": "2026-12-13",
-   "bis": "",
-   "titel": {
-    "de": "Neuer Fahrplan der Föhr-Amrum-Fähren ab 13. Dezember",
-    "en": "New Föhr–Amrum ferry timetable from 13 December"
-   },
-   "text": {
-    "de": "Die Wyker Dampfschiffs-Reederei stellt am 13. Dezember 2026 ihren Fahrplan zwischen Dagebüll, Föhr und Amrum um. Einige Direktfahrten entfallen, andere legen zuerst auf Föhr an, und zwischen 10.35 und 16 Uhr fährt ab Föhr keine Fähre nach Amrum. Bitte prüfen Sie vor der Reise Ihre Abfahrtszeit.",
-    "en": "On 13 December 2026 the Wyker Dampfschiffs-Reederei changes its timetable between Dagebüll, Föhr and Amrum. Some direct sailings are dropped and others call at Föhr first. From Föhr there is no ferry to Amrum between 10:35 and 16:00. Please check your departure time before you travel."
-   },
-   "quelle": "https://kuestenforum.de/viewtopic.php?p=2961",
-   "quelle_name": "Küstenforum (mit Verweis auf amrum-news.de)"
-  },
-  {
-   "datum": "2026-12-13",
-   "bis": "",
-   "titel": {
-    "de": "Bahn-Fahrplanwechsel am 13. Dezember",
-    "en": "Rail timetable change on 13 December"
-   },
-   "text": {
-    "de": "Am 13. Dezember 2026 tritt der neue Bahn-Fahrplan in Kraft. Auf einigen Strecken Richtung Nordsee ändern sich Fahrzeiten und Verbindungen, teils mit längeren Reisezeiten. Wer mit dem Zug zur Fähre anreist, sollte die Verbindung vorab prüfen.",
-    "en": "The new rail timetable takes effect on 13 December 2026. On some routes towards the North Sea, times and connections change, in part with longer journeys. If you travel by train to the ferry, check your connection in advance."
-   },
-   "quelle": "https://www.moin.de/norddeutschland/nordsee/nordsee-ostsee-deutsche-bahn-fahrplan-sperrung-news-id300894288.html",
-   "quelle_name": "moin.de"
-  },
-  {
-   "datum": "2026-12-11",
-   "bis": "2026-12-20",
-   "titel": {
-    "de": "Kleiner Winterzauber auf dem Juister Kurplatz",
-    "en": "Little Winter Magic on the Juist Kurplatz"
-   },
-   "text": {
-    "de": "Vom 11. bis 20. Dezember 2026 gibt es auf dem Kurplatz in Juist einen kleinen Weihnachtsmarkt mit Winterzauber-Konzerten. Am 13. Dezember spielt Andy Siefkes, am 18. Dezember Helge Plavenieks.",
-    "en": "From 11 to 20 December 2026 the Kurplatz in Juist hosts a small Christmas market with Winterzauber concerts. Andy Siefkes plays on 13 December and Helge Plavenieks on 18 December."
-   },
-   "quelle": "https://www.unowli.app/weihnachtsmaerkte/norden",
-   "quelle_name": "unowli"
-  },
   {
    "datum": "2026-12-04",
    "bis": "2027-01-02",
@@ -51,25 +9,39 @@
     "en": "Sylt Winter Market in Westerland"
    },
    "text": {
-    "de": "Der Sylter Wintermarkt in Westerland ist noch bis zum 2. Januar 2027 täglich von 12 bis 20 Uhr geöffnet. Selbst an Heiligabend gibt es nachmittags Glühwein. Ein Bummel bietet sich auch an kühlen Dezembertagen an.",
-    "en": "The Sylt Winter Market in Westerland stays open daily from 12:00 to 20:00 until 2 January 2027. Even on Christmas Eve, mulled wine is served in the afternoon. It makes a nice stroll on a chilly December day."
+    "de": "Der Sylter Wintermarkt in Westerland ist noch bis zum 2. Januar 2027 geöffnet. Los geht es täglich ab 12 Uhr, die Schlusszeiten unterscheiden sich je nach Quelle. Selbst an Heiligabend gibt es nachmittags Glühwein.",
+    "en": "The Sylt Winter Market in Westerland is open until 2 January 2027. It opens daily at 12 noon, and closing times vary by source. Even on Christmas Eve, mulled wine is served in the afternoon."
+   },
+   "quelle": "https://www.moin.de/norddeutschland/nordsee/nordsee-inseln-weihnachten-silvester-ausflugsziele-oeffnungszeiten-id300897976.html",
+   "quelle_name": "moin.de"
+  },
+  {
+   "datum": "2026-12-12",
+   "bis": "2027-01-03",
+   "titel": {
+    "de": "Indoor-Eisfläche in Wenningstedt auf Sylt",
+    "en": "Indoor ice rink in Wenningstedt, Sylt"
+   },
+   "text": {
+    "de": "Im Saal am Kliff in Wenningstedt entsteht ab dem 12. Dezember eine Indoor-Eisfläche aus Kunststoff. Sie ist bis zum 3. Januar 2027 täglich von 15 bis 20 Uhr geöffnet und eignet sich auch bei schlechtem Wetter für einen Ausflug.",
+    "en": "From 12 December, a synthetic indoor ice rink will open at the Saal am Kliff in Wenningstedt. It runs daily from 3 pm to 8 pm until 3 January 2027, which makes it a good outing even in bad weather."
    },
    "quelle": "https://www.moin.de/norddeutschland/nordsee/nordsee-inseln-weihnachten-silvester-ausflugsziele-oeffnungszeiten-id300897976.html",
    "quelle_name": "moin.de"
   },
   {
    "datum": "2026-12-13",
-   "bis": "2026-12-13",
+   "bis": "",
    "titel": {
-    "de": "Norderney: Plattdeutsche Weihnachtsgeschichten bei Ostfriesentee",
-    "en": "Norderney: Low German Christmas stories with East Frisian tea"
+    "de": "Neuer Fährfahrplan nach Föhr und Amrum ab 13. Dezember",
+    "en": "New ferry timetable to Föhr and Amrum from 13 December"
    },
    "text": {
-    "de": "Am Sonntag, 13. Dezember 2026, laden der Heimatverein ab 15.30 Uhr ins Teehuus an der Weststrandstraße 1 ein. Es gibt plattdeutsche Weihnachtsgeschichten bei Ostfriesentee, der Eintritt kostet 10 Euro. Das bade:haus ist noch bis zum 25. Dezember geschlossen.",
-    "en": "On Sunday, 13 December 2026, the local heritage society welcomes guests from 3:30 pm to its Teehuus at Weststrandstraße 1. Low German Christmas stories are told over East Frisian tea, and admission is 10 euros. Please note that the bade:haus remains closed until 25 December."
+    "de": "Am 13. Dezember 2026 tritt der neue Fahrplan der Wyker Dampfschiffs-Reederei zwischen Dagebüll, Föhr und Amrum in Kraft. Einige Direktfahrten nach Amrum entfallen, andere legen zuerst auf Föhr an. Zwischen 9.35 und 15.05 Uhr fährt ab Dagebüll keine Fähre nach Amrum. Ein Blick in den Fahrplan vor der Anreise lohnt sich.",
+    "en": "The new Wyker Dampfschiffs-Reederei timetable for Dagebüll, Föhr and Amrum takes effect on 13 December 2026. Some direct sailings to Amrum are dropped, and others call at Föhr first. Between 9:35 am and 3:05 pm, no ferry leaves Dagebüll for Amrum. Please check the timetable before you travel."
    },
-   "quelle": "https://www.norderney.org/dezember/",
-   "quelle_name": "Norderney.org"
+   "quelle": "https://www.amrum-news.de/2026/11/27/weniger-direktfaehren-laengere-ueberfahrten/",
+   "quelle_name": "Amrum News"
   }
  ]
 }
