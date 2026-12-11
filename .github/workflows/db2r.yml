@@ -1,0 +1,17 @@
+name: db2r.de spiegeln
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "47 5 * * *"
+    - cron: "47 11 * * *"
+
+jobs:
+  spiegeln:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Literaturseite nach db2r kopieren
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: cd scripts && python3 spiegel_db2r.py | tee -a "$GITHUB_STEP_SUMMARY"

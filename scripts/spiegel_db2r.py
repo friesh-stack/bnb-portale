@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""Spiegelt die Literaturseite (friesh-stack/literatur-news, eu-b2r.com) nach friesh-stack/db2r (db2r.de).
+
+- legt das Repo db2r an, falls es fehlt, schaltet GitHub Pages ein und setzt die Domain db2r.de
+- übernimmt alle Dateien außer CNAME und .github/ (eigener CNAME: db2r.de)
+- die Seite erkennt den Domainnamen selbst und startet dann auf Deutsch mit Land Deutschland
+Umgebung: GH_PAT
+"""
+import base64, os, sys, time
+import github_deploy as gd
+
+OWNER, QUELLE, ZIEL, DOMAIN = "friesh-stack", "literatur-news", "db2r", "db2r.de"
+
+
+def main():
+    gh = gd.GH(os.environ.get("GH_PAT", ""))
+    p = {"repo": ZIEL, "domain": DOMAIN, "modus": "neu", "allinkl": "dns"}
+    repo = gd.repo_sicherstellen(gh, OWNER, p, False)
+    q = gh("GET", f"/repos/{OWNER}/{QUELLE}")
+    qref = gh("GET", f"/repos/{OWNER}/{QUELLE}/git/ref/heads/{q['default_branch']}")["object"]["sha"]
+    qbaum = gh("GET", f"/repos/{OWNER}/{QUELLE}/git/trees/{qref}?recursive=1")["tree"]
+    quell = {e["path"]: e["sha"] for e in qbaum if e["type"] == "blob"
+             and e["path"] != "CNAME" and not e["path"].startswith(".github/")}
+
+    branch = repo["default_branch"]
+    zref = gh("GET", f"/repos/{OWNER}/{ZIEL}/git/ref/heads/{branch}")["object"]["sha"]
+    zbaum_sha = gh("GET", f"/repos/{OWNER}/{ZIEL}/git/commits/{zref}")["tree"]["sha"]
+    vorhanden = {e["path"]: e["sha"] for e in gh("GET", f"/repos/{OWNER}/{ZIEL}/git/trees/{zbaum_sha}?recursive=1")["tree"]
+                 if e["type"] == "blob"}
+
+    eintraege = []
+    for pfad, sha in sorted(quell.items()):
+        if vorhanden.get(pfad) == sha:
+            continue
+        blob = gh("GET", f"/repos/{OWNER}/{QUELLE}/git/blobs/{sha}")
+        neu = gh("POST", f"/repos/{OWNER}/{ZIEL}/git/blobs", {"content": blob["content"].replace("\n", ""), "encoding": "base64"})
+        eintraege.append({"path": pfad, "mode": "100644", "type": "blob", "sha": neu["sha"]})
+    cname = (DOMAIN + "\n").encode()
+    if vorhanden.get("CNAME") != gd.blob_sha(cname):
+        neu = gh("POST", f"/repos/{OWNER}/{ZIEL}/git/blobs", {"content": base64.b64encode(cname).decode(), "encoding": "base64"})
+        eintraege.append({"path": "CNAME", "mode": "100644", "type": "blob", "sha": neu["sha"]})
+    # Dateien, die es in der Quelle nicht mehr gibt, entfernen (README und CNAME bleiben)
+    for pfad in vorhanden:
+        if pfad not in quell and pfad not in ("CNAME", "README.md"):
+            eintraege.append({"path": pfad, "mode": "100644", "type": "blob", "sha": None})
+
+    if eintraege:
+        tree = gh("POST", f"/repos/{OWNER}/{ZIEL}/git/trees", {"base_tree": zbaum_sha, "tree": eintraege})
+        commit = gh("POST", f"/repos/{OWNER}/{ZIEL}/git/commits",
+                    {"message": f"auto: Spiegel von {QUELLE} ({qref[:7]})", "tree": tree["sha"], "parents": [zref]})
+        gh("PATCH", f"/repos/{OWNER}/{ZIEL}/git/refs/heads/{branch}", {"sha": commit["sha"]})
+        print(f"✓ {len(eintraege)} Dateien übernommen, Commit {commit['sha'][:7]}")
+    else:
+        print("= keine Änderungen")
+    gd.pages_einschalten(gh, OWNER, p, gh("GET", f"/repos/{OWNER}/{ZIEL}"), False)
+    pg = gh("GET", f"/repos/{OWNER}/{ZIEL}/pages", ok404=True) or {}
+    print(f"Pages: {pg.get('html_url','–')} · Domain {pg.get('cname','–')} · HTTPS erzwungen {pg.get('https_enforced')}")
+
+
+if __name__ == "__main__":
+    sys.exit(main())
