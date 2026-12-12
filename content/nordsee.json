@@ -1,16 +1,30 @@
 {
- "stand": "2026-12-11",
+ "stand": "2026-12-12",
  "items": [
   {
-   "datum": "2026-12-04",
+   "datum": "2026-12-13",
+   "bis": "",
+   "titel": {
+    "de": "Neuer Fährfahrplan zwischen Dagebüll, Föhr und Amrum",
+    "en": "New ferry timetable between Dagebüll, Föhr and Amrum"
+   },
+   "text": {
+    "de": "Am 13. Dezember 2026 tritt der neue Winterfahrplan der Wyker Dampfschiffs-Reederei in Kraft. Einige Direktfahrten entfallen, und manche Fähren legen zuerst auf Föhr an. Die Überfahrt von Amrum nach Dagebüll dauert dann länger, etwa freitags um 12.05 Uhr statt 90 nun 125 Minuten. Vor der Abreise lohnt ein Blick auf die aktuellen Fahrzeiten.",
+    "en": "The new winter timetable of the Wyker Dampfschiffs-Reederei starts on 13 December 2026. Some direct sailings are dropped and some ferries now call at Föhr first. The Friday 12.05 crossing from Amrum to Dagebüll, for example, takes 125 instead of 90 minutes. Please check current departure times before you travel."
+   },
+   "quelle": "https://www.amrum-news.de/2026/11/27/weniger-direktfaehren-laengere-ueberfahrten/",
+   "quelle_name": "Amrum News"
+  },
+  {
+   "datum": "2026-12-12",
    "bis": "2027-01-02",
    "titel": {
     "de": "Sylter Wintermarkt in Westerland",
     "en": "Sylt Winter Market in Westerland"
    },
    "text": {
-    "de": "Der Sylter Wintermarkt in Westerland ist noch bis zum 2. Januar 2027 geöffnet. Los geht es täglich ab 12 Uhr, die Schlusszeiten unterscheiden sich je nach Quelle. Selbst an Heiligabend gibt es nachmittags Glühwein.",
-    "en": "The Sylt Winter Market in Westerland is open until 2 January 2027. It opens daily at 12 noon, and closing times vary by source. Even on Christmas Eve, mulled wine is served in the afternoon."
+    "de": "Der Sylter Wintermarkt in Westerland hat täglich von 12 bis 20 Uhr geöffnet. Zwischen den Hütten gibt es Handwerkliches, Glühwein und winterliche Stimmung. Selbst an Heiligabend schenken die Stände nachmittags aus.",
+    "en": "The Sylt Winter Market in Westerland is open daily from 12 to 8 pm. Between the huts you will find handicrafts, mulled wine and a cosy winter atmosphere. Even on Christmas Eve, stalls serve drinks in the afternoon."
    },
    "quelle": "https://www.moin.de/norddeutschland/nordsee/nordsee-inseln-weihnachten-silvester-ausflugsziele-oeffnungszeiten-id300897976.html",
    "quelle_name": "moin.de"
@@ -19,29 +33,43 @@
    "datum": "2026-12-12",
    "bis": "2027-01-03",
    "titel": {
-    "de": "Indoor-Eisfläche in Wenningstedt auf Sylt",
-    "en": "Indoor ice rink in Wenningstedt, Sylt"
+    "de": "Indoor-Eisfläche im Saal am Kliff in Wenningstedt",
+    "en": "Indoor ice rink at Saal am Kliff in Wenningstedt"
    },
    "text": {
-    "de": "Im Saal am Kliff in Wenningstedt entsteht ab dem 12. Dezember eine Indoor-Eisfläche aus Kunststoff. Sie ist bis zum 3. Januar 2027 täglich von 15 bis 20 Uhr geöffnet und eignet sich auch bei schlechtem Wetter für einen Ausflug.",
-    "en": "From 12 December, a synthetic indoor ice rink will open at the Saal am Kliff in Wenningstedt. It runs daily from 3 pm to 8 pm until 3 January 2027, which makes it a good outing even in bad weather."
+    "de": "Ab heute lädt im Saal am Kliff in Wenningstedt auf Sylt eine überdachte Eisfläche aus Kunststoff zum Schlittschuhlaufen ein. Sie ist täglich von 15 bis 20 Uhr geöffnet. Das ist ein schöner Tipp für Familien an Regentagen.",
+    "en": "From today, a covered synthetic ice rink at the Saal am Kliff in Wenningstedt on Sylt invites visitors to go ice skating. It is open daily from 3 to 8 pm. A nice idea for families on rainy days."
    },
    "quelle": "https://www.moin.de/norddeutschland/nordsee/nordsee-inseln-weihnachten-silvester-ausflugsziele-oeffnungszeiten-id300897976.html",
    "quelle_name": "moin.de"
   },
   {
-   "datum": "2026-12-13",
-   "bis": "",
+   "datum": "2026-12-12",
+   "bis": "2026-12-20",
    "titel": {
-    "de": "Neuer Fährfahrplan nach Föhr und Amrum ab 13. Dezember",
-    "en": "New ferry timetable to Föhr and Amrum from 13 December"
+    "de": "Kleiner Winterzauber auf dem Juister Kurplatz",
+    "en": "Little Winter Magic on the Kurplatz in Juist"
    },
    "text": {
-    "de": "Am 13. Dezember 2026 tritt der neue Fahrplan der Wyker Dampfschiffs-Reederei zwischen Dagebüll, Föhr und Amrum in Kraft. Einige Direktfahrten nach Amrum entfallen, andere legen zuerst auf Föhr an. Zwischen 9.35 und 15.05 Uhr fährt ab Dagebüll keine Fähre nach Amrum. Ein Blick in den Fahrplan vor der Anreise lohnt sich.",
-    "en": "The new Wyker Dampfschiffs-Reederei timetable for Dagebüll, Föhr and Amrum takes effect on 13 December 2026. Some direct sailings to Amrum are dropped, and others call at Föhr first. Between 9:35 am and 3:05 pm, no ferry leaves Dagebüll for Amrum. Please check the timetable before you travel."
+    "de": "Auf dem Kurplatz in Juist ist der kleine Weihnachtsmarkt Winterzauber noch bis zum 20. Dezember zu Gast. Begleitend gibt es Konzerte, zum Beispiel am 13. Dezember mit Andy Siefkes und am 18. Dezember mit Helge Plavenieks.",
+    "en": "The small Christmas market Winterzauber is open on the Kurplatz in Juist until 20 December. It comes with live concerts, for example with Andy Siefkes on 13 December and Helge Plavenieks on 18 December."
    },
-   "quelle": "https://www.amrum-news.de/2026/11/27/weniger-direktfaehren-laengere-ueberfahrten/",
-   "quelle_name": "Amrum News"
+   "quelle": "https://www.unowli.app/weihnachtsmaerkte/norden",
+   "quelle_name": "Unowli"
+  },
+  {
+   "datum": "2026-12-13",
+   "bis": "2026-12-13",
+   "titel": {
+    "de": "Plattdeutsche Weihnachtsgeschichten bei Ostfriesentee auf Norderney",
+    "en": "Low German Christmas stories with East Frisian tea on Norderney"
+   },
+   "text": {
+    "de": "Am Sonntag, 13. Dezember, gibt es um 15.30 Uhr im Teehuus des Heimatvereins plattdeutsche Weihnachtsgeschichten bei Ostfriesentee. Der Eintritt beträgt 10 Euro. Bitte beachten: Das bade:haus ist noch bis zum 25. Dezember geschlossen.",
+    "en": "On Sunday, 13 December, at 3.30 pm the Heimatverein tea house hosts Low German Christmas stories over East Frisian tea. Admission is 10 euros. Please note that the bade:haus spa remains closed until 25 December."
+   },
+   "quelle": "https://www.norderney.org/dezember/",
+   "quelle_name": "Norderney.org"
   }
  ]
 }

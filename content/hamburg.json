@@ -1,61 +1,75 @@
 {
- "stand": "2026-12-11",
+ "stand": "2026-12-12",
  "items": [
   {
-   "datum": "2026-12-11",
-   "bis": "2027-01-10",
-   "titel": {
-    "de": "Christmas Garden im Loki-Schmidt-Garten",
-    "en": "Christmas Garden at the Loki-Schmidt Garden"
-   },
-   "text": {
-    "de": "Im Botanischen Garten in Klein Flottbek führt ein Rundweg mit Lichtinstallationen durch den Abend. Geöffnet ist Sonntag bis Donnerstag von 16:30 bis 21:30 Uhr, freitags und samstags bis 22 Uhr. Am 24. und 31. Dezember bleibt der Garten geschlossen.",
-    "en": "A illuminated trail with light installations leads through the Botanical Garden in Klein Flottbek in the evenings. It is open Sunday to Thursday from 4:30 to 9:30 pm, and on Fridays and Saturdays until 10 pm. It is closed on 24 and 31 December."
-   },
-   "quelle": "https://www.hamburg.com/visitors/holidays/christmas/christmas-garden-999584",
-   "quelle_name": "hamburg.com"
-  },
-  {
-   "datum": "2026-12-11",
+   "datum": "2026-12-12",
    "bis": "2026-12-30",
    "titel": {
-    "de": "Weihnachtsmärkte: Einige öffnen auch nach Weihnachten",
-    "en": "Christmas markets: some stay open after Christmas"
+    "de": "Weihnachtsmärkte, die über die Feiertage geöffnet bleiben",
+    "en": "Christmas markets staying open beyond the holidays"
    },
    "text": {
-    "de": "In Hamburg haben mehr als 20 Weihnachtsmärkte geöffnet. Der Markt in Harburg läuft bis zum 28. Dezember. Märkte in Bergedorf, Barmbek, Eimsbüttel (Osterstraße), Eppendorf und in der HafenCity sind bis zum 30. Dezember geöffnet.",
-    "en": "More than 20 Christmas markets are open in Hamburg. The Harburg market runs until 28 December. Markets in Bergedorf, Barmbek, Eimsbüttel (Osterstraße), Eppendorf and HafenCity stay open until 30 December."
+    "de": "Mehrere Hamburger Weihnachtsmärkte laufen weit über die Feiertage hinaus. Der Markt in Harburg ist bis zum 28. Dezember geöffnet. Bergedorf, Barmbek, Eimsbüttel (Osterstraße), Eppendorf und die HafenCity haben bis zum 30. Dezember geöffnet.",
+    "en": "Several Hamburg Christmas markets stay open well past the holidays. The Harburg market runs until 28 December. Bergedorf, Barmbek, Eimsbüttel (Osterstraße), Eppendorf and HafenCity are open until 30 December."
    },
    "quelle": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
    "quelle_name": "hamburg.de"
   },
   {
-   "datum": "2026-12-11",
+   "datum": "2026-12-12",
+   "bis": "2026-12-23",
+   "titel": {
+    "de": "Historischer Weihnachtsmarkt am Rathausmarkt und Santa Pauli",
+    "en": "Historic Christmas market at Rathausmarkt and Santa Pauli"
+   },
+   "text": {
+    "de": "Der Historische Weihnachtsmarkt vor dem Rathaus ist noch bis zum 23. Dezember täglich von 11 bis 21 Uhr geöffnet. Der Santa-Pauli-Markt auf dem Spielbudenplatz an der Reeperbahn läuft ebenfalls bis zum 23. Dezember. Er richtet sich an Erwachsene.",
+    "en": "The Historic Christmas Market in front of City Hall is open daily from 11 am to 9 pm until 23 December. The Santa Pauli market on Spielbudenplatz at the Reeperbahn also runs until 23 December. It is aimed at adults."
+   },
+   "quelle": "https://www.erlebe-hamburg.de/ratgeber/weihnachtsmarkt-hamburg/",
+   "quelle_name": "erlebe-hamburg.de"
+  },
+  {
+   "datum": "2026-12-12",
+   "bis": "2026-12-17",
+   "titel": {
+    "de": "Deichtorhallen: Hito Steyerl mit Führungen und Familienangebot",
+    "en": "Deichtorhallen: Hito Steyerl exhibition with tours and family activities"
+   },
+   "text": {
+    "de": "In der Halle für aktuelle Kunst läuft die Ausstellung von Hito Steyerl. Am 12. Dezember (13 bis 15 Uhr) wird das Kunstlabor #31 eröffnet. Am 13. Dezember gibt es eine Familienführung und ein offenes Studio für Familien. Am 17. Dezember folgt um 16 Uhr eine Führung mit dem Intendanten.",
+    "en": "The Hito Steyerl exhibition is on at the Halle für aktuelle Kunst. Kunstlabor #31 opens on 12 December (1 to 3 pm). On 13 December there is a family tour and an open studio for families. On 17 December at 4 pm the director leads a tour."
+   },
+   "quelle": "https://www.deichtorhallen.de/de/kalender/",
+   "quelle_name": "Deichtorhallen Hamburg"
+  },
+  {
+   "datum": "2026-12-12",
+   "bis": "2026-12-28",
+   "titel": {
+    "de": "Parkomania: Geschichten aus dem Jenischpark im Jenisch Haus",
+    "en": "Parkomania: stories from Jenischpark at Jenisch Haus"
+   },
+   "text": {
+    "de": "Die Ausstellung im Jenisch Haus zeichnet die Geschichte des Jenischparks nach. Sie reicht vom früheren Mustergut bis zum Landschaftspark und seinen Besitzern. Sie ist noch bis zum 28. Dezember zu sehen.",
+    "en": "The exhibition at Jenisch Haus traces the history of Jenischpark. It covers the former model farm, the landscape park and its owners. It can be visited until 28 December."
+   },
+   "quelle": "https://www.musa.guide/de/discover/hamburg",
+   "quelle_name": "musa.guide"
+  },
+  {
+   "datum": "2026-12-12",
    "bis": "2026-12-31",
    "titel": {
-    "de": "S3/S5 Stade–Neugraben: Gleisbauarbeiten am Abend",
+    "de": "S3/S5 Stade–Neugraben: abends Gleisbauarbeiten",
     "en": "S3/S5 Stade–Neugraben: evening track works"
    },
    "text": {
-    "de": "Wegen Gleisbauarbeiten kann es auf der Strecke zwischen Stade und Neugraben abends vereinzelt zu Fahrplanänderungen und Ausfällen kommen. Das betrifft vor allem Ausflüge ins Alte Land und nach Stade. Bitte vor der Rückfahrt die aktuelle Fahrplanauskunft prüfen.",
-    "en": "Track works can cause occasional timetable changes and cancellations in the evenings between Stade and Neugraben. This mainly affects day trips to the Altes Land region and Stade. Please check the live journey planner before your return trip."
+    "de": "Auf der Strecke zwischen Stade und Neugraben kommt es laut HVV-Übersicht abends zu Fahrplanänderungen und einzelnen Ausfällen. Grund sind Gleisbauarbeiten, die noch bis zum 31. Dezember dauern. Wer abends in Richtung Stade unterwegs ist, sollte vorab die Verbindung prüfen.",
+    "en": "According to the HVV overview, evening services between Stade and Neugraben have timetable changes and some cancellations. The cause is track work, which continues until 31 December. If you travel towards Stade in the evening, check your connection beforehand."
    },
    "quelle": "https://www.hamburg.de/verkehr/hvv/fahrplanabweichungen-409300",
    "quelle_name": "hamburg.de"
-  },
-  {
-   "datum": "2026-12-11",
-   "bis": "",
-   "titel": {
-    "de": "Familienausstellung „Zeitreise Hamburg“ in Harburg",
-    "en": "Family exhibition “Zeitreise Hamburg” in Harburg"
-   },
-   "text": {
-    "de": "Das Archäologische Museum Hamburg am Museumsplatz 2 zeigt die Familienausstellung „Zeitreise Hamburg“. Sie ist dienstags bis sonntags von 10 bis 17 Uhr zu sehen. Unter 18 Jahren ist der Eintritt frei.",
-    "en": "The Archaeological Museum Hamburg at Museumsplatz 2 presents the family exhibition “Zeitreise Hamburg”. It is open Tuesday to Sunday from 10 am to 5 pm. Admission is free for visitors under 18."
-   },
-   "quelle": "https://scharnberg.de/veranstaltungstipps-der-region-von-donnerstag-10-dezember-bis-mittwoch-16-dezember-2026",
-   "quelle_name": "Scharnberg Veranstaltungstipps"
   }
  ]
 }

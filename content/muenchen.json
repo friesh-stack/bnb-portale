@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-11",
+ "stand": "2026-12-12",
  "items": [
   {
-   "datum": "2026-12-11",
+   "datum": "2026-12-12",
    "bis": "2026-12-24",
    "titel": {
     "de": "Christkindlmarkt am Marienplatz noch bis Heiligabend",
     "en": "Christkindlmarkt at Marienplatz open until Christmas Eve"
    },
    "text": {
-    "de": "Der traditionsreiche Christkindlmarkt rund um den Marienplatz läuft noch bis zum 24. Dezember. Geöffnet ist er Montag bis Samstag von 10 bis 21 Uhr und sonntags von 10 bis 20 Uhr. Am 24. Dezember schließt er bereits um 14 Uhr.",
-    "en": "The traditional Christkindlmarkt around Marienplatz runs until 24 December. It is open Monday to Saturday from 10 am to 9 pm and on Sundays from 10 am to 8 pm. On 24 December it closes at 2 pm."
+    "de": "Der traditionsreiche Münchner Christkindlmarkt rund um den Marienplatz läuft noch bis zum 24. Dezember. Er ist montags bis samstags von 10 bis 21 Uhr geöffnet, sonntags von 10 bis 20 Uhr. An Heiligabend schließt er schon um 14 Uhr.",
+    "en": "Munich's traditional Christkindlmarkt around Marienplatz continues until 24 December. It is open Monday to Saturday from 10 am to 9 pm and on Sundays from 10 am to 8 pm. On Christmas Eve it closes at 2 pm."
    },
-   "quelle": "https://www.christkindlmarkt-muenchen.de/en/informationen/munchner-christkindlmarkt-2026-opening-hours-and-how-get-there",
+   "quelle": "https://www.christkindlmarkt-muenchen.de/",
    "quelle_name": "Münchner Christkindlmarkt"
+  },
+  {
+   "datum": "2026-12-12",
+   "bis": "2026-12-23",
+   "titel": {
+    "de": "Tollwood-Winterfestival auf der Theresienwiese",
+    "en": "Tollwood Winter Festival on Theresienwiese"
+   },
+   "text": {
+    "de": "Das alternative Weihnachtsfest mit Markt der Ideen, Artistik und Livemusik ist noch bis zum 23. Dezember auf der Theresienwiese zu Gast. Der Zugang zum Gelände ist kostenlos, ausgewählte Shows und Konzerte brauchen ein Ticket. Am besten reist man mit der U4 oder U5 bis Theresienwiese an.",
+    "en": "The alternative Christmas festival with its Market of Ideas, circus arts and live music stays on Theresienwiese until 23 December. Entry to the grounds is free, while selected shows and concerts need a ticket. The easiest way to get there is by U4 or U5 to Theresienwiese."
+   },
+   "quelle": "https://www.muenchen.travel/pois/maerkte-feste/tollwood-winterfestival",
+   "quelle_name": "muenchen.travel"
   },
   {
    "datum": "2026-12-13",
    "bis": "2026-12-13",
    "titel": {
-    "de": "Krampuslauf am Sonntag auf dem Christkindlmarkt",
-    "en": "Krampus run on Sunday at the Christkindlmarkt"
+    "de": "Krampuslauf in der Münchner Altstadt am Sonntag",
+    "en": "Krampus run in Munich's old town on Sunday"
    },
    "text": {
-    "de": "Am Sonntag, 13. Dezember, ziehen von 15 bis 17 Uhr Krampusse, Perchten und Klause beim großen Schaulauf über den Christkindlmarkt. Das Brauchtum ist spektakulär, aber für Besucher ungefährlich.",
-    "en": "On Sunday, 13 December, from 3 to 5 pm, Krampus figures, Perchten and Klause take part in the big show run at the Christkindlmarkt. It is a spectacular tradition, and nobody needs to be afraid."
+    "de": "Am dritten Advent, Sonntag, 13. Dezember, ziehen Krampusse und Perchten durch die Altstadt. Der Lauf ist laut Veranstaltungskalender von 15 bis 17 Uhr angesetzt. Ein Spaß für alle, die bayerisches Brauchtum erleben möchten.",
+    "en": "On the third Sunday of Advent, 13 December, Krampus and Perchten figures parade through the old town. According to an events calendar, the run is scheduled from 3 pm to 5 pm. A good chance to experience Bavarian folk traditions."
    },
-   "quelle": "https://www.christkindlmarkt-muenchen.de/en/home",
-   "quelle_name": "Münchner Christkindlmarkt"
+   "quelle": "https://muc-blog.com/veranstaltungen-muenchen-kw50-7-13-dezember-2026/",
+   "quelle_name": "muc-blog.com"
   },
   {
-   "datum": "2026-12-11",
-   "bis": "2027-01-10",
-   "titel": {
-    "de": "Münchner Eiszauber am Karlsplatz (Stachus)",
-    "en": "Münchner Eiszauber ice rink at Karlsplatz (Stachus)"
-   },
-   "text": {
-    "de": "Seit heute lockt der Münchner Eiszauber am Stachus mit winterlichem Eislaufvergnügen mitten in der Stadt. Er ist täglich von 10:30 bis 22 Uhr geöffnet und läuft bis zum 10. Januar.",
-    "en": "The Münchner Eiszauber opens today at Stachus and offers winter ice skating right in the city centre. It is open daily from 10:30 am to 10 pm and runs until 10 January."
-   },
-   "quelle": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-   "quelle_name": "muenchen.de"
-  },
-  {
-   "datum": "2026-12-11",
+   "datum": "2026-12-12",
    "bis": "2026-12-18",
    "titel": {
-    "de": "S-Bahn: Einschränkungen rund um die Stammstrecke bis 18. Dezember",
-    "en": "S-Bahn: Stammstrecke-related restrictions until 18 December"
+    "de": "S-Bahn: Bauarbeiten an der 2. Stammstrecke bis 18. Dezember",
+    "en": "S-Bahn: Second main line works continue until 18 December"
    },
    "text": {
-    "de": "Wegen Arbeiten an der zweiten Stammstrecke gibt es noch bis 18. Dezember Einschränkungen im S-Bahn-Verkehr, vor allem auf den Linien S2, S5 und S8. Die nächste Stufe betrifft laut DB die Nacht vom 14. auf den 15. Dezember. Einzelne Züge enden früher, teils fahren Busse. Bitte vor der Fahrt die aktuellen Auskünfte prüfen.",
-    "en": "Due to work on the second Stammstrecke, S-Bahn services are restricted until 18 December, mainly on lines S2, S5 and S8. According to DB, the next stage falls on the night of 14 to 15 December. Some trains terminate early and buses replace trains on certain sections. Please check current travel information before you set off."
+    "de": "Wegen Arbeiten an der 2. Stammstrecke gibt es bis zum 18. Dezember Einschränkungen im S-Bahn-Netz, vor allem auf den Linien S2, S5 und S8. Teils enden Züge am Stadtrand, auf einzelnen Abschnitten fahren Busse. Die nächste Einschränkung ist für die Nacht vom 14. auf den 15. Dezember angekündigt. Bitte vor der Fahrt, etwa zum Flughafen, die aktuelle Auskunft prüfen.",
+    "en": "Works on the second main line cause restrictions on the S-Bahn network until 18 December, mainly on lines S2, S5 and S8. Some trains terminate at the city edge, and buses replace trains on certain sections. The next restriction is announced for the night of 14 to 15 December. Please check current travel information before setting out, for example to the airport."
    },
    "quelle": "https://munchen.news/en/munich/s-bahn-in-december/",
    "quelle_name": "On Duty of Munich"
   },
   {
-   "datum": "2026-12-11",
-   "bis": "2026-12-13",
+   "datum": "2026-12-12",
+   "bis": "2026-12-22",
    "titel": {
-    "de": "Wetter am Wochenende: kalt, windig und nass",
-    "en": "Weekend weather: cold, windy and wet"
+    "de": "Weihnachtsdorf im Kaiserhof der Residenz",
+    "en": "Christmas village in the Residenz Kaiserhof"
    },
    "text": {
-    "de": "Der Freitag wird wechselhaft mit Temperaturen bis etwa 3 Grad am Abend. Am Samstag ist es bei 1 bis 3 Grad ruhiger, mit Sonne und Wolken. Am Sonntag kehrt der Regen bei bis zu 6 Grad zurück. Warme Kleidung und ein Schirm sind empfehlenswert. In der Nacht zu Samstag kann es örtlich glatt werden.",
-    "en": "Friday will be changeable, with temperatures dropping to about 3 degrees by evening. Saturday is calmer at 1 to 3 degrees, with a mix of sun and clouds. Rain returns on Sunday with highs of up to 6 degrees. Warm clothing and an umbrella are a good idea. Some slippery spots are possible overnight into Saturday."
+    "de": "Im Kaiserhof der Münchner Residenz lädt das Weihnachtsdorf noch bis zum 22. Dezember zum Bummeln ein. Handwerksbetriebe wie Glasbläser oder Goldschmiede zeigen dort ihre Arbeit. Der Eingang liegt an der Residenzstraße nahe dem Odeonsplatz.",
+    "en": "The Christmas village in the Kaiserhof of the Munich Residenz invites visitors to stroll around until 22 December. Craftspeople such as glassblowers and goldsmiths show their work there. The entrance is on Residenzstraße near Odeonsplatz."
    },
-   "quelle": "https://www.muenchen.de/freizeit/wetter-aktuell-muenchen",
-   "quelle_name": "muenchen.de"
+   "quelle": "https://www.muenchen.travel/artikel/maerkte-feste/weihnachtsmaerkte-in-muenchen",
+   "quelle_name": "muenchen.travel"
   }
  ]
 }
