@@ -12,6 +12,19 @@ import github_deploy as gd
 OWNER, QUELLE, ZIEL, DOMAIN = "friesh-stack", "literatur-news", "db2r", "db2r.de"
 
 
+def _sitemap(txt):
+    # Hauptadressen auf db2r.de umstellen; hreflang-Verweise auf die Europa-Seite bleiben erhalten
+    txt = txt.replace("<loc>https://eu-b2r.com/", "<loc>https://" + DOMAIN + "/")
+    return txt
+
+
+def _robots(txt):
+    return txt.replace("https://eu-b2r.com/sitemap.xml", "https://" + DOMAIN + "/sitemap.xml")
+
+
+UMSCHREIBEN = {"sitemap.xml": _sitemap, "robots.txt": _robots}
+
+
 def main():
     gh = gd.GH(os.environ.get("GH_PAT", ""))
     p = {"repo": ZIEL, "domain": DOMAIN, "modus": "neu", "allinkl": "dns"}
@@ -30,6 +43,16 @@ def main():
 
     eintraege = []
     for pfad, sha in sorted(quell.items()):
+        blob = None
+        if pfad in UMSCHREIBEN:
+            blob = gh("GET", f"/repos/{OWNER}/{QUELLE}/git/blobs/{sha}")
+            roh = base64.b64decode(blob["content"]).decode("utf-8")
+            neu_txt = UMSCHREIBEN[pfad](roh).encode("utf-8")
+            if vorhanden.get(pfad) == gd.blob_sha(neu_txt):
+                continue
+            neu = gh("POST", f"/repos/{OWNER}/{ZIEL}/git/blobs", {"content": base64.b64encode(neu_txt).decode(), "encoding": "base64"})
+            eintraege.append({"path": pfad, "mode": "100644", "type": "blob", "sha": neu["sha"]})
+            continue
         if vorhanden.get(pfad) == sha:
             continue
         blob = gh("GET", f"/repos/{OWNER}/{QUELLE}/git/blobs/{sha}")
