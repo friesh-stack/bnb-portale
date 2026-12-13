@@ -1,72 +1,72 @@
 {
- "stand": "2026-12-12",
+ "stand": "2026-12-13",
  "items": [
   {
-   "datum": "2026-12-12",
-   "bis": "2026-12-13",
-   "titel": {
-    "de": "Adventsmärkte am Wochenende: Hörnum, Keitum und Westerland",
-    "en": "Advent markets this weekend: Hörnum, Keitum and Westerland"
-   },
-   "text": {
-    "de": "Am Samstag und Sonntag lädt der Weihnachtsmarkt in der Hörnumer Fußgängerzone zum Bummeln ein. In Keitum findet am selben Wochenende der Kunsthandwerkermarkt statt. Am Sonntag gibt es zusätzlich den Adventsmarkt auf dem Gelände der Asklepios Nordseeklinik.",
-    "en": "On Saturday and Sunday, the Christmas market in Hörnum's pedestrian zone invites you to stroll and browse. The Keitum arts and crafts market takes place on the same weekend. On Sunday there is also an Advent market on the grounds of the Asklepios Nordseeklinik."
-   },
-   "quelle": "https://www.sylt.de/veranstaltungen/weihnachtsmaerkte",
-   "quelle_name": "Sylt Marketing (sylt.de)"
-  },
-  {
-   "datum": "2026-12-12",
-   "bis": "2027-01-02",
-   "titel": {
-    "de": "Sylter Wintermarkt in der Neuen Mitte Westerland",
-    "en": "Sylt Winter Market in Westerland's Neue Mitte"
-   },
-   "text": {
-    "de": "Der Wintermarkt läuft noch bis zum 2. Januar und ist täglich von 12 bis 20 Uhr geöffnet. An Heiligabend und Silvester schließt er schon um 16 Uhr. Ein guter Ort für Punsch, Leckereien und einen Spaziergang im Lichterglanz.",
-    "en": "The Winter Market runs until 2 January and is open daily from 12 to 8 pm. On Christmas Eve and New Year's Eve it closes earlier, at 4 pm. It is a good spot for mulled punch, treats and an evening stroll among the lights."
-   },
-   "quelle": "https://www.insel-sylt.de/weihnachtsmaerkte-auf-sylt/",
-   "quelle_name": "Insel Sylt Tourismus-Service (insel-sylt.de)"
-  },
-  {
    "datum": "2026-12-13",
-   "bis": "2027-03-19",
+   "bis": "",
    "titel": {
-    "de": "Fahrplanwechsel am 13. Dezember: Marschbahn und blauer Autozug",
-    "en": "Timetable change on 13 December: Marschbahn and blue car train"
+    "de": "Neue Fahrpläne bei Marschbahn und Autozug",
+    "en": "New timetables for Marschbahn and car trains"
    },
    "text": {
-    "de": "Ab Sonntag gilt für den blauen Autozug der Winterfahrplan 2026/27, für die Weihnachtszeit ist ein eigener Fahrplan vorgesehen. Auf der Marschbahn dauert die Fahrt zwischen Sylt und Hamburg künftig rund 15 Minuten länger. Bitte vor der Reise die aktuellen Zeiten prüfen.",
-    "en": "From Sunday, the blue car train runs on its 2026/27 winter timetable, with a separate schedule planned for the Christmas period. On the Marschbahn, the journey between Sylt and Hamburg will take about 15 minutes longer. Please check the current times before you travel."
+    "de": "Seit dem 13. Dezember gelten neue Fahrpläne. Die Regionalzüge zwischen Sylt und Hamburg brauchen rund 15 Minuten länger, und beim blauen Autozug gilt nun der Winterfahrplan 2026/27. Für die Zeit zwischen Weihnachten und Neujahr gibt es einen eigenen Weihnachtsfahrplan, daher lohnt ein Blick auf die Abfahrtszeiten vor der Anreise.",
+    "en": "New timetables have applied since 13 December. Regional trains between Sylt and Hamburg now take about 15 minutes longer, and the blue car train runs on its 2026/27 winter schedule. A separate Christmas timetable covers the days between Christmas and New Year, so check departure times before you travel."
    },
-   "quelle": "https://syltexklusiv.com/dritter-advent-sylt-keitum-hoernum-12-dezember-2026/",
+   "quelle": "https://syltexklusiv.com/dritter-advent-sylt-keitum-hoernum-12-dezember-2026",
    "quelle_name": "Sylt Exklusiv"
   },
   {
-   "datum": "2026-12-12",
-   "bis": "2026-12-13",
+   "datum": "2026-12-13",
+   "bis": "2027-01-02",
    "titel": {
-    "de": "Wetter am Wochenende: ruhiger Samstag, regnerischer Sonntag",
-    "en": "Weekend weather: calm Saturday, rainy Sunday"
+    "de": "Sylter Wintermarkt in der Neuen Mitte",
+    "en": "Sylt Winter Market in Neue Mitte"
    },
    "text": {
-    "de": "Der Samstag bringt laut Vorhersage einen Mix aus Sonne und Wolken und bleibt weitgehend trocken, aber kalt. Am Sonntag wird es grau, mit rund 11 mm Regen und höchstens 4 Grad. Warme Kleidung und eine Regenjacke sind für Strandspaziergänge empfehlenswert.",
-    "en": "Saturday is forecast to be a mix of sun and cloud and mostly dry, but cold. Sunday turns grey, with around 11 mm of rain and a high of just 4 degrees. Warm clothing and a rain jacket are a good idea for beach walks."
+    "de": "Der Wintermarkt in der Neuen Mitte in Westerland (Neue Straße 6) hat noch bis zum 2. Januar geöffnet. Er ist täglich von 12 bis 20 Uhr offen, und der Eintritt ist frei.",
+    "en": "The winter market in Neue Mitte, Westerland (Neue Straße 6) is open until 2 January. Opening hours are daily from 12 to 8 pm, and entry is free."
    },
-   "quelle": "https://sylt1.tv/sylt-wetter-am-wochenende-sturmboeen-am-freitag-sonntag-11-mm-regen/",
+   "quelle": "https://sylt1.tv/gluehwein-im-windschatten-sylter-wintermarkt-oeffnet-am-4-dezember-in-westerland/",
    "quelle_name": "SYLT1"
+  },
+  {
+   "datum": "2026-12-13",
+   "bis": "2026-12-13",
+   "titel": {
+    "de": "Dritter Advent: Märkte in Keitum, Westerland und Hörnum",
+    "en": "Third Advent Sunday: markets in Keitum, Westerland and Hörnum"
+   },
+   "text": {
+    "de": "Heute gibt es in Keitum einen Kunsthandwerkermarkt. In Westerland läuft der Adventsmarkt an der Asklepios Nordseeklinik, der laut Veranstalterliste von 11 bis 16 Uhr geöffnet ist. Der Weihnachtsmarkt in Hörnum findet am 12. und 13. Dezember statt, heute ist also sein letzter Tag.",
+    "en": "Today there is a handicraft market in Keitum. In Westerland, the Advent market at the Asklepios Nordseeklinik runs from 11 am to 4 pm, according to the event listing. The Hörnum Christmas market takes place on 12 and 13 December, so today is its last day."
+   },
+   "quelle": "https://www.insel-sylt.de/weihnachtsmaerkte-auf-sylt/",
+   "quelle_name": "Insel Sylt Tourismus-Service"
+  },
+  {
+   "datum": "2026-12-13",
+   "bis": "2026-12-13",
+   "titel": {
+    "de": "Schlittschuhbahn und Weihnachtskonzert am dritten Advent",
+    "en": "Ice rink and Christmas concert on the third Sunday of Advent"
+   },
+   "text": {
+    "de": "In Wenningstedt hat im Saal am Kliff die Indoor-Schlittschuhbahn geöffnet. Heute ist sie von 15 bis 20 Uhr offen, und von 16 bis 18 Uhr gibt es die erste Kinderdisco. Außerdem lädt der Sylter Shanty-Chor von 17 bis 19 Uhr zum Weihnachtskonzert in die Kirche St. Nicolai in Westerland ein.",
+    "en": "The indoor ice rink in the Saal am Kliff in Wenningstedt is open. Today it runs from 3 to 8 pm, with the first children's disco from 4 to 6 pm. The Sylt Shanty Choir also invites you to a Christmas concert at St. Nicolai church in Westerland from 5 to 7 pm."
+   },
+   "quelle": "https://syltexklusiv.com/dritter-advent-sylt-veranstaltungen-13-dezember-2026/",
+   "quelle_name": "Sylt Exklusiv"
   },
   {
    "datum": "2026-12-14",
    "bis": "2026-12-30",
    "titel": {
-    "de": "Whiskytasting und Familien-Escape-Game im Dezember",
-    "en": "Whisky tasting and family escape game in December"
+    "de": "Whisky-Tasting und Escape Game für Familien",
+    "en": "Whisky tasting and family escape game"
    },
    "text": {
-    "de": "Auf dem Sylter Wintermarkt gibt es am Montag, 14. Dezember, um 17 Uhr ein Whiskytasting. Für Familien läuft bis zum 30. Dezember das Escape Game „Spion im Hotel“ mit Terminen jeweils um 15:15 Uhr. Die Angaben stammen aus dem Veranstaltungskalender auf sylt.de.",
-    "en": "The Sylt Winter Market hosts a whisky tasting on Monday, 14 December, at 5 pm. Families can play the escape game «Spion im Hotel» (Spy in the Hotel) until 30 December, with sessions at 3:15 pm. The details come from the events calendar on sylt.de."
+    "de": "Auf dem Sylter Wintermarkt gibt es am Montag, 14. Dezember, um 17 Uhr ein Whisky-Tasting. Familien können beim Escape Game Spion im Hotel mitmachen, das bis zum 30. Dezember an 21 Terminen jeweils um 15:15 Uhr stattfindet.",
+    "en": "A whisky tasting takes place at the Sylt Winter Market on Monday, 14 December, at 5 pm. Families can join the escape game Spion im Hotel, offered on 21 dates until 30 December, each at 3:15 pm."
    },
    "quelle": "https://sylt1.tv/whisky-spione-und-eine-wundertuete-was-ab-dem-7-dezember-neu-im-sylter-kalender-steht/",
    "quelle_name": "SYLT1"

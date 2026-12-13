@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-12",
+ "stand": "2026-12-13",
  "items": [
   {
    "datum": "2026-12-13",
    "bis": "",
    "titel": {
-    "de": "Neuer Fährfahrplan zwischen Dagebüll, Föhr und Amrum",
-    "en": "New ferry timetable between Dagebüll, Föhr and Amrum"
+    "de": "Neuer Fährfahrplan Dagebüll–Föhr–Amrum ab heute",
+    "en": "New ferry timetable Dagebüll–Föhr–Amrum from today"
    },
    "text": {
-    "de": "Am 13. Dezember 2026 tritt der neue Winterfahrplan der Wyker Dampfschiffs-Reederei in Kraft. Einige Direktfahrten entfallen, und manche Fähren legen zuerst auf Föhr an. Die Überfahrt von Amrum nach Dagebüll dauert dann länger, etwa freitags um 12.05 Uhr statt 90 nun 125 Minuten. Vor der Abreise lohnt ein Blick auf die aktuellen Fahrzeiten.",
-    "en": "The new winter timetable of the Wyker Dampfschiffs-Reederei starts on 13 December 2026. Some direct sailings are dropped and some ferries now call at Föhr first. The Friday 12.05 crossing from Amrum to Dagebüll, for example, takes 125 instead of 90 minutes. Please check current departure times before you travel."
+    "de": "Seit dem 13. Dezember gilt bei der Wyker Dampfschiffs-Reederei ein neuer Fahrplan. Einige Direktfahrten nach Amrum entfallen, andere Fähren legen zuerst auf Föhr an. So fährt die Fähre ab Dagebüll um 13 Uhr nicht mehr direkt nach Amrum. Bitte vor der Anreise die Abfahrtszeiten prüfen.",
+    "en": "A new timetable for the Wyker Dampfschiffs-Reederei came into effect on 13 December. Some direct sailings to Amrum have been dropped, and other ferries now call at Föhr first. The 1 pm departure from Dagebüll no longer goes straight to Amrum. Please check departure times before you travel."
    },
    "quelle": "https://www.amrum-news.de/2026/11/27/weniger-direktfaehren-laengere-ueberfahrten/",
    "quelle_name": "Amrum News"
   },
   {
-   "datum": "2026-12-12",
+   "datum": "2026-12-13",
    "bis": "2027-01-02",
    "titel": {
-    "de": "Sylter Wintermarkt in Westerland",
-    "en": "Sylt Winter Market in Westerland"
+    "de": "Sylter Wintermarkt in Westerland täglich geöffnet",
+    "en": "Sylt Winter Market in Westerland open daily"
    },
    "text": {
-    "de": "Der Sylter Wintermarkt in Westerland hat täglich von 12 bis 20 Uhr geöffnet. Zwischen den Hütten gibt es Handwerkliches, Glühwein und winterliche Stimmung. Selbst an Heiligabend schenken die Stände nachmittags aus.",
-    "en": "The Sylt Winter Market in Westerland is open daily from 12 to 8 pm. Between the huts you will find handicrafts, mulled wine and a cosy winter atmosphere. Even on Christmas Eve, stalls serve drinks in the afternoon."
+    "de": "Auf der Neuen Mitte in Westerland (Neue Straße 6) läuft noch bis zum 2. Januar 2027 der Sylter Wintermarkt. Er ist täglich von 12 bis 20 Uhr geöffnet, der Eintritt ist frei. Es gibt Punsch, winterliche Leckereien und weihnachtliche Stimmung.",
+    "en": "The Sylt Winter Market is on at the Neue Mitte in Westerland (Neue Straße 6) until 2 January 2027. It is open daily from 12 to 8 pm and admission is free. Expect hot punch, winter treats and a festive atmosphere."
    },
-   "quelle": "https://www.moin.de/norddeutschland/nordsee/nordsee-inseln-weihnachten-silvester-ausflugsziele-oeffnungszeiten-id300897976.html",
-   "quelle_name": "moin.de"
+   "quelle": "https://sylt1.tv/gluehwein-im-windschatten-sylter-wintermarkt-oeffnet-am-4-dezember-in-westerland/",
+   "quelle_name": "SYLT1"
   },
   {
-   "datum": "2026-12-12",
-   "bis": "2027-01-03",
-   "titel": {
-    "de": "Indoor-Eisfläche im Saal am Kliff in Wenningstedt",
-    "en": "Indoor ice rink at Saal am Kliff in Wenningstedt"
-   },
-   "text": {
-    "de": "Ab heute lädt im Saal am Kliff in Wenningstedt auf Sylt eine überdachte Eisfläche aus Kunststoff zum Schlittschuhlaufen ein. Sie ist täglich von 15 bis 20 Uhr geöffnet. Das ist ein schöner Tipp für Familien an Regentagen.",
-    "en": "From today, a covered synthetic ice rink at the Saal am Kliff in Wenningstedt on Sylt invites visitors to go ice skating. It is open daily from 3 to 8 pm. A nice idea for families on rainy days."
-   },
-   "quelle": "https://www.moin.de/norddeutschland/nordsee/nordsee-inseln-weihnachten-silvester-ausflugsziele-oeffnungszeiten-id300897976.html",
-   "quelle_name": "moin.de"
-  },
-  {
-   "datum": "2026-12-12",
+   "datum": "2026-12-13",
    "bis": "2026-12-20",
    "titel": {
-    "de": "Kleiner Winterzauber auf dem Juister Kurplatz",
-    "en": "Little Winter Magic on the Kurplatz in Juist"
+    "de": "Amrumer Winterzauber: kleiner Weihnachtsmarkt in Norddorf",
+    "en": "Amrum Winter Magic: small Christmas market in Norddorf"
    },
    "text": {
-    "de": "Auf dem Kurplatz in Juist ist der kleine Weihnachtsmarkt Winterzauber noch bis zum 20. Dezember zu Gast. Begleitend gibt es Konzerte, zum Beispiel am 13. Dezember mit Andy Siefkes und am 18. Dezember mit Helge Plavenieks.",
-    "en": "The small Christmas market Winterzauber is open on the Kurplatz in Juist until 20 December. It comes with live concerts, for example with Andy Siefkes on 13 December and Helge Plavenieks on 18 December."
+    "de": "Auf der Terrasse des Seeblick Genuss und Spa Resorts in Norddorf öffnet der Amrumer Winterzauber heute sowie am 19. und 20. Dezember jeweils ab 13 Uhr. Es gibt Stände zum Stöbern, Glühwein und Leckereien. Der Markt endet laut Ankündigung um 18 Uhr, die Glühweinbude hat etwas länger auf. Auch nach Weihnachten gibt es weitere Termine.",
+    "en": "The Amrum Winter Magic market is held on the terrace of the Seeblick Genuss und Spa Resort in Norddorf today, 19 December and 20 December, each time from 1 pm. You will find stalls to browse, mulled wine and treats. The market is due to close at 6 pm, and the mulled wine stand stays open a little longer. Further dates follow after Christmas."
    },
-   "quelle": "https://www.unowli.app/weihnachtsmaerkte/norden",
-   "quelle_name": "Unowli"
+   "quelle": "https://www.moin.de/norddeutschland/nordsee/weihnachtsmaerkte-foehr-amrum-pellworm-faehre-id300897099.html",
+   "quelle_name": "moin.de"
   },
   {
    "datum": "2026-12-13",
    "bis": "2026-12-13",
    "titel": {
-    "de": "Plattdeutsche Weihnachtsgeschichten bei Ostfriesentee auf Norderney",
-    "en": "Low German Christmas stories with East Frisian tea on Norderney"
+    "de": "Hummerbuden-Zauber auf Helgoland: letzter Tag",
+    "en": "Hummerbuden-Zauber on Helgoland: final day"
    },
    "text": {
-    "de": "Am Sonntag, 13. Dezember, gibt es um 15.30 Uhr im Teehuus des Heimatvereins plattdeutsche Weihnachtsgeschichten bei Ostfriesentee. Der Eintritt beträgt 10 Euro. Bitte beachten: Das bade:haus ist noch bis zum 25. Dezember geschlossen.",
-    "en": "On Sunday, 13 December, at 3.30 pm the Heimatverein tea house hosts Low German Christmas stories over East Frisian tea. Admission is 10 euros. Please note that the bade:haus spa remains closed until 25 December."
+    "de": "Der maritime Weihnachtsmarkt in der bunten Hummerbudenzeile am Binnenhafen geht heute zu Ende. Am 3. Adventssonntag ist er von 15 bis 20 Uhr geöffnet. Die Angaben sind laut Quelle ohne Gewähr.",
+    "en": "The maritime Christmas market along the colourful lobster huts at the inner harbour ends today. On the third Advent Sunday it is open from 3 to 8 pm. According to the source, the details are subject to change."
    },
-   "quelle": "https://www.norderney.org/dezember/",
-   "quelle_name": "Norderney.org"
+   "quelle": "https://nordischlifestyle.de/veranstaltungen/hummerbuden-zauber-weihnachtsmarkt-helgoland/",
+   "quelle_name": "Nordisch Lifestyle"
+  },
+  {
+   "datum": "2026-12-13",
+   "bis": "",
+   "titel": {
+    "de": "Helgoland: Winterpause bei Seebäderschiffen",
+    "en": "Helgoland: winter break for excursion ships"
+   },
+   "text": {
+    "de": "Laut der Fahrplanübersicht von Helgoland ist die MS Nordlicht zwischen Cuxhaven und Helgoland in der Winterpause. Der Halunder Jet der FRS Helgoline hat seine Saison beendet und startet wieder am 18. März 2027. Vor der Reise bitte die aktuellen Fahrplanänderungen prüfen.",
+    "en": "According to the Helgoland timetable overview, the MS Nordlicht is on its winter break between Cuxhaven and Helgoland. The FRS Helgoline Halunder Jet has finished its season and returns on 18 March 2027. Please check the latest timetable changes before you travel."
+   },
+   "quelle": "https://www.helgoland.de/fahrplanaenderungen-2/",
+   "quelle_name": "helgoland.de"
   }
  ]
 }

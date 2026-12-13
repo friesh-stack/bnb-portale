@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-12",
+ "stand": "2026-12-13",
  "items": [
   {
-   "datum": "2026-12-12",
+   "datum": "2026-12-13",
    "bis": "2026-12-24",
    "titel": {
     "de": "Christkindlmarkt am Marienplatz noch bis Heiligabend",
     "en": "Christkindlmarkt at Marienplatz open until Christmas Eve"
    },
    "text": {
-    "de": "Der traditionsreiche Münchner Christkindlmarkt rund um den Marienplatz läuft noch bis zum 24. Dezember. Er ist montags bis samstags von 10 bis 21 Uhr geöffnet, sonntags von 10 bis 20 Uhr. An Heiligabend schließt er schon um 14 Uhr.",
-    "en": "Munich's traditional Christkindlmarkt around Marienplatz continues until 24 December. It is open Monday to Saturday from 10 am to 9 pm and on Sundays from 10 am to 8 pm. On Christmas Eve it closes at 2 pm."
+    "de": "Der Münchner Christkindlmarkt rund um den Marienplatz hat täglich geöffnet. Montag bis Samstag sind die Stände von 10 bis 21 Uhr offen, sonntags von 10 bis 20 Uhr. An Heiligabend ist von 10 bis 14 Uhr geöffnet.",
+    "en": "Munich's Christkindlmarkt around Marienplatz is open every day. Stalls open from 10 am to 9 pm Monday to Saturday and from 10 am to 8 pm on Sundays. On Christmas Eve it is open from 10 am to 2 pm."
    },
-   "quelle": "https://www.christkindlmarkt-muenchen.de/",
-   "quelle_name": "Münchner Christkindlmarkt"
-  },
-  {
-   "datum": "2026-12-12",
-   "bis": "2026-12-23",
-   "titel": {
-    "de": "Tollwood-Winterfestival auf der Theresienwiese",
-    "en": "Tollwood Winter Festival on Theresienwiese"
-   },
-   "text": {
-    "de": "Das alternative Weihnachtsfest mit Markt der Ideen, Artistik und Livemusik ist noch bis zum 23. Dezember auf der Theresienwiese zu Gast. Der Zugang zum Gelände ist kostenlos, ausgewählte Shows und Konzerte brauchen ein Ticket. Am besten reist man mit der U4 oder U5 bis Theresienwiese an.",
-    "en": "The alternative Christmas festival with its Market of Ideas, circus arts and live music stays on Theresienwiese until 23 December. Entry to the grounds is free, while selected shows and concerts need a ticket. The easiest way to get there is by U4 or U5 to Theresienwiese."
-   },
-   "quelle": "https://www.muenchen.travel/pois/maerkte-feste/tollwood-winterfestival",
-   "quelle_name": "muenchen.travel"
+   "quelle": "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
+   "quelle_name": "muenchen.de"
   },
   {
    "datum": "2026-12-13",
-   "bis": "2026-12-13",
+   "bis": "2026-12-23",
    "titel": {
-    "de": "Krampuslauf in der Münchner Altstadt am Sonntag",
-    "en": "Krampus run in Munich's old town on Sunday"
+    "de": "Tollwood-Winterfestival auf der Theresienwiese",
+    "en": "Tollwood Winter Festival at Theresienwiese"
    },
    "text": {
-    "de": "Am dritten Advent, Sonntag, 13. Dezember, ziehen Krampusse und Perchten durch die Altstadt. Der Lauf ist laut Veranstaltungskalender von 15 bis 17 Uhr angesetzt. Ein Spaß für alle, die bayerisches Brauchtum erleben möchten.",
-    "en": "On the third Sunday of Advent, 13 December, Krampus and Perchten figures parade through the old town. According to an events calendar, the run is scheduled from 3 pm to 5 pm. A good chance to experience Bavarian folk traditions."
+    "de": "Das Tollwood-Winterfestival läuft noch bis zum 23. Dezember auf der Theresienwiese. Heute ist es von 11 bis 22:30 Uhr geöffnet. Es ist eine Alternative zum klassischen Weihnachtsmarkt.",
+    "en": "The Tollwood Winter Festival continues on Theresienwiese until 23 December. Today it is open from 11 am to 10:30 pm. It is an alternative to the classic Christmas market."
    },
-   "quelle": "https://muc-blog.com/veranstaltungen-muenchen-kw50-7-13-dezember-2026/",
-   "quelle_name": "muc-blog.com"
+   "quelle": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche",
+   "quelle_name": "muenchen.de"
   },
   {
-   "datum": "2026-12-12",
+   "datum": "2026-12-13",
+   "bis": "2027-01-10",
+   "titel": {
+    "de": "Münchner Eiszauber am Stachus",
+    "en": "Munich Eiszauber ice rink at Stachus"
+   },
+   "text": {
+    "de": "Am Karlsplatz (Stachus) ist der Münchner Eiszauber bis zum 10. Januar geöffnet. Täglich geht es ab 10:30 Uhr aufs Eis.",
+    "en": "The Münchner Eiszauber at Karlsplatz (Stachus) is open until 10 January. You can go ice skating there daily from 10:30 am."
+   },
+   "quelle": "https://www.muenchen.de/veranstaltungen/event/wochenende",
+   "quelle_name": "muenchen.de"
+  },
+  {
+   "datum": "2026-12-14",
    "bis": "2026-12-18",
    "titel": {
-    "de": "S-Bahn: Bauarbeiten an der 2. Stammstrecke bis 18. Dezember",
-    "en": "S-Bahn: Second main line works continue until 18 December"
+    "de": "S-Bahn: nächtliche Einschränkungen in dieser Woche",
+    "en": "S-Bahn: night-time disruptions this week"
    },
    "text": {
-    "de": "Wegen Arbeiten an der 2. Stammstrecke gibt es bis zum 18. Dezember Einschränkungen im S-Bahn-Netz, vor allem auf den Linien S2, S5 und S8. Teils enden Züge am Stadtrand, auf einzelnen Abschnitten fahren Busse. Die nächste Einschränkung ist für die Nacht vom 14. auf den 15. Dezember angekündigt. Bitte vor der Fahrt, etwa zum Flughafen, die aktuelle Auskunft prüfen.",
-    "en": "Works on the second main line cause restrictions on the S-Bahn network until 18 December, mainly on lines S2, S5 and S8. Some trains terminate at the city edge, and buses replace trains on certain sections. The next restriction is announced for the night of 14 to 15 December. Please check current travel information before setting out, for example to the airport."
+    "de": "In der Nacht von Montag auf Dienstag (14./15.12.) gibt es wegen Bauarbeiten am Ostbahnhof und Leuchtenbergring Ausfälle, Umleitungen und Ersatzverkehr auf der Stammstrecke. In der Nacht von Donnerstag auf Freitag (17./18.12.) fällt die S8 zwischen Leuchtenbergring und Johanneskirchen von 22:10 bis 4:00 Uhr aus. Bitte vor später Rückfahrt den Fahrplan prüfen.",
+    "en": "On the night of Monday to Tuesday (14/15 Dec) construction at Ostbahnhof and Leuchtenbergring causes cancellations, diversions and replacement buses on the core S-Bahn route. On the night of Thursday to Friday (17/18 Dec) the S8 does not run between Leuchtenbergring and Johanneskirchen from 10:10 pm to 4:00 am. Please check the timetable before a late return trip."
    },
-   "quelle": "https://munchen.news/en/munich/s-bahn-in-december/",
-   "quelle_name": "On Duty of Munich"
+   "quelle": "https://www.mvv-muenchen.de/fahrt-planen/fahrtinformationen/fahrplanaenderungen-/-stoerungen/",
+   "quelle_name": "MVV München"
   },
   {
-   "datum": "2026-12-12",
-   "bis": "2026-12-22",
+   "datum": "2026-12-14",
+   "bis": "2026-12-20",
    "titel": {
-    "de": "Weihnachtsdorf im Kaiserhof der Residenz",
-    "en": "Christmas village in the Residenz Kaiserhof"
+    "de": "Adventsmusik vom Rathausbalkon",
+    "en": "Advent music from the Rathaus balcony"
    },
    "text": {
-    "de": "Im Kaiserhof der Münchner Residenz lädt das Weihnachtsdorf noch bis zum 22. Dezember zum Bummeln ein. Handwerksbetriebe wie Glasbläser oder Goldschmiede zeigen dort ihre Arbeit. Der Eingang liegt an der Residenzstraße nahe dem Odeonsplatz.",
-    "en": "The Christmas village in the Kaiserhof of the Munich Residenz invites visitors to stroll around until 22 December. Craftspeople such as glassblowers and goldsmiths show their work there. The entrance is on Residenzstraße near Odeonsplatz."
+    "de": "Vom Balkon des Neuen Rathauses erklingt in der Woche vom 14. bis 20. Dezember an fast jedem Tag um 17:15 Uhr Adventsmusik. Zum Auftakt am Montag spielt ein Bläserensemble, dazu singt ein Chor. Ein schöner Programmpunkt zum Bummel über den Christkindlmarkt.",
+    "en": "From the balcony of the New Town Hall, Advent music rings out at 5:15 pm on almost every day between 14 and 20 December. On Monday a brass ensemble and a choir kick things off. It is a nice addition to a stroll through the Christkindlmarkt."
    },
-   "quelle": "https://www.muenchen.travel/artikel/maerkte-feste/weihnachtsmaerkte-in-muenchen",
-   "quelle_name": "muenchen.travel"
+   "quelle": "https://muc-blog.com/veranstaltungen-muenchen-kw51-14-20-dezember-2026/",
+   "quelle_name": "muc-blog.com"
   }
  ]
 }

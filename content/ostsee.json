@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-12",
+ "stand": "2026-12-13",
  "items": [
   {
-   "datum": "2026-12-12",
-   "bis": "2026-12-13",
-   "titel": {
-    "de": "Binz: Weihnachtsmarkt „Engel, Licht & Meer“ im Kurpark",
-    "en": "Binz: „Engel, Licht & Meer“ Christmas market in the spa gardens"
-   },
-   "text": {
-    "de": "Der Weihnachtsmarkt im Binzer Kurpark läuft noch bis Sonntag, 13. Dezember. Es gibt Glühwein mit Strandblick sowie Kurzweil und Genuss für Groß und Klein.",
-    "en": "The Christmas market in the Binz spa gardens runs until Sunday, 13 December. Visitors can enjoy mulled wine with a view of the beach, along with food and entertainment for all ages."
-   },
-   "quelle": "https://www.binz.m-vp.de/veranstaltungen/",
-   "quelle_name": "Ostseebad Binz – Veranstaltungen"
-  },
-  {
-   "datum": "2026-12-12",
-   "bis": "2026-12-13",
-   "titel": {
-    "de": "Weihnachtsmarkt auf Schloss Ralswiek",
-    "en": "Christmas market at Ralswiek Palace"
-   },
-   "text": {
-    "de": "Am Wochenende, 12. und 13. Dezember, findet auf Rügen der Weihnachtsmarkt bei Schloss Ralswiek statt. Die herrschaftliche Kulisse sorgt für ein stimmungsvolles Ambiente.",
-    "en": "On the weekend of 12 and 13 December, a Christmas market takes place at Ralswiek Palace on Rügen. The stately setting makes for a festive atmosphere."
-   },
-   "quelle": "https://www.treffpunkt-ostsee.de/ostsee/veranstaltungen/weihnachtsmarkt-weihnachtsmaerkte-mecklenburg-vorpommern.php",
-   "quelle_name": "Treffpunkt Ostsee"
-  },
-  {
-   "datum": "2026-12-12",
+   "datum": "2026-12-13",
    "bis": "2027-01-03",
    "titel": {
-    "de": "Warnemünde: Weihnachts- und Neujahrsmarkt am Kirchenplatz",
-    "en": "Warnemünde: Christmas and New Year market at Kirchenplatz"
+    "de": "Warnemünder Weihnachts- und Neujahrsmarkt am Kirchenplatz",
+    "en": "Warnemünde Christmas and New Year Market at Kirchenplatz"
    },
    "text": {
-    "de": "Der kleine Markt am Kirchenplatz ist noch bis zum 3. Januar 2027 geöffnet. Bis einschließlich 15. Dezember ist an den Montagen und Dienstagen Ruhetag, danach wird laut Veranstalter wieder täglich geöffnet. Jeden Adventssonntag kommt der Weihnachtsmann zur Sprechstunde.",
-    "en": "The small market at Kirchenplatz stays open until 3 January 2027. Until 15 December it is closed on Mondays and Tuesdays, and it is due to open daily after that. Father Christmas holds his office hours every Advent Sunday."
+    "de": "Der kleine Markt im Zentrum von Warnemünde läuft noch bis zum 3. Januar 2027. Bis einschließlich 15. Dezember sind Ruhetage, danach ist täglich geöffnet. Am 24. Dezember ist von 11 bis 18 Uhr geöffnet.",
+    "en": "The small market in the centre of Warnemünde runs until 3 January 2027. It has rest days until 15 December and is open daily after that. On 24 December it is open from 11 am to 6 pm."
    },
    "quelle": "https://wmnde.de/weihnachtsmarkt-warnemuende-2026/",
-   "quelle_name": "WMNDE – Warnemünde"
+   "quelle_name": "WMNDE"
   },
   {
-   "datum": "2026-12-12",
-   "bis": "2027-01-08",
+   "datum": "2026-12-13",
+   "bis": "2026-12-22",
    "titel": {
-    "de": "Binz: Strandsauna am Kurplatz",
-    "en": "Binz: beach sauna at the Kurplatz"
+    "de": "Rostocker Weihnachtsmarkt: größter Markt im Norden",
+    "en": "Rostock Christmas Market: the largest in northern Germany"
    },
    "text": {
-    "de": "Ab heute kann man in Binz direkt am Strand am Kurplatz saunieren. Das Angebot gilt bis Freitag, 8. Januar 2027.",
-    "en": "From today you can enjoy a sauna session right on the beach at Binz, at the Kurplatz. The offer runs until Friday, 8 January 2027."
+    "de": "Der Markt in der Rostocker Innenstadt reicht vom Neuen Markt bis zum Kröpeliner Tor und hat bis zum 22. Dezember geöffnet. Er ist sonntags von 11.30 bis 20 Uhr geöffnet, montags bis donnerstags von 11 bis 20 Uhr. Der Eintritt ist frei. Von Warnemünde kommt man gut mit der S-Bahn hin.",
+    "en": "The market in downtown Rostock stretches from Neuer Markt to Kröpeliner Tor and is open until 22 December. Hours are 11:30 am to 8 pm on Sundays and 11 am to 8 pm Monday to Thursday. Entry is free, and the S-Bahn from Warnemünde is a convenient way to get there."
    },
-   "quelle": "https://www.binz.m-vp.de/veranstaltungen/",
-   "quelle_name": "Ostseebad Binz – Veranstaltungen"
+   "quelle": "https://www.ostsee-netz.de/168/geschichten/rostock-weihnachtsmarkt.html",
+   "quelle_name": "Ostsee-Netz"
+  },
+  {
+   "datum": "2026-12-13",
+   "bis": "2026-12-13",
+   "titel": {
+    "de": "Dritter Advent auf Rügen: Märkte in Binz, Gingst und Ralswiek",
+    "en": "Third Advent on Rügen: markets in Binz, Gingst and Ralswiek"
+   },
+   "text": {
+    "de": "Am heutigen dritten Adventssonntag laden mehrere Märkte auf Rügen ein. Dazu gehören der Binzer Weihnachtsmarkt „Engel, Licht & Meer“, der Gingster Weihnachtsmarkt auf dem Marktplatz und der Markt im Schlosshotel Ralswiek. Dort gibt es Kunsthandwerk, Adventsfloristik und Leckereien.",
+    "en": "Several markets on Rügen are open on this third Advent Sunday. They include the Binz market called Engel, Licht & Meer, the Gingst market on the market square and the market at Schlosshotel Ralswiek. Expect crafts, Advent floristry and treats."
+   },
+   "quelle": "https://www.ostseeappartements-ruegen.de/blog/allgemein/weihnachtsmaerkte-auf-ruegen.php",
+   "quelle_name": "RügenInsider"
   },
   {
    "datum": "2026-12-18",
    "bis": "2026-12-20",
    "titel": {
-    "de": "Sellin: Weihnachtsmarkt als letzter Markt des Rügener Advents",
-    "en": "Sellin: Christmas market, the last of Rügen’s Advent markets"
+    "de": "Selliner Weihnachtsmarkt und Eisbahn im Seepark",
+    "en": "Sellin Christmas Market and ice rink in the Seepark"
    },
    "text": {
-    "de": "Vom 18. bis 20. Dezember lädt der Selliner Weihnachtsmarkt zwischen Friedensberg und Kurverwaltung ein. Er ist laut Übersicht der letzte Weihnachtsmarkt auf der Insel in diesem Jahr.",
-    "en": "From 18 to 20 December, the Sellin Christmas market takes place between Friedensberg and the spa administration. According to one listing, it is the last Christmas market on the island this year."
+    "de": "Der Selliner Weihnachtsmarkt findet am vierten Adventswochenende statt, von Freitag, 18., bis Sonntag, 20. Dezember. Er liegt zwischen Friedensberg und Kurverwaltung, der Eintritt ist frei. Die Eisbahn im Seepark Sellin ist bereits geöffnet und läuft bis Ende März 2027.",
+    "en": "The Sellin Christmas Market takes place over the fourth Advent weekend, from Friday 18 to Sunday 20 December. It is located between Friedensberg and the spa administration, and entry is free. The ice rink in Seepark Sellin is already open and runs until the end of March 2027."
    },
-   "quelle": "https://www.ostseeja.de/die-schoensten-weihnachtsmaerkte-auf-ruegen/",
-   "quelle_name": "ostseeja.de"
+   "quelle": "https://www.von-poll.com/de/immobilienmakler/ruegen/blog/weihnachtsmarkt-ruegen-2026",
+   "quelle_name": "Von Poll Immobilien Rügen"
+  },
+  {
+   "datum": "2026-12-13",
+   "bis": "2026-12-23",
+   "titel": {
+    "de": "Ausstellung „Winterlicht“ in der Galerie Kaleidoskop, Usedom",
+    "en": "Winterlicht exhibition at Galerie Kaleidoskop, Usedom town"
+   },
+   "text": {
+    "de": "In der Galerie Kaleidoskop in der Swinemünder Straße 4 in Usedom läuft die Ausstellung „Winterlicht“. Sie ist laut Veranstaltungskalender an ausgewählten Tagen meist von 12 bis 16 Uhr zu sehen. Der letzte genannte Termin ist der 23. Dezember.",
+    "en": "The exhibition Winterlicht is on at Galerie Kaleidoskop, Swinemünder Straße 4, in Usedom town. According to the events calendar it is open on selected days, mostly from noon to 4 pm. The last listed date is 23 December."
+   },
+   "quelle": "https://www.stadtinfo-usedom.de/m/veranstaltungen/",
+   "quelle_name": "Stadt Usedom"
   }
  ]
 }
