@@ -1,0 +1,23 @@
+name: DNS prüfen
+on:
+  workflow_dispatch:
+    inputs:
+      domains:
+        description: "Domains, durch Leerzeichen getrennt"
+        required: true
+jobs:
+  dns:
+    runs-on: ubuntu-latest
+    steps:
+      - name: DNS abfragen
+        run: |
+          for d in ${{ inputs.domains }}; do
+            echo "=== $d"
+            echo "NS:    $(dig +short NS $d @1.1.1.1 | tr '\n' ' ')"
+            echo "A:     $(dig +short A $d @1.1.1.1 | tr '\n' ' ')"
+            echo "AAAA:  $(dig +short AAAA $d @1.1.1.1 | tr '\n' ' ')"
+            echo "www:   $(dig +short CNAME www.$d @1.1.1.1 | tr '\n' ' ')"
+            tld=${d##*.}; echo "TLD-NS: $(dig +short NS $tld. | head -1)"
+            echo "Delegation: $(dig +norec +short NS $d @$(dig +short NS $tld. | head -1) | tr '\n' ' ')"
+            echo "HTTP:  $(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 15 http://$d/ || echo fehler)"
+          done
