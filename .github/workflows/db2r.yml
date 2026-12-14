@@ -1,4 +1,4 @@
-name: Länderseiten spiegeln (db2r.de, uk-b2r.com)
+name: Länderseiten spiegeln (db2r.de, uk-b2r.com, us-b2r.com)
 
 on:
   workflow_dispatch:
