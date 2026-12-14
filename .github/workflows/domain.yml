@@ -24,4 +24,6 @@ jobs:
         env:
           KAS_LOGIN: ${{ secrets.KAS_LOGIN }}
           KAS_PASSWORT: ${{ secrets.KAS_PASSWORT }}
+          KAS2_LOGIN: ${{ secrets.KAS2_LOGIN }}
+          KAS2_PASSWORT: ${{ secrets.KAS2_PASSWORT }}
         run: python scripts/domain_dns.py ${{ inputs.domain }} ${{ inputs.modus == 'anwenden' && '--anwenden' || '' }} | tee -a "$GITHUB_STEP_SUMMARY"
