@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Spiegelt die Literaturseite (friesh-stack/literatur-news, eu-b2r.com) nach friesh-stack/db2r (db2r.de).
+"""Spiegelt die Literaturseite (friesh-stack/literatur-news, eu-b2r.com) auf die Länderseiten:
+friesh-stack/db2r (db2r.de) und friesh-stack/uk-b2r (uk-b2r.com).
 
 - legt das Repo db2r an, falls es fehlt, schaltet GitHub Pages ein und setzt die Domain db2r.de
 - übernimmt alle Dateien außer CNAME und .github/ (eigener CNAME: db2r.de)
@@ -9,7 +10,9 @@ Umgebung: GH_PAT
 import base64, os, sys, time
 import github_deploy as gd
 
-OWNER, QUELLE, ZIEL, DOMAIN = "friesh-stack", "literatur-news", "db2r", "db2r.de"
+OWNER, QUELLE = "friesh-stack", "literatur-news"
+ZIELE = [("db2r", "db2r.de"), ("uk-b2r", "uk-b2r.com")]
+ZIEL, DOMAIN = ZIELE[0]
 
 
 def _sitemap(txt):
@@ -81,4 +84,12 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    fehler = 0
+    for ZIEL, DOMAIN in ZIELE:
+        print(f"== {DOMAIN}")
+        try:
+            main()
+        except Exception as e:
+            fehler += 1
+            print(f"! {DOMAIN}: {e}")
+    sys.exit(1 if fehler else 0)
