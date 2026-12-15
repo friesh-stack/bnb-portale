@@ -11,7 +11,7 @@ import base64, os, sys, time
 import github_deploy as gd
 
 OWNER, QUELLE = "friesh-stack", "literatur-news"
-ZIELE = [("db2r", "db2r.de"), ("uk-b2r", "uk-b2r.com"), ("us-b2r", "us-b2r.com"), ("at-b2r", "at-b2r.at"), ("dk-b2r", "dk-b2r.dk"), ("ch-b2r", "ch-b2r.ch")]
+ZIELE = [("db2r", "db2r.de"), ("uk-b2r", "uk-b2r.com"), ("us-b2r", "us-b2r.com"), ("at-b2r", "at-b2r.at"), ("dk-b2r", "dk-b2r.dk"), ("ch-b2r", "ch-b2r.ch"), ("se-b2r", "se-b2r.com")]
 ZIEL, DOMAIN = ZIELE[0]
 
 
