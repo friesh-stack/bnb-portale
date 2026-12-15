@@ -1,61 +1,75 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-15",
  "items": [
   {
-   "datum": "2026-12-12",
-   "bis": "2026-12-12",
-   "titel": {
-    "de": "Amrumer Winterzauber in Norddorf",
-    "en": "Amrum Winterzauber Christmas Market in Norddorf"
-   },
-   "text": {
-    "de": "Am Samstag, 12. Dezember, lädt der kleine Weihnachtsmarkt auf der Terrasse des Seeblick Resorts in Norddorf ein. Ab 13 Uhr gibt es Buden zum Stöbern und Klönen sowie Glühwein. Die Stände sind bis 18 Uhr geöffnet, die Glühweinbude bis etwa 19 Uhr.",
-    "en": "On Saturday, 12 December, the small Christmas market on the terrace of the Seeblick Resort in Norddorf is open. From 1 pm you can browse the stalls, chat and enjoy mulled wine. The stalls stay open until 6 pm, and the mulled wine stand until about 7 pm."
-   },
-   "quelle": "https://www.nordseetourismus.de/15-amrumer-winterzauber-4",
-   "quelle_name": "Nordsee Tourismus"
-  },
-  {
    "datum": "2026-12-13",
-   "bis": "",
+   "bis": "2027-03-12",
    "titel": {
-    "de": "Neuer Fährfahrplan ab 13. Dezember",
-    "en": "New ferry timetable from 13 December"
+    "de": "Winterfahrplan der W.D.R.: Lücke am Vormittag",
+    "en": "W.D.R. winter timetable: gap in the morning"
    },
    "text": {
-    "de": "Mit dem Fahrplanwechsel am 13. Dezember gibt es im Winter längere Lücken zwischen den Fahrten. Zwischen 9.35 und 15.05 Uhr fährt in Dagebüll keine Fähre Richtung Amrum. Die Freitagsfahrt um 12.05 Uhr ab Amrum hält künftig zunächst auf Föhr. Bitte vorab den Fahrplan der Reederei prüfen.",
-    "en": "A new timetable starts on 13 December, with longer gaps between sailings this winter. Between 9:35 am and 3:05 pm no ferry leaves Dagebüll for Amrum. The Friday 12:05 pm sailing from Amrum will now stop at Föhr first. Please check the operator's timetable before you travel."
+    "de": "Seit dem 13. Dezember gilt der Winterfahrplan der Fähre. Zwischen 9.35 und 15.05 Uhr fährt ab Dagebüll keine Fähre Richtung Amrum. Die Freitagsfahrt um 12.05 Uhr ab Amrum hält zuerst auf Föhr, daher bitte die Überfahrt vorab im Fahrplan prüfen.",
+    "en": "The ferry winter timetable has applied since 13 December. No ferry leaves Dagebüll for Amrum between 9:35 am and 3:05 pm. The Friday 12:05 pm sailing from Amrum stops at Föhr first, so please check your crossing in advance."
    },
    "quelle": "https://www.amrum-news.de/2026/11/27/weniger-direktfaehren-laengere-ueberfahrten/",
-   "quelle_name": "Amrum News"
+   "quelle_name": "AmrumNews"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "2026-12-24",
+   "datum": "2026-12-26",
+   "bis": "2027-01-02",
    "titel": {
-    "de": "Kunstausstellung Huth.Amrum im Öömrang Hüs",
-    "en": "Huth.Amrum art exhibition at the Öömrang Hüs"
+    "de": "Zusatzfähre am Abend nach Amrum",
+    "en": "Extra evening ferry to Amrum"
    },
    "text": {
-    "de": "Im Öömrang Hüs in Nebel zeigt die Bunte Kapelle eine Sonderausstellung mit Werken des Malers W.R. Huth, der in den 1950er Jahren Sommer auf Amrum verbrachte. Geöffnet ist an ausgewählten Tagen, meist nachmittags von 14 bis 18 Uhr, der Eintritt beträgt 4 Euro. Die Termine laufen bis zum 24. Dezember.",
-    "en": "At the Öömrang Hüs in Nebel, the Bunte Kapelle presents a special exhibition of works by the painter W.R. Huth, who spent summers on Amrum in the 1950s. It is open on selected days, mostly from 2 to 6 pm, and admission is 4 euros. Dates run until 24 December."
+    "de": "Die W.D.R. setzt am 26. und 27. Dezember 2026 sowie am 2. Januar 2027 um 19.45 Uhr eine zusätzliche Fähre von Dagebüll über Föhr nach Amrum ein. Das erleichtert die späte Anreise über die Feiertage.",
+    "en": "W.D.R. adds an extra ferry from Dagebüll via Föhr to Amrum at 7:45 pm on 26 and 27 December 2026 and on 2 January 2027. This makes late arrivals over the holidays easier."
    },
-   "quelle": "https://amrumer-verein.de/veranstaltungen/3689-2/2026-12-09/",
+   "quelle": "https://www.faehre.de/",
+   "quelle_name": "Wyker Dampfschiffs-Reederei (W.D.R.)"
+  },
+  {
+   "datum": "2026-12-15",
+   "bis": "2027-01-03",
+   "titel": {
+    "de": "Amrumer Winterzauber: kleiner Weihnachtsmarkt",
+    "en": "Amrum Winterzauber: small Christmas market"
+   },
+   "text": {
+    "de": "Der Weihnachtsmarkt Winterzauber läuft noch bis zum 3. Januar 2027. Geöffnet ist freitags und samstags von 13 bis 18 Uhr. Am 24. und 26. Dezember bleibt er geschlossen, an Silvester öffnet er ab 12 Uhr.",
+    "en": "The Winterzauber Christmas market runs until 3 January 2027. It is open on Fridays and Saturdays from 1 to 6 pm. It is closed on 24 and 26 December and opens from noon on New Year's Eve."
+   },
+   "quelle": "https://weihnachtsmarkt-magazin.de/maerkte/amrum/",
+   "quelle_name": "Weihnachtsmarkt Magazin"
+  },
+  {
+   "datum": "2026-12-28",
+   "bis": "2026-12-28",
+   "titel": {
+    "de": "Ausstellung HUTH. Amrum im Öömrang Hüs",
+    "en": "HUTH. Amrum exhibition at the Öömrang Hüs"
+   },
+   "text": {
+    "de": "Am 28. Dezember ist von 11 bis 14 Uhr die Sonderausstellung mit Werken des Malers W.R. Huth im Öömrang Hüs in Nebel zu sehen. Er prägte in den 1950er-Jahren die Künstlerszene auf Amrum. Der Eintritt kostet 4 Euro.",
+    "en": "On 28 December, from 11 am to 2 pm, the Öömrang Hüs in Nebel shows a special exhibition of works by the painter W.R. Huth. He shaped the island's art scene in the 1950s. Admission is 4 euros."
+   },
+   "quelle": "https://amrumer-verein.de/veranstaltungen/3689-2/2026-12-28/",
    "quelle_name": "Amrumer Verein"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "2026-12-27",
+   "datum": "2026-12-29",
+   "bis": "2026-12-29",
    "titel": {
-    "de": "Wanderung durch die dunklen Dünen",
-    "en": "Guided walk through the dark dunes"
+    "de": "Vortrag der Seenotretter in Norddorf",
+    "en": "Sea rescue talk in Norddorf"
    },
    "text": {
-    "de": "Bei der Führung Dark Dunes geht es abends durch die Dünen, mit Geschichten rund um Leuchttürme und Seezeichen. Termine gibt es bis zum 27. Dezember. Eine Anmeldung ist erforderlich, und zwar über die Website von Dark Sky Amrum.",
-    "en": "The Dark Dunes tour leads through the dunes after dark, with stories about lighthouses and sea marks. Dates are offered until 27 December. Registration is required through the Dark Sky Amrum website."
+    "de": "Am Dienstag, 29. Dezember, gibt es in Norddorf einen Vortrag der Deutschen Gesellschaft zur Rettung Schiffbrüchiger (DGzRS). Er informiert über die Arbeit der Seenotretter. Uhrzeit und Ort bitte im Veranstaltungskalender prüfen.",
+    "en": "On Tuesday, 29 December, the German Maritime Search and Rescue Service (DGzRS) gives a talk in Norddorf about its work. Please check the event calendar for the time and venue."
    },
-   "quelle": "https://www.nordfrieslandkalender.de/Veranstaltungen&gsessionid=Axp16i-qoXbajX_68BIkT0KTSsYStMm2lbBARBdVXDOfAW5k3_wXww",
-   "quelle_name": "Nordfriesland Kalender"
+   "quelle": "https://amrum.de/index.php?c=unit&db_a_date=04.12.2016&db_d_date=11.12.2016&db_nod=7&hh_ref=82&key=amadevezu&m=detail&p=2&u_preview=1&unit_id=6327&uri=",
+   "quelle_name": "Amrum.de"
   }
  ]
 }

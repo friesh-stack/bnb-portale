@@ -1,105 +1,105 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-15",
  "items": [
   {
-   "datum": "2026-12-08",
-   "bis": "2027-01-03",
+   "datum": "2026-12-17",
+   "bis": "2027-01-01",
    "titel": {
-    "pt": "Wonderland Lisboa e Mercado de Natal do Rossio",
-    "en": "Wonderland Lisbon and the Rossio Christmas Market",
-    "de": "Wonderland Lissabon und Weihnachtsmarkt am Rossio",
-    "es": "Wonderland Lisboa y el Mercado de Navidad del Rossio",
-    "fr": "Wonderland Lisbonne et marché de Noël du Rossio"
+    "pt": "Greve dos maquinistas da CP: perturbações nos comboios até 1 de janeiro",
+    "en": "CP train drivers’ strike: rail disruption until 1 January",
+    "de": "Lokführerstreik bei CP: Zugausfälle bis 1. Januar",
+    "es": "Huelga de maquinistas de CP: perturbaciones ferroviarias hasta el 1 de enero",
+    "fr": "Grève des conducteurs CP : perturbations ferroviaires jusqu’au 1er janvier"
    },
    "text": {
-    "pt": "O Wonderland Lisboa, no Parque Eduardo VII, está na 11.ª edição e funciona até 3 de janeiro de 2027. Tem roda-gigante, pista de gelo, carrossel, Casa do Pai Natal e chalés com comida e presentes. O Mercado de Natal do Rossio, na Baixa, decorre até 21 de dezembro.",
-    "en": "Wonderland Lisbon in Eduardo VII Park is now in its 11th edition and runs until 3 January 2027. It offers a Ferris wheel, an ice rink, a carousel, Santa's house and chalets with food and gifts. The Rossio Christmas Market in the Baixa district is open until 21 December.",
-    "de": "Der Wonderland Lissabon im Parque Eduardo VII findet zum 11. Mal statt und läuft bis zum 3. Januar 2027. Es gibt ein Riesenrad, eine Eisbahn, ein Karussell, ein Haus des Weihnachtsmanns sowie Hütten mit Essen und Geschenken. Der Weihnachtsmarkt am Rossio in der Baixa ist bis zum 21. Dezember geöffnet.",
-    "es": "El Wonderland Lisboa, en el Parque Eduardo VII, celebra su 11.ª edición y está abierto hasta el 3 de enero de 2027. Hay noria, pista de hielo, carrusel, casa de Papá Noel y casetas con comida y regalos. El Mercado de Navidad del Rossio, en la Baixa, dura hasta el 21 de diciembre.",
-    "fr": "Le Wonderland Lisbonne, au parc Eduardo VII, en est à sa 11e édition et dure jusqu’au 3 janvier 2027. On y trouve une grande roue, une patinoire, un carrousel, la maison du Père Noël et des chalets de restauration et de cadeaux. Le marché de Noël du Rossio, dans la Baixa, est ouvert jusqu’au 21 décembre."
+    "pt": "A CP avisa de perturbações entre 17 de dezembro e 1 de janeiro devido a uma greve dos maquinistas. Os Alfa Pendular e Intercidades são afetados a 17, 18 e 19 de dezembro, e os urbanos de Lisboa de 18 a 23 de dezembro. A 18 de dezembro, dia de greve total, circulam apenas 25 % dos urbanos de Lisboa e Porto. Convém consultar cp.pt antes de viajar.",
+    "en": "CP warns of disruption between 17 December and 1 January because of a train drivers’ strike. Alfa Pendular and Intercidades services are affected on 17, 18 and 19 December, and Lisbon suburban trains from 18 to 23 December. On 18 December, the day of the full strike, only 25 % of Lisbon and Porto suburban trains will run. Please check cp.pt before you travel.",
+    "de": "Die Bahn CP warnt vor Einschränkungen zwischen dem 17. Dezember und dem 1. Januar wegen eines Streiks der Lokführer. Alfa Pendular und Intercidades sind am 17., 18. und 19. Dezember betroffen, die Vorortzüge von Lissabon vom 18. bis 23. Dezember. Am 18. Dezember, dem Tag des Vollstreiks, fahren in Lissabon und Porto nur 25 % der Vorortzüge. Bitte vor der Fahrt auf cp.pt nachsehen.",
+    "es": "CP avisa de perturbaciones entre el 17 de diciembre y el 1 de enero por una huelga de maquinistas. Los Alfa Pendular e Intercidades se ven afectados el 17, 18 y 19 de diciembre, y los trenes de cercanías de Lisboa del 18 al 23 de diciembre. El 18 de diciembre, día de huelga total, solo circulará el 25 % de las cercanías de Lisboa y Oporto. Conviene consultar cp.pt antes de viajar.",
+    "fr": "La CP prévient de perturbations entre le 17 décembre et le 1er janvier en raison d’une grève des conducteurs. Les Alfa Pendular et Intercidades sont touchés les 17, 18 et 19 décembre, et les trains de banlieue de Lisbonne du 18 au 23 décembre. Le 18 décembre, jour de grève totale, seuls 25 % des trains de banlieue de Lisbonne et de Porto circuleront. Mieux vaut consulter cp.pt avant de voyager."
+   },
+   "quelle": "https://rr.pt/noticia/pais/2026/12/14/greve-dos-maquinistas-cp-alerta-para-perturbacoes-ate-1-de-janeiro/497528/",
+   "quelle_name": "Renascença"
+  },
+  {
+   "datum": "2026-12-15",
+   "bis": "2027-01-03",
+   "titel": {
+    "pt": "Wonderland Lisboa: mercado de Natal no Parque Eduardo VII",
+    "en": "Wonderland Lisbon: Christmas market in Eduardo VII Park",
+    "de": "Wonderland Lissabon: Weihnachtsmarkt im Parque Eduardo VII",
+    "es": "Wonderland Lisboa: mercado navideño en el Parque Eduardo VII",
+    "fr": "Wonderland Lisbonne : marché de Noël au parc Eduardo VII"
+   },
+   "text": {
+    "pt": "O Wonderland é o maior mercado de Natal do país e decorre no Parque Eduardo VII. Há roda-gigante, pista de gelo, carrossel, Casa do Pai Natal e chalés com comida e presentes. Está aberto até 3 de janeiro de 2027.",
+    "en": "Wonderland is the country’s largest Christmas market and takes place in Eduardo VII Park. You will find a Ferris wheel, an ice rink, a carousel, Santa’s house and chalets with food and gifts. It is open until 3 January 2027.",
+    "de": "Wonderland ist der größte Weihnachtsmarkt des Landes und findet im Parque Eduardo VII statt. Geboten werden Riesenrad, Eisbahn, Karussell, ein Haus des Weihnachtsmanns sowie Hütten mit Speisen und Geschenken. Geöffnet ist bis zum 3. Januar 2027.",
+    "es": "Wonderland es el mayor mercado navideño del país y se celebra en el Parque Eduardo VII. Hay noria, pista de hielo, tiovivo, la Casa de Papá Noel y casetas con comida y regalos. Está abierto hasta el 3 de enero de 2027.",
+    "fr": "Wonderland est le plus grand marché de Noël du pays et se tient au parc Eduardo VII. On y trouve une grande roue, une patinoire, un carrousel, la maison du Père Noël et des chalets de gourmandises et de cadeaux. Il est ouvert jusqu’au 3 janvier 2027."
    },
    "quelle": "https://enjoyiberia.com/pt/natal-em-portugal",
    "quelle_name": "Enjoy Iberia"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "2026-12-20",
+   "datum": "2026-12-15",
+   "bis": "2027-01-06",
    "titel": {
-    "pt": "Natal no Porto: concertos nos Aliados e São Silvestre",
-    "en": "Christmas in Porto: concerts at the Aliados and the São Silvestre run",
-    "de": "Weihnachten in Porto: Konzerte an den Aliados und São-Silvestre-Lauf",
-    "es": "Navidad en Oporto: conciertos en los Aliados y San Silvestre",
-    "fr": "Noël à Porto : concerts aux Aliados et course São Silvestre"
+    "pt": "Luzes de Natal em Lisboa até 6 de janeiro",
+    "en": "Christmas lights in Lisbon until 6 January",
+    "de": "Weihnachtsbeleuchtung in Lissabon bis 6. Januar",
+    "es": "Luces de Navidad en Lisboa hasta el 6 de enero",
+    "fr": "Illuminations de Noël à Lisbonne jusqu’au 6 janvier"
    },
    "text": {
-    "pt": "Na Avenida dos Aliados há concertos gratuitos às 18h00: Anabela a 8 de dezembro, Samuel Úria a 12 e Sétima Legião a 13. A 20 de dezembro, às 18h00, realiza-se a São Silvestre do Porto, com corrida de 10 km e caminhada de 5 km, mediante inscrição.",
-    "en": "Free concerts take place on Avenida dos Aliados at 6 pm: Anabela on 8 December, Samuel Úria on 12 December and Sétima Legião on 13 December. On 20 December at 6 pm, the São Silvestre do Porto offers a 10 km run and a 5 km walk, with prior registration.",
-    "de": "Auf der Avenida dos Aliados gibt es um 18 Uhr kostenlose Konzerte: Anabela am 8. Dezember, Samuel Úria am 12. und Sétima Legião am 13. Dezember. Am 20. Dezember um 18 Uhr findet der São-Silvestre-Lauf von Porto mit 10-km-Lauf und 5-km-Walk statt, Anmeldung erforderlich.",
-    "es": "En la Avenida dos Aliados hay conciertos gratuitos a las 18:00: Anabela el 8 de diciembre, Samuel Úria el 12 y Sétima Legião el 13. El 20 de diciembre a las 18:00 se celebra la São Silvestre de Oporto, con carrera de 10 km y marcha de 5 km, con inscripción previa.",
-    "fr": "Des concerts gratuits ont lieu à 18 h sur l’Avenida dos Aliados : Anabela le 8 décembre, Samuel Úria le 12 et Sétima Legião le 13. Le 20 décembre à 18 h, la São Silvestre de Porto propose une course de 10 km et une marche de 5 km, sur inscription."
+    "pt": "As decorações de Natal espalham-se por várias zonas de Lisboa e deverão manter-se até 6 de janeiro de 2027. A árvore principal fica na Praça do Comércio. Um passeio a pé pela Baixa, pelo Chiado e pelo Rossio permite ver as luzes sem custos.",
+    "en": "Christmas decorations are spread across several parts of Lisbon and are due to stay up until 6 January 2027. The main tree stands in Praça do Comércio. A walk through Baixa, Chiado and Rossio lets you enjoy the lights free of charge.",
+    "de": "Die Weihnachtsdekoration verteilt sich über mehrere Stadtteile Lissabons und soll bis zum 6. Januar 2027 hängen bleiben. Der große Christbaum steht an der Praça do Comércio. Bei einem Spaziergang durch Baixa, Chiado und Rossio kann man die Lichter kostenlos genießen.",
+    "es": "Las decoraciones navideñas se reparten por varias zonas de Lisboa y se mantendrán hasta el 6 de enero de 2027. El árbol principal está en la Praça do Comércio. Un paseo por la Baixa, el Chiado y el Rossio permite disfrutar de las luces sin coste.",
+    "fr": "Les décorations de Noël sont réparties dans plusieurs quartiers de Lisbonne et devraient rester en place jusqu’au 6 janvier 2027. Le grand sapin se trouve sur la Praça do Comércio. Une promenade dans la Baixa, le Chiado et le Rossio permet d’admirer les lumières gratuitement."
    },
-   "quelle": "https://agendaculturalporto.org/natal-no-porto-programacao/",
-   "quelle_name": "Agenda Cultural do Porto"
+   "quelle": "https://www.idealista.pt/news/ferias/turismo/2026/11/20/78960-quando-e-que-se-acendem-as-luzes-de-natal-nas-cidades-portuguesas",
+   "quelle_name": "idealista/news"
   },
   {
-   "datum": "2026-12-09",
-   "bis": "2026-12-13",
+   "datum": "2026-12-15",
+   "bis": "2027-01-10",
    "titel": {
-    "pt": "Tribeca Festival Lisboa na Avenida da Liberdade",
-    "en": "Tribeca Festival Lisbon on Avenida da Liberdade",
-    "de": "Tribeca Festival Lissabon an der Avenida da Liberdade",
-    "es": "Tribeca Festival Lisboa en la Avenida da Liberdade",
-    "fr": "Tribeca Festival Lisbonne sur l’Avenida da Liberdade"
+    "pt": "Natal no Porto: concertos grátis e pista de gelo até 10 de janeiro",
+    "en": "Christmas in Porto: free concerts and ice rink until 10 January",
+    "de": "Weihnachten in Porto: Gratiskonzerte und Eisbahn bis 10. Januar",
+    "es": "Navidad en Oporto: conciertos gratis y pista de hielo hasta el 10 de enero",
+    "fr": "Noël à Porto : concerts gratuits et patinoire jusqu’au 10 janvier"
    },
    "text": {
-    "pt": "De 9 a 13 de dezembro, o Tribeca Festival Lisboa dedica-se ao cinema e ao vídeo na zona da Avenida da Liberdade. Quem gosta de cinema pode consultar o programa e os locais antes de planear a visita.",
-    "en": "From 9 to 13 December, the Tribeca Festival Lisbon brings film and video events to the Avenida da Liberdade area. Film fans should check the programme and venues before planning a visit.",
-    "de": "Vom 9. bis 13. Dezember widmet sich das Tribeca Festival Lissabon rund um die Avenida da Liberdade Film und Video. Filmfreunde sollten vor der Planung Programm und Spielorte prüfen.",
-    "es": "Del 9 al 13 de diciembre, el Tribeca Festival Lisboa ofrece cine y vídeo en la zona de la Avenida da Liberdade. Conviene consultar el programa y las sedes antes de planificar la visita.",
-    "fr": "Du 9 au 13 décembre, le Tribeca Festival Lisbonne propose cinéma et vidéo dans le quartier de l’Avenida da Liberdade. Consultez le programme et les lieux avant de planifier votre visite."
+    "pt": "O programa de Natal do Porto prolonga-se até 10 de janeiro de 2027, com concertos gratuitos na Avenida dos Aliados. O último é o de Bárbara Tinoco, a 19 de dezembro, às 19h00. Na Boavista há pista de gelo, e no Largo Amor de Perdição fica a Casa do Pai Natal.",
+    "en": "Porto’s Christmas programme runs until 10 January 2027, with free concerts on Avenida dos Aliados. The last one is Bárbara Tinoco on 19 December at 7 pm. There is an ice rink in Boavista, and Santa’s house is at Largo Amor de Perdição.",
+    "de": "Das Weihnachtsprogramm in Porto läuft bis zum 10. Januar 2027, mit kostenlosen Konzerten auf der Avenida dos Aliados. Das letzte Konzert gibt Bárbara Tinoco am 19. Dezember um 19 Uhr. In Boavista gibt es eine Eisbahn, und am Largo Amor de Perdição steht das Haus des Weihnachtsmanns.",
+    "es": "El programa navideño de Oporto se prolonga hasta el 10 de enero de 2027, con conciertos gratuitos en la Avenida dos Aliados. El último es el de Bárbara Tinoco, el 19 de diciembre a las 19:00. En Boavista hay pista de hielo y en el Largo Amor de Perdição está la Casa de Papá Noel.",
+    "fr": "Le programme de Noël de Porto se poursuit jusqu’au 10 janvier 2027, avec des concerts gratuits sur l’Avenida dos Aliados. Le dernier est celui de Bárbara Tinoco, le 19 décembre à 19 h. Une patinoire est installée à Boavista et la maison du Père Noël se trouve au Largo Amor de Perdição."
    },
-   "quelle": "https://www.viralagenda.com/pt/festivals",
-   "quelle_name": "Viral Agenda"
+   "quelle": "https://agendaculturalporto.org/natal-no-porto-2026-tera-concertos-gratis-nos-aliados-e-pista-de-gelo-na-boavista/",
+   "quelle_name": "Agenda Cultural Porto"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "2027-03-24",
+   "datum": "2026-12-25",
+   "bis": "2027-01-06",
    "titel": {
-    "pt": "Comboios: Linha do Douro suspensa e transbordos na Linha do Norte",
-    "en": "Trains: Douro Line suspended and road transfers on the Northern Line",
-    "de": "Bahn: Douro-Linie unterbrochen, Busersatz auf der Linha do Norte",
-    "es": "Trenes: Línea del Duero suspendida y trasbordos en la Línea del Norte",
-    "fr": "Trains : ligne du Douro suspendue et transbordements sur la ligne du Nord"
+    "pt": "Oratória de Natal de Bach em seis igrejas do Porto",
+    "en": "Bach’s Christmas Oratorio in six Porto churches",
+    "de": "Bachs Weihnachtsoratorium in sechs Kirchen von Porto",
+    "es": "El Oratorio de Navidad de Bach en seis iglesias de Oporto",
+    "fr": "L’Oratorio de Noël de Bach dans six églises de Porto"
    },
    "text": {
-    "pt": "Segundo a CP, a circulação na Linha do Douro está suspensa entre Marco de Canaveses e Régua até 24 de março de 2027. Na Linha do Norte, alguns comboios Intercidades e Alfa Pendular têm transbordo rodoviário até 20 de dezembro. Convém verificar os avisos da CP antes de viajar.",
-    "en": "According to CP, trains on the Douro Line are suspended between Marco de Canaveses and Régua until 24 March 2027. On the Northern Line, some Intercidades and Alfa Pendular services use road transfers until 20 December. Please check the CP notices before travelling.",
-    "de": "Laut CP ruht der Zugverkehr auf der Douro-Linie zwischen Marco de Canaveses und Régua bis zum 24. März 2027. Auf der Linha do Norte gibt es bei einigen Intercidades- und Alfa-Pendular-Zügen bis zum 20. Dezember Busersatz. Bitte vor der Reise die Hinweise der CP prüfen.",
-    "es": "Según CP, la circulación en la Línea del Duero está suspendida entre Marco de Canaveses y Régua hasta el 24 de marzo de 2027. En la Línea del Norte, algunos trenes Intercidades y Alfa Pendular tienen trasbordo por carretera hasta el 20 de diciembre. Conviene consultar los avisos de CP antes de viajar.",
-    "fr": "Selon la CP, la circulation sur la ligne du Douro est suspendue entre Marco de Canaveses et Régua jusqu’au 24 mars 2027. Sur la ligne du Nord, certains trains Intercidades et Alfa Pendular sont remplacés par des bus jusqu’au 20 décembre. Consultez les avis de la CP avant de voyager."
+    "pt": "Entre 25 de dezembro e 6 de janeiro, a Oratória de Natal de Bach (BWV 248) é apresentada na íntegra em seis igrejas do centro histórico do Porto. A iniciativa é do Município do Porto em parceria com a Irmandade da Lapa. Consulte o programa de cada local em agenda-porto.pt.",
+    "en": "From 25 December to 6 January, Bach’s Christmas Oratorio (BWV 248) will be performed in full in six churches in Porto’s historic centre. The series is organised by the City of Porto together with the Irmandade da Lapa. You can find the programme for each venue on agenda-porto.pt.",
+    "de": "Vom 25. Dezember bis zum 6. Januar wird Bachs Weihnachtsoratorium (BWV 248) in sechs Kirchen der Porto-Altstadt vollständig aufgeführt. Veranstalter sind die Stadt Porto und die Irmandade da Lapa. Das Programm der einzelnen Orte steht auf agenda-porto.pt.",
+    "es": "Del 25 de diciembre al 6 de enero, el Oratorio de Navidad de Bach (BWV 248) se interpreta íntegro en seis iglesias del centro histórico de Oporto. Lo organizan el Ayuntamiento de Oporto y la Irmandade da Lapa. El programa de cada lugar está en agenda-porto.pt.",
+    "fr": "Du 25 décembre au 6 janvier, l’Oratorio de Noël de Bach (BWV 248) est donné en intégralité dans six églises du centre historique de Porto. L’initiative revient à la municipalité de Porto, en partenariat avec l’Irmandade da Lapa. Le programme de chaque lieu est disponible sur agenda-porto.pt."
    },
-   "quelle": "https://www.cp.pt/pt/avisos",
-   "quelle_name": "CP – Comboios de Portugal"
-  },
-  {
-   "datum": "2026-12-08",
-   "bis": "",
-   "titel": {
-    "pt": "Possível nova greve de maquinistas da CP em dezembro",
-    "en": "Possible new CP train drivers’ strike in December",
-    "de": "Mögliche neue Lokführer-Streiks bei der CP im Dezember",
-    "es": "Posible nueva huelga de maquinistas de CP en diciembre",
-    "fr": "Nouvelle grève possible des conducteurs de la CP en décembre"
-   },
-   "text": {
-    "pt": "O sindicato SMAQ admite uma nova greve na CP ainda em dezembro, se a empresa não negociar. Por agora não há data anunciada, e a greve de finais de novembro já terminou. Antes de viajar de comboio, vale a pena confirmar o estado das ligações.",
-    "en": "The SMAQ union says a new CP strike could still happen in December if the company does not negotiate. No date has been announced so far, and the late-November strike has ended. Before travelling by train, it is worth checking the status of your connection.",
-    "de": "Die Gewerkschaft SMAQ schließt einen neuen Streik bei der CP noch im Dezember nicht aus, falls das Unternehmen nicht verhandelt. Bisher ist kein Termin bekannt, der Streik Ende November ist beendet. Vor Bahnreisen lohnt sich ein Blick auf den Status der Verbindung.",
-    "es": "El sindicato SMAQ no descarta una nueva huelga en CP todavía en diciembre si la empresa no negocia. Por ahora no hay fecha anunciada y la huelga de finales de noviembre ya terminó. Antes de viajar en tren conviene comprobar el estado de la conexión.",
-    "fr": "Le syndicat SMAQ n’exclut pas une nouvelle grève à la CP en décembre si l’entreprise ne négocie pas. Aucune date n’est annoncée pour l’instant et la grève de fin novembre est terminée. Avant un trajet en train, vérifiez l’état de votre liaison."
-   },
-   "quelle": "https://www.jn.pt/nacional/artigo/maquinistas-da-comboios-de-portugal-ameacam-com-nova-greve-em-dezembro/18152919",
-   "quelle_name": "Jornal de Notícias"
+   "quelle": "https://www.agenda-porto.pt/page/natal-no-porto-2026/",
+   "quelle_name": "Agenda Porto"
   }
  ]
 }

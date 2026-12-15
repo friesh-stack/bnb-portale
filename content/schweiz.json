@@ -1,105 +1,85 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-15",
  "items": [
   {
    "datum": "2026-12-13",
    "bis": "",
    "titel": {
-    "de": "Neuer SBB-Fahrplan ab 13. Dezember",
-    "fr": "Nouvel horaire CFF dès le 13 décembre",
-    "it": "Nuovo orario FFS dal 13 dicembre",
-    "en": "New SBB timetable from 13 December",
-    "nl": "Nieuwe SBB-dienstregeling vanaf 13 december"
+    "de": "Neuer SBB-Fahrplan 2027 ist in Kraft",
+    "fr": "Le nouvel horaire CFF 2027 est entré en vigueur",
+    "it": "È in vigore il nuovo orario FFS 2027",
+    "en": "New SBB timetable 2027 is now in effect",
+    "nl": "Nieuwe SBB-dienstregeling 2027 is ingegaan"
    },
    "text": {
-    "de": "Am 13. Dezember 2026 tritt der Fahrplan 2027 in Kraft. Er bringt Verbesserungen bei nationalen und internationalen Verbindungen, wegen Baustellen sind aber teils Einschränkungen möglich. Vor der Reise lohnt sich ein Blick in den Online-Fahrplan.",
-    "fr": "Le 13 décembre 2026, l’horaire 2027 entre en vigueur. Il améliore certaines liaisons nationales et internationales, mais des chantiers peuvent entraîner des restrictions. Il est conseillé de consulter l’horaire en ligne avant le départ.",
-    "it": "Il 13 dicembre 2026 entra in vigore l’orario 2027. Porta miglioramenti su collegamenti nazionali e internazionali, ma i cantieri possono causare alcune limitazioni. Prima di partire conviene consultare l’orario online.",
-    "en": "The 2027 timetable takes effect on 13 December 2026. It improves some domestic and international connections, although construction work may cause restrictions in places. It is worth checking the online journey planner before you travel.",
-    "nl": "Op 13 december 2026 gaat de dienstregeling 2027 in. Er zijn verbeteringen voor binnenlandse en internationale verbindingen, maar door bouwwerkzaamheden kunnen er beperkingen zijn. Check vóór vertrek de online reisplanner."
+    "de": "Seit dem 13. Dezember gilt der neue SBB-Fahrplan mit Verbesserungen im In- und Ausland. Baustellen können einzelne Verbindungen einschränken, daher lohnt sich ein Blick in den Online-Fahrplan. An Wintersamstagen fahren neue Direktzüge von Bern nach Frutigen, und es gibt zusätzliche Freizeitverbindungen in der Romandie und im Tessin.",
+    "fr": "Le nouvel horaire CFF est en vigueur depuis le 13 décembre et améliore l'offre nationale et internationale. Certains chantiers peuvent limiter des liaisons, il est donc utile de consulter l'horaire en ligne. Les samedis d'hiver, de nouveaux trains directs relient Berne à Frutigen, et des liaisons de loisirs supplémentaires sont prévues en Suisse romande et au Tessin.",
+    "it": "Dal 13 dicembre è in vigore il nuovo orario FFS, con miglioramenti sulle tratte nazionali e internazionali. I cantieri possono limitare alcuni collegamenti, quindi conviene controllare l'orario online. Il sabato in inverno circolano nuovi treni diretti da Berna a Frutigen, e sono previsti collegamenti per il tempo libero in Romandia e in Ticino.",
+    "en": "The new SBB timetable has been in force since 13 December, with improvements on domestic and international routes. Construction work may restrict some connections, so check the online timetable before you travel. On winter Saturdays, new direct trains run from Bern to Frutigen, and extra leisure connections are planned in French-speaking Switzerland and Ticino.",
+    "nl": "Sinds 13 december geldt de nieuwe SBB-dienstregeling, met verbeteringen op binnenlandse en internationale routes. Door werkzaamheden kunnen sommige verbindingen beperkt zijn, dus check vooraf de online dienstregeling. Op winterse zaterdagen rijden er nieuwe directe treinen van Bern naar Frutigen, en in Romandië en Ticino zijn extra recreatieve verbindingen gepland."
    },
-   "quelle": "https://news.sbb.ch/de/01a18d12-662c-7ede-9038-01740abe96d4/sbb-fahrplan-2027-die-wichtigsten-aenderungen",
-   "quelle_name": "SBB News"
+   "quelle": "https://www.20min.ch/story/sbb-fahrplan-2027-das-aendert-sich-auf-deiner-strecke-und-im-ausland-103678256",
+   "quelle_name": "20 Minuten"
   },
   {
-   "datum": "2026-12-11",
-   "bis": "2026-12-13",
+   "datum": "2026-12-15",
+   "bis": "2027-01-03",
    "titel": {
-    "de": "Fête de l’Escalade in Genf",
-    "fr": "Fête de l’Escalade à Genève",
-    "it": "Fête de l’Escalade a Ginevra",
-    "en": "Fête de l’Escalade in Geneva",
-    "nl": "Fête de l’Escalade in Genève"
+    "de": "Weihnachtsmärkte in Luzern, Bern, Biel und Basel",
+    "fr": "Marchés de Noël à Lucerne, Berne, Bienne et Bâle",
+    "it": "Mercatini di Natale a Lucerna, Berna, Bienne e Basilea",
+    "en": "Christmas markets in Lucerne, Bern, Biel and Basel",
+    "nl": "Kerstmarkten in Luzern, Bern, Biel en Bazel"
    },
    "text": {
-    "de": "Vom 11. bis 13. Dezember erinnert Genf mit dem historischen Fest an das Jahr 1602. Die Compagnie de 1602 zeigt in der Altstadt Umzüge mit Musikgruppen, Musketieren und Reitern. Der Eintritt ist frei.",
-    "fr": "Du 11 au 13 décembre, Genève commémore l’année 1602 avec sa fête historique. La Compagnie de 1602 anime la vieille ville avec des cortèges, des fifres, des tambours, des arquebusiers et des cavaliers. L’entrée est gratuite.",
-    "it": "Dall’11 al 13 dicembre Ginevra ricorda il 1602 con la sua festa storica. La Compagnie de 1602 anima il centro storico con cortei, musici, archibugieri e cavalieri. L’ingresso è gratuito.",
-    "en": "From 11 to 13 December, Geneva marks its 1602 history with a traditional festival. The Compagnie de 1602 fills the Old Town with processions, musicians, arquebusiers and riders. It is free to attend.",
-    "nl": "Van 11 tot 13 december herdenkt Genève het jaar 1602 met een historisch feest. De Compagnie de 1602 brengt de oude stad tot leven met optochten, muzikanten, boogschutters en ruiters. Gratis toegang."
-   },
-   "quelle": "https://www.myswitzerland.com/en-us/experiences/events/la-fete-de-lescalade-2026/",
-   "quelle_name": "Schweiz Tourismus (MySwitzerland)"
-  },
-  {
-   "datum": "2026-12-08",
-   "bis": "2026-12-27",
-   "titel": {
-    "de": "Weihnachtsmärkte in Luzern, Bern und Biel",
-    "fr": "Marchés de Noël à Lucerne, Berne et Bienne",
-    "it": "Mercatini di Natale a Lucerna, Berna e Bienne",
-    "en": "Christmas markets in Lucerne, Bern and Biel",
-    "nl": "Kerstmarkten in Luzern, Bern en Biel"
-   },
-   "text": {
-    "de": "Der Luzerner Weihnachtsmarkt läuft noch bis 21. Dezember, der Bieler Weihnachtsmarkt bis 24. Dezember. Der Berner Sternenmarkt dauert bis 27. Dezember und ist am 24. Dezember nur von 11 bis 16 Uhr offen, am 25. Dezember bleibt er geschlossen.",
-    "fr": "Le marché de Noël de Lucerne se tient jusqu’au 21 décembre, celui de Bienne jusqu’au 24 décembre. Le Sternenmarkt de Berne dure jusqu’au 27 décembre, avec une ouverture de 11 h à 16 h le 24 décembre et une fermeture le 25.",
-    "it": "Il mercatino di Natale di Lucerna prosegue fino al 21 dicembre, quello di Bienne fino al 24 dicembre. Lo Sternenmarkt di Berna dura fino al 27 dicembre, il 24 dicembre è aperto dalle 11 alle 16 e il 25 dicembre è chiuso.",
-    "en": "The Lucerne Christmas market runs until 21 December and the Biel market until 24 December. Bern’s Sternenmarkt continues until 27 December, with reduced hours of 11 am to 4 pm on 24 December and closed on 25 December.",
-    "nl": "De kerstmarkt van Luzern loopt tot 21 december, die van Biel tot 24 december. De Sternenmarkt in Bern duurt tot 27 december; op 24 december is hij open van 11 tot 16 uur, op 25 december is hij gesloten."
+    "de": "Der Weihnachtsmarkt Luzern läuft noch bis 21. Dezember, der Bieler Weihnachtsmarkt bis 24. Dezember und der Berner Sternenmarkt bis 27. Dezember. Das Basler Wienachtsdorf ist sogar bis 3. Januar 2027 geöffnet. In Bern gelten am 24. Dezember verkürzte Zeiten (11 bis 16 Uhr), am 25. Dezember bleibt der Markt geschlossen.",
+    "fr": "Le marché de Noël de Lucerne dure encore jusqu'au 21 décembre, celui de Bienne jusqu'au 24 décembre et le Sternenmarkt de Berne jusqu'au 27 décembre. Le village de Noël de Bâle reste ouvert jusqu'au 3 janvier 2027. À Berne, le marché ferme plus tôt le 24 décembre (11 h à 16 h) et reste fermé le 25 décembre.",
+    "it": "Il mercatino di Natale di Lucerna prosegue fino al 21 dicembre, quello di Bienne fino al 24 dicembre e lo Sternenmarkt di Berna fino al 27 dicembre. Il villaggio di Natale di Basilea è aperto addirittura fino al 3 gennaio 2027. A Berna il 24 dicembre l'orario è ridotto (11-16) e il 25 dicembre il mercatino resta chiuso.",
+    "en": "Lucerne's Christmas market runs until 21 December, Biel's until 24 December and Bern's Sternenmarkt until 27 December. Basel's Christmas village stays open until 3 January 2027. In Bern, hours are shortened on 24 December (11 am to 4 pm), and the market is closed on 25 December.",
+    "nl": "De kerstmarkt van Luzern loopt nog tot 21 december, die van Biel tot 24 december en de Berner Sternenmarkt tot 27 december. Het kerstdorp van Bazel is zelfs open tot 3 januari 2027. In Bern gelden op 24 december kortere openingstijden (11 tot 16 uur) en op 25 december is de markt gesloten."
    },
    "quelle": "https://news.sbb.ch/de/019d7b77-6f5f-7533-b8c2-97f128aa7169/schoene-weihnachtsmaerkte-in-der-schweiz-2026-klassiker-und-geheimtipps",
    "quelle_name": "SBB News"
   },
   {
-   "datum": "2026-12-12",
-   "bis": "",
+   "datum": "2026-12-15",
+   "bis": "2026-12-31",
    "titel": {
-    "de": "Weitere Skigebiete starten in die Wintersaison",
-    "fr": "D’autres domaines skiables ouvrent leur saison",
-    "it": "Altre aree sciistiche aprono la stagione",
-    "en": "More ski areas open for the winter season",
-    "nl": "Meer skigebieden openen het winterseizoen"
+    "de": "Lausanne: letzter «Bô Noël» bis Silvester",
+    "fr": "Lausanne : dernier «Bô Noël» jusqu'au 31 décembre",
+    "it": "Losanna: ultimo «Bô Noël» fino al 31 dicembre",
+    "en": "Lausanne: final «Bô Noël» market until 31 December",
+    "nl": "Lausanne: laatste «Bô Noël» tot 31 december"
    },
    "text": {
-    "de": "Laut Saisonstart-Übersicht öffnen Bivio (GR) und die Bergbahnen Diemtigtal (BE) am 12. Dezember. Nax (VS) und Nara/Leontica (TI) folgen am 19. Dezember. Termine können sich je nach Schneelage ändern, daher kurz auf der Website des Skigebiets prüfen.",
-    "fr": "Selon l’aperçu des ouvertures, Bivio (GR) et les remontées du Diemtigtal (BE) démarrent le 12 décembre. Nax (VS) et Nara/Leontica (TI) suivent le 19 décembre. Les dates peuvent varier selon l’enneigement, mieux vaut vérifier sur le site de la station.",
-    "it": "Secondo il riepilogo delle aperture, Bivio (GR) e gli impianti del Diemtigtal (BE) partono il 12 dicembre. Nax (VS) e Nara/Leontica (TI) seguono il 19 dicembre. Le date possono cambiare con l’innevamento, meglio controllare il sito dell’area.",
-    "en": "According to the season-start overview, Bivio (GR) and the Diemtigtal lifts (BE) open on 12 December. Nax (VS) and Nara/Leontica (TI) follow on 19 December. Dates may shift with snow conditions, so check the resort’s website first.",
-    "nl": "Volgens het overzicht van seizoensstarts openen Bivio (GR) en de liften van het Diemtigtal (BE) op 12 december. Nax (VS) en Nara/Leontica (TI) volgen op 19 december. Data kunnen met de sneeuwcondities veranderen; controleer daarom de website van het skigebied."
+    "de": "Der Lausanner Weihnachtsmarkt findet noch bis 31. Dezember statt. Es ist die zwölfte und letzte Ausgabe unter dem Namen «Bô Noël». Am Genfer Quai du Mont-Blanc sind die beleuchteten Holzhütten von «Noël au Quai» noch bis 24. Dezember geöffnet.",
+    "fr": "Le marché de Noël de Lausanne se tient encore jusqu'au 31 décembre. C'est la douzième et dernière édition sous le nom «Bô Noël». À Genève, les chalets illuminés de «Noël au Quai» sont ouverts jusqu'au 24 décembre au Quai du Mont-Blanc.",
+    "it": "Il mercatino di Natale di Losanna è aperto ancora fino al 31 dicembre. È la dodicesima e ultima edizione con il nome «Bô Noël». A Ginevra, le casette illuminate di «Noël au Quai» sul Quai du Mont-Blanc restano aperte fino al 24 dicembre.",
+    "en": "Lausanne's Christmas market continues until 31 December. It is the twelfth and last edition under the name «Bô Noël». In Geneva, the illuminated wooden chalets of «Noël au Quai» on the Quai du Mont-Blanc stay open until 24 December.",
+    "nl": "De kerstmarkt van Lausanne loopt nog tot 31 december. Het is de twaalfde en laatste editie onder de naam «Bô Noël». In Genève zijn de verlichte houten huisjes van «Noël au Quai» aan de Quai du Mont-Blanc nog tot 24 december open."
    },
-   "quelle": "https://ski-now.ch/saisonstart",
-   "quelle_name": "ski-now.ch"
+   "quelle": "https://www.falstaff.com/ch/news/die-schoensten-weihnachtsmaerkte-der-schweiz",
+   "quelle_name": "Falstaff"
   },
   {
-   "datum": "2026-12-13",
-   "bis": "",
+   "datum": "2026-12-19",
+   "bis": "2027-03-29",
    "titel": {
-    "de": "Neue Ausflugszüge Bern–Frutigen am Samstag",
-    "fr": "Nouveaux trains de loisirs Berne–Frutigen le samedi",
-    "it": "Nuovi treni per il tempo libero Berna–Frutigen il sabato",
-    "en": "New Saturday leisure trains Bern–Frutigen",
-    "nl": "Nieuwe zaterdagse uitstapjestreinen Bern–Frutigen"
+    "de": "Wildhaus: Täglicher Skibetrieb ab 19. Dezember",
+    "fr": "Wildhaus : exploitation quotidienne des remontées dès le 19 décembre",
+    "it": "Wildhaus: impianti aperti ogni giorno dal 19 dicembre",
+    "en": "Wildhaus: daily lift operation from 19 December",
+    "nl": "Wildhaus: dagelijks skiën vanaf 19 december"
    },
    "text": {
-    "de": "Mit dem Fahrplanwechsel testet die SBB an Samstagen im Herbst und Winter neue Direktzüge von Bern nach Frutigen. Das Angebot richtet sich an Freizeitreisende ins Berner Oberland.",
-    "fr": "Avec le changement d’horaire, les CFF testent des trains directs entre Berne et Frutigen les samedis d’automne et d’hiver. L’offre s’adresse aux voyageurs de loisirs dans l’Oberland bernois.",
-    "it": "Con il cambio d’orario le FFS provano nuovi treni diretti da Berna a Frutigen il sabato in autunno e in inverno. L’offerta è pensata per chi viaggia nel tempo libero verso l’Oberland bernese.",
-    "en": "With the timetable change, SBB is trialling direct trains from Bern to Frutigen on Saturdays in autumn and winter. The service is aimed at leisure travellers heading to the Bernese Oberland.",
-    "nl": "Met de dienstregelingswissel test SBB op zaterdagen in herfst en winter nieuwe directe treinen van Bern naar Frutigen. Het aanbod is bedoeld voor vrijetijdsreizigers naar het Berner Oberland."
+    "de": "Die Bergbahnen Wildhaus fahren ab Samstag, 19. Dezember, täglich und bis Ostermontag, 29. März 2027. Betriebsstart ist werktags um 8.30 Uhr, am Wochenende und an Feiertagen um 8.15 Uhr. Aktuelle Änderungen stehen im tagesaktuellen Schnee- und Pistenbericht.",
+    "fr": "Les remontées mécaniques de Wildhaus fonctionnent tous les jours dès le samedi 19 décembre, jusqu'au lundi de Pâques 29 mars 2027. L'ouverture a lieu à 8 h 30 en semaine et à 8 h 15 le week-end et les jours fériés. Les changements éventuels figurent dans le bulletin d'enneigement du jour.",
+    "it": "Gli impianti di Wildhaus sono in funzione ogni giorno da sabato 19 dicembre fino a Lunedì dell'Angelo, 29 marzo 2027. L'apertura è alle 8.30 nei giorni feriali e alle 8.15 nei fine settimana e festivi. Eventuali modifiche sono indicate nel bollettino neve aggiornato quotidianamente.",
+    "en": "The Wildhaus mountain railways run daily from Saturday 19 December until Easter Monday, 29 March 2027. Operations start at 8:30 am on weekdays and at 8:15 am on weekends and public holidays. Any changes are listed in the daily snow and slope report.",
+    "nl": "De bergbanen van Wildhaus rijden vanaf zaterdag 19 december dagelijks, tot en met Paasmaandag 29 maart 2027. De start is op werkdagen om 8.30 uur en in het weekend en op feestdagen om 8.15 uur. Eventuele wijzigingen staan in het dagelijkse sneeuw- en pistebericht."
    },
-   "quelle": "https://www.polizeinews.ch/2026/12/03/fahrplanwechsel-bringt-mehr-sitzplaetze-neue-direktzuege-und-umbau-beim-gueterverkehr/",
-   "quelle_name": "Polizeinews.ch"
+   "quelle": "https://wildhaus.ch/de/fahrplan-winter.html",
+   "quelle_name": "Bergbahnen Wildhaus"
   }
  ]
 }

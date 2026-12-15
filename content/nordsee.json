@@ -1,75 +1,61 @@
 {
- "stand": "2026-12-14",
+ "stand": "2026-12-15",
  "items": [
   {
-   "datum": "2026-12-13",
-   "bis": "",
-   "titel": {
-    "de": "Neuer Fährfahrplan der W.D.R. für Föhr und Amrum",
-    "en": "New W.D.R. ferry timetable for Föhr and Amrum"
-   },
-   "text": {
-    "de": "Seit dem 13. Dezember gilt bei der Wyker Dampfschiffs-Reederei der neue Fahrplan zwischen Dagebüll, Föhr und Amrum. Einige Direktfahrten entfallen. Manche Fähren legen stattdessen einen Zwischenstopp auf Föhr ein, dadurch dauert die Überfahrt nach Amrum teils länger (125 statt 90 Minuten). Bitte vor der Abreise die aktuellen Abfahrtszeiten prüfen.",
-    "en": "A new timetable for the Wyker Dampfschiffs-Reederei has applied between Dagebüll, Föhr and Amrum since 13 December. Some direct sailings have been dropped. Certain ferries now stop at Föhr first, so some crossings to Amrum take longer (125 instead of 90 minutes). Please check the current departure times before you travel."
-   },
-   "quelle": "https://www.amrum-news.de/2026/11/27/weniger-direktfaehren-laengere-ueberfahrten/",
-   "quelle_name": "Amrum News"
-  },
-  {
-   "datum": "2026-12-14",
+   "datum": "2026-12-04",
    "bis": "2027-01-02",
    "titel": {
     "de": "Sylter Wintermarkt in Westerland",
     "en": "Sylt Winter Market in Westerland"
    },
    "text": {
-    "de": "Der Sylter Wintermarkt in Westerland hat noch bis zum 2. Januar 2027 täglich von 12 bis 20 Uhr geöffnet. Selbst an Heiligabend gibt es am Nachmittag Glühwein. Ein gemütlicher Stopp für einen Inselbummel im Advent.",
-    "en": "The Sylt Winter Market in Westerland is open daily from 12 to 8 pm until 2 January 2027. Mulled wine is even served on Christmas Eve afternoon. It makes a cosy stop on an Advent stroll around the island."
+    "de": "Der Wintermarkt in der Neuen Mitte (Neue Straße 6) hat täglich von 12 bis 20 Uhr geöffnet, der Eintritt ist frei. Am Wochenende 18. bis 20. Dezember ist außerdem der TSV Westerland mit einem Stand dabei. Zu Heiligabend und Silvester schließt der Markt früher.",
+    "en": "The winter market at Neue Mitte (Neue Straße 6) is open daily from 12 to 8 pm, and entry is free. From 18 to 20 December the TSV Westerland sports club also runs a stand. The market closes earlier on Christmas Eve and New Year's Eve."
    },
-   "quelle": "https://www.moin.de/norddeutschland/nordsee/nordsee-inseln-weihnachten-silvester-ausflugsziele-oeffnungszeiten-id300897976.html",
-   "quelle_name": "moin.de"
-  },
-  {
-   "datum": "2026-12-18",
-   "bis": "2026-12-19",
-   "titel": {
-    "de": "Langeoog: Lebendiger Advent und Wattführung am Wochenende",
-    "en": "Langeoog: Living Advent and mudflat tour this weekend"
-   },
-   "text": {
-    "de": "Auf Langeoog trifft man sich am Samstag, 19. Dezember, um 18 Uhr zum Lebendigen Advent im Atelier für Brot & Gold. Eine eigene Tasse bitte mitbringen. Am selben Tag gibt es eine rund 2,5-stündige Wattführung, die für Familien mit Kindern ab 6 Jahren geeignet ist. Warme, wind- und regenfeste Kleidung wird empfohlen.",
-    "en": "On Saturday 19 December at 6 pm, Langeoog holds its Living Advent evening at the Atelier für Brot & Gold. Please bring your own cup. The same day there is a guided mudflat walk of about 2.5 hours, suitable for families with children aged 6 and over. Warm, windproof and rainproof clothing is recommended."
-   },
-   "quelle": "https://www.langeoognews.de/termine/veranstaltungen",
-   "quelle_name": "Langeoog News"
+   "quelle": "https://sylt1.tv/gluehwein-im-windschatten-sylter-wintermarkt-oeffnet-am-4-dezember-in-westerland/",
+   "quelle_name": "SYLT1"
   },
   {
    "datum": "2026-12-19",
-   "bis": "2026-12-19",
+   "bis": "2026-12-20",
    "titel": {
-    "de": "Weihnachtskonzert des Kammerchors Sylt",
-    "en": "Christmas concert by the Sylt Chamber Choir"
+    "de": "Amrumer Winterzauber in Norddorf",
+    "en": "Amrum Winter Magic market in Norddorf"
    },
    "text": {
-    "de": "Der Kammerchor Sylt lädt am Samstag, 19. Dezember 2026, zu seinem Weihnachtskonzert in der St.-Nicolai-Kirche ein. Auf dem Programm stehen festliche Klänge und Weihnachtslieder aus aller Welt.",
-    "en": "The Sylt Chamber Choir invites you to its Christmas concert in St. Nicolai church on Saturday 19 December 2026. The programme features festive music and Christmas songs from around the world."
+    "de": "Auf der Terrasse des Seeblick-Resorts in Norddorf gibt es am Samstag, 19., und Sonntag, 20. Dezember, wieder den kleinen Weihnachtsmarkt mit Ständen und Glühwein. Am Sonntag startet er um 13 Uhr und läuft bis 18 Uhr, die Glühweinbude bleibt etwas länger offen. Weitere Termine folgen zwischen den Feiertagen.",
+    "en": "On Saturday 19 and Sunday 20 December, the small Christmas market with stalls and mulled wine returns to the terrace of the Seeblick resort in Norddorf. On Sunday it runs from 1 pm to 6 pm, and the mulled wine stand stays open a little longer. More dates follow over the holidays."
    },
-   "quelle": "https://www.dein-sylt.online/",
-   "quelle_name": "Sylter Spiegel und Dein Sylt"
+   "quelle": "https://www.nordseetourismus.de/15-amrumer-winterzauber-7",
+   "quelle_name": "Nordseetourismus"
   },
   {
-   "datum": "2026-12-01",
+   "datum": "2026-12-13",
    "bis": "",
    "titel": {
-    "de": "Langeoog: Strandkorb für den Sommer 2027 buchbar",
-    "en": "Langeoog: beach chairs for summer 2027 can now be booked"
+    "de": "Neuer Fährfahrplan zwischen Dagebüll, Föhr und Amrum",
+    "en": "New ferry timetable between Dagebüll, Föhr and Amrum"
    },
    "text": {
-    "de": "Seit dem 1. Dezember 2026 kann man auf Langeoog einen Strandkorb für den Sommer 2027 reservieren. Wer seinen Urlaub schon plant, kann sich so frühzeitig einen Platz am Strand sichern.",
-    "en": "Since 1 December 2026 you can reserve a beach chair on Langeoog for summer 2027. If you are already planning your holiday, this lets you secure a spot on the beach early."
+    "de": "Seit dem Fahrplanwechsel am 13. Dezember hat die Wyker Dampfschiffs-Reederei ihre Verbindungen angepasst. Einige Direktfahrten entfallen, andere legen einen Zwischenstopp auf Föhr ein. So dauert zum Beispiel die Freitagsfahrt von Amrum um 12.05 Uhr nun 125 statt 90 Minuten – bitte vor der Anreise den Fahrplan prüfen.",
+    "en": "Since the timetable change on 13 December, the Wyker Dampfschiffs-Reederei has adjusted its sailings. Some direct crossings no longer run, and others now stop at Föhr. The Friday 12.05 pm departure from Amrum, for example, now takes 125 instead of 90 minutes, so please check the timetable before you travel."
    },
-   "quelle": "https://www.langeoog.de/sehen-erleben/angebote/veranstaltungshighlights",
-   "quelle_name": "Langeoog Tourismus"
+   "quelle": "https://www.amrum-news.de/2026/11/27/weniger-direktfaehren-laengere-ueberfahrten/",
+   "quelle_name": "AmrumNews"
+  },
+  {
+   "datum": "2026-12-13",
+   "bis": "",
+   "titel": {
+    "de": "Bahn-Fahrplanwechsel: Verbindungen vor der Anreise prüfen",
+    "en": "Rail timetable change: check your connections before travelling"
+   },
+   "text": {
+    "de": "Seit dem 13. Dezember 2026 gilt der neue Bahnfahrplan. Auf manchen Strecken Richtung Nordsee ändern sich Fahrzeiten oder es gibt Umleitungen. Wer zu den Fährhäfen anreist, sollte die Verbindung vorab in der Auskunft prüfen.",
+    "en": "The new rail timetable has been in force since 13 December 2026. On some routes towards the North Sea, journey times change or trains are rerouted. If you are heading to a ferry port, please check your connection in advance."
+   },
+   "quelle": "https://www.moin.de/norddeutschland/nordsee/nordsee-ostsee-deutsche-bahn-fahrplan-sperrung-news-urlauber-id300894288.html",
+   "quelle_name": "moin.de"
   }
  ]
 }

@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-14",
+ "stand": "2026-12-15",
  "items": [
   {
-   "datum": "2026-12-14",
+   "datum": "2026-12-15",
    "bis": "2026-12-24",
    "titel": {
     "de": "Christkindlmarkt am Marienplatz noch bis Heiligabend",
-    "en": "Christmas Market at Marienplatz open until Christmas Eve"
+    "en": "Christkindlmarkt at Marienplatz open until Christmas Eve"
    },
    "text": {
-    "de": "Der traditionsreiche Münchner Christkindlmarkt rund um den Marienplatz läuft noch bis zum 24. Dezember. Geöffnet ist Montag bis Samstag von 10 bis 21 Uhr, sonntags bis 20 Uhr. Am Heiligabend schließt er schon um 14 Uhr.",
-    "en": "The traditional Munich Christkindlmarkt around Marienplatz runs until 24 December. It is open Monday to Saturday from 10 am to 9 pm and until 8 pm on Sundays. On Christmas Eve it closes at 2 pm."
+    "de": "Der Münchner Christkindlmarkt rund um den Marienplatz hat täglich geöffnet, Montag bis Samstag von 10 bis 21 Uhr und sonntags von 10 bis 20 Uhr. Am 24. Dezember schließen die Stände schon um 14 Uhr.",
+    "en": "Munich's Christkindlmarkt around Marienplatz is open daily, Monday to Saturday from 10 am to 9 pm and Sundays from 10 am to 8 pm. On 24 December the stalls close at 2 pm."
    },
-   "quelle": "https://www.christkindlmarkt-muenchen.de/en/informationen/munchner-christkindlmarkt-2026-opening-hours-and-how-get-there",
-   "quelle_name": "christkindlmarkt-muenchen.de"
+   "quelle": "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
+   "quelle_name": "muenchen.de"
   },
   {
-   "datum": "2026-12-14",
+   "datum": "2026-12-15",
    "bis": "2026-12-23",
    "titel": {
     "de": "Tollwood-Winterfestival auf der Theresienwiese",
     "en": "Tollwood Winter Festival at Theresienwiese"
    },
    "text": {
-    "de": "Das Tollwood-Winterfestival ist ein alternativer Weihnachtsmarkt mit Artistik und Kulturprogramm. Es findet noch bis zum 23. Dezember auf der Theresienwiese statt. Am Sonntag war es von 11 bis 22:30 Uhr geöffnet, die genauen Zeiten variieren je nach Wochentag.",
-    "en": "The Tollwood Winter Festival is an alternative Christmas market with acrobatics and a cultural programme. It continues on the Theresienwiese until 23 December. On Sunday it was open from 11 am to 10:30 pm; exact hours vary by weekday."
-   },
-   "quelle": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche",
-   "quelle_name": "muenchen.de"
-  },
-  {
-   "datum": "2026-12-14",
-   "bis": "2026-12-28",
-   "titel": {
-    "de": "Märchenbazar im Olympiapark Süd",
-    "en": "Märchenbazar at Olympiapark Süd"
-   },
-   "text": {
-    "de": "Im Süden des Olympiaparks gibt es noch bis zum 28. Dezember den Märchenbazar als Alternative zum klassischen Weihnachtsmarkt. Geboten werden Konzerte und ein Kinderprogramm, zum Jahresende auch eine Silvesterparty.",
-    "en": "The Märchenbazar in the south of Olympiapark offers an alternative to the classic Christmas market until 28 December. Expect concerts and a children's programme, plus a New Year's Eve party at the end of the year."
+    "de": "Das Tollwood-Winterfestival läuft noch bis zum 23. Dezember auf der Theresienwiese. Am Freitag, 18. Dezember, ist es von 14 bis 23:30 Uhr geöffnet. Es bietet Markt, Kultur und Gastronomie.",
+    "en": "The Tollwood Winter Festival continues on Theresienwiese until 23 December. On Friday, 18 December, it is open from 2 pm to 11:30 pm. It offers a market, cultural events and food."
    },
    "quelle": "https://www.muenchen.de/veranstaltungen/event/wochenende",
    "quelle_name": "muenchen.de"
   },
   {
-   "datum": "2026-12-14",
-   "bis": "2026-12-20",
+   "datum": "2026-12-15",
+   "bis": "2026-12-27",
+   "titel": {
+    "de": "Weihnachts- und Wintermarkt am Flughafen München",
+    "en": "Christmas and winter market at Munich Airport"
+   },
+   "text": {
+    "de": "Im MAC-Forum am Flughafen München läuft noch bis zum 27. Dezember der Weihnachts- und Wintermarkt. Er ist am Freitag, 18. Dezember, von 11 bis 21 Uhr geöffnet und eignet sich gut für alle, die vor oder nach dem Flug noch etwas Weihnachtsstimmung wollen.",
+    "en": "The Christmas and winter market in the MAC Forum at Munich Airport runs until 27 December. On Friday, 18 December, it is open from 11 am to 9 pm. It is a nice stop before or after your flight."
+   },
+   "quelle": "https://www.muenchen.de/veranstaltungen/event/wochenende",
+   "quelle_name": "muenchen.de"
+  },
+  {
+   "datum": "2026-12-15",
+   "bis": "",
    "titel": {
     "de": "Adventsmusik vom Rathausbalkon",
     "en": "Advent music from the Town Hall balcony"
    },
    "text": {
-    "de": "In dieser Woche erklingt an fast jedem Tag um 17:15 Uhr Adventsmusik vom Balkon des Neuen Rathauses am Marienplatz. Am Montag spielen das Bläserensemble Dieter Kanzleiter und der Ludwigsfelder Chor, am Dienstag der Munich Show Chorus.",
-    "en": "This week, Advent music is played from the balcony of the New Town Hall at Marienplatz at 5:15 pm on almost every day. On Monday the Dieter Kanzleiter brass ensemble and the Ludwigsfelder Chor perform, on Tuesday the Munich Show Chorus."
+    "de": "Vom Balkon des Neuen Rathauses am Marienplatz erklingt an fast jedem Tag um 17:15 Uhr Adventsmusik. Diese Woche treten unter anderem Bläserensemble, Chöre und Musikgruppen auf, der Besuch ist ein schöner Abschluss eines Bummels über den Christkindlmarkt.",
+    "en": "Advent music is played from the balcony of the New Town Hall at Marienplatz at 5:15 pm on almost every day. Brass ensembles, choirs and other groups perform this week. It makes a nice end to a stroll through the Christkindlmarkt."
    },
    "quelle": "https://muc-blog.com/veranstaltungen-muenchen-kw51-14-20-dezember-2026/",
    "quelle_name": "muc-blog.com"
   },
   {
-   "datum": "2026-12-14",
-   "bis": "2026-12-15",
+   "datum": "2026-12-18",
+   "bis": "",
    "titel": {
-    "de": "S-Bahn: Bauarbeiten auf der Stammstrecke in der Nacht auf Dienstag",
-    "en": "S-Bahn: construction work on the Stammstrecke overnight Monday to Tuesday"
+    "de": "CAVALLUNA Kids – WinterWünscheLand im Showpalast",
+    "en": "CAVALLUNA Kids – WinterWünscheLand at Showpalast"
    },
    "text": {
-    "de": "In der Nacht von Montag auf Dienstag (14./15. Dezember) gibt es zwischen 21:20 und 4:40 Uhr Änderungen im S-Bahn-Fahrplan. Wegen Bauarbeiten am Ostbahnhof/Leuchtenbergring beginnen und enden Züge Richtung Kreuzstraße in Giesing. Bitte nutzt bei später Rückkehr ggf. andere MVV-Verkehrsmittel und prüft vorab die Verbindung.",
-    "en": "Overnight from Monday to Tuesday (14/15 December), between 9:20 pm and 4:40 am, the S-Bahn timetable is changed. Because of construction work at Ostbahnhof/Leuchtenbergring, trains towards Kreuzstraße start and end at Giesing. If you return late, you may need other MVV transport, so check your connection in advance."
+    "de": "Die Pferdeshow für Familien startet am Freitag, 18. Dezember, um 15 Uhr im Showpalast München. Am Wochenende gibt es Vorstellungen um 10 und 14:30 Uhr.",
+    "en": "The horse show for families opens on Friday, 18 December, at 3 pm at Showpalast München. At the weekend there are performances at 10 am and 2:30 pm."
    },
-   "quelle": "https://www.s-bahn-muenchen.de/de/fahren/baustellen/stammstrecke",
-   "quelle_name": "S-Bahn München"
+   "quelle": "https://muc-blog.com/veranstaltungen-muenchen-kw51-14-20-dezember-2026/",
+   "quelle_name": "muc-blog.com"
   }
  ]
 }

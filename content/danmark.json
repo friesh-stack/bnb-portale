@@ -1,74 +1,30 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-15",
  "items": [
   {
-   "datum": "2026-12-13",
-   "bis": "",
-   "titel": {
-    "da": "Ny køreplan hos DSB fra 13. december",
-    "en": "New DSB timetable from 13 December",
-    "de": "Neuer DSB-Fahrplan ab 13. Dezember",
-    "sv": "Ny tidtabell hos DSB från 13 december",
-    "nb": "Ny rutetabell hos DSB fra 13. desember",
-    "fi": "DSB:n uusi aikataulu 13. joulukuuta alkaen"
-   },
-   "text": {
-    "da": "Fra søndag den 13. december gælder en ny køreplan for InterCity-, regional- og S-tog. Der kommer flere direkte tog mellem København og Struer via Herning, og der kører ikke længere direkte tog mellem Aalborg og Esbjerg. Fredag og lørdag aften kommer der desuden flere afgange mellem København og Helsingør.",
-    "en": "A new timetable for InterCity, regional and S-trains applies from Sunday 13 December. There will be more direct trains between Copenhagen and Struer via Herning, while the direct service between Aalborg and Esbjerg ends. On Friday and Saturday evenings there are also extra departures between Copenhagen and Helsingør.",
-    "de": "Ab Sonntag, dem 13. Dezember, gilt ein neuer Fahrplan für InterCity-, Regional- und S-Bahn-Züge. Zwischen Kopenhagen und Struer über Herning gibt es mehr durchgehende Züge, dagegen entfällt die direkte Verbindung zwischen Aalborg und Esbjerg. Freitag- und samstagabends fahren außerdem zusätzliche Züge zwischen Kopenhagen und Helsingør.",
-    "sv": "Från söndag 13 december gäller en ny tidtabell för InterCity-, regional- och S-tåg. Det blir fler direkta tåg mellan Köpenhamn och Struer via Herning, medan den direkta förbindelsen mellan Aalborg och Esbjerg försvinner. Fredag- och lördagskvällar går dessutom fler avgångar mellan Köpenhamn och Helsingør.",
-    "nb": "Fra søndag 13. desember gjelder en ny rutetabell for InterCity-, regional- og S-tog. Det blir flere direkte tog mellom København og Struer via Herning, mens den direkte forbindelsen mellom Aalborg og Esbjerg forsvinner. Fredag og lørdag kveld går det i tillegg flere avganger mellom København og Helsingør.",
-    "fi": "Sunnuntaista 13. joulukuuta alkaen voimassa on uusi aikataulu InterCity-, alue- ja S-junille. Kööpenhaminan ja Struerin välillä Herningin kautta liikennöi enemmän suoria junia, mutta suora yhteys Aalborgin ja Esbjergin välillä päättyy. Perjantai- ja lauantai-iltaisin Kööpenhaminan ja Helsingørin välillä on lisäksi enemmän vuoroja."
-   },
-   "quelle": "https://www.dsb.dk/trafikinformation/sporfornyelse/k27/",
-   "quelle_name": "DSB"
-  },
-  {
-   "datum": "2026-12-13",
-   "bis": "2026-12-13",
-   "titel": {
-    "da": "Santa Lucia-kajakparade i Københavns kanaler",
-    "en": "Santa Lucia kayak parade in Copenhagen",
-    "de": "Lucia-Kajakparade in Kopenhagen",
-    "sv": "Lucia-kajakparad i Köpenhamn",
-    "nb": "Lucia-kajakkparade i København",
-    "fi": "Lucia-melontaparaati Kööpenhaminassa"
-   },
-   "text": {
-    "da": "Søndag den 13. december glider pyntede kajakker gennem Københavns kanaler i en lysende Lucia-parade. Deltagere og publikum langs kanalerne synger Lucia- og julesange. Tag varmt tøj og kamera med.",
-    "en": "On 13 December, decorated kayaks glide through Copenhagen's canals in a glowing Lucia parade. Paddlers and spectators along the waterside sing Lucia songs and Christmas carols. Bring warm clothes and a camera.",
-    "de": "Am 13. Dezember gleiten geschmückte Kajaks in einer leuchtenden Lucia-Parade durch die Kanäle Kopenhagens. Paddler und Zuschauer am Ufer singen Lucia- und Weihnachtslieder. Warme Kleidung und eine Kamera sind empfehlenswert.",
-    "sv": "Den 13 december glider dekorerade kajaker genom Köpenhamns kanaler i en glittrande luciaparad. Paddlare och publik längs kanalerna sjunger lucia- och julsånger. Ta med varma kläder och kamera.",
-    "nb": "Den 13. desember glir pyntede kajakker gjennom Københavns kanaler i en lysende luciaparade. Padlere og publikum langs kanalene synger lucia- og julesanger. Ta med varme klær og kamera.",
-    "fi": "13. joulukuuta koristellut kajakit liukuvat Kööpenhaminan kanavilla hehkuvassa Lucia-kulkueessa. Melojat ja yleisö kanavien varrella laulavat Lucia- ja joululauluja. Ota mukaan lämpimät vaatteet ja kamera."
-   },
-   "quelle": "https://www.visitdenmark.com/denmark/events/event-calendar/events-october-november-december",
-   "quelle_name": "VisitDenmark"
-  },
-  {
-   "datum": "2026-12-08",
+   "datum": "2026-12-15",
    "bis": "2026-12-21",
    "titel": {
     "da": "Julemarked på Nytorv og Gammeltorv i København",
-    "en": "Christmas market at Nytorv and Gammeltorv, Copenhagen",
+    "en": "Christmas market at Nytorv and Gammeltorv in Copenhagen",
     "de": "Weihnachtsmarkt am Nytorv und Gammeltorv in Kopenhagen",
     "sv": "Julmarknad på Nytorv och Gammeltorv i Köpenhamn",
     "nb": "Julemarked på Nytorv og Gammeltorv i København",
     "fi": "Joulutori Nytorvilla ja Gammeltorvilla Kööpenhaminassa"
    },
    "text": {
-    "da": "Julemarkedet midt i København har åbent til og med den 21. december. Der er gratis adgang samt en gratis skøjtebane med gratis skøjteudlejning. Julemanden kigger forbi hver dag.",
-    "en": "The Christmas market in the heart of Copenhagen is open until 21 December. Entry is free, and there is a free ice rink with free skate rental. Santa also visits every day.",
-    "de": "Der Weihnachtsmarkt im Herzen Kopenhagens ist noch bis einschließlich 21. Dezember geöffnet. Der Eintritt ist frei, dazu gibt es eine kostenlose Eisbahn mit kostenlosem Schlittschuhverleih. Der Weihnachtsmann schaut täglich vorbei.",
-    "sv": "Julmarknaden i centrala Köpenhamn är öppen till och med den 21 december. Inträdet är gratis, och det finns en gratis skridskobana med gratis uthyrning av skridskor. Tomten kommer på besök varje dag.",
-    "nb": "Julemarkedet midt i København har åpent til og med 21. desember. Det er gratis inngang og en gratis skøytebane med gratis utleie av skøyter. Julenissen kommer innom hver dag.",
-    "fi": "Kööpenhaminan keskustan joulutori on avoinna 21. joulukuuta asti. Sisäänpääsy on ilmainen, ja mukana on ilmainen luistinrata ja ilmainen luistinvuokraus. Joulupukki käy paikalla joka päivä."
+    "da": "Julemarkedet midt i København holder åbent til og med den 21. december. Der er gratis adgang, og man kan også låne skøjter og køre gratis på skøjtebanen.",
+    "en": "The Christmas market in the heart of Copenhagen is open until 21 December. Entry is free, and visitors can use the ice rink and borrow skates at no charge.",
+    "de": "Der Weihnachtsmarkt mitten in Kopenhagen ist noch bis einschließlich 21. Dezember geöffnet. Der Eintritt ist frei, und auf der Eisbahn können Gäste kostenlos Schlittschuhe leihen und laufen.",
+    "sv": "Julmarknaden mitt i Köpenhamn har öppet till och med den 21 december. Inträdet är gratis, och man kan låna skridskor och åka på isbanan utan kostnad.",
+    "nb": "Julemarkedet midt i København har åpent til og med 21. desember. Det er gratis adgang, og du kan låne skøyter og bruke skøytebanen uten kostnad.",
+    "fi": "Joulutori Kööpenhaminan sydämessä on avoinna 21. joulukuuta asti. Sisäänpääsy on ilmainen, ja luistinradalla voi lainata luistimet ja luistella maksutta."
    },
    "quelle": "https://julemarked.dk/en/",
-   "quelle_name": "Julemarked Nytorv & Gammeltorv"
+   "quelle_name": "Julemarked Nytorv København"
   },
   {
-   "datum": "2026-12-08",
+   "datum": "2026-12-15",
    "bis": "2026-12-31",
    "titel": {
     "da": "Jul i Den Gamle By i Aarhus",
@@ -76,40 +32,84 @@
     "de": "Weihnachten in Den Gamle By in Aarhus",
     "sv": "Jul i Den Gamle By i Aarhus",
     "nb": "Jul i Den Gamle By i Aarhus",
-    "fi": "Joulu Den Gamle By -museossa Aarhusissa"
+    "fi": "Joulu Den Gamle Byssä Aarhusissa"
    },
    "text": {
-    "da": "Frilandsmuseet Den Gamle By i Aarhus holder juleåbent til og med den 31. december. Man kan blandt andet køre med hestevogn, besøge julepyntede butikker og markedsboder og kigge forbi Julehuset med julenisser.",
-    "en": "The open-air museum Den Gamle By in Aarhus is decked out for Christmas until 31 December. Visitors can take a horse-drawn carriage ride, browse decorated shops and market stalls, and visit the Christmas House full of elves.",
-    "de": "Das Freilichtmuseum Den Gamle By in Aarhus ist noch bis zum 31. Dezember weihnachtlich geschmückt. Besucher können mit der Pferdekutsche fahren, weihnachtlich dekorierte Läden und Marktstände besuchen und das Weihnachtshaus mit den Wichteln entdecken.",
-    "sv": "Friluftsmuseet Den Gamle By i Aarhus är julpyntat till och med den 31 december. Man kan åka hästvagn, besöka julpyntade butiker och marknadsstånd och titta in i Julhuset med tomtar.",
-    "nb": "Friluftsmuseet Den Gamle By i Aarhus er julepyntet til og med 31. desember. Man kan kjøre hestevogn, besøke julepyntede butikker og markedsboder og kikke innom Julehuset med nisser.",
-    "fi": "Aarhusin ulkoilmamuseo Den Gamle By on joulukoristeltu 31. joulukuuta asti. Vierailija voi ajaa hevosvaunuilla, tutustua jouluisiin kauppoihin ja markkinakojuihin sekä käydä tonttujen Joulutalossa."
+    "da": "Frilandsmuseet Den Gamle By holder julearrangement frem til den 31. december. Man kan blandt andet køre med hestevogn, besøge julepyntede butikker og markedsboder og opleve Julehuset.",
+    "en": "The open-air museum Den Gamle By runs its Christmas programme until 31 December. Visitors can take a horse-drawn carriage ride, browse decorated shops and market stalls, and visit the Christmas House.",
+    "de": "Das Freilichtmuseum Den Gamle By bietet noch bis zum 31. Dezember sein Weihnachtsprogramm. Gäste können mit der Pferdekutsche fahren, weihnachtlich geschmückte Läden und Marktstände besuchen und das Weihnachtshaus entdecken.",
+    "sv": "Friluftsmuseet Den Gamle By har julprogram till och med den 31 december. Man kan åka hästvagn, besöka julpyntade butiker och marknadsstånd och uppleva Julhuset.",
+    "nb": "Friluftsmuseet Den Gamle By har julearrangement til og med 31. desember. Du kan kjøre med hestevogn, besøke julepyntede butikker og markedsboder og oppleve Julehuset.",
+    "fi": "Ulkoilmamuseo Den Gamle By järjestää jouluohjelmaa 31. joulukuuta asti. Vierailija voi ajaa hevosvaunuilla, tutustua joulukoristeltuihin liikkeisiin ja markkinakojuihin sekä käydä Joulutalossa."
    },
    "quelle": "https://www.visitdenmark.com/denmark/events/event-calendar/events-october-november-december",
    "quelle_name": "VisitDenmark"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "2027-01-03",
+   "datum": "2026-12-18",
+   "bis": "2026-12-27",
    "titel": {
-    "da": "Jul i Tivoli i København",
-    "en": "Christmas at Tivoli Gardens, Copenhagen",
-    "de": "Weihnachten im Tivoli in Kopenhagen",
-    "sv": "Jul i Tivoli i Köpenhamn",
-    "nb": "Jul i Tivoli i København",
-    "fi": "Joulu Tivolissa Kööpenhaminassa"
+    "da": "DSB: Store rejsedage i juletrafikken",
+    "en": "DSB: busy travel days over Christmas",
+    "de": "DSB: Starker Reiseverkehr zu Weihnachten",
+    "sv": "DSB: Många resenärer under julen",
+    "nb": "DSB: Mange reisende i juletrafikken",
+    "fi": "DSB: Vilkas joulunajan matkustus"
    },
    "text": {
-    "da": "Tivoli holder juleåbent til og med den 3. januar 2027. Tjek gerne åbningstider og billetter på forhånd, inden du besøger haven.",
-    "en": "Tivoli Gardens is open for the Christmas season until 3 January 2027. It is a good idea to check opening hours and tickets before you visit.",
-    "de": "Der Tivoli ist noch bis zum 3. Januar 2027 in der Weihnachtssaison geöffnet. Öffnungszeiten und Tickets sollten Sie vor dem Besuch vorab prüfen.",
-    "sv": "Tivoli har julöppet till och med den 3 januari 2027. Kontrollera gärna öppettider och biljetter i förväg innan du besöker parken.",
-    "nb": "Tivoli har juleåpent til og med 3. januar 2027. Sjekk gjerne åpningstider og billetter på forhånd før du besøker parken.",
-    "fi": "Tivoli on avoinna jouluaikaan 3. tammikuuta 2027 asti. Tarkista aukioloajat ja liput etukäteen ennen vierailua."
+    "da": "DSB regner med omkring fire millioner rejsende i juleperioden fra 18. til 27. december, og den 23. december bliver den travleste udrejsedag. På tværs af landet giver hastighedsnedsættelser frem til januar cirka 15 minutters længere rejsetid mellem København, Fredericia og Aarhus. Det anbefales at købe billet i god tid.",
+    "en": "DSB expects around four million passengers during the Christmas period from 18 to 27 December, with 23 December set to be the busiest outbound day. Speed restrictions until January add about 15 minutes to journeys between Copenhagen, Fredericia and Aarhus. Booking tickets early is recommended.",
+    "de": "Die DSB rechnet in der Weihnachtszeit vom 18. bis 27. Dezember mit rund vier Millionen Fahrgästen, der 23. Dezember wird der reisestärkste Tag der Abreise. Wegen Geschwindigkeitsbeschränkungen bis Januar dauert die Fahrt zwischen Kopenhagen, Fredericia und Aarhus etwa 15 Minuten länger. Eine frühzeitige Ticketbuchung wird empfohlen.",
+    "sv": "DSB räknar med cirka fyra miljoner resenärer under julperioden 18–27 december, och den 23 december blir den mest hektiska utresedagen. Hastighetsnedsättningar fram till januari ger ungefär 15 minuter längre restid mellan Köpenhamn, Fredericia och Aarhus. Det är bra att köpa biljett i god tid.",
+    "nb": "DSB regner med rundt fire millioner reisende i juleperioden fra 18. til 27. desember, og 23. desember blir den travleste utreisedagen. Fartsnedsettelser frem til januar gir omtrent 15 minutter lengre reisetid mellom København, Fredericia og Aarhus. Det anbefales å kjøpe billett i god tid.",
+    "fi": "DSB odottaa noin neljää miljoonaa matkustajaa joulukaudella 18.–27. joulukuuta, ja 23. joulukuuta on vilkkain lähtöpäivä. Nopeusrajoitukset pidentävät matka-aikaa Kööpenhaminan, Frederician ja Aarhusin välillä noin 15 minuutilla tammikuuhun asti. Lippu kannattaa ostaa ajoissa."
    },
-   "quelle": "https://www.visitcopenhagen.com/explore/events-cid58/events-cid59?sort=DATE",
-   "quelle_name": "Wonderful Copenhagen"
+   "quelle": "https://www.dsb.dk/om-dsb/presse/nyheder/klar-til-jul-dsb-forbereder-sig-pa-store-rejsedage-igen-i-ar",
+   "quelle_name": "DSB"
+  },
+  {
+   "datum": "2026-12-24",
+   "bis": "2027-01-01",
+   "titel": {
+    "da": "Bornholm: Ændrede færgeafgange juleaften og nytårsaften",
+    "en": "Bornholm: changed ferry departures on Christmas Eve and New Year's Eve",
+    "de": "Bornholm: Geänderte Fährabfahrten an Heiligabend und Silvester",
+    "sv": "Bornholm: Ändrade färjeavgångar på julafton och nyårsafton",
+    "nb": "Bornholm: Endrede fergeavganger julaften og nyttårsaften",
+    "fi": "Bornholm: Muutoksia lauttavuoroihin jouluaattona ja uudenvuodenaattona"
+   },
+   "text": {
+    "da": "Bornholmslinjens afgang fra Rønne kl. 17.00 sejler ikke den 24. og 31. december. Natsejladsen fra Køge kl. 00.30 udgår tilsvarende den 25. december og 1. januar 2027. Planlæg rejsen i god tid.",
+    "en": "The Bornholmslinjen ferry from Rønne at 17:00 will not sail on 24 and 31 December. The night crossing from Køge at 00:30 is also cancelled on 25 December and 1 January 2027. Please plan your trip in good time.",
+    "de": "Die Bornholmslinjen-Fähre ab Rønne um 17.00 Uhr fährt am 24. und 31. Dezember nicht. Ebenso entfällt die Nachtfahrt ab Køge um 00.30 Uhr am 25. Dezember und am 1. Januar 2027. Bitte planen Sie Ihre Reise rechtzeitig.",
+    "sv": "Bornholmslinjens avgång från Rønne kl. 17.00 går inte den 24 och 31 december. Nattfärden från Køge kl. 00.30 ställs likaså in den 25 december och 1 januari 2027. Planera resan i god tid.",
+    "nb": "Bornholmslinjens avgang fra Rønne kl. 17.00 går ikke 24. og 31. desember. Nattseilingen fra Køge kl. 00.30 utgår tilsvarende 25. desember og 1. januar 2027. Planlegg reisen i god tid.",
+    "fi": "Bornholmslinjenin lähtö Rønnestä klo 17.00 jää ajamatta 24. ja 31. joulukuuta. Yölähtö Køgesta klo 00.30 peruutetaan vastaavasti 25. joulukuuta ja 1. tammikuuta 2027. Suunnittele matka hyvissä ajoin."
+   },
+   "quelle": "https://bornholm.nu/?Id=139984",
+   "quelle_name": "Bornholm.nu"
+  },
+  {
+   "datum": "2026-12-15",
+   "bis": "2027-01-01",
+   "titel": {
+    "da": "Nytårsraketter: Salget er startet, afbrænding kun 31. december og 1. januar",
+    "en": "Fireworks: sales have started, but only 31 December and 1 January allow use",
+    "de": "Feuerwerk: Verkauf gestartet, Abbrennen nur am 31. Dezember und 1. Januar",
+    "sv": "Fyrverkerier: Försäljningen har börjat, avfyrning endast 31 december och 1 januari",
+    "nb": "Fyrverkeri: Salget har startet, avfyring kun 31. desember og 1. januar",
+    "fi": "Ilotulitteet: Myynti on alkanut, ampuminen vain 31. joulukuuta ja 1. tammikuuta"
+   },
+   "text": {
+    "da": "I Danmark må fyrværkeri sælges og købes fra den 15. december til og med den 31. december. Det må dog kun afbrændes nytårsaften og nytårsdag.",
+    "en": "In Denmark, fireworks can be legally sold and bought from 15 December up to and including 31 December. Setting them off is only permitted on 31 December and 1 January.",
+    "de": "In Dänemark darf Feuerwerk vom 15. bis einschließlich 31. Dezember verkauft und gekauft werden. Gezündet werden darf es aber nur an Silvester und Neujahr.",
+    "sv": "I Danmark får fyrverkerier säljas och köpas från den 15 till och med den 31 december. De får dock bara avfyras på nyårsafton och nyårsdagen.",
+    "nb": "I Danmark kan fyrverkeri selges og kjøpes fra 15. desember til og med 31. desember. Det er likevel bare tillatt å skyte det opp nyttårsaften og nyttårsdag.",
+    "fi": "Tanskassa ilotulitteita saa myydä ja ostaa 15. joulukuuta alkaen aina 31. joulukuuta asti. Niitä saa kuitenkin ampua vain uudenvuodenaattona ja uudenvuodenpäivänä."
+   },
+   "quelle": "https://www.thelocal.dk/20261212/fireworks-and-deportation-centres-whats-on-the-agenda-in-denmark-next-week",
+   "quelle_name": "The Local Denmark"
   }
  ]
 }

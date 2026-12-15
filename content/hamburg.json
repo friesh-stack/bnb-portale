@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-14",
+ "stand": "2026-12-15",
  "items": [
   {
-   "datum": "2026-12-14",
-   "bis": "2026-12-31",
+   "datum": "2026-12-15",
+   "bis": "2026-12-30",
    "titel": {
-    "de": "Weihnachtsmärkte öffnen auch nach den Feiertagen",
-    "en": "Christmas markets stay open after the holidays"
+    "de": "Weihnachtsmärkte, die über die Feiertage geöffnet bleiben",
+    "en": "Christmas markets that stay open over the holidays"
    },
    "text": {
-    "de": "Mehr als 20 Weihnachtsmärkte laden in Hamburg zum Bummeln ein. Einige haben länger geöffnet, zum Beispiel Harburg bis 28. Dezember. Die Märkte in Bergedorf, Barmbek, an der Osterstraße, in Eppendorf und in der HafenCity laufen bis 30. Dezember, der Winterhuder Weihnachtstreff bis 31. Dezember.",
-    "en": "More than 20 Christmas markets are open in Hamburg. Some stay open longer: Harburg until 28 December, and Bergedorf, Barmbek, Osterstraße, Eppendorf and HafenCity until 30 December. The Winterhuder Weihnachtstreff runs until 31 December."
+    "de": "Einige Hamburger Weihnachtsmärkte haben auch nach dem 24. Dezember noch geöffnet. Dazu zählen die Märkte in der HafenCity, in Bergedorf, Barmbek, an der Osterstraße in Eimsbüttel und in Eppendorf, jeweils bis 30. Dezember. Der Harburger Markt läuft bis 28. Dezember.",
+    "en": "Several Hamburg Christmas markets remain open after December 24. These include the markets in HafenCity, Bergedorf, Barmbek, Osterstraße in Eimsbüttel and Eppendorf, all until December 30. The Harburg market runs until December 28."
    },
    "quelle": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
    "quelle_name": "hamburg.de"
   },
   {
-   "datum": "2026-12-14",
-   "bis": "2026-12-23",
+   "datum": "2026-12-15",
+   "bis": "2027-01-10",
    "titel": {
-    "de": "Lichterfahrten auf Hafen und Alster im Advent",
-    "en": "Festive light cruises on the harbour and Alster"
+    "de": "Christmas Garden im Loki-Schmidt-Garten",
+    "en": "Christmas Garden at Loki-Schmidt-Garten"
    },
    "text": {
-    "de": "Ab den Landungsbrücken startet im Dezember täglich um 18 Uhr eine rund 90-minütige abendliche Lichterfahrt durch den Hafen. Auf der Alster fahren bis zum 23. Dezember Adventsfahrten ab dem Jungfernstieg. Die Abfahrtszeiten sollten Sie vorab beim Anbieter prüfen.",
-    "en": "From the Landungsbrücken, an evening light cruise of about 90 minutes leaves the harbour every day at 6 pm in December. On the Alster, Advent cruises depart from Jungfernstieg until 23 December. Please check departure times with the operator beforehand."
+    "de": "Der Loki-Schmidt-Garten ist noch bis zum 10. Januar 2027 eine glitzernde Weihnachtswelt. Ein abendlicher Spaziergang durch das Lichterspektakel passt gut in einen Hamburg-Aufenthalt im Winter.",
+    "en": "The Loki-Schmidt-Garten is a sparkling Christmas world until January 10, 2027. An evening stroll through the light displays is a nice addition to a winter stay in Hamburg."
    },
-   "quelle": "https://www.weihnachtszeit-hamburg.de/lichtfahrten-hafenrundfahrten-und-besondere-aktionen-zu-weihnachten/",
-   "quelle_name": "weihnachtszeit-hamburg.de"
+   "quelle": "https://www.hamburg.de/freizeit/jahreszeiten/winter",
+   "quelle_name": "hamburg.de"
   },
   {
-   "datum": "2026-12-16",
+   "datum": "2026-12-20",
    "bis": "2026-12-20",
    "titel": {
-    "de": "Führungen in den Deichtorhallen",
-    "en": "Guided tours at the Deichtorhallen"
+    "de": "Fischmarkt am Sonntagmorgen",
+    "en": "Fish Market on Sunday morning"
    },
    "text": {
-    "de": "Am 16. Dezember gibt es um 15 Uhr eine öffentliche Führung durch die Fotografie-Ausstellung Tomorrow’s Ghosts im PHOXXI. Am Abend folgt in der Halle für aktuelle Kunst Yoga und Slow Looking in der Ausstellung von Hito Steyerl. Am 20. Dezember gibt es eine Kurzführung in der Sammlung Falckenberg in Harburg.",
-    "en": "On 16 December at 3 pm there is a public tour of the photography exhibition Tomorrow’s Ghosts at PHOXXI. In the evening, the Halle für aktuelle Kunst offers yoga and slow looking in the Hito Steyerl show. On 20 December there is a short tour at the Sammlung Falckenberg in Harburg."
+    "de": "Am Sonntag, 20. Dezember, findet der Hamburger Fischmarkt statt, Start ist laut Veranstaltungskalender um 7 Uhr. Für Frühaufsteher gibt es außerdem eine geführte Tour, die schon um 5 Uhr an der U-Bahnstation St. Pauli beginnt.",
+    "en": "The Hamburg Fish Market takes place on Sunday, December 20, starting at 7 a.m. according to the event calendar. Early risers can also join a guided tour that starts at 5 a.m. at St. Pauli U-Bahn station."
    },
-   "quelle": "https://www.deichtorhallen.de/de/kalender/",
-   "quelle_name": "Deichtorhallen Hamburg"
+   "quelle": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/",
+   "quelle_name": "Hamburg Tourismus"
   },
   {
-   "datum": "2026-12-14",
-   "bis": "2026-12-28",
-   "titel": {
-    "de": "Parkomania: Geschichten aus dem Jenischpark",
-    "en": "Parkomania: stories from Jenischpark"
-   },
-   "text": {
-    "de": "Das Jenisch Haus zeigt noch bis zum 28. Dezember eine Ausstellung zur Geschichte des Jenischparks. Sie reicht vom früheren Mustergut über den Landschaftspark bis zu den Verbindungen der Eigentümer zum Kolonialhandel. Ein Besuch lässt sich gut mit einem Spaziergang an der Elbe verbinden.",
-    "en": "Jenisch Haus is showing an exhibition on the history of Jenischpark until 28 December. It covers the former model farm, the landscape park and the owners’ links to colonial trade. It combines well with a walk along the Elbe."
-   },
-   "quelle": "https://www.musa.guide/de/discover/hamburg",
-   "quelle_name": "musa.guide"
-  },
-  {
-   "datum": "2026-12-14",
+   "datum": "2026-12-15",
    "bis": "2026-12-31",
    "titel": {
     "de": "S3/S5 Stade–Neugraben: abends Fahrplanänderungen",
     "en": "S3/S5 Stade–Neugraben: evening timetable changes"
    },
    "text": {
-    "de": "Wegen Gleisbauarbeiten kann es auf der Strecke zwischen Stade und Neugraben abends zu Fahrplanänderungen und Ausfällen kommen. Der HVV empfiehlt, nach Möglichkeit den Regionalexpress RE5 zu nutzen. Aktuelle Details finden Sie vor der Abfahrt in der Fahrplanauskunft.",
-    "en": "Because of track works, evening services between Stade and Neugraben may be changed or cancelled. The HVV suggests using the RE5 regional train where possible. Please check the journey planner before you set off."
+    "de": "Wegen Gleisbauarbeiten gibt es auf der Strecke zwischen Stade und Neugraben abends vereinzelt Änderungen und Ausfälle. Die Arbeiten laufen noch bis 31. Dezember. Wer abends in diese Richtung fährt, prüft vorher kurz die aktuelle Verbindung.",
+    "en": "Due to track works, there are occasional timetable changes and cancellations in the evening between Stade and Neugraben. The works continue until December 31. If you travel in this direction in the evening, please check your connection beforehand."
    },
    "quelle": "https://www.hamburg.de/verkehr/hvv/fahrplanabweichungen-409300",
-   "quelle_name": "hamburg.de"
+   "quelle_name": "hamburg.de (hvv Fahrplanabweichungen)"
+  },
+  {
+   "datum": "2026-12-15",
+   "bis": "",
+   "titel": {
+    "de": "Alsterpavillon am Jungfernstieg wieder geöffnet",
+    "en": "Alsterpavillon at Jungfernstieg has reopened"
+   },
+   "text": {
+    "de": "Der Alsterpavillon am Jungfernstieg hat nach dem Umbau wieder seine Türen geöffnet. Er bietet am Alsterufer ein neues gastronomisches und touristisches Angebot und liegt direkt an der Route zu den Weihnachtsmärkten der Innenstadt.",
+    "en": "The Alsterpavillon at Jungfernstieg has reopened after renovation. It offers a new food and visitor experience on the Alster waterfront and sits right along the route to the city center Christmas markets."
+   },
+   "quelle": "https://dehoga-hamburg.de/tourismus-update-november-2026-was-hamburgs-gaeste-jetzt-planen/",
+   "quelle_name": "DEHOGA Hamburg"
   }
  ]
 }

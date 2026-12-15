@@ -1,93 +1,115 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-15",
  "items": [
+  {
+   "datum": "2026-12-15",
+   "bis": "2026-12-22",
+   "titel": {
+    "fi": "Joulumarkkinat Helsingissä ja Tampereella auki jouluun asti",
+    "en": "Christmas markets in Helsinki and Tampere open until 22 December",
+    "de": "Weihnachtsmärkte in Helsinki und Tampere bis 22. Dezember",
+    "sv": "Julmarknader i Helsingfors och Tammerfors öppna till den 22 december",
+    "da": "Julemarkeder i Helsinki og Tampere åbne til den 22. december",
+    "nb": "Julemarkeder i Helsingfors og Tammerfors åpne til 22. desember"
+   },
+   "text": {
+    "fi": "Tuomaan Markkinat on avoinna Helsingin Senaatintorilla 22.12. asti. Tampereen Joulutori Keskustorilla jatkuu samoin 22.12. asti. Sopiva kohde jouluiseen kävelyyn ja pikku lahjoihin.",
+    "en": "The Tuomas Christmas Market is open on Senate Square in Helsinki until 22 December. Tampere's Christmas Market on Keskustori also runs until 22 December. Both are good spots for a festive stroll and small gifts.",
+    "de": "Der Tuomaan Markkinat auf dem Senatsplatz in Helsinki hat bis zum 22. Dezember geöffnet. Auch der Weihnachtsmarkt auf dem Keskustori in Tampere läuft bis zum 22. Dezember. Beide eignen sich gut für einen stimmungsvollen Bummel und kleine Geschenke.",
+    "sv": "Tomasmarknaden på Senatstorget i Helsingfors är öppen till den 22 december. Även Tammerfors julmarknad på Keskustori pågår till den 22 december. Båda passar bra för en stämningsfull promenad och små presenter.",
+    "da": "Tuomaan Markkinat på Senatspladsen i Helsinki har åbent til den 22. december. Tamperes julemarked på Keskustori løber også til den 22. december. Begge er gode steder til en julet travetur og små gaver.",
+    "nb": "Tuomaan Markkinat på Senatstorget i Helsingfors er åpent til 22. desember. Julemarkedet på Keskustori i Tammerfors varer også til 22. desember. Begge passer fint for en julestemt spasertur og små gaver."
+   },
+   "quelle": "https://www.onnitteluruno.fi/joulumarkkinat",
+   "quelle_name": "Onnitteluruno.fi"
+  },
+  {
+   "datum": "2026-12-15",
+   "bis": "2026-12-27",
+   "titel": {
+    "fi": "VR: lisäyöjunat Lappiin jouluksi",
+    "en": "VR adds extra night trains to Lapland for Christmas",
+    "de": "VR setzt zu Weihnachten zusätzliche Nachtzüge nach Lappland ein",
+    "sv": "VR sätter in extra nattåg till Lappland till jul",
+    "da": "VR indsætter ekstra natog til Lapland til jul",
+    "nb": "VR setter inn ekstra nattog til Lappland til jul"
+   },
+   "text": {
+    "fi": "VR ajaa jouluaattona kaksi yöjunaa Helsingistä Lappiin, toisen Rovaniemelle ja toisen Kemijärvelle. Joulun yöjunat Rovaniemelle ja Kemijärvelle on myyty loppuun, Oulun ja Kolarin suuntaan on vielä hyttejä. Vilkkainta on 22.–23.12. menomatkoilla ja 26.–27.12. paluumatkoilla.",
+    "en": "On Christmas Eve VR runs two night trains from Helsinki to Lapland, one to Rovaniemi and one to Kemijärvi. The Christmas night trains to Rovaniemi and Kemijärvi are sold out, but cabins are still available towards Oulu and Kolari. Expect the busiest travel on 22–23 December outbound and 26–27 December on the way back.",
+    "de": "Am Heiligabend fährt VR zwei Nachtzüge von Helsinki nach Lappland, einen nach Rovaniemi und einen nach Kemijärvi. Die Weihnachtsnachtzüge nach Rovaniemi und Kemijärvi sind ausverkauft, Richtung Oulu und Kolari gibt es noch freie Kabinen. Am meisten los ist am 22. und 23. Dezember auf der Hinreise sowie am 26. und 27. Dezember auf der Rückreise.",
+    "sv": "På julafton kör VR två nattåg från Helsingfors till Lappland, ett till Rovaniemi och ett till Kemijärvi. Julens nattåg till Rovaniemi och Kemijärvi är slutsålda, men det finns fortfarande hytter mot Uleåborg och Kolari. Mest folk är det den 22–23 december på utresan och den 26–27 december på hemresan.",
+    "da": "Juleaften kører VR to natog fra Helsinki til Lapland, et til Rovaniemi og et til Kemijärvi. Julens natog til Rovaniemi og Kemijärvi er udsolgt, men der er stadig kahytter mod Oulu og Kolari. Travlest er det den 22.–23. december på udrejsen og den 26.–27. december på hjemrejsen.",
+    "nb": "Julaften kjører VR to nattog fra Helsingfors til Lappland, ett til Rovaniemi og ett til Kemijärvi. Julens nattog til Rovaniemi og Kemijärvi er utsolgt, men det er fortsatt lugarer mot Oulu og Kolari. Travlest er det 22.–23. desember på utreisen og 26.–27. desember på hjemreisen."
+   },
+   "quelle": "https://www.helsinginuutiset.fi/paikalliset/10043561",
+   "quelle_name": "Helsingin Uutiset"
+  },
   {
    "datum": "2026-12-13",
    "bis": "",
    "titel": {
-    "fi": "VR:n uusi aikataulukausi alkaa 13.12.",
-    "en": "New VR timetable starts on 13 December",
-    "de": "Neuer VR-Fahrplan ab 13. Dezember",
-    "sv": "Ny VR-tidtabell från 13 december",
-    "da": "Ny VR-køreplan fra 13. december",
-    "nb": "Ny VR-rutetabell fra 13. desember"
+    "fi": "Uusi VR:n aikataulukausi: lisää vuoroja ja myöhempiä iltajunia",
+    "en": "New VR timetable period: more departures and later evening trains",
+    "de": "Neuer VR-Fahrplan: mehr Verbindungen und spätere Abendzüge",
+    "sv": "Ny tidtabellsperiod hos VR: fler avgångar och senare kvällståg",
+    "da": "Ny VR-køreplan: flere afgange og senere aftentog",
+    "nb": "Ny VR-rutetid: flere avganger og senere kveldstog"
    },
    "text": {
-    "fi": "VR lisää 13.12. alkaen vuoroja erityisesti Oulun ja Joensuun reiteille sekä Turun ja Tampereen välille. Myös iltayhteydet Helsingistä Tampereelle ja Jyväskylään paranevat. Lähijunien aikatauluihin tulee pieniä muutoksia, joten tarkista oma yhteytesi ennen matkaa.",
-    "en": "From 13 December, VR adds departures, especially on the Oulu and Joensuu routes and between Turku and Tampere. Evening connections from Helsinki to Tampere and Jyväskylä also improve. Some commuter train times change slightly, so please check your connection before you travel.",
-    "de": "Ab dem 13. Dezember setzt VR zusätzliche Züge ein, vor allem auf den Strecken nach Oulu und Joensuu sowie zwischen Turku und Tampere. Auch die Abendverbindungen von Helsinki nach Tampere und Jyväskylä werden besser. Bei einigen Nahverkehrszügen ändern sich die Zeiten leicht, bitte prüfen Sie Ihre Verbindung vor der Fahrt.",
-    "sv": "Från 13 december lägger VR till avgångar, särskilt på sträckorna till Uleåborg och Joensuu samt mellan Åbo och Tammerfors. Även kvällsförbindelserna från Helsingfors till Tammerfors och Jyväskylä förbättras. Vissa pendeltåg får små tidsändringar, så kontrollera din förbindelse före resan.",
-    "da": "Fra 13. december sætter VR flere afgange ind, især på strækningerne til Oulu og Joensuu samt mellem Turku og Tampere. Aftenforbindelserne fra Helsinki til Tampere og Jyväskylä bliver også bedre. Nogle nærtog får små tidsændringer, så tjek din forbindelse inden rejsen.",
-    "nb": "Fra 13. desember setter VR inn flere avganger, særlig på strekningene til Oulu og Joensuu og mellom Turku og Tampere. Kveldsforbindelsene fra Helsinki til Tampere og Jyväskylä blir også bedre. Noen nærtog får små endringer i tidene, så sjekk forbindelsen din før reisen."
+    "fi": "VR:n uusi aikataulukausi alkoi 13.12. Se tuo lisää vuoroja erityisesti Oulun ja Joensuun reiteille sekä Turun ja Tampereen välille. Iltayhteydet Helsingistä Tampereelle ja Jyväskylään paranevat, mikä auttaa myös lentoasemalta saapuvia.",
+    "en": "VR's new timetable period began on 13 December. It adds departures, especially on the Oulu and Joensuu routes and between Turku and Tampere. Evening connections from Helsinki to Tampere and Jyväskylä improve, which also helps travellers arriving at the airport.",
+    "de": "Am 13. Dezember begann der neue VR-Fahrplan. Er bringt zusätzliche Fahrten, vor allem auf den Strecken nach Oulu und Joensuu sowie zwischen Turku und Tampere. Auch die Abendverbindungen von Helsinki nach Tampere und Jyväskylä werden besser, was auch Ankommenden vom Flughafen zugutekommt.",
+    "sv": "VR:s nya tidtabellsperiod började den 13 december. Den ger fler avgångar, särskilt på rutterna till Uleåborg och Joensuu samt mellan Åbo och Tammerfors. Kvällsförbindelserna från Helsingfors till Tammerfors och Jyväskylä förbättras, vilket även hjälper resenärer som kommer från flygplatsen.",
+    "da": "VR's nye køreplan trådte i kraft den 13. december. Den giver flere afgange, især på rutene til Oulu og Joensuu samt mellem Turku og Tampere. Aftenforbindelserne fra Helsinki til Tampere og Jyväskylä bliver bedre, hvilket også hjælper dem, der kommer fra lufthavnen.",
+    "nb": "VRs nye rutetid startet 13. desember. Den gir flere avganger, særlig på rutene til Oulu og Joensuu og mellom Turku og Tammerfors. Kveldsforbindelsene fra Helsingfors til Tammerfors og Jyväskylä blir bedre, noe som også hjelper de som ankommer fra flyplassen."
    },
-   "quelle": "https://www.vr.fi/ajankohtaista/2026/11/23/vr-lisaa-junavuoroja-vuodelle-2027-luvassa-uusia-vuoroja-erityisesti-myohaisempiin-iltoihin",
-   "quelle_name": "VR"
+   "quelle": "https://yle.fi/a/74-20258498",
+   "quelle_name": "Yle"
   },
   {
-   "datum": "2026-12-14",
-   "bis": "",
+   "datum": "2026-12-15",
+   "bis": "2026-12-23",
    "titel": {
-    "fi": "Uudet Sm7-lähijunat liikenteeseen 14.12.",
-    "en": "New Sm7 commuter trains enter service on 14 December",
-    "de": "Neue Sm7-Nahverkehrszüge ab 14. Dezember",
-    "sv": "Nya Sm7-pendeltåg i trafik från 14 december",
-    "da": "Nye Sm7-nærtog fra 14. december",
-    "nb": "Nye Sm7-nærtog i trafikk fra 14. desember"
+    "fi": "Kuopion joulutori ja Puijon joulupolku",
+    "en": "Kuopio Christmas Market and Puijo Christmas Trail",
+    "de": "Weihnachtsmarkt Kuopio und Weihnachtspfad am Puijo",
+    "sv": "Kuopios julmarknad och Puijos julstig",
+    "da": "Kuopio julemarked og julestien ved Puijo",
+    "nb": "Julemarked i Kuopio og julestien på Puijo"
    },
    "text": {
-    "fi": "Uudet Sm7-lähijunat aloittavat liikenteen maanantaina 14.12. Junissa on enemmän istumapaikkoja, wifi sekä pistokkeet ja USB-portit. Joulukuussa liikenteessä on aluksi neljä yksikköä, ja ensimmäisenä päivänä ajetaan erityisvuoro Helsingistä Riihimäelle.",
-    "en": "The new Sm7 commuter trains begin regular service on Monday, 14 December. They offer more seats, Wi-Fi, power sockets and USB ports. Four units will run in December at first, and a special service from Helsinki to Riihimäki marks the first day.",
-    "de": "Die neuen Sm7-Nahverkehrszüge starten am Montag, dem 14. Dezember, in den regulären Betrieb. Sie bieten mehr Sitzplätze, WLAN sowie Steckdosen und USB-Anschlüsse. Im Dezember sind zunächst vier Einheiten unterwegs, und am ersten Tag fährt eine Sonderfahrt von Helsinki nach Riihimäki.",
-    "sv": "De nya Sm7-pendeltågen sätts i ordinarie trafik måndagen den 14 december. De har fler sittplatser, wifi samt eluttag och USB-portar. I december rullar först fyra enheter, och första dagen går en specialtur från Helsingfors till Riihimäki.",
-    "da": "De nye Sm7-nærtog sættes i almindelig drift mandag den 14. december. De har flere siddepladser, wifi samt stikkontakter og USB-porte. I december kører der først fire enheder, og den første dag afholdes en særtur fra Helsinki til Riihimäki.",
-    "nb": "De nye Sm7-nærtogene settes i ordinær drift mandag 14. desember. De har flere sitteplasser, wifi samt stikkontakter og USB-porter. I desember går det først fire enheter, og første dag kjøres en spesialavgang fra Helsinki til Riihimäki."
+    "fi": "Kuopion joulutori on avoinna 23.12. asti. Puijon joulupolku jatkuu vielä pidempään, aina 6.1.2027 asti. Sopii hyvin jouluiseen päiväretkeen Järvi-Suomessa.",
+    "en": "Kuopio's Christmas Market is open until 23 December. The Puijo Christmas Trail continues even longer, until 6 January 2027. A nice festive outing in the Finnish Lakeland.",
+    "de": "Der Weihnachtsmarkt in Kuopio hat bis zum 23. Dezember geöffnet. Der Weihnachtspfad am Puijo läuft noch länger, nämlich bis zum 6. Januar 2027. Ein schönes weihnachtliches Ausflugsziel in der finnischen Seenplatte.",
+    "sv": "Kuopios julmarknad är öppen till den 23 december. Puijos julstig pågår ännu längre, till den 6 januari 2027. Ett trevligt julutflyktsmål i det finländska sjölandet.",
+    "da": "Kuopios julemarked har åbent til den 23. december. Julestien ved Puijo kan besøges endnu længere, til den 6. januar 2027. Et dejligt julet udflugtsmål i det finske søland.",
+    "nb": "Julemarkedet i Kuopio er åpent til 23. desember. Julestien på Puijo varer enda lenger, til 6. januar 2027. Et fint julestemt utflukts­mål i det finske innlandet."
    },
-   "quelle": "https://www.vr.fi/ajankohtaista/2026/11/30/uudet-sm7-lahijunat-aloittavat-liikenteessa-14-12-kyytiin-voi-paasta-jo-joulukuun-alussa",
-   "quelle_name": "VR"
+   "quelle": "https://parastasuomessa.fi/tapahtumia/",
+   "quelle_name": "Parastasuomessa.fi"
   },
   {
-   "datum": "2026-12-04",
-   "bis": "2027-01-06",
-   "titel": {
-    "fi": "Mantan joulutori Havis Amandan aukiolla Helsingissä",
-    "en": "Manta Christmas Market at Havis Amanda Square in Helsinki",
-    "de": "Manta-Weihnachtsmarkt am Havis-Amanda-Platz in Helsinki",
-    "sv": "Mantas julmarknad på Havis Amanda-torget i Helsingfors",
-    "da": "Mantas julemarked på Havis Amanda-pladsen i Helsinki",
-    "nb": "Mantas julemarked på Havis Amanda-plassen i Helsinki"
-   },
-   "text": {
-    "fi": "Havis Amandan aukio muuttuu joulutoriksi, jossa yhdistyvät merellinen Helsinki, kausimaut ja paikalliset tekijät. Tori on avoinna 6.1.2027 asti.",
-    "en": "Havis Amanda Square has turned into a Christmas market that blends maritime Helsinki, seasonal flavours and local makers. It is open until 6 January 2027.",
-    "de": "Der Havis-Amanda-Platz ist zum Weihnachtsmarkt geworden, der das maritime Helsinki mit saisonalen Leckereien und lokalem Kunsthandwerk verbindet. Er ist bis zum 6. Januar 2027 geöffnet.",
-    "sv": "Havis Amanda-torget har förvandlats till en julmarknad som förenar maritima Helsingfors, säsongens smaker och lokala skapare. Marknaden är öppen till och med 6 januari 2027.",
-    "da": "Havis Amanda-pladsen er blevet til et julemarked, der forener maritime Helsinki, sæsonens smage og lokale kunsthåndværkere. Det er åbent til og med 6. januar 2027.",
-    "nb": "Havis Amanda-plassen er blitt til et julemarked som forener maritime Helsinki, sesongens smaker og lokale håndverkere. Det er åpent til og med 6. januar 2027."
-   },
-   "quelle": "https://www.visitfinland.com/en/articles/finnish-christmas-markets/",
-   "quelle_name": "Visit Finland"
-  },
-  {
-   "datum": "2026-12-11",
+   "datum": "2026-12-18",
    "bis": "2026-12-20",
    "titel": {
-    "fi": "Joulumarkkinat Oulussa ja Jyväskylässä 11.–20.12.",
-    "en": "Christmas markets in Oulu and Jyväskylä, 11–20 December",
-    "de": "Weihnachtsmärkte in Oulu und Jyväskylä, 11.–20. Dezember",
-    "sv": "Julmarknader i Uleåborg och Jyväskylä, 11–20 december",
-    "da": "Julemarkeder i Oulu og Jyväskylä, 11.–20. december",
-    "nb": "Julemarkeder i Oulu og Jyväskylä, 11.–20. desember"
+    "fi": "Joulumarkkinat Helsingissä: Wanhan Sataman Aino ja Villa Smedsin myyjäiset",
+    "en": "Helsinki Christmas markets: Wanhan Sataman Aino and Villa Smeds",
+    "de": "Weihnachtsmärkte in Helsinki: Wanhan Sataman Aino und Villa Smeds",
+    "sv": "Julmarknader i Helsingfors: Wanhan Sataman Aino och Villa Smeds",
+    "da": "Julemarkeder i Helsinki: Wanhan Sataman Aino og Villa Smeds",
+    "nb": "Julemarkeder i Helsingfors: Wanhan Sataman Aino og Villa Smeds"
    },
    "text": {
-    "fi": "Oulun Rotuaarin joulumarkkinat järjestetään kahtena viikonloppuna, 11.–13.12. ja 18.–20.12. Joulupukki ja tiernapojat vierailevat joka markkinapäivänä. Jyväskylän joulutori on avoinna 11.–20.12.",
-    "en": "The Rotuaari Christmas Market in Oulu runs on two weekends, 11–13 and 18–20 December. Santa and the traditional Tiernapojat visit on every market day. Jyväskylä's Christmas Market is open from 11 to 20 December.",
-    "de": "Der Rotuaari-Weihnachtsmarkt in Oulu findet an zwei Wochenenden statt, vom 11. bis 13. und vom 18. bis 20. Dezember. An jedem Markttag besuchen der Weihnachtsmann und die traditionellen Tiernapojat den Markt. Der Weihnachtsmarkt in Jyväskylä ist vom 11. bis 20. Dezember geöffnet.",
-    "sv": "Julmarknaden Rotuaari i Uleåborg hålls två helger, 11–13 och 18–20 december. Tomten och de traditionella Tiernapojat besöker marknaden varje marknadsdag. Julmarknaden i Jyväskylä är öppen 11–20 december.",
-    "da": "Julemarkedet Rotuaari i Oulu holdes i to weekender, 11.–13. og 18.–20. december. Julemanden og de traditionelle Tiernapojat kommer forbi hver markedsdag. Julemarkedet i Jyväskylä er åbent 11.–20. december.",
-    "nb": "Julemarkedet Rotuaari i Oulu holdes to helger, 11.–13. og 18.–20. desember. Julenissen og de tradisjonelle Tiernapojat besøker markedet hver markedsdag. Julemarkedet i Jyväskylä er åpent 11.–20. desember."
+    "fi": "Wanhan Sataman Aino Joulumarkkinat palaa Katajanokalle 18.–20.12. lähes kymmenen vuoden tauon jälkeen. Samana viikonloppuna 19.–20.12. Villa Smedsin kartanolla järjestetään vanhan ajan joulumyyjäiset. Myös Axxell Överbyn joulumarkkinat ovat 19.–20.12.",
+    "en": "The Wanhan Sataman Aino Christmas Market returns to Katajanokka from 18 to 20 December after almost ten years. On 19–20 December there is also an old-fashioned Christmas sale at Villa Smeds manor. The Axxell Överby Christmas market takes place on the same two days.",
+    "de": "Der Weihnachtsmarkt Wanhan Sataman Aino kehrt nach fast zehn Jahren Pause vom 18. bis 20. Dezember nach Katajanokka zurück. Am 19. und 20. Dezember findet zudem ein nostalgischer Weihnachtsbasar im Herrenhaus Villa Smeds statt. Der Weihnachtsmarkt von Axxell Överby läuft an denselben zwei Tagen.",
+    "sv": "Julmarknaden Wanhan Sataman Aino återvänder till Skatudden den 18–20 december efter nästan tio år. Den 19–20 december ordnas också en gammaldags julförsäljning på Villa Smeds herrgård. Axxell Överbys julmarknad hålls samma två dagar.",
+    "da": "Julemarkedet Wanhan Sataman Aino vender tilbage til Katajanokka den 18.–20. december efter næsten ti år. Den 19.–20. december er der også et gammeldags julemarked på Villa Smeds herregård. Axxell Överbys julemarked finder sted de samme to dage.",
+    "nb": "Julemarkedet Wanhan Sataman Aino vender tilbake til Katajanokka 18.–20. desember etter nesten ti år. 19.–20. desember er det også et gammeldags julemarked på Villa Smeds herregård. Julemarkedet ved Axxell Överby holdes samme to dager."
    },
-   "quelle": "https://www.visitfinland.com/en/articles/finnish-christmas-markets/",
-   "quelle_name": "Visit Finland"
+   "quelle": "https://www.stadissa.fi/paikat/1275/helsingin-seudun-joulumarkkinat-ja-joulutapahtumat",
+   "quelle_name": "Stadissa.fi"
   }
  ]
 }

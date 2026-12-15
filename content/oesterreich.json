@@ -1,105 +1,105 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-15",
  "items": [
   {
-   "datum": "2026-12-13",
-   "bis": "",
-   "titel": {
-    "de": "Neuer ÖBB-Fahrplan ab 13. Dezember",
-    "en": "New ÖBB timetable from 13 December",
-    "nl": "Nieuwe ÖBB-dienstregeling vanaf 13 december",
-    "it": "Nuovo orario ÖBB dal 13 dicembre",
-    "fr": "Nouvel horaire ÖBB à partir du 13 décembre"
-   },
-   "text": {
-    "de": "Am 13. Dezember startet der neue Bahnfahrplan mit zusätzlichen Verbindungen. Auf der Railjet-Strecke Wien–Innsbruck–Bregenz halten viele Züge wegen Bauarbeiten nicht mehr in Jenbach, dort ist öfter ein Umstieg in Wörgl oder Innsbruck nötig. Die S-Bahn-Stammstrecke in Wien bleibt weiterhin gesperrt. Bitte vor der Fahrt die Verbindung prüfen.",
-    "en": "The new rail timetable starts on 13 December and adds extra connections. On the Railjet line Wien–Innsbruck–Bregenz, many trains will skip Jenbach because of construction work, so a change at Wörgl or Innsbruck is often needed. The S-Bahn Stammstrecke in Vienna stays closed. Please check your connection before you travel.",
-    "nl": "Op 13 december gaat de nieuwe treindienstregeling in met extra verbindingen. Op de Railjet-lijn Wenen–Innsbruck–Bregenz stoppen veel treinen door werkzaamheden niet meer in Jenbach, dus vaak moet u overstappen in Wörgl of Innsbruck. De S-Bahn-Stammstrecke in Wenen blijft afgesloten. Controleer uw verbinding vóór vertrek.",
-    "it": "Il 13 dicembre entra in vigore il nuovo orario ferroviario con collegamenti aggiuntivi. Sulla linea Railjet Vienna–Innsbruck–Bregenz molti treni non fermano più a Jenbach a causa dei lavori, quindi spesso serve un cambio a Wörgl o Innsbruck. La Stammstrecke della S-Bahn di Vienna resta chiusa. Controllate il collegamento prima di partire.",
-    "fr": "Le nouvel horaire ferroviaire entre en vigueur le 13 décembre, avec des liaisons supplémentaires. Sur la ligne Railjet Vienne–Innsbruck–Bregenz, de nombreux trains ne s’arrêtent plus à Jenbach en raison de travaux ; une correspondance à Wörgl ou Innsbruck est souvent nécessaire. La Stammstrecke du S-Bahn de Vienne reste fermée. Vérifiez votre trajet avant le départ."
-   },
-   "quelle": "https://www.kosmo.at/neuer-oebb-fahrplan-ab-13-dezember-mehr-zuege-weniger-halte-hoehere-preise/",
-   "quelle_name": "Kosmo"
-  },
-  {
-   "datum": "2026-12-08",
-   "bis": "2026-12-27",
-   "titel": {
-    "de": "Bauarbeiten in Deutschland: Änderungen bei Zügen Richtung Deutschland",
-    "en": "Construction in Germany: changes to trains towards Germany",
-    "nl": "Werkzaamheden in Duitsland: wijzigingen bij treinen richting Duitsland",
-    "it": "Lavori in Germania: modifiche ai treni verso la Germania",
-    "fr": "Travaux en Allemagne : changements pour les trains vers l’Allemagne"
-   },
-   "text": {
-    "de": "Wegen Bauarbeiten der Deutschen Bahn gibt es bis 27. Dezember Fahrplanänderungen im Fernverkehr über Passau und Salzburg nach Deutschland. Reisen nach Deutschland und Westösterreich können dadurch anders verlaufen. Aktuelle Details stehen in den ÖBB-Verkehrsmeldungen.",
-    "en": "Because of Deutsche Bahn construction work, long-distance trains via Passau and Salzburg to Germany run on changed schedules until 27 December. Journeys to Germany and western Austria may therefore differ from usual. Current details are listed in the ÖBB traffic notices.",
-    "nl": "Door werkzaamheden van de Deutsche Bahn gelden tot en met 27 december gewijzigde dienstregelingen voor langeafstandstreinen via Passau en Salzburg naar Duitsland. Reizen naar Duitsland en West-Oostenrijk kunnen daardoor anders verlopen. Actuele details staan in de verkeersmeldingen van de ÖBB.",
-    "it": "A causa dei lavori della Deutsche Bahn, fino al 27 dicembre i treni a lunga percorrenza via Passau e Salisburgo verso la Germania hanno orari modificati. I viaggi verso la Germania e l’Austria occidentale possono quindi svolgersi in modo diverso. I dettagli aggiornati sono nei avvisi sul traffico delle ÖBB.",
-    "fr": "En raison de travaux de la Deutsche Bahn, les trains grandes lignes via Passau et Salzbourg vers l’Allemagne circulent avec des horaires modifiés jusqu’au 27 décembre. Les trajets vers l’Allemagne et l’ouest de l’Autriche peuvent donc être différents. Les détails actuels figurent dans les informations trafic des ÖBB."
-   },
-   "quelle": "https://www.unsereoebb.at/de/verkehrsmeldungen",
-   "quelle_name": "Unsere ÖBB"
-  },
-  {
-   "datum": "2026-12-08",
+   "datum": "2026-12-15",
    "bis": "2026-12-26",
    "titel": {
     "de": "Wiener Christkindlmarkt am Rathausplatz",
-    "en": "Vienna Christkindlmarkt at the Rathausplatz",
-    "nl": "Weense Christkindlmarkt op het Rathausplatz",
+    "en": "Vienna Christkindlmarkt at Rathausplatz",
+    "nl": "Wiener Christkindlmarkt op het Rathausplatz",
     "it": "Mercatino di Natale di Vienna al Rathausplatz",
-    "fr": "Marché de Noël de Vienne sur la Rathausplatz"
+    "fr": "Marché de Noël de Vienne sur le Rathausplatz"
    },
    "text": {
-    "de": "Der Christkindlmarkt vor dem Wiener Rathaus ist noch bis 26. Dezember täglich von 10 bis 22 Uhr geöffnet. Am 24. Dezember schließt er schon um 18:30 Uhr. Der Eintritt ist frei.",
-    "en": "The Christkindlmarkt in front of Vienna City Hall is open daily from 10 am to 10 pm until 26 December. On 24 December it closes earlier, at 6:30 pm. Admission is free.",
-    "nl": "De Christkindlmarkt voor het Weense stadhuis is nog tot en met 26 december dagelijks open van 10.00 tot 22.00 uur. Op 24 december sluit hij al om 18.30 uur. De toegang is gratis.",
-    "it": "Il mercatino di Natale davanti al municipio di Vienna è aperto ogni giorno dalle 10 alle 22 fino al 26 dicembre. Il 24 dicembre chiude già alle 18:30. L’ingresso è gratuito.",
-    "fr": "Le marché de Noël devant l’hôtel de ville de Vienne est ouvert tous les jours de 10 h à 22 h jusqu’au 26 décembre. Le 24 décembre, il ferme dès 18 h 30. L’entrée est gratuite."
+    "de": "Der Christkindlmarkt vor dem Wiener Rathaus ist noch bis 26. Dezember täglich von 10 bis 22 Uhr geöffnet. Am 24. Dezember schließt er schon um 18:30 Uhr.",
+    "en": "The Christkindlmarkt in front of Vienna City Hall is open daily from 10 am to 10 pm until 26 December. On 24 December it closes earlier, at 6:30 pm.",
+    "nl": "De Christkindlmarkt voor het Weense stadhuis is nog tot en met 26 december dagelijks open van 10 tot 22 uur. Op 24 december sluit hij al om 18.30 uur.",
+    "it": "Il mercatino di Natale davanti al municipio di Vienna è aperto ogni giorno dalle 10 alle 22 fino al 26 dicembre. Il 24 dicembre chiude prima, alle 18:30.",
+    "fr": "Le marché de Noël devant l’hôtel de ville de Vienne est ouvert tous les jours de 10 h à 22 h jusqu’au 26 décembre. Le 24 décembre, il ferme plus tôt, à 18 h 30."
    },
    "quelle": "https://vivent.at/veranstaltungen/weihnachtsmaerkte/",
    "quelle_name": "vivent.at"
   },
   {
-   "datum": "2026-12-11",
-   "bis": "",
+   "datum": "2026-12-15",
+   "bis": "2027-01-06",
    "titel": {
-    "de": "Weitere Tiroler Skigebiete starten in die Saison",
-    "en": "More Tyrolean ski areas open for the season",
-    "nl": "Meer Tiroolse skigebieden openen het seizoen",
-    "it": "Altre aree sciistiche tirolesi aprono la stagione",
-    "fr": "D’autres stations tyroliennes ouvrent la saison"
+    "de": "Schloss Schönbrunn: Weihnachtsmarkt und Neujahrsmarkt",
+    "en": "Schönbrunn Palace: Christmas and New Year market",
+    "nl": "Slot Schönbrunn: kerstmarkt en nieuwjaarsmarkt",
+    "it": "Palazzo di Schönbrunn: mercatino di Natale e di Capodanno",
+    "fr": "Château de Schönbrunn : marché de Noël et du Nouvel An"
    },
    "text": {
-    "de": "Laut Terminliste von Österreich Werbung öffnen am 11. Dezember unter anderem Nauders, Kappl und See, am 12. Dezember folgt Igls-Patscherkofel bei Innsbruck. Viele größere Gebiete sind bereits seit Anfang Dezember in Betrieb. Die Öffnung hängt von Wetter und Schneelage ab, bitte vorab bei den Bergbahnen nachsehen.",
-    "en": "According to the Austrian tourist board’s list, Nauders, Kappl and See open on 11 December, followed by Igls-Patscherkofel near Innsbruck on 12 December. Many larger areas have already been running since early December. Openings depend on weather and snow, so please check with the lift operators first.",
-    "nl": "Volgens de lijst van Oostenrijk Toerisme openen Nauders, Kappl en See op 11 december, gevolgd door Igls-Patscherkofel bij Innsbruck op 12 december. Veel grotere gebieden zijn al sinds begin december open. De opening hangt af van weer en sneeuw; vraag het daarom vooraf na bij de liftmaatschappijen.",
-    "it": "Secondo l’elenco dell’ente turistico austriaco, l’11 dicembre aprono tra le altre Nauders, Kappl e See, il 12 dicembre segue Igls-Patscherkofel vicino a Innsbruck. Molte aree più grandi sono già in funzione dall’inizio di dicembre. L’apertura dipende da meteo e neve: informatevi prima presso gli impianti di risalita.",
-    "fr": "Selon la liste de l’office du tourisme autrichien, Nauders, Kappl et See ouvrent le 11 décembre, suivis d’Igls-Patscherkofel près d’Innsbruck le 12 décembre. De nombreux grands domaines fonctionnent déjà depuis début décembre. L’ouverture dépend de la météo et de l’enneigement ; renseignez-vous auprès des remontées mécaniques."
+    "de": "Der Markt vor dem Schloss Schönbrunn läuft bis 23. Dezember täglich von 10 bis 21 Uhr. Am 24. Dezember ist von 10 bis 16 Uhr geöffnet, danach gibt es als Neujahrsmarkt vom 25. Dezember bis 6. Jänner 2027 Öffnungszeiten von 10 bis 19 Uhr.",
+    "en": "The market at Schönbrunn Palace runs daily from 10 am to 9 pm until 23 December. It is open from 10 am to 4 pm on 24 December, then continues as a New Year market from 25 December to 6 January 2027, from 10 am to 7 pm.",
+    "nl": "De markt bij slot Schönbrunn loopt tot en met 23 december dagelijks van 10 tot 21 uur. Op 24 december is hij open van 10 tot 16 uur en daarna gaat hij als nieuwjaarsmarkt door van 25 december tot 6 januari 2027, van 10 tot 19 uur.",
+    "it": "Il mercatino al palazzo di Schönbrunn è aperto ogni giorno dalle 10 alle 21 fino al 23 dicembre. Il 24 dicembre è aperto dalle 10 alle 16, poi prosegue come mercatino di Capodanno dal 25 dicembre al 6 gennaio 2027, dalle 10 alle 19.",
+    "fr": "Le marché du château de Schönbrunn est ouvert tous les jours de 10 h à 21 h jusqu’au 23 décembre. Le 24 décembre, il ouvre de 10 h à 16 h, puis il se poursuit comme marché du Nouvel An du 25 décembre au 6 janvier 2027, de 10 h à 19 h."
    },
-   "quelle": "https://www.austria.info/en-us/highlights/winter-openings/",
-   "quelle_name": "Österreich Werbung"
+   "quelle": "https://vivent.at/veranstaltungen/weihnachtsmaerkte/",
+   "quelle_name": "vivent.at"
   },
   {
-   "datum": "2026-11-19",
+   "datum": "2026-12-13",
    "bis": "",
    "titel": {
-    "de": "Sisi Museum Wien: neuer Rundgang mit zwölf zusätzlichen Räumen",
-    "en": "Sisi Museum Vienna: new tour with twelve additional rooms",
-    "nl": "Sisi Museum Wenen: nieuwe rondleiding met twaalf extra zalen",
-    "it": "Sisi Museum Vienna: nuovo percorso con dodici sale in più",
-    "fr": "Sisi Museum Vienne : nouveau parcours avec douze salles supplémentaires"
+    "de": "Neuer ÖBB-Fahrplan: Änderungen in Tirol und Wien",
+    "en": "New ÖBB timetable: changes in Tyrol and Vienna",
+    "nl": "Nieuwe ÖBB-dienstregeling: wijzigingen in Tirol en Wenen",
+    "it": "Nuovo orario ÖBB: novità in Tirolo e a Vienna",
+    "fr": "Nouvel horaire ÖBB : changements au Tyrol et à Vienne"
    },
    "text": {
-    "de": "Das Sisi Museum in Wien zeigt sich seit 19. November mit einem neu gestalteten Rundgang. Es gibt zwölf zusätzliche Räume zu entdecken. Eine schöne Idee für einen Wintertag in der Stadt.",
-    "en": "The Sisi Museum in Vienna has offered a newly designed tour since 19 November. Twelve additional rooms are now open to explore. A nice idea for a winter day in the city.",
-    "nl": "Het Sisi Museum in Wenen biedt sinds 19 november een vernieuwde rondleiding. Er zijn twaalf extra zalen te ontdekken. Een mooi idee voor een winterse dag in de stad.",
-    "it": "Il Sisi Museum di Vienna propone dal 19 novembre un percorso rinnovato. Ci sono dodici sale in più da scoprire. Un’idea piacevole per una giornata invernale in città.",
-    "fr": "Le Sisi Museum de Vienne propose depuis le 19 novembre un parcours repensé. Douze salles supplémentaires sont à découvrir. Une belle idée pour une journée d’hiver en ville."
+    "de": "Seit 13. Dezember gilt der neue ÖBB-Fahrplan. Auf der Railjet-Strecke Wien–Innsbruck–Bregenz halten viele Züge nicht mehr in Jenbach, dort ist teils Umsteigen in Wörgl oder Innsbruck nötig. Die S-Bahn-Stammstrecke in Wien bleibt gesperrt, außerdem sind die Tickets um 3,5 Prozent teurer geworden.",
+    "en": "The new ÖBB timetable has applied since 13 December. On the Railjet line Vienna–Innsbruck–Bregenz, many trains no longer stop at Jenbach, so a change at Wörgl or Innsbruck is sometimes needed. The Vienna S-Bahn main route stays closed, and ticket prices have risen by 3.5 percent.",
+    "nl": "Sinds 13 december geldt de nieuwe ÖBB-dienstregeling. Op de Railjet-route Wenen–Innsbruck–Bregenz stoppen veel treinen niet meer in Jenbach, waardoor soms overstappen in Wörgl of Innsbruck nodig is. De S-Bahn-stamlijn in Wenen blijft afgesloten en de tickets zijn 3,5 procent duurder geworden.",
+    "it": "Dal 13 dicembre è in vigore il nuovo orario ÖBB. Sulla linea Railjet Vienna–Innsbruck–Bregenz molti treni non fermano più a Jenbach, quindi a volte è necessario cambiare a Wörgl o a Innsbruck. La tratta centrale della S-Bahn di Vienna resta chiusa e i biglietti costano il 3,5 percento in più.",
+    "fr": "Le nouvel horaire ÖBB est en vigueur depuis le 13 décembre. Sur la ligne Railjet Vienne–Innsbruck–Bregenz, de nombreux trains ne s’arrêtent plus à Jenbach, ce qui impose parfois une correspondance à Wörgl ou à Innsbruck. L’axe central du S-Bahn de Vienne reste fermé et les billets coûtent 3,5 pour cent de plus."
    },
-   "quelle": "https://b2b.austria.info/en-gb/media/newsroom/top-news-austria-winter-2026-27/",
-   "quelle_name": "Österreich Werbung"
+   "quelle": "https://www.kosmo.at/neuer-oebb-fahrplan-ab-13-dezember-mehr-zuege-weniger-halte-hoehere-preise/",
+   "quelle_name": "Kosmo"
+  },
+  {
+   "datum": "2026-12-15",
+   "bis": "2026-12-27",
+   "titel": {
+    "de": "Bahnbaustelle in Deutschland: Umleitungen Richtung Westösterreich",
+    "en": "Rail works in Germany: diversions for western Austria",
+    "nl": "Spoorwerkzaamheden in Duitsland: omleidingen richting West-Oostenrijk",
+    "it": "Lavori ferroviari in Germania: deviazioni verso l’Austria occidentale",
+    "fr": "Travaux ferroviaires en Allemagne : déviations vers l’ouest de l’Autriche"
+   },
+   "text": {
+    "de": "Wegen Bauarbeiten der Deutschen Bahn gilt bis 27. Dezember ein Sonderfahrplan. Über Passau fahren keine Züge nach Deutschland, die ICE-Verbindungen zwischen Wien und Nürnberg entfallen. Als Ersatz gibt es zusätzliche Züge zwischen Wien und München, planen Sie bitte Zeitreserven ein.",
+    "en": "Because of Deutsche Bahn construction work, a special timetable applies until 27 December. No trains run to Germany via Passau, and the ICE services between Vienna and Nuremberg are cancelled. Extra trains run between Vienna and Munich instead, so please allow some extra time.",
+    "nl": "Vanwege werkzaamheden van de Deutsche Bahn geldt tot en met 27 december een speciale dienstregeling. Via Passau rijden geen treinen naar Duitsland en de ICE-verbindingen tussen Wenen en Neurenberg vervallen. Als vervanging rijden er extra treinen tussen Wenen en München; houd rekening met extra reistijd.",
+    "it": "A causa dei lavori della Deutsche Bahn, fino al 27 dicembre vale un orario speciale. Via Passau non circolano treni verso la Germania e i collegamenti ICE tra Vienna e Norimberga sono soppressi. In sostituzione ci sono treni aggiuntivi tra Vienna e Monaco; si consiglia di prevedere un margine di tempo.",
+    "fr": "En raison de travaux de la Deutsche Bahn, un horaire spécial s’applique jusqu’au 27 décembre. Aucun train ne circule vers l’Allemagne via Passau et les liaisons ICE entre Vienne et Nuremberg sont supprimées. Des trains supplémentaires circulent à la place entre Vienne et Munich ; prévoyez une marge de temps."
+   },
+   "quelle": "https://www.unsereoebb.at/de/verkehrsmeldungen~baustelle-deutsche-bahn-2026~",
+   "quelle_name": "Unsere ÖBB"
+  },
+  {
+   "datum": "2026-12-18",
+   "bis": "",
+   "titel": {
+    "de": "Tirol: weitere Skigebiete starten ab 19. Dezember durchgehend",
+    "en": "Tyrol: more ski areas open fully from 19 December",
+    "nl": "Tirol: meer skigebieden volledig open vanaf 19 december",
+    "it": "Tirolo: altre aree sciistiche aperte a pieno regime dal 19 dicembre",
+    "fr": "Tyrol : d’autres domaines skiables ouvrent complètement dès le 19 décembre"
+   },
+   "text": {
+    "de": "In Tirol läuft die Wintersaison weiter an. Serfaus-Fiss-Ladis und Kartitsch sollen ab 19. Dezember durchgehend in Betrieb sein, Obertilliach-Golzentipp plant den Saisonstart für denselben Tag. Es handelt sich um geplante Termine, bitte vorab beim jeweiligen Skigebiet nachsehen.",
+    "en": "The winter season in Tyrol is picking up. Serfaus-Fiss-Ladis and Kartitsch are due to operate daily from 19 December, and Obertilliach-Golzentipp plans to start its season the same day. These are planned dates, so please check with the ski area beforehand.",
+    "nl": "Het winterseizoen in Tirol komt verder op gang. Serfaus-Fiss-Ladis en Kartitsch zouden vanaf 19 december dagelijks in bedrijf zijn en Obertilliach-Golzentipp wil op dezelfde dag het seizoen starten. Het gaat om geplande data; controleer dit vooraf bij het skigebied.",
+    "it": "In Tirolo la stagione invernale prende slancio. Serfaus-Fiss-Ladis e Kartitsch dovrebbero funzionare ogni giorno dal 19 dicembre e Obertilliach-Golzentipp prevede l’inizio della stagione lo stesso giorno. Si tratta di date previste: conviene verificare prima con l’area sciistica.",
+    "fr": "La saison d’hiver se poursuit au Tyrol. Serfaus-Fiss-Ladis et Kartitsch doivent fonctionner tous les jours à partir du 19 décembre, et Obertilliach-Golzentipp prévoit d’ouvrir sa saison le même jour. Ces dates sont prévisionnelles ; renseignez-vous au préalable auprès du domaine skiable."
+   },
+   "quelle": "https://www.top.tirol/news/tirols-skigebiete-eroeffnen-im-staffellauf",
+   "quelle_name": "top.tirol"
   }
  ]
 }

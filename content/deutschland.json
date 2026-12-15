@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-15",
  "items": [
   {
    "datum": "2026-12-13",
-   "bis": "2027-12-31",
+   "bis": "2027-07-09",
    "titel": {
-    "de": "Neuer Bahn-Fahrplan: Umleitung zwischen Hannover und Berlin",
-    "en": "New rail timetable: diversion between Hanover and Berlin"
+    "de": "Siegstrecke: Bahn-Vollsperrung zwischen Hennef und Siegen",
+    "en": "Sieg line: full rail closure between Hennef and Siegen"
    },
    "text": {
-    "de": "Mit dem Fahrplanwechsel am 13. Dezember läuft der Fernverkehr zwischen Hannover und Berlin über Braunschweig und Magdeburg. Die Fahrt dauert dadurch etwa 80 Minuten länger. Bitte vor der Reise die Verbindung prüfen und etwas mehr Zeit einplanen. Die Umleitung gilt laut Quelle bis Dezember 2027, ein genaues Enddatum nennt sie nicht, daher ist der 31.12.2027 als Näherung gesetzt.",
-    "en": "With the timetable change on 13 December, long-distance trains between Hanover and Berlin will run via Braunschweig and Magdeburg. This adds roughly 80 minutes to the journey. Please check your connection before travelling and allow extra time. According to the source the diversion lasts until December 2027 without a precise end date, so 31 Dec 2027 is used as an approximation."
+    "de": "Seit dem 13. Dezember ist die Siegstrecke zwischen Hennef und Siegen für rund sieben Monate gesperrt. Betroffen sind RE 9, S 12, S 19 und RB 90, und zwischen Köln und Siegen fährt ein Ersatzbus. Bitte die Verbindung vor der Abfahrt prüfen und etwas mehr Zeit einplanen.",
+    "en": "The Sieg line between Hennef and Siegen has been closed since 13 December for about seven months. The RE 9, S 12, S 19 and RB 90 services are affected, and a replacement bus runs between Cologne and Siegen. Please check your connection before departure and allow some extra time."
    },
-   "quelle": "https://www.bahndampf.de/deutsche-bahn/baustellen",
-   "quelle_name": "Bahndampf"
+   "quelle": "https://ms-aktuell.de/welt/siegstrecke-sperrung-hennef-12-12-2026/",
+   "quelle_name": "MS-Aktuell"
   },
   {
-   "datum": "2026-12-08",
+   "datum": "2026-12-15",
    "bis": "2026-12-27",
    "titel": {
-    "de": "Bahnstrecke Passau–Regensburg bleibt bis 27. Dezember gesperrt",
-    "en": "Passau–Regensburg rail line stays closed until 27 December"
+    "de": "Passau: Bahnstrecke Richtung Regensburg bleibt bis 27. Dezember gesperrt",
+    "en": "Passau: rail line towards Regensburg stays closed until 27 December"
    },
    "text": {
-    "de": "Die Bauarbeiten zwischen Passau und Regensburg dauern länger als geplant und enden erst am 27. Dezember 2026. Reisende zwischen Deutschland und Österreich können über Salzburg und München fahren. Gültige Tickets lassen sich für die ausgefallenen Züge auf dieser Route nutzen, Reservierungen müssen neu gebucht werden.",
-    "en": "Construction work between Passau and Regensburg is taking longer than planned and now ends on 27 December 2026. Travellers between Germany and Austria can go via Salzburg and Munich. Valid tickets for the cancelled trains can be used on that route, but seat reservations must be rebooked."
+    "de": "Die Generalsanierung zwischen Passau und Obertraubling bei Regensburg dauert länger als geplant und endet erst am 27. Dezember. Wer zwischen Österreich und Deutschland reist, kann über Salzburg und München ausweichen. Gültige Tickets gelten dort weiter, Reservierungen müssen neu gebucht werden.",
+    "en": "The major renovation between Passau and Obertraubling near Regensburg is taking longer than planned and now ends on 27 December. Travellers between Austria and Germany can detour via Salzburg and Munich. Valid tickets remain usable on that route, but seat reservations have to be rebooked."
    },
    "quelle": "https://www.oebb.at/de/fahrplan/baustelleninformation/bauarbeiten-deutsche-bahn/bauarbeiten-deutsche-bahn-2026",
    "quelle_name": "ÖBB"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "2026-12-24",
-   "titel": {
-    "de": "Weihnachtsmärkte: Die meisten schließen um den 23. Dezember",
-    "en": "Christmas markets: most close around 23 December"
-   },
-   "text": {
-    "de": "Viele große Weihnachtsmärkte, etwa in Köln, Hamburg, Aachen und Bonn, laden noch bis zum 23. Dezember ein. Der Nürnberger Christkindlesmarkt läuft sogar bis zum 24. Dezember. Wer noch Glühwein und Budenzauber genießen möchte, sollte die Öffnungszeiten vor Ort prüfen.",
-    "en": "Many major Christmas markets, for example in Cologne, Hamburg, Aachen and Bonn, are open until 23 December. The Nuremberg Christkindlesmarkt runs until 24 December. If you would like to enjoy mulled wine and festive stalls, check the opening hours locally."
-   },
-   "quelle": "https://wirparken.de/parkhaeuser/weihnachtsmaerkte",
-   "quelle_name": "wirparken.de"
-  },
-  {
-   "datum": "2026-12-08",
+   "datum": "2026-12-15",
    "bis": "2026-12-23",
    "titel": {
-    "de": "Tollwood Winterfestival in München",
-    "en": "Tollwood Winter Festival in Munich"
+    "de": "Weihnachtsmärkte: Die meisten schließen am 22. oder 23. Dezember",
+    "en": "Christmas markets: most close on 22 or 23 December"
    },
    "text": {
-    "de": "Das Tollwood Winterfestival in München bietet noch bis zum 23. Dezember ein Programm mit zahlreichen Veranstaltungen. Eine gute Gelegenheit für einen Besuch abseits der klassischen Weihnachtsmärkte. Aktuelle Termine finden sich in der Veranstaltungsübersicht.",
-    "en": "The Tollwood Winter Festival in Munich offers a programme of numerous events until 23 December. It is a good option for a visit beyond the classic Christmas markets. Current dates are listed in the event overview."
+    "de": "In den nächsten Tagen laden noch viele große Märkte ein, zum Beispiel in Köln, Stuttgart, Leipzig und Hamburg bis zum 23. Dezember. Frankfurt, Hannover und Heidelberg schließen schon am 22. Dezember. Nürnberg, Dresden und Augsburg haben bis zum 24. Dezember geöffnet, der Gendarmenmarkt in Berlin sogar bis zum 31. Dezember.",
+    "en": "Many major markets are still open in the coming days, for example in Cologne, Stuttgart, Leipzig and Hamburg until 23 December. Frankfurt, Hanover and Heidelberg close as early as 22 December. Nuremberg, Dresden and Augsburg stay open until 24 December, and Berlin's Gendarmenmarkt even runs until 31 December."
    },
-   "quelle": "https://eventfrog.de/de/events/de/festivals/wochenende.html",
-   "quelle_name": "Eventfrog"
+   "quelle": "https://tripto.de/reiseideen/weihnachtsmaerkte-deutschland-2026/",
+   "quelle_name": "Tripto"
   },
   {
-   "datum": "2026-12-21",
-   "bis": "",
+   "datum": "2026-12-15",
+   "bis": "2026-12-23",
    "titel": {
-    "de": "Weihnachtsferien starten: Reisetrubel ab 21. Dezember",
-    "en": "Christmas holidays begin: expect busier travel from 21 December"
+    "de": "München: Tollwood-Winterfestival auf der Theresienwiese",
+    "en": "Munich: Tollwood Winter Festival at Theresienwiese"
    },
    "text": {
-    "de": "Am Montag, 21. Dezember, beginnen die Weihnachtsferien in Hamburg, Mecklenburg-Vorpommern, im Saarland, in Sachsen-Anhalt und in Schleswig-Holstein. Die meisten übrigen Länder folgen am 23. Dezember, Bayern am 24. Dezember. Auf Straßen und in Zügen kann es voller werden, daher lohnt sich eine frühzeitige Planung.",
-    "en": "On Monday, 21 December, the Christmas holidays begin in Hamburg, Mecklenburg-Western Pomerania, Saarland, Saxony-Anhalt and Schleswig-Holstein. Most other states follow on 23 December, Bavaria on 24 December. Roads and trains may get busier, so it pays to plan ahead."
+    "de": "Das alternative Weihnachtsfest mit Markt der Ideen, Artistik und Livemusik läuft noch bis zum 23. Dezember. Der Zugang zum Festivalgelände ist kostenlos, für die Anreise wird der öffentliche Nahverkehr empfohlen. Die große Silvesterparty am 31. Dezember ist eine eigene Veranstaltung mit Ticket.",
+    "en": "The alternative Christmas festival with its Market of Ideas, acrobatics and live music runs until 23 December. Entry to the festival grounds is free, and public transport is recommended for getting there. The big New Year's Eve party on 31 December is a separate, ticketed event."
    },
-   "quelle": "https://www.adac.de/news/reise-weihnachten-ferien-2026/",
-   "quelle_name": "ADAC"
+   "quelle": "https://www.tollwood.de/en/kalender-winter-2026/?day=cl-20261208",
+   "quelle_name": "Tollwood München"
+  },
+  {
+   "datum": "2026-12-15",
+   "bis": "2026-12-19",
+   "titel": {
+    "de": "Wetter: Am Samstag, 19. Dezember, könnte es stürmisch werden",
+    "en": "Weather: Saturday 19 December could turn stormy"
+   },
+   "text": {
+    "de": "Der Deutsche Wetterdienst rechnet für Samstag, 19. Dezember, mit Sturm bis ins Flachland. Ob das Weihnachtswetter eher mild und nass oder winterlich wird, entscheidet sich laut Meteorologen erst ab dem 18. Dezember. Wer unterwegs ist, sollte die aktuellen Vorhersagen und Warnungen im Blick behalten.",
+    "en": "The German Weather Service expects storms reaching the lowlands on Saturday, 19 December. According to meteorologists, whether Christmas will be mild and wet or wintry will only become clear from 18 December. If you are travelling, keep an eye on the latest forecasts and warnings."
+   },
+   "quelle": "https://www.berliner-zeitung.de/article/50-zentimeter-schnee-oder-orkan-ab-dem-18-dezember-kippt-das-weihnachtswetter-10694070",
+   "quelle_name": "Berliner Zeitung"
   }
  ]
 }

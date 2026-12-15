@@ -1,115 +1,115 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-15",
  "items": [
   {
-   "datum": "2026-12-08",
-   "bis": "2026-12-16",
-   "titel": {
-    "de": "Italien: Streiks an Flughäfen, bei Taxis und bei Italo",
-    "en": "Italy: strikes at airports, taxis and Italo trains",
-    "fr": "Italie : grèves dans les aéroports, les taxis et chez Italo",
-    "it": "Italia: scioperi in aeroporti, taxi e Italo",
-    "es": "Italia: huelgas en aeropuertos, taxis y trenes Italo",
-    "nl": "Italië: stakingen op luchthavens, bij taxi’s en bij Italo"
-   },
-   "text": {
-    "de": "Am 14. Dezember ist am Flughafen Rom-Fiumicino und Ciampino ein 24-stündiger Streik des Bodenpersonals angekündigt. Am 15. Dezember folgen ein Fluglotsenstreik in Bologna und ein landesweiter Taxistreik. Am 16. Dezember streikt das Italo-Personal von 9:01 bis 16:59 Uhr. Bitte vorab bei Airline und Bahn nach Ersatzverbindungen schauen.",
-    "en": "A 24-hour ground-handling strike is planned at Rome Fiumicino and Ciampino on 14 December. On 15 December, air traffic control staff in Bologna and taxi drivers nationwide are due to strike. On 16 December, Italo staff walk out from 09:01 to 16:59. Please check with your airline or rail operator for alternatives.",
-    "fr": "Une grève de 24 heures du personnel au sol est annoncée le 14 décembre à Rome-Fiumicino et Ciampino. Le 15 décembre, les contrôleurs aériens de Bologne et les taxis de toute l’Italie doivent faire grève. Le 16 décembre, le personnel d’Italo débraie de 9h01 à 16h59. Renseignez-vous auprès de votre compagnie ou de l’opérateur ferroviaire.",
-    "it": "Il 14 dicembre è previsto uno sciopero di 24 ore del personale di terra agli aeroporti di Roma Fiumicino e Ciampino. Il 15 dicembre scioperano il controllo del traffico aereo a Bologna e i taxi in tutta Italia. Il 16 dicembre il personale Italo si ferma dalle 9:01 alle 16:59. Verificate le alternative con la compagnia aerea o ferroviaria.",
-    "es": "El 14 de diciembre se prevé una huelga de 24 horas del personal de tierra en Roma-Fiumicino y Ciampino. El 15 de diciembre hacen huelga los controladores aéreos de Bolonia y los taxistas de todo el país. El 16 de diciembre el personal de Italo para de 9:01 a 16:59. Consulte alternativas con su aerolínea o con el operador ferroviario.",
-    "nl": "Op 14 december is een staking van 24 uur van het grondpersoneel gepland op Rome Fiumicino en Ciampino. Op 15 december leggen luchtverkeersleiders in Bologna en taxichauffeurs in heel Italië het werk neer. Op 16 december staakt het Italo-personeel van 9:01 tot 16:59 uur. Vraag bij uw maatschappij of spoorbedrijf naar alternatieven."
-   },
-   "quelle": "https://travelohlic.com/europe-travel-strikes-december-2026/",
-   "quelle_name": "Travelohlic"
-  },
-  {
-   "datum": "2026-12-08",
+   "datum": "2026-12-17",
    "bis": "2026-12-20",
    "titel": {
-    "de": "Paris: Streikankündigung an CDG und Orly, Tube-Streiks in London",
-    "en": "Paris airports strike notice and London Tube walkouts",
-    "fr": "Paris : préavis de grève à CDG et Orly, grèves du métro à Londres",
-    "it": "Parigi: preavviso di sciopero a CDG e Orly, scioperi della metro a Londra",
-    "es": "París: aviso de huelga en CDG y Orly, paros en el metro de Londres",
-    "nl": "Parijs: stakingsaanzegging op CDG en Orly, metrostakingen in Londen"
+    "en": "Strike notice at Paris airports, 17–20 December",
+    "de": "Streik an den Pariser Flughäfen vom 17. bis 20. Dezember",
+    "fr": "Préavis de grève dans les aéroports parisiens du 17 au 20 décembre",
+    "it": "Sciopero negli aeroporti di Parigi dal 17 al 20 dicembre",
+    "es": "Huelga en los aeropuertos de París del 17 al 20 de diciembre",
+    "nl": "Staking op de Parijse luchthavens van 17 tot 20 december"
    },
    "text": {
-    "de": "Die Gewerkschaften CGT und FO haben für die Pariser Flughäfen Charles de Gaulle und Orly einen Streik vom 17. bis 20. Dezember angekündigt. In London sind die U-Bahn-Fahrer am 17. und 19. Dezember jeweils ab Mittag für 24 Stunden im Ausstand. Planen Sie mehr Zeit ein und prüfen Sie Ihre Verbindung kurz vor der Abreise.",
-    "en": "The CGT and FO unions have given notice of a strike at Paris Charles de Gaulle and Orly from 17 to 20 December. In London, Tube drivers plan two 24-hour walkouts starting at midday on 17 and 19 December. Allow extra time and check your connection shortly before you travel.",
-    "fr": "Les syndicats CGT et FO ont déposé un préavis de grève aux aéroports de Paris-Charles de Gaulle et d’Orly du 17 au 20 décembre. À Londres, les conducteurs du métro cessent le travail pendant 24 heures à partir de midi les 17 et 19 décembre. Prévoyez plus de temps et vérifiez votre trajet avant le départ.",
-    "it": "I sindacati CGT e FO hanno proclamato uno sciopero agli aeroporti parigini di Charles de Gaulle e Orly dal 17 al 20 dicembre. A Londra i macchinisti della metropolitana si fermano per 24 ore da mezzogiorno il 17 e il 19 dicembre. Prevedete più tempo e controllate il collegamento poco prima della partenza.",
-    "es": "Los sindicatos CGT y FO han presentado un preaviso de huelga en los aeropuertos parisinos de Charles de Gaulle y Orly del 17 al 20 de diciembre. En Londres, los conductores del metro harán paros de 24 horas desde el mediodía los días 17 y 19 de diciembre. Cuente con más tiempo y revise su conexión poco antes de viajar.",
-    "nl": "De vakbonden CGT en FO hebben een staking aangekondigd op de Parijse luchthavens Charles de Gaulle en Orly van 17 tot en met 20 december. In Londen leggen metrobestuurders op 17 en 19 december telkens vanaf het middaguur 24 uur het werk neer. Reken op extra tijd en controleer uw verbinding vlak voor vertrek."
+    "en": "Staff at Paris-Charles de Gaulle and Paris-Orly have announced a four-day strike from 5:00 on 17 December until midnight on 20 December. It coincides with the start of the French school holidays. Please check your flight with your airline before leaving for the airport.",
+    "de": "Beschäftigte der Flughäfen Paris-Charles de Gaulle und Paris-Orly haben einen viertägigen Streik angekündigt, der am 17. Dezember um 5 Uhr beginnt und am 20. Dezember um Mitternacht endet. Er fällt auf den Beginn der französischen Weihnachtsferien. Bitte prüfen Sie Ihren Flug vor der Anreise zum Flughafen bei der Airline.",
+    "fr": "Le personnel des aéroports Paris-Charles de Gaulle et Paris-Orly a annoncé une grève de quatre jours, du 17 décembre à 5 h jusqu’au 20 décembre à minuit. Elle coïncide avec le début des vacances scolaires de Noël. Merci de vérifier votre vol auprès de votre compagnie avant de vous rendre à l’aéroport.",
+    "it": "Il personale degli aeroporti di Parigi-Charles de Gaulle e Parigi-Orly ha annunciato uno sciopero di quattro giorni, dalle 5:00 del 17 dicembre a mezzanotte del 20 dicembre. Coincide con l’inizio delle vacanze scolastiche francesi. Verificate il vostro volo con la compagnia aerea prima di recarvi in aeroporto.",
+    "es": "El personal de los aeropuertos de París-Charles de Gaulle y París-Orly ha convocado una huelga de cuatro días, desde las 5:00 del 17 de diciembre hasta la medianoche del 20. Coincide con el inicio de las vacaciones escolares francesas. Consulte su vuelo con la aerolínea antes de ir al aeropuerto.",
+    "nl": "Personeel van Parijs-Charles de Gaulle en Parijs-Orly heeft een staking van vier dagen aangekondigd, van 17 december 5.00 uur tot 20 december middernacht. Dit valt samen met het begin van de Franse kerstvakantie. Controleer uw vlucht bij de maatschappij voordat u naar de luchthaven vertrekt."
+   },
+   "quelle": "https://traveltomorrow.com/christmas-travel-disruption-looms-as-strikes-spread-across-european-airports/",
+   "quelle_name": "Travel Tomorrow"
+  },
+  {
+   "datum": "2026-12-17",
+   "bis": "2026-12-19",
+   "titel": {
+    "en": "London Tube driver strikes on 17 and 19 December",
+    "de": "Streiks der Londoner U-Bahn-Fahrer am 17. und 19. Dezember",
+    "fr": "Grèves des conducteurs du métro de Londres les 17 et 19 décembre",
+    "it": "Scioperi dei macchinisti della metro di Londra il 17 e 19 dicembre",
+    "es": "Huelgas de maquinistas del metro de Londres el 17 y 19 de diciembre",
+    "nl": "Stakingen van Londense metrobestuurders op 17 en 19 december"
+   },
+   "text": {
+    "en": "The RMT union has called 24-hour strikes by Tube drivers on 17 and 19 December, and both dates were still on at last report. Separately, National Rail says no Heathrow Express or Elizabeth line trains will run to Heathrow from 26 to 30 December. Plan extra time for airport transfers.",
+    "de": "Die Gewerkschaft RMT hat für den 17. und 19. Dezember jeweils 24-stündige Streiks der U-Bahn-Fahrer angekündigt; beide Termine gelten laut letztem Stand weiter. Unabhängig davon fahren laut National Rail vom 26. bis 30. Dezember weder der Heathrow Express noch die Elizabeth Line zum Flughafen Heathrow. Planen Sie für Flughafentransfers mehr Zeit ein.",
+    "fr": "Le syndicat RMT a appelé à des grèves de 24 heures des conducteurs du métro les 17 et 19 décembre, deux dates encore maintenues à la dernière information. Par ailleurs, selon National Rail, ni le Heathrow Express ni l’Elizabeth line ne circuleront vers Heathrow du 26 au 30 décembre. Prévoyez plus de temps pour vos transferts vers l’aéroport.",
+    "it": "Il sindacato RMT ha proclamato scioperi di 24 ore dei macchinisti della metropolitana il 17 e il 19 dicembre, ancora confermati all’ultimo aggiornamento. Inoltre, secondo National Rail, dal 26 al 30 dicembre non circoleranno né l’Heathrow Express né la Elizabeth line verso Heathrow. Calcolate più tempo per i trasferimenti in aeroporto.",
+    "es": "El sindicato RMT ha convocado huelgas de 24 horas de los maquinistas del metro el 17 y el 19 de diciembre, que seguían vigentes en la última información. Además, según National Rail, del 26 al 30 de diciembre no circularán ni el Heathrow Express ni la Elizabeth line hacia Heathrow. Calcule más tiempo para los traslados al aeropuerto.",
+    "nl": "De vakbond RMT heeft 24-urige stakingen van metrobestuurders uitgeroepen op 17 en 19 december; beide data stonden bij de laatste stand nog overeind. Daarnaast rijden volgens National Rail van 26 tot 30 december geen Heathrow Express en geen Elizabeth line naar Heathrow. Houd extra reistijd aan voor transfers naar de luchthaven."
    },
    "quelle": "https://travellingforbusiness.co.uk/advice/travel-strikes-november-december-2026/",
    "quelle_name": "Travelling for Business"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "2027-01-09",
+   "datum": "2026-12-16",
+   "bis": "2026-12-17",
    "titel": {
-    "de": "Barcelona und Belgien: Streiks im Flugverkehr möglich",
-    "en": "Barcelona and Belgium: possible air travel strikes",
-    "fr": "Barcelone et Belgique : grèves possibles dans le transport aérien",
-    "it": "Barcellona e Belgio: possibili scioperi nel trasporto aereo",
-    "es": "Barcelona y Bélgica: posibles huelgas en el transporte aéreo",
-    "nl": "Barcelona en België: mogelijke stakingen in het luchtverkeer"
+    "en": "Italo high-speed train strike on 16 and 17 December",
+    "de": "Streik bei den Italo-Hochgeschwindigkeitszügen am 16. und 17. Dezember",
+    "fr": "Grève des trains à grande vitesse Italo les 16 et 17 décembre",
+    "it": "Sciopero dei treni Italo il 16 e 17 dicembre",
+    "es": "Huelga de los trenes de alta velocidad Italo el 16 y 17 de diciembre",
+    "nl": "Staking bij hogesnelheidstreinen Italo op 16 en 17 december"
    },
    "text": {
-    "de": "Am Flughafen Barcelona-El Prat sind Arbeitsniederlegungen des Sicherheitspersonals bis zum 7. Januar angekündigt. In Belgien kann das Flugsicherungspersonal ab 9. Dezember bis 9. Januar streiken, ein konkretes Datum steht noch nicht fest. Planen Sie bei Flügen von und nach Barcelona, Brüssel und Charleroi etwas Puffer ein.",
-    "en": "Security staff at Barcelona El Prat have called stoppages running until 7 January. In Belgium, air traffic controllers may strike between 9 December and 9 January, but no date has been set yet. Build in some extra time if you fly via Barcelona, Brussels or Charleroi.",
-    "fr": "Le personnel de sûreté de l’aéroport de Barcelone-El Prat a annoncé des arrêts de travail jusqu’au 7 janvier. En Belgique, les contrôleurs aériens peuvent faire grève du 9 décembre au 9 janvier, sans date précise pour l’instant. Prévoyez une marge pour vos vols via Barcelone, Bruxelles ou Charleroi.",
-    "it": "Il personale di sicurezza dell’aeroporto di Barcellona-El Prat ha proclamato fermate fino al 7 gennaio. In Belgio i controllori del traffico aereo possono scioperare dal 9 dicembre al 9 gennaio, ma non c’è ancora una data precisa. Prevedete un margine di tempo se volate via Barcellona, Bruxelles o Charleroi.",
-    "es": "El personal de seguridad del aeropuerto de Barcelona-El Prat ha convocado paros hasta el 7 de enero. En Bélgica, los controladores aéreos pueden hacer huelga entre el 9 de diciembre y el 9 de enero, aunque aún no hay fecha concreta. Deje margen de tiempo si vuela vía Barcelona, Bruselas o Charleroi.",
-    "nl": "Beveiligingspersoneel op Barcelona El Prat heeft werkonderbrekingen aangekondigd tot 7 januari. In België kunnen luchtverkeersleiders tussen 9 december en 9 januari staken, maar een concrete datum is er nog niet. Plan wat extra tijd in als u via Barcelona, Brussel of Charleroi vliegt."
+    "en": "Italo operating crews are on strike from 3:00 on 16 December to 2:00 on 17 December. A separate walkout by Italo staff is planned for 16 December from 9:01 to 16:59. Check your reservation before travelling between Italian cities.",
+    "de": "Das Zugpersonal von Italo streikt vom 16. Dezember um 3 Uhr bis zum 17. Dezember um 2 Uhr. Zusätzlich ist am 16. Dezember von 9:01 bis 16:59 Uhr ein weiterer Ausstand von Italo-Beschäftigten geplant. Prüfen Sie Ihre Reservierung vor Fahrten zwischen italienischen Städten.",
+    "fr": "Le personnel roulant d’Italo fait grève du 16 décembre à 3 h au 17 décembre à 2 h. Un autre arrêt de travail des employés d’Italo est prévu le 16 décembre de 9 h 01 à 16 h 59. Vérifiez votre réservation avant de voyager entre les villes italiennes.",
+    "it": "Il personale di bordo di Italo sciopera dalle 3:00 del 16 dicembre alle 2:00 del 17 dicembre. È previsto inoltre un altro sciopero dei dipendenti Italo il 16 dicembre dalle 9:01 alle 16:59. Controllate la prenotazione prima di spostarvi tra le città italiane.",
+    "es": "El personal de a bordo de Italo está en huelga desde las 3:00 del 16 de diciembre hasta las 2:00 del 17 de diciembre. Además, hay otra huelga de empleados de Italo el 16 de diciembre de 9:01 a 16:59. Revise su reserva antes de viajar entre ciudades italianas.",
+    "nl": "De bemanning van Italo staakt van 16 december 3.00 uur tot 17 december 2.00 uur. Daarnaast is op 16 december van 9.01 tot 16.59 uur een aparte staking van Italo-medewerkers gepland. Controleer uw reservering voordat u tussen Italiaanse steden reist."
    },
-   "quelle": "https://travellingforbusiness.co.uk/advice/travel-strikes-november-december-2026/",
-   "quelle_name": "Travelling for Business"
+   "quelle": "https://www.travelandtourworld.com/news/article/italy-braces-for-december-transport-strikes-affecting-christmas-holiday-travellers/",
+   "quelle_name": "Travel And Tour World"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "2026-12-29",
+   "datum": "2026-12-17",
+   "bis": "2026-12-20",
    "titel": {
-    "de": "Weihnachtsmärkte: Köln, Dresden, Wien und Colmar noch geöffnet",
-    "en": "Christmas markets: Cologne, Dresden, Vienna and Colmar still open",
-    "fr": "Marchés de Noël : Cologne, Dresde, Vienne et Colmar encore ouverts",
-    "it": "Mercatini di Natale: Colonia, Dresda, Vienna e Colmar ancora aperti",
-    "es": "Mercados navideños: Colonia, Dresde, Viena y Colmar siguen abiertos",
-    "nl": "Kerstmarkten: Keulen, Dresden, Wenen en Colmar nog open"
+    "en": "Three Christmas markets around Lake Constance on one ticket",
+    "de": "Drei Weihnachtsmärkte am Bodensee mit einem Ticket",
+    "fr": "Trois marchés de Noël autour du lac de Constance avec un seul billet",
+    "it": "Tre mercatini di Natale sul Lago di Costanza con un solo biglietto",
+    "es": "Tres mercados navideños del lago de Constanza con un solo billete",
+    "nl": "Drie kerstmarkten aan de Bodensee met één kaartje"
    },
    "text": {
-    "de": "Der Kölner Domweihnachtsmarkt läuft bis 23. Dezember, der Dresdner Striezelmarkt bis 24. Dezember und der Wiener Markt am Rathausplatz bis 26. Dezember. Die sechs Märkte in Colmar sind bis 29. Dezember geöffnet. Öffnungszeiten an den Feiertagen können abweichen.",
-    "en": "Cologne’s cathedral market runs until 23 December, Dresden’s Striezelmarkt until 24 December and Vienna’s Rathausplatz market until 26 December. Colmar’s six markets stay open until 29 December. Opening hours on the holidays may differ.",
-    "fr": "Le marché de la cathédrale de Cologne dure jusqu’au 23 décembre, le Striezelmarkt de Dresde jusqu’au 24 décembre et le marché de la Rathausplatz à Vienne jusqu’au 26 décembre. Les six marchés de Colmar restent ouverts jusqu’au 29 décembre. Les horaires peuvent varier pendant les fêtes.",
-    "it": "Il mercatino del Duomo di Colonia dura fino al 23 dicembre, lo Striezelmarkt di Dresda fino al 24 dicembre e il mercatino di Rathausplatz a Vienna fino al 26 dicembre. I sei mercatini di Colmar restano aperti fino al 29 dicembre. Gli orari nei giorni festivi possono variare.",
-    "es": "El mercado de la catedral de Colonia dura hasta el 23 de diciembre, el Striezelmarkt de Dresde hasta el 24 y el mercado de la Rathausplatz de Viena hasta el 26. Los seis mercados de Colmar permanecen abiertos hasta el 29 de diciembre. Los horarios en festivos pueden variar.",
-    "nl": "De kerstmarkt bij de Dom van Keulen loopt tot 23 december, de Striezelmarkt in Dresden tot 24 december en de markt op de Rathausplatz in Wenen tot 26 december. De zes markten van Colmar blijven open tot 29 december. De openingstijden op feestdagen kunnen afwijken."
+    "en": "Since 13 December a direct S3 train links St Gallen and Bregenz every hour, taking about 45 minutes. A further 15 minutes by regional train leads to Lindau. The Bodensee Ticket for the eastern zone costs €29 per adult, and 17–20 December is suggested for visiting all three markets.",
+    "de": "Seit dem 13. Dezember verbindet die direkte S3 St. Gallen und Bregenz stündlich in rund 45 Minuten. Mit dem Regionalzug sind es weitere 15 Minuten bis Lindau. Das Bodensee Ticket für die Zone Ost kostet 29 Euro pro Erwachsenem; für den Besuch aller drei Märkte wird der Zeitraum 17. bis 20. Dezember empfohlen.",
+    "fr": "Depuis le 13 décembre, un train direct S3 relie chaque heure Saint-Gall et Bregenz en environ 45 minutes. Un train régional mène ensuite à Lindau en 15 minutes. Le Bodensee Ticket zone Est coûte 29 € par adulte ; la période du 17 au 20 décembre est conseillée pour visiter les trois marchés.",
+    "it": "Dal 13 dicembre un treno diretto S3 collega ogni ora San Gallo e Bregenz in circa 45 minuti. Con un treno regionale bastano altri 15 minuti per Lindau. Il Bodensee Ticket zona Est costa 29 € per adulto; per visitare tutti e tre i mercatini si consiglia il periodo 17–20 dicembre.",
+    "es": "Desde el 13 de diciembre, un tren directo S3 une cada hora San Galo y Bregenz en unos 45 minutos. Con un tren regional se llega a Lindau en otros 15 minutos. El Bodensee Ticket de la zona Este cuesta 29 € por adulto; para visitar los tres mercados se recomienda el periodo del 17 al 20 de diciembre.",
+    "nl": "Sinds 13 december verbindt een directe S3 elk uur St. Gallen en Bregenz in ongeveer 45 minuten. Met een regionale trein bent u in nog 15 minuten in Lindau. Het Bodensee Ticket zone Oost kost 29 euro per volwassene; voor alle drie de markten wordt 17 tot 20 december aanbevolen."
    },
-   "quelle": "https://cityvoyagerhub.com/en/seasonal-travel/european-christmas-markets-2026-guide/",
-   "quelle_name": "CityVoyagerHub"
+   "quelle": "https://www.travelwiseway.com/section-news/news-three-christmas-markets-in-three-countries-on-a-single-29-ticket-14-12-2026.html",
+   "quelle_name": "Travel Wise Way"
   },
   {
-   "datum": "2026-12-03",
-   "bis": "",
+   "datum": "2026-12-15",
+   "bis": "2026-12-26",
    "titel": {
-    "de": "Einreise: EES läuft, digitale Vorab-Anmeldung kommt",
-    "en": "Entry: EES is live, digital pre-registration is coming",
-    "fr": "Entrée : l’EES est en service, la préinscription numérique arrive",
-    "it": "Ingresso: l’EES è attivo, in arrivo la preregistrazione digitale",
-    "es": "Entrada: el EES está activo y llega el registro digital previo",
-    "nl": "Inreis: EES is actief, digitale voorregistratie komt eraan"
+    "en": "Christmas markets: last days in Strasbourg, Nuremberg and Vienna",
+    "de": "Weihnachtsmärkte: letzte Tage in Straßburg, Nürnberg und Wien",
+    "fr": "Marchés de Noël : derniers jours à Strasbourg, Nuremberg et Vienne",
+    "it": "Mercatini di Natale: ultimi giorni a Strasburgo, Norimberga e Vienna",
+    "es": "Mercados navideños: últimos días en Estrasburgo, Núremberg y Viena",
+    "nl": "Kerstmarkten: laatste dagen in Straatsburg, Neurenberg en Wenen"
    },
    "text": {
-    "de": "Das Ein-/Ausreisesystem EES ersetzt bei Reisenden aus Nicht-EU-Ländern den Passstempel und ist seit April 2026 voll in Betrieb. Am 3. Dezember hat die EU-Kommission eine Einigung auf ein digitales Reisesystem begrüßt, mit dem man Daten künftig vorab per App übermitteln kann. Bis dahin sollten Gäste von außerhalb der EU an Grenzen etwas mehr Zeit einplanen.",
-    "en": "The Entry/Exit System replaces passport stamps for non-EU visitors and has been fully operational since April 2026. On 3 December the European Commission welcomed an agreement on a digital travel system that will let travellers submit data in advance via an app. Until then, visitors from outside the EU should allow a little extra time at borders.",
-    "fr": "Le système d’entrée/sortie remplace le tampon sur le passeport pour les visiteurs non européens et fonctionne pleinement depuis avril 2026. Le 3 décembre, la Commission européenne a salué un accord sur un système de voyage numérique permettant d’envoyer ses données à l’avance via une application. D’ici là, prévoyez un peu plus de temps aux frontières.",
-    "it": "Il sistema di ingressi/uscite sostituisce il timbro sul passaporto per i visitatori extra UE ed è pienamente operativo da aprile 2026. Il 3 dicembre la Commissione europea ha accolto con favore un accordo su un sistema digitale di viaggio che permetterà di inviare i dati in anticipo tramite app. Nel frattempo prevedete un po’ più di tempo alle frontiere.",
-    "es": "El sistema de entradas y salidas sustituye el sello en el pasaporte para visitantes de fuera de la UE y funciona plenamente desde abril de 2026. El 3 de diciembre la Comisión Europea celebró un acuerdo sobre un sistema digital de viaje que permitirá enviar datos con antelación mediante una aplicación. Hasta entonces, conviene dejar algo más de tiempo en las fronteras.",
-    "nl": "Het in- en uitreissysteem vervangt de paspoortstempel voor bezoekers van buiten de EU en is sinds april 2026 volledig operationeel. Op 3 december verwelkomde de Europese Commissie een akkoord over een digitaal reissysteem waarmee gegevens vooraf via een app kunnen worden ingediend. Tot die tijd is het verstandig aan de grens wat extra tijd te nemen."
+    "en": "The Christmas markets in Strasbourg and Nuremberg run until 24 December. Vienna’s Rathausplatz market stays open until 26 December. Prague, Budapest and Tallinn are among the cities whose markets continue after Christmas.",
+    "de": "Die Weihnachtsmärkte in Straßburg und Nürnberg sind noch bis zum 24. Dezember geöffnet. Der Wiener Markt am Rathausplatz läuft bis zum 26. Dezember. Auch in Prag, Budapest und Tallinn sind die Märkte über die Feiertage hinaus geöffnet.",
+    "fr": "Les marchés de Noël de Strasbourg et de Nuremberg sont ouverts jusqu’au 24 décembre. Celui de la Rathausplatz à Vienne reste ouvert jusqu’au 26 décembre. À Prague, Budapest et Tallinn, les marchés se poursuivent après Noël.",
+    "it": "I mercatini di Natale di Strasburgo e Norimberga restano aperti fino al 24 dicembre. Quello di Rathausplatz a Vienna è aperto fino al 26 dicembre. A Praga, Budapest e Tallinn i mercatini proseguono anche dopo Natale.",
+    "es": "Los mercados navideños de Estrasburgo y Núremberg permanecen abiertos hasta el 24 de diciembre. El de la Rathausplatz de Viena, hasta el 26 de diciembre. En Praga, Budapest y Tallin los mercados continúan después de Navidad.",
+    "nl": "De kerstmarkten in Straatsburg en Neurenberg zijn nog open tot 24 december. De markt op de Rathausplatz in Wenen blijft open tot 26 december. In onder meer Praag, Boedapest en Tallinn lopen de markten door na Kerstmis."
    },
-   "quelle": "https://home-affairs.ec.europa.eu/news/commission-welcomes-political-agreement-eu-digital-travel-system-easier-and-safer-travel-2026-12-03_en",
-   "quelle_name": "Europäische Kommission – Migration und Inneres"
+   "quelle": "https://www.simoptions.com/europe-christmas-markets/",
+   "quelle_name": "SimOptions"
   }
  ]
 }

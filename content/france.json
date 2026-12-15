@@ -1,105 +1,105 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-15",
  "items": [
   {
-   "datum": "2026-12-08",
-   "bis": "2026-12-29",
+   "datum": "2026-12-15",
+   "bis": "2027-01-03",
    "titel": {
-    "fr": "Marchés de Noël de Colmar jusqu’au 29 décembre",
-    "en": "Colmar Christmas markets until 29 December",
-    "de": "Colmarer Weihnachtsmärkte bis 29. Dezember",
-    "nl": "Kerstmarkten in Colmar tot 29 december",
-    "es": "Mercados navideños de Colmar hasta el 29 de diciembre"
+    "fr": "Marchés de Noël autour de Strasbourg : dernière ligne droite",
+    "en": "Christmas markets around Strasbourg: final stretch",
+    "de": "Weihnachtsmärkte rund um Straßburg: Endspurt",
+    "nl": "Kerstmarkten rond Straatsburg: laatste weken",
+    "es": "Mercados de Navidad cerca de Estrasburgo: recta final"
    },
    "text": {
-    "fr": "Colmar compte six marchés de Noël répartis dans la vieille ville, annoncés jusqu’au 29 décembre 2026. On passe facilement d’une place à l’autre à pied. Une belle idée de sortie dans le vignoble alsacien.",
-    "en": "Colmar has six Christmas markets spread across its old town, announced until 29 December 2026. It is easy to stroll from one square to the next. A lovely outing in the Alsace wine region.",
-    "de": "In Colmar verteilen sich sechs Weihnachtsmärkte über die Altstadt, angekündigt bis zum 29. Dezember 2026. Von Platz zu Platz gelangt man bequem zu Fuß. Ein schöner Ausflug in die elsässische Weinregion.",
-    "nl": "Colmar heeft zes kerstmarkten verspreid over de oude stad, aangekondigd tot 29 december 2026. Je loopt gemakkelijk van het ene plein naar het andere. Een mooi uitje in de Elzasser wijnstreek.",
-    "es": "Colmar cuenta con seis mercados navideños repartidos por el casco antiguo, anunciados hasta el 29 de diciembre de 2026. Se pasa fácilmente a pie de una plaza a otra. Una bonita escapada por la región vinícola de Alsacia."
+    "fr": "Les marchés de Wissembourg et de Molsheim ferment le 20 décembre. Celui de Strasbourg reste ouvert jusqu'au 24 décembre à 18 h, et Saverne jusqu'au 3 janvier 2027.",
+    "en": "The markets in Wissembourg and Molsheim close on 20 December. Strasbourg stays open until 24 December at 6 pm, and Saverne until 3 January 2027.",
+    "de": "Die Märkte in Wissembourg und Molsheim schließen am 20. Dezember. Der Straßburger Markt hat noch bis zum 24. Dezember um 18 Uhr geöffnet, Saverne sogar bis zum 3. Januar 2027.",
+    "nl": "De markten van Wissembourg en Molsheim sluiten op 20 december. Straatsburg blijft open tot 24 december om 18.00 uur en Saverne tot 3 januari 2027.",
+    "es": "Los mercados de Wissembourg y Molsheim cierran el 20 de diciembre. El de Estrasburgo permanece abierto hasta el 24 de diciembre a las 18:00 y el de Saverne hasta el 3 de enero de 2027."
    },
-   "quelle": "https://www.hifrance.org/blog/top-marches-de-noel-en-france/",
-   "quelle_name": "HiFrance"
-  },
-  {
-   "datum": "2026-12-08",
-   "bis": "2026-12-27",
-   "titel": {
-    "fr": "Marché de Noël de Notre-Dame à Paris jusqu’au 27 décembre",
-    "en": "Notre-Dame Christmas Market in Paris until 27 December",
-    "de": "Weihnachtsmarkt an Notre-Dame in Paris bis 27. Dezember",
-    "nl": "Kerstmarkt bij Notre-Dame in Parijs tot 27 december",
-    "es": "Mercado navideño de Notre-Dame en París hasta el 27 de diciembre"
-   },
-   "text": {
-    "fr": "Le marché de Noël de Notre-Dame propose artisanat et gourmandises dans le 5e arrondissement, jusqu’au 27 décembre 2026. Le marché alsacien de la gare de l’Est est ouvert jusqu’au 18 décembre.",
-    "en": "The Notre-Dame Christmas Market offers crafts and treats in the 5th arrondissement until 27 December 2026. The Alsatian market in front of Gare de l’Est runs until 18 December.",
-    "de": "Der Weihnachtsmarkt an Notre-Dame bietet Kunsthandwerk und Leckereien im 5. Arrondissement, bis zum 27. Dezember 2026. Der elsässische Markt vor dem Gare de l’Est läuft bis zum 18. Dezember.",
-    "nl": "De kerstmarkt bij Notre-Dame biedt ambachten en lekkernijen in het 5e arrondissement, tot 27 december 2026. De Elzasser markt voor Gare de l’Est loopt tot 18 december.",
-    "es": "El mercado navideño de Notre-Dame ofrece artesanía y delicias en el distrito 5, hasta el 27 de diciembre de 2026. El mercado alsaciano frente a la Gare de l’Est está abierto hasta el 18 de diciembre."
-   },
-   "quelle": "https://www.sortiraparis.com/en/news/christmas-and-holidays/guides/34166-christmas-markets-to-discover-in-paris-and-ile-de-france-in-2026-the-best-tips",
-   "quelle_name": "Sortiraparis"
-  },
-  {
-   "datum": "2026-12-10",
-   "bis": "2026-12-14",
-   "titel": {
-    "fr": "Préavis de grève local sur le TGV Sud-Est du 10 au 14 décembre",
-    "en": "Local strike notice on TGV Sud-Est, 10 to 14 December",
-    "de": "Lokaler Streikaufruf beim TGV Sud-Est vom 10. bis 14. Dezember",
-    "nl": "Lokale stakingsaanzegging bij TGV Sud-Est van 10 tot 14 december",
-    "es": "Preaviso de huelga local en el TGV Sud-Est del 10 al 14 de diciembre"
-   },
-   "text": {
-    "fr": "Aucune grève nationale SNCF n’est annoncée cette semaine. Un préavis local de SUD-Rail Lyon couvre toutefois le secteur TGV Sud-Est du jeudi 10 décembre à 19 h au lundi 14 décembre à 9 h. Consultez SNCF Connect avant de partir entre Paris, Lyon et la Méditerranée.",
-    "en": "No national SNCF strike is announced this week. A local SUD-Rail Lyon notice does cover the TGV Sud-Est area from Thursday 10 December at 7 pm to Monday 14 December at 9 am. Check SNCF Connect before travelling between Paris, Lyon and the Mediterranean.",
-    "de": "Ein landesweiter SNCF-Streik ist diese Woche nicht angekündigt. Ein lokaler Aufruf von SUD-Rail Lyon betrifft jedoch den TGV Sud-Est von Donnerstag, 10. Dezember, 19 Uhr bis Montag, 14. Dezember, 9 Uhr. Bitte vor Fahrten zwischen Paris, Lyon und dem Mittelmeer bei SNCF Connect nachsehen.",
-    "nl": "Er is deze week geen nationale SNCF-staking aangekondigd. Een lokale aanzegging van SUD-Rail Lyon geldt wel voor de TGV Sud-Est van donderdag 10 december 19.00 uur tot maandag 14 december 9.00 uur. Controleer SNCF Connect voor je reist tussen Parijs, Lyon en de Middellandse Zee.",
-    "es": "Esta semana no hay huelga nacional de SNCF anunciada. Sin embargo, un preaviso local de SUD-Rail Lyon afecta al TGV Sud-Est desde el jueves 10 de diciembre a las 19 h hasta el lunes 14 de diciembre a las 9 h. Consulte SNCF Connect antes de viajar entre París, Lyon y el Mediterráneo."
-   },
-   "quelle": "https://infostourisme.com/greve/greves-transports-perturbations-7-13-decembre-2026/2026/",
-   "quelle_name": "Infos Tourisme"
-  },
-  {
-   "datum": "2026-12-13",
-   "bis": "",
-   "titel": {
-    "fr": "Nouvel horaire SNCF le 13 décembre : règles vélo plus strictes",
-    "en": "New SNCF timetable on 13 December: stricter bike rules",
-    "de": "Neuer SNCF-Fahrplan am 13. Dezember: strengere Fahrradregeln",
-    "nl": "Nieuwe SNCF-dienstregeling op 13 december: strengere fietsregels",
-    "es": "Nuevo horario SNCF el 13 de diciembre: normas más estrictas para bicicletas"
-   },
-   "text": {
-    "fr": "Le 13 décembre 2026, le service annuel change et de nouvelles règles s’appliquent aux vélos dans les TGV INOUI et les Intercités. Les fatbikes, les vélos de plus de deux roues, les gyropodes et les hoverboards ne seront plus acceptés. Les vélos classiques restent admis, avec réservation.",
-    "en": "On 13 December 2026 the annual timetable changes, and new bike rules apply on TGV INOUI and Intercités trains. Fatbikes, bikes with more than two wheels, gyropods and hoverboards will no longer be accepted. Standard bikes are still allowed, with a reservation.",
-    "de": "Am 13. Dezember 2026 beginnt der neue Jahresfahrplan, und in TGV INOUI und Intercités gelten neue Fahrradregeln. Fatbikes, Räder mit mehr als zwei Rädern, Gyropods und Hoverboards werden nicht mehr mitgenommen. Normale Fahrräder bleiben mit Reservierung erlaubt.",
-    "nl": "Op 13 december 2026 gaat de nieuwe jaardienstregeling in en gelden nieuwe fietsregels in TGV INOUI en Intercités. Fatbikes, fietsen met meer dan twee wielen, gyropods en hoverboards worden niet meer toegelaten. Gewone fietsen mogen nog mee, met reservering.",
-    "es": "El 13 de diciembre de 2026 cambia el horario anual y se aplican nuevas normas para bicicletas en los TGV INOUI e Intercités. Ya no se admitirán fatbikes, bicicletas de más de dos ruedas, gyropodos ni hoverboards. Las bicicletas normales siguen permitidas, con reserva."
-   },
-   "quelle": "https://www.service-public.gouv.fr/particuliers/actualites/A19110?lang=en",
-   "quelle_name": "Service-Public.fr"
+   "quelle": "https://marches-de-noel.fr/en/",
+   "quelle_name": "marches-de-noel.fr"
   },
   {
    "datum": "2026-12-17",
    "bis": "2026-12-20",
    "titel": {
-    "fr": "Préavis de grève aux aéroports Roissy et Orly du 17 au 20 décembre",
-    "en": "Strike notice at Roissy and Orly airports, 17 to 20 December",
-    "de": "Streikaufruf an den Flughäfen Roissy und Orly vom 17. bis 20. Dezember",
-    "nl": "Stakingsaanzegging op Roissy en Orly van 17 tot 20 december",
-    "es": "Preaviso de huelga en los aeropuertos de Roissy y Orly del 17 al 20 de diciembre"
+    "fr": "Préavis de grève aux aéroports de Roissy et d'Orly",
+    "en": "Strike notice at Roissy and Orly airports",
+    "de": "Streikankündigung an den Flughäfen Roissy und Orly",
+    "nl": "Stakingsaanzegging op de luchthavens Roissy en Orly",
+    "es": "Preaviso de huelga en los aeropuertos de Roissy y Orly"
    },
    "text": {
-    "fr": "Les syndicats CGT et FO d’Aéroports de Paris ont déposé des préavis du jeudi 17 décembre à 5 h au dimanche 20 décembre à minuit. Aucune annulation massive n’est annoncée à ce stade, et un accord reste possible avant le 17. Vérifiez l’état de votre vol avant de partir.",
-    "en": "The CGT and FO unions at Aéroports de Paris have filed strike notices from Thursday 17 December, 5 am, to Sunday 20 December at midnight. No mass cancellations have been announced so far, and an agreement is still possible before the 17th. Please check your flight status before leaving.",
-    "de": "Die Gewerkschaften CGT und FO von Aéroports de Paris haben Streikaufrufe von Donnerstag, 17. Dezember, 5 Uhr bis Sonntag, 20. Dezember, Mitternacht eingereicht. Massenhafte Flugausfälle sind bisher nicht angekündigt, und eine Einigung vor dem 17. ist noch möglich. Bitte prüfen Sie vor der Abreise den Status Ihres Fluges.",
-    "nl": "De vakbonden CGT en FO van Aéroports de Paris hebben stakingsaanzeggingen ingediend van donderdag 17 december 5.00 uur tot zondag 20 december middernacht. Er zijn tot nu toe geen massale annuleringen aangekondigd en een akkoord vóór de 17e is nog mogelijk. Controleer de status van je vlucht voor vertrek.",
-    "es": "Los sindicatos CGT y FO de Aéroports de Paris han presentado preavisos de huelga desde el jueves 17 de diciembre a las 5 h hasta el domingo 20 de diciembre a medianoche. Por ahora no se han anunciado cancelaciones masivas y aún es posible un acuerdo antes del 17. Compruebe el estado de su vuelo antes de salir."
+    "fr": "Les syndicats CGT et FO d'Aéroports de Paris maintiennent leur préavis pour le premier week-end des vacances de Noël, du 17 au 20 décembre. Les pilotes d'Air France ont en revanche retiré le leur. Vérifiez l'état de votre vol avant de partir.",
+    "en": "The CGT and FO unions at Aéroports de Paris are keeping their strike notice for the first weekend of the Christmas holidays, 17 to 20 December. Air France pilots, however, have withdrawn theirs. Please check your flight status before heading to the airport.",
+    "de": "Die Gewerkschaften CGT und FO bei Aéroports de Paris halten an ihrer Streikankündigung für das erste Ferienwochenende fest, vom 17. bis 20. Dezember. Die Piloten von Air France haben ihre Ankündigung dagegen zurückgezogen. Bitte prüfen Sie vor der Anreise den Status Ihres Fluges.",
+    "nl": "De vakbonden CGT en FO van Aéroports de Paris houden hun stakingsaanzegging aan voor het eerste weekend van de kerstvakantie, van 17 tot en met 20 december. De piloten van Air France hebben de hunne ingetrokken. Controleer vóór vertrek de status van uw vlucht.",
+    "es": "Los sindicatos CGT y FO de Aéroports de Paris mantienen su preaviso para el primer fin de semana de las vacaciones de Navidad, del 17 al 20 de diciembre. Los pilotos de Air France, en cambio, han retirado el suyo. Compruebe el estado de su vuelo antes de salir."
    },
-   "quelle": "https://fr.finance.yahoo.com/actualites/vacances-no%C3%ABl-menac%C3%A9es-gr%C3%A8ve-pr%C3%A9pare-082516677.html",
-   "quelle_name": "Yahoo Finance France"
+   "quelle": "https://www.sortiraparis.com/en/news/in-paris/guides/53380-what-to-do-this-week-december-7-13-2026-events-to-make-it-a-memorable-week-in-paris",
+   "quelle_name": "Sortiraparis"
+  },
+  {
+   "datum": "2026-12-13",
+   "bis": "",
+   "titel": {
+    "fr": "Nouvelles règles pour les vélos dans les TGV INOUI et Intercités",
+    "en": "New bike rules on TGV INOUI and Intercités trains",
+    "de": "Neue Fahrrad-Regeln in TGV INOUI und Intercités",
+    "nl": "Nieuwe fietsregels in TGV INOUI en Intercités",
+    "es": "Nuevas normas para bicicletas en TGV INOUI e Intercités"
+   },
+   "text": {
+    "fr": "Depuis le 13 décembre, les vélos embarqués dans les TGV INOUI et les Intercités ne doivent pas dépasser 185 cm de long ni 6 cm de largeur de pneu. Les fatbikes et les vélos à plus de deux roues sont exclus. Mesurez votre vélo avant de réserver.",
+    "en": "Since 13 December, bikes taken on TGV INOUI and Intercités trains may be no longer than 185 cm, with tyres no wider than 6 cm. Fatbikes and bikes with more than two wheels are not allowed. Please measure your bike before booking.",
+    "de": "Seit dem 13. Dezember dürfen Fahrräder in TGV INOUI und Intercités höchstens 185 cm lang sein und Reifen bis maximal 6 cm Breite haben. Fatbikes und Räder mit mehr als zwei Rädern sind ausgeschlossen. Am besten messen Sie Ihr Rad vor der Buchung nach.",
+    "nl": "Sinds 13 december mogen fietsen in TGV INOUI en Intercités maximaal 185 cm lang zijn, met banden van hoogstens 6 cm breed. Fatbikes en fietsen met meer dan twee wielen zijn uitgesloten. Meet uw fiets op vóór u boekt.",
+    "es": "Desde el 13 de diciembre, las bicicletas en los TGV INOUI e Intercités no pueden superar los 185 cm de largo ni los 6 cm de ancho de neumático. Las fatbikes y las bicicletas de más de dos ruedas quedan excluidas. Mida su bici antes de reservar."
+   },
+   "quelle": "https://libnanews.com/velo-dans-les-tgv-inoui-et-intercites-les-nouvelles-regles-a-partir-du-13-decembre/",
+   "quelle_name": "Libnanews"
+  },
+  {
+   "datum": "2026-12-12",
+   "bis": "2027-01-03",
+   "titel": {
+    "fr": "Contes et Histoires dans les monuments nationaux d'Île-de-France",
+    "en": "Contes et Histoires in national monuments around Paris",
+    "de": "Contes et Histoires in den Nationaldenkmälern der Île-de-France",
+    "nl": "Contes et Histoires in nationale monumenten rond Parijs",
+    "es": "Contes et Histoires en los monumentos nacionales de Île-de-France"
+   },
+   "text": {
+    "fr": "Pendant les vacances de Noël, les monuments nationaux de Paris et d'Île-de-France proposent spectacles, visites contées et ateliers pour les familles. Le programme court du 12 décembre au 3 janvier 2027.",
+    "en": "Over the Christmas holidays, national monuments in Paris and the Île-de-France region offer shows, storytelling tours and workshops for families. The programme runs from 12 December to 3 January 2027.",
+    "de": "In den Weihnachtsferien bieten die Nationaldenkmäler in Paris und der Île-de-France Aufführungen, erzählte Führungen und Workshops für Familien an. Das Programm läuft vom 12. Dezember bis zum 3. Januar 2027.",
+    "nl": "Tijdens de kerstvakantie bieden de nationale monumenten in Parijs en de Île-de-France voorstellingen, verteltours en workshops voor gezinnen. Het programma loopt van 12 december tot 3 januari 2027.",
+    "es": "Durante las vacaciones de Navidad, los monumentos nacionales de París y de Île-de-France ofrecen espectáculos, visitas con cuentos y talleres para familias. El programa va del 12 de diciembre al 3 de enero de 2027."
+   },
+   "quelle": "https://www.sortiraparis.com/actualites/a-paris/guides/53380-que-faire-cette-semaine-du-14-au-20-decembre-2026-vos-sorties-pour-une-semaine-memorable-a-paris",
+   "quelle_name": "Sortiraparis"
+  },
+  {
+   "datum": "2026-12-15",
+   "bis": "2026-12-29",
+   "titel": {
+    "fr": "Colmar : les marchés de Noël jusqu'au 29 décembre",
+    "en": "Colmar: Christmas markets until 29 December",
+    "de": "Colmar: Weihnachtsmärkte bis 29. Dezember",
+    "nl": "Colmar: kerstmarkten tot 29 december",
+    "es": "Colmar: mercados de Navidad hasta el 29 de diciembre"
+   },
+   "text": {
+    "fr": "Les marchés de Colmar, dont celui de la Petite Venise et celui du Koïfhus avec ses artisans d'art en intérieur, sont ouverts jusqu'au 29 décembre. Le marché gourmand continue jusqu'au 3 janvier.",
+    "en": "Colmar's markets, including Petite Venise and the indoor Koïfhus market with its craft makers, are open until 29 December. The food market continues until 3 January.",
+    "de": "Die Märkte in Colmar, darunter Petite Venise und der Koïfhus mit Kunsthandwerk im Innenraum, sind bis zum 29. Dezember geöffnet. Der Genussmarkt läuft noch bis zum 3. Januar.",
+    "nl": "De markten van Colmar, waaronder Petite Venise en de overdekte Koïfhus met ambachtslieden, zijn open tot 29 december. De culinaire markt loopt door tot 3 januari.",
+    "es": "Los mercados de Colmar, entre ellos Petite Venise y el Koïfhus con artesanos en interior, están abiertos hasta el 29 de diciembre. El mercado gourmet continúa hasta el 3 de enero."
+   },
+   "quelle": "https://www.elnavigate.com/marches-de-noel-france/",
+   "quelle_name": "Elnavigate"
   }
  ]
 }

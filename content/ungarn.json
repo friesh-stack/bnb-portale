@@ -1,105 +1,105 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-15",
  "items": [
   {
+   "datum": "2026-12-15",
+   "bis": "2026-12-28",
+   "titel": {
+    "hu": "Vörösmarty téri karácsonyi vásár: kézművesek és kisvasút december 28-ig",
+    "en": "Vörösmarty Square Christmas Market: craft stalls and mini train until 28 December",
+    "de": "Weihnachtsmarkt am Vörösmarty tér: Kunsthandwerk und Kleinbahn bis 28. Dezember",
+    "it": "Mercatino di Natale in piazza Vörösmarty: artigiani e trenino fino al 28 dicembre",
+    "fr": "Marché de Noël de la place Vörösmarty : artisans et petit train jusqu’au 28 décembre"
+   },
+   "text": {
+    "hu": "A budapesti Vörösmarty téri karácsonyi vásár december 31-ig tart, a kézműves kiállítók és a kisvasút azonban csak december 28-ig vannak a téren. Szenteste a vásár 10 és 14 óra között, december 25–26-án 12 és 18 óra között tart nyitva. A belépés ingyenes.",
+    "en": "The Christmas market on Budapest’s Vörösmarty Square runs until 31 December, but the craft stalls and the mini train are only there until 28 December. On Christmas Eve it is open from 10:00 to 14:00, and on 25–26 December from 12:00 to 18:00. Entry is free.",
+    "de": "Der Weihnachtsmarkt auf dem Budapester Vörösmarty tér läuft bis zum 31. Dezember, die Kunsthandwerker und die Kleinbahn sind aber nur bis zum 28. Dezember dort. Am 24. Dezember ist von 10 bis 14 Uhr geöffnet, am 25. und 26. Dezember von 12 bis 18 Uhr. Der Eintritt ist frei.",
+    "it": "Il mercatino di Natale in piazza Vörösmarty a Budapest dura fino al 31 dicembre, ma gli artigiani e il trenino restano solo fino al 28 dicembre. Il 24 dicembre è aperto dalle 10 alle 14, il 25 e 26 dicembre dalle 12 alle 18. L’ingresso è gratuito.",
+    "fr": "Le marché de Noël de la place Vörösmarty, à Budapest, dure jusqu’au 31 décembre, mais les artisans et le petit train ne restent que jusqu’au 28 décembre. Le 24 décembre, il est ouvert de 10 h à 14 h, et les 25 et 26 décembre de 12 h à 18 h. L’entrée est gratuite."
+   },
+   "quelle": "https://hetiprogram.hu/esemeny/392f0a41-fc3c-407f-9cbc-fbd9275d7231/budapesti-karacsonyi-vasar-budapest-2026-11-20",
+   "quelle_name": "Hetiprogram.hu"
+  },
+  {
    "datum": "2026-12-13",
-   "bis": "2027-12-11",
+   "bis": "",
    "titel": {
-    "hu": "Új MÁV-menetrend december 13-tól: több vonat Kelenföldről indul",
-    "en": "New MÁV timetable from 13 December: several trains depart from Kelenföld",
-    "de": "Neuer MÁV-Fahrplan ab 13. Dezember: mehrere Züge fahren ab Kelenföld",
-    "it": "Nuovo orario MÁV dal 13 dicembre: diversi treni partono da Kelenföld",
-    "fr": "Nouvel horaire MÁV dès le 13 décembre : plusieurs trains partent de Kelenföld"
+    "hu": "Új MÁV-menetrend: több InterCity Kelenföldről indul",
+    "en": "New MÁV timetable: several InterCity trains use Kelenföld station",
+    "de": "Neuer MÁV-Fahrplan: Mehrere InterCity-Züge fahren ab Kelenföld",
+    "it": "Nuovo orario MÁV: diversi InterCity partono da Kelenföld",
+    "fr": "Nouvel horaire MÁV : plusieurs InterCity partent de Kelenföld"
    },
    "text": {
-    "hu": "December 13-tól új vasúti menetrend lép életbe, amely 2027. december 11-ig érvényes. Több vonat a Keleti helyett Budapest-Kelenföldről indul. A balatoni vonalon a Déliből esténként közlekedő Balaton IC egy órával később, 21:35-kor indul Keszthelyig, a korábbi időpontban pedig új InterRégió megy Siófokra.",
-    "en": "A new rail timetable takes effect on 13 December and runs until 11 December 2027. Several trains will start from Budapest-Kelenföld instead of Keleti station. On the Balaton line, the evening Balaton IC from Déli now leaves an hour later, at 21:35, for Keszthely, while a new InterRegio to Siófok takes the earlier slot.",
-    "de": "Am 13. Dezember tritt der neue Bahnfahrplan in Kraft, der bis 11. Dezember 2027 gilt. Mehrere Züge starten statt am Keleti-Bahnhof in Budapest-Kelenföld. Auf der Balaton-Strecke fährt der abendliche Balaton IC ab Déli eine Stunde später, um 21:35 Uhr, bis Keszthely; zur früheren Zeit verkehrt ein neuer InterRegio nach Siófok.",
-    "it": "Il 13 dicembre entra in vigore il nuovo orario ferroviario, valido fino all11 dicembre 2027. Diversi treni partiranno da Budapest-Kelenföld anziché dalla stazione Keleti. Sulla linea del Balaton il Balaton IC serale da Déli parte un’ora più tardi, alle 21:35, fino a Keszthely, mentre nella fascia precedente circola un nuovo InterRegio per Siófok.",
-    "fr": "Un nouvel horaire ferroviaire entre en vigueur le 13 décembre et reste valable jusquau 11 décembre 2027. Plusieurs trains partiront de Budapest-Kelenföld au lieu de la gare Keleti. Sur la ligne du Balaton, le Balaton IC du soir quitte Déli une heure plus tard, à 21h35, jusquà Keszthely, tandis quun nouvel InterRegio dessert Siófok à lhoraire précédent."
+    "hu": "December 13-tól új vasúti menetrend van érvényben. A soproni Scarbantia és a szombathelyi Savaria InterCity budapesti végállomása Kelenföld, a pécsi Mecsek IC-k többsége az ünnepi időszakban a Déli pályaudvarról indul. Budapest és Pécs között napi tíz expresszbuszpár közlekedik. Indulás előtt érdemes ellenőrizni az állomást.",
+    "en": "A new rail timetable has applied since 13 December. The Scarbantia (Sopron) and Savaria (Szombathely) InterCity trains now use Kelenföld as their Budapest terminus, while most Mecsek IC trains to Pécs leave from Déli station over the holidays. Between Budapest and Pécs there are now ten express bus pairs a day. Please check your departure station before you travel.",
+    "de": "Seit dem 13. Dezember gilt ein neuer Bahnfahrplan. Die InterCity-Züge Scarbantia (Sopron) und Savaria (Szombathely) enden in Budapest nun in Kelenföld, die meisten Mecsek-IC nach Pécs fahren in der Festtagszeit ab dem Bahnhof Déli. Zwischen Budapest und Pécs verkehren täglich zehn Expressbus-Paare. Bitte den Abfahrtsbahnhof vor der Reise prüfen.",
+    "it": "Dal 13 dicembre è in vigore il nuovo orario ferroviario. Gli InterCity Scarbantia (Sopron) e Savaria (Szombathely) hanno ora capolinea a Budapest-Kelenföld, mentre la maggior parte dei Mecsek IC per Pécs parte da Déli durante le feste. Tra Budapest e Pécs circolano dieci coppie di autobus espressi al giorno. Controllate la stazione di partenza prima del viaggio.",
+    "fr": "Un nouvel horaire ferroviaire est en vigueur depuis le 13 décembre. Les InterCity Scarbantia (Sopron) et Savaria (Szombathely) ont désormais leur terminus à Budapest-Kelenföld, tandis que la plupart des Mecsek IC pour Pécs partent de la gare Déli pendant les fêtes. Entre Budapest et Pécs, dix paires d’autocars express circulent chaque jour. Vérifiez votre gare de départ avant de voyager."
    },
-   "quelle": "https://hovege.hu/sporolj/2026/11/29/mav-menetrend-valtozas/",
-   "quelle_name": "Hóvége"
+   "quelle": "https://www.noklapja.hu/aktualis/2026/12/11/mav-menetrendvaltozas-2026-december-13-intercity/",
+   "quelle_name": "Nők Lapja"
   },
   {
-   "datum": "2026-12-12",
-   "bis": "2026-12-12",
+   "datum": "2026-12-15",
+   "bis": "2027-02-28",
    "titel": {
-    "hu": "Balatoni Advent: karácsonyi vásárok hajóval összekötve",
-    "en": "Balaton Advent: Christmas markets linked by boat",
-    "de": "Balaton-Advent: Weihnachtsmärkte per Schiff verbunden",
-    "it": "Avvento sul Balaton: mercatini di Natale collegati in battello",
-    "fr": "Avent au Balaton : marchés de Noël reliés par bateau"
+    "hu": "Gauguin-kiállítás a Szépművészeti Múzeumban",
+    "en": "Gauguin exhibition at the Museum of Fine Arts",
+    "de": "Gauguin-Ausstellung im Museum der Bildenden Künste",
+    "it": "Mostra su Gauguin al Museo di Belle Arti",
+    "fr": "Exposition Gauguin au Musée des Beaux-Arts"
    },
    "text": {
-    "hu": "December 12-én, szombaton Balatonlelle, Fonyód és Badacsony karácsonyi vásárait ünnepi hajójáratok kötik össze. Balatonlellén és Fonyódon műjégpálya is várja a vendégeket, a hajókon pedig kompkoncertek is lesznek.",
-    "en": "On Saturday, 12 December, the Christmas markets of Balatonlelle, Fonyód and Badacsony are connected by festive boat services. Ice rinks are open in Balatonlelle and Fonyód, and there are also concerts on board the ferries.",
-    "de": "Am Samstag, den 12. Dezember, verbinden festliche Schiffsverbindungen die Weihnachtsmärkte von Balatonlelle, Fonyód und Badacsony. In Balatonlelle und Fonyód gibt es außerdem Kunsteisbahnen, und an Bord der Fähren finden Konzerte statt.",
-    "it": "Sabato 12 dicembre i mercatini di Natale di Balatonlelle, Fonyód e Badacsony sono collegati da corse festive in battello. A Balatonlelle e Fonyód sono aperte anche piste di pattinaggio e a bordo dei traghetti sono previsti concerti.",
-    "fr": "Le samedi 12 décembre, des liaisons maritimes festives relient les marchés de Noël de Balatonlelle, Fonyód et Badacsony. Des patinoires sont ouvertes à Balatonlelle et Fonyód, et des concerts sont proposés à bord des bacs."
+    "hu": "A Szépművészeti Múzeum az első nagyszabású magyarországi Gauguin-kiállítást mutatja be 150 művel, köztük 80 Gauguin-alkotással. A tárlat Monet, Van Gogh és más kortársak munkáit is felvonultatja. Hideg téli napokra jó beltéri program, 2027. február 28-ig látogatható.",
+    "en": "The Museum of Fine Arts is showing Hungary’s first large-scale Gauguin exhibition, with 150 works, 80 of them by Gauguin himself. Works by contemporaries such as Monet and Van Gogh are on display too. It is a good indoor option for cold winter days and runs until 28 February 2027.",
+    "de": "Das Museum der Bildenden Künste zeigt die erste große Gauguin-Ausstellung in Ungarn mit 150 Werken, davon 80 von Gauguin selbst. Auch Arbeiten von Zeitgenossen wie Monet und Van Gogh sind zu sehen. Ein guter Indoor-Tipp für kalte Wintertage, geöffnet bis 28. Februar 2027.",
+    "it": "Il Museo di Belle Arti presenta la prima grande mostra su Gauguin in Ungheria, con 150 opere, di cui 80 dello stesso Gauguin. Sono esposte anche opere di contemporanei come Monet e Van Gogh. Un’ottima idea al chiuso per i giorni freddi, visitabile fino al 28 febbraio 2027.",
+    "fr": "Le Musée des Beaux-Arts présente la première grande exposition Gauguin en Hongrie, avec 150 œuvres dont 80 de Gauguin lui-même. On y voit aussi des œuvres de contemporains comme Monet et Van Gogh. Une bonne idée de sortie à l’abri les jours de froid, visible jusqu’au 28 février 2027."
    },
-   "quelle": "https://balatoni-hirek.hu/2026/11/29/balatoni-advent-2026-hajozas-menetrend-jegyarak/",
-   "quelle_name": "Balatoni Hírek"
+   "quelle": "https://fidelio.hu/vizual/gauguin-muveszi-utkereseset-mutatja-be-a-szepmuveszeti-muzeum-tarlata-186528.html",
+   "quelle_name": "Fidelio.hu"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "2027-01-01",
+   "datum": "2026-12-15",
+   "bis": "",
    "titel": {
-    "hu": "Advent Bazilika és Vörösmarty tér: a nagy budapesti vásárok még nyitva",
-    "en": "Advent Basilica and Vörösmarty Square: Budapest’s big Christmas markets are open",
-    "de": "Advent Basilika und Vörösmarty tér: Budapests große Weihnachtsmärkte haben geöffnet",
-    "it": "Advent Bazilika e Vörösmarty tér: i grandi mercatini di Budapest sono aperti",
-    "fr": "Advent Bazilika et place Vörösmarty : les grands marchés de Noël de Budapest sont ouverts"
+    "hu": "Jégkorszaki kiállítás nyílt Zircen: Mamutok árnyékában",
+    "en": "Ice Age exhibition opens in Zirc: In the Shadow of Mammoths",
+    "de": "Eiszeit-Ausstellung in Zirc eröffnet: Im Schatten der Mammuts",
+    "it": "Si apre a Zirc la mostra sull’era glaciale: All’ombra dei mammut",
+    "fr": "Ouverture à Zirc d’une exposition sur l’ère glaciaire : À l’ombre des mammouths"
    },
    "text": {
-    "hu": "Az Advent Bazilika a Szent István téren 2027. január 1-ig tart nyitva, a Vörösmarty téri vásár december 31-ig, a szilveszteri programokkal újév hajnaláig. A Szent István téren január 1-jén is nyitva lesznek a standok.",
-    "en": "The Advent Basilica market at St Stephen’s Square is open until 1 January 2027, and the Vörösmarty Square market runs until 31 December, with New Year’s Eve events lasting into the early hours. The stalls on St Stephen’s Square will also be open on 1 January.",
-    "de": "Der Markt Advent Basilika am Szent-István-Platz ist bis 1. Januar 2027 geöffnet, der Markt am Vörösmarty tér bis 31. Dezember, mit Silvesterprogramm bis in die Neujahrsnacht. Auf dem Szent-István-Platz sind die Stände auch am 1. Januar geöffnet.",
-    "it": "Il mercatino Advent Bazilika in piazza Santo Stefano resta aperto fino al 1° gennaio 2027, quello di Vörösmarty tér fino al 31 dicembre, con eventi di Capodanno fino alle prime ore del nuovo anno. Le bancarelle in piazza Santo Stefano saranno aperte anche il 1° gennaio.",
-    "fr": "Le marché Advent Bazilika, place Saint-Étienne, reste ouvert jusquau 1er janvier 2027 et celui de la place Vörösmarty jusquau 31 décembre, avec des animations de la Saint-Sylvestre jusquau petit matin. Les stands de la place Saint-Étienne seront aussi ouverts le 1er janvier."
+    "hu": "A zirci Bakonyi Természettudományi Múzeumban december 15-én nyílt meg a Mamutok árnyékában című őslénytani tárlat. Mamutcsontvázak, kardfogú tigris és jégkorszaki oroszlánkölyök is látható. A kiállítás egy éven át látogatható, a családoknak is jó kirándulóprogram.",
+    "en": "The Bakony Natural History Museum in Zirc opened its palaeontology show In the Shadow of Mammoths on 15 December. Visitors can see mammoth skeletons, a sabre-toothed tiger and an Ice Age lion cub. It stays open for one year and makes a nice family outing.",
+    "de": "Das Bakonyer Naturkundemuseum in Zirc hat am 15. Dezember die paläontologische Ausstellung Im Schatten der Mammuts eröffnet. Zu sehen sind Mammutskelette, ein Säbelzahntiger und ein eiszeitlicher Löwenjunges. Die Schau läuft ein Jahr lang und eignet sich gut für Familienausflüge.",
+    "it": "Il Museo di storia naturale del Bakony a Zirc ha inaugurato il 15 dicembre la mostra paleontologica All’ombra dei mammut. Si possono vedere scheletri di mammut, una tigre dai denti a sciabola e un cucciolo di leone dell’era glaciale. La mostra resta aperta per un anno ed è una bella gita per famiglie.",
+    "fr": "Le Musée d’histoire naturelle du Bakony, à Zirc, a ouvert le 15 décembre l’exposition de paléontologie À l’ombre des mammouths. On y voit des squelettes de mammouths, un tigre à dents de sabre et un lionceau de l’ère glaciaire. Elle reste ouverte pendant un an et convient bien à une sortie en famille."
    },
-   "quelle": "https://budappest.hu/karacsonyi-vasarok-budapesten-2026-ban-november-13-an-indul-az-adventi-szezon/",
-   "quelle_name": "BudAPPest"
+   "quelle": "https://csodalatosmagyarorszag.hu/hirek/itthon/mamutok-arnyekaban-jegkorszaki-kiallitas-nyilik-zircen-december-15-en/",
+   "quelle_name": "Csodálatos Magyarország"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "2027-01-10",
-   "titel": {
-    "hu": "Budapest Karácsony a Városháza parkban, bővített jégpályával",
-    "en": "Budapest Christmas at the City Hall Park, with an enlarged ice rink",
-    "de": "Budapest Karácsony im Városháza-Park mit vergrößerter Eisbahn",
-    "it": "Natale a Budapest nel Városháza Park con pista di ghiaccio ampliata",
-    "fr": "Noël à Budapest au parc Városháza, avec patinoire agrandie"
-   },
-   "text": {
-    "hu": "A fővárosi adventi és karácsonyi vásár a Városháza parkban január 10-ig várja a látogatókat. A megnagyobbított jégpályán január 31-ig lehet korcsolyázni.",
-    "en": "The city’s Advent and Christmas market in the Városháza Park welcomes visitors until 10 January. The enlarged ice rink is open for skating until 31 January.",
-    "de": "Der Advents- und Weihnachtsmarkt der Hauptstadt im Városháza-Park ist bis 10. Januar geöffnet. Auf der vergrößerten Eisbahn kann man bis 31. Januar Schlittschuh laufen.",
-    "it": "Il mercatino di Avvento e Natale della capitale nel Városháza Park accoglie i visitatori fino al 10 gennaio. Sulla pista di ghiaccio ampliata si può pattinare fino al 31 gennaio.",
-    "fr": "Le marché de lAvent et de Noël de la capitale, au parc Városháza, accueille les visiteurs jusquau 10 janvier. La patinoire agrandie reste ouverte jusquau 31 janvier."
-   },
-   "quelle": "https://10perc.hu/hir/kultura/2026/11/16/kedden-nyit-a-budapest-karacsony-2026-vasar-a-varoshaza-parkban",
-   "quelle_name": "10perc.hu"
-  },
-  {
-   "datum": "2026-12-08",
+   "datum": "2026-12-15",
    "bis": "2026-12-23",
    "titel": {
-    "hu": "Téli Varázs Siófokon: advent a Fő téren",
-    "en": "Winter Magic in Siófok: Advent on Fő Square",
-    "de": "Winterzauber in Siófok: Advent auf dem Fő tér",
-    "it": "Magia invernale a Siófok: Avvento in piazza Fő",
-    "fr": "Magie dhiver à Siófok : lAvent sur la place Fő"
+    "hu": "Újbudai Adventi Vásár: koncert és tűzzsonglőr december 20-án",
+    "en": "Újbuda Advent Market: concert and fire show on 20 December",
+    "de": "Advent-Markt in Újbuda: Konzert und Feuershow am 20. Dezember",
+    "it": "Mercatino dell’Avvento di Újbuda: concerto e spettacolo di fuoco il 20 dicembre",
+    "fr": "Marché de l’Avent d’Újbuda : concert et spectacle de feu le 20 décembre"
    },
    "text": {
-    "hu": "Siófok december 23-ig ünnepi fényekkel és adventi programokkal várja a vendégeket. A rendezvények központja a Fő tér, ahol gyertyagyújtások, koncertek és családi programok követik egymást.",
-    "en": "Siófok welcomes visitors with festive lights and Advent events until 23 December. The programme centres on Fő Square, with candle-lighting ceremonies, concerts and family activities.",
-    "de": "Siófok empfängt Gäste noch bis 23. Dezember mit festlichen Lichtern und Adventsprogramm. Zentrum ist der Fő tér mit Kerzenzünden, Konzerten und Familienprogrammen.",
-    "it": "Siófok accoglie i visitatori fino al 23 dicembre con luci festive e eventi dell’Avvento. Il centro delle attività è piazza Fő, con accensione delle candele, concerti e programmi per famiglie.",
-    "fr": "Siófok accueille les visiteurs jusquau 23 décembre avec illuminations et animations de lAvent. Les événements se concentrent sur la place Fő, avec allumage des bougies, concerts et activités familiales."
+    "hu": "Az újbudai karácsonyi vásár december 23-ig várja a látogatókat a Kőrösy József utcában, az Allee mellett. Hétfőtől csütörtökig 12–21, péntektől vasárnapig 10–21 óráig tart nyitva. December 20-án tűzzsonglőr-show és a záró Caramel-koncert is lesz.",
+    "en": "The Újbuda Christmas market is open until 23 December on Kőrösy József utca, next to the Allee shopping centre. Opening hours are 12:00–21:00 Monday to Thursday and 10:00–21:00 Friday to Sunday. On 20 December there is a fire-juggling show and a closing concert by Caramel.",
+    "de": "Der Weihnachtsmarkt in Újbuda ist bis zum 23. Dezember in der Kőrösy József utca neben dem Allee geöffnet. Öffnungszeiten: Montag bis Donnerstag 12–21 Uhr, Freitag bis Sonntag 10–21 Uhr. Am 20. Dezember gibt es eine Feuerjonglage-Show und das Abschlusskonzert von Caramel.",
+    "it": "Il mercatino di Natale di Újbuda è aperto fino al 23 dicembre in via Kőrösy József, accanto all’Allee. Orari: dal lunedì al giovedì 12–21, dal venerdì alla domenica 10–21. Il 20 dicembre sono in programma uno spettacolo con giocolieri del fuoco e il concerto finale dei Caramel.",
+    "fr": "Le marché de Noël d’Újbuda est ouvert jusqu’au 23 décembre rue Kőrösy József, à côté de l’Allee. Horaires : de 12 h à 21 h du lundi au jeudi, de 10 h à 21 h du vendredi au dimanche. Le 20 décembre, un spectacle de jonglage avec le feu et le concert de clôture de Caramel sont au programme."
    },
-   "quelle": "https://welovebalaton.hu/toplista/decemberi-programok-balaton-2026",
-   "quelle_name": "We Love Balaton"
+   "quelle": "https://gotravel.hu/program-ujbuda-karacsonyi-vasar",
+   "quelle_name": "GOTRAVEL"
   }
  ]
 }

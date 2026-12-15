@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-14",
+ "stand": "2026-12-15",
  "items": [
   {
-   "datum": "2026-11-28",
+   "datum": "2026-12-15",
    "bis": "2027-01-03",
    "titel": {
     "de": "Warnemünder Weihnachts- und Neujahrsmarkt am Kirchenplatz",
-    "en": "Warnemünde Christmas and New Year Market at Kirchenplatz"
+    "en": "Warnemünde Christmas and New Year market at Kirchenplatz"
    },
    "text": {
-    "de": "Der kleine Markt im Ortszentrum läuft noch bis zum 3. Januar. In den ersten drei Wochen ist montags und dienstags geschlossen, bis zum 19. Dezember öffnet er mittwochs bis sonntags. Am 20. Dezember um 15.30 Uhr kommt der Weihnachtsmann zur Sprechstunde.",
-    "en": "The small market in the centre of Warnemünde continues until 3 January. During the first three weeks it is closed on Mondays and Tuesdays, so until 19 December it is open Wednesday to Sunday. Father Christmas holds his visiting hour on 20 December at 3:30 pm."
+    "de": "Der kleine Markt im Ortskern von Warnemünde ist noch bis zum 3. Januar 2027 geöffnet. Bis Mitte Dezember sind montags und dienstags Ruhetage, danach ist laut Veranstalter täglich geöffnet. Am Sonntag, 20. Dezember, um 15.30 Uhr hält der Weihnachtsmann seine Sprechstunde.",
+    "en": "The small market in the heart of Warnemünde stays open until 3 January 2027. It is closed on Mondays and Tuesdays until mid-December and is due to open daily after that. Father Christmas holds his office hours on Sunday, 20 December, at 3:30 pm."
    },
    "quelle": "https://der-warnemuender.de/dwmnewslesen,Warnemuender-Weihnachtsmarkt-2026-Neuer-Verein-Programm-und-Silvesterparty,showNews-10977.html",
    "quelle_name": "Der Warnemünder"
   },
   {
-   "datum": "2026-11-23",
+   "datum": "2026-12-15",
    "bis": "2026-12-22",
    "titel": {
-    "de": "Rostocker Weihnachtsmarkt in der Innenstadt",
-    "en": "Rostock Christmas Market in the city centre"
+    "de": "Rostocker Weihnachtsmarkt und Schiffsfahrten ab Warnemünde",
+    "en": "Rostock Christmas market and boat trips from Warnemünde"
    },
    "text": {
-    "de": "Der große Weihnachtsmarkt zieht sich vom Neuen Markt über die Kröpeliner Straße bis zum Kröpeliner Tor. Er ist noch bis zum 22. Dezember geöffnet, der Eintritt ist frei. Von Warnemünde aus kommen Sie bequem mit der S-Bahn hin.",
-    "en": "The big Christmas market stretches from the Neuer Markt along Kröpeliner Straße to the Kröpeliner Tor. It is open until 22 December and admission is free. From Warnemünde you can easily get there by S-Bahn."
+    "de": "Der Weihnachtsmarkt in der Rostocker Innenstadt reicht vom Neuen Markt über die Kröpeliner Straße bis zur Fischerbastion. Er läuft noch bis zum 22. Dezember. Bis zu diesem Tag gibt es auch Schiffsfahrten von Warnemünde zum Markt.",
+    "en": "The Christmas market in Rostock's city centre stretches from the Neuer Markt along Kröpeliner Straße to the Fischerbastion. It runs until 22 December. Boat trips from Warnemünde to the market are also offered until that date."
    },
-   "quelle": "https://www.ostsee-netz.de/168/geschichten/rostock-weihnachtsmarkt.html",
-   "quelle_name": "Ostsee-Netz"
+   "quelle": "https://wirliebendieostsee.de/veranstaltungen/",
+   "quelle_name": "Wir lieben die Ostsee"
   },
   {
-   "datum": "2026-10-23",
-   "bis": "2027-03-31",
+   "datum": "2026-12-18",
+   "bis": "2026-12-20",
    "titel": {
-    "de": "Hiddensee: Fähranleger in Vitte wird erneuert",
-    "en": "Hiddensee: Vitte ferry pier under renovation"
+    "de": "Selliner Weihnachtsmarkt auf Rügen",
+    "en": "Sellin Christmas market on Rügen"
    },
    "text": {
-    "de": "Der Fähranleger in Vitte wird seit dem 23. Oktober erneuert, die Bauarbeiten sind bis Ende März 2027 geplant. Die Fahrgastschiffe legen weiterhin im Hafen Vitte an, nutzen aber die vorhandenen Liegeplätze hinter der Fischerklause. Der Baustellenbereich ist gesperrt, dort dürfen keine Fahrräder oder Handwagen abgestellt werden.",
-    "en": "Work to renew the ferry pier in Vitte began on 23 October and is planned to run until the end of March 2027. Passenger ships still call at Vitte harbour, but use the existing berths behind the Fischerklause. The construction area is closed, and bicycles and hand carts may not be left there."
+    "de": "Der Weihnachtsmarkt im Ostseebad Sellin ist der letzte Markt des Rügener Advents. Er findet zwischen Friedensberg und Kurverwaltung statt. Geöffnet ist am Freitag von 15 bis 23 Uhr, am Samstag von 12 bis 23 Uhr und am Sonntag von 12 bis 20 Uhr.",
+    "en": "The Christmas market in the seaside resort of Sellin is the last of Rügen's Advent markets. It takes place between Friedensberg and the Kurverwaltung. Opening hours are Friday 3 pm to 11 pm, Saturday noon to 11 pm and Sunday noon to 8 pm."
    },
-   "quelle": "https://www.seebad-hiddensee.de/aktuelle-faehrverbindung/",
-   "quelle_name": "Seebad Hiddensee"
+   "quelle": "https://www.ostseeja.de/die-schoensten-weihnachtsmaerkte-auf-ruegen/",
+   "quelle_name": "Ostsee ja"
   },
   {
-   "datum": "2026-11-22",
-   "bis": "2027-01-11",
+   "datum": "2026-12-19",
+   "bis": "",
    "titel": {
-    "de": "Ausstellung: 200 Jahre Leuchttürme am Kap Arkona",
-    "en": "Exhibition: 200 years of lighthouses at Cape Arkona"
+    "de": "Konzert „Binz & Friends: Yvonne Catterfeld“ im Kurhaus Binz",
+    "en": "Concert Binz & Friends: Yvonne Catterfeld at the Kurhaus Binz"
    },
    "text": {
-    "de": "Im Schinkelturm am Kap Arkona zeigt eine neue Ausstellung die Geschichte der Leuchttürme. Sie ist bis zum 11. Januar 2027 zu sehen, geöffnet montags, dienstags, donnerstags und sonntags von 10 bis 16 Uhr. Eine passende Idee für einen Wintertag auf Rügen.",
-    "en": "A new exhibition in the Schinkel Tower at Cape Arkona presents the history of the lighthouses. It runs until 11 January 2027 and is open on Mondays, Tuesdays, Thursdays and Sundays from 10 am to 4 pm. A good idea for a winter day on Rügen."
+    "de": "Am Samstag, 19. Dezember, gibt es im Saal des Kurhauses Binz auf Rügen ein Konzert der Reihe „Binz & Friends“. Zu Gast ist Yvonne Catterfeld. Eine Kartenreservierung vorab ist empfehlenswert.",
+    "en": "On Saturday, 19 December, the Kurhaus hall in Binz on Rügen hosts a concert in the Binz & Friends series. The guest is Yvonne Catterfeld. Booking tickets in advance is advisable."
    },
-   "quelle": "https://kap-arkona.de/veranstaltungen-card",
-   "quelle_name": "Kap Arkona"
+   "quelle": "https://wirliebendieostsee.de/veranstaltungen/",
+   "quelle_name": "Wir lieben die Ostsee"
   },
   {
-   "datum": "2026-10-26",
-   "bis": "2027-06-30",
+   "datum": "2026-12-15",
+   "bis": "2027-01-23",
    "titel": {
-    "de": "Rügen: Straßenbau auf der L30 im Norden der Insel",
-    "en": "Rügen: Road works on the L30 in the north of the island"
+    "de": "Winter in den Kaiserbädern auf Usedom",
+    "en": "Winter in the Kaiserbäder on Usedom"
    },
    "text": {
-    "de": "Auf der L30 zwischen Juliusruh und Glowe wird laut Planung von Mitte Oktober 2026 bis Juni 2027 gebaut, die Straße ist dabei halbseitig gesperrt. Rechnen Sie auf dem Weg nach Kap Arkona und Juliusruh mit Wartezeiten. Der Termin ist eine Planung und kann sich ändern.",
-    "en": "Road works on the L30 between Juliusruh and Glowe are planned from mid-October 2026 until June 2027, with one lane closed. Expect delays on the way to Cape Arkona and Juliusruh. The dates are planned and may change."
+    "de": "In den Kaiserbädern auf Usedom läuft noch bis zum 23. Januar 2027 das Winterprogramm 2026/27. Für Spaziergänge an der Promenade und winterliche Ausflüge lohnt sich ein Blick in den Veranstaltungskalender der Orte.",
+    "en": "The 2026/27 winter programme in the Kaiserbäder on Usedom runs until 23 January 2027. For promenade walks and winter outings, it is worth checking the local event calendars."
    },
-   "quelle": "https://www.ruegenmagic.de/blog/2025/10/01/grossbaustelle-auf-ruegen-die-l30-zwischen-glowe-und-altenkirchen-wird-ab-2026-erneuert/",
-   "quelle_name": "Rügenmagic"
+   "quelle": "https://ostseemagazin.net/advent-ruegen-weihnachtsmaerkte/",
+   "quelle_name": "Ostseemagazin"
   }
  ]
 }

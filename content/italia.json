@@ -1,105 +1,105 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-15",
  "items": [
   {
-   "datum": "2026-12-16",
+   "datum": "2026-12-15",
    "bis": "2026-12-17",
    "titel": {
-    "it": "Sciopero Italo il 16 dicembre: possibili ritardi sull’Alta Velocità",
-    "en": "Italo strike on 16 December: possible delays on high-speed routes",
-    "de": "Italo-Streik am 16. Dezember: Verspätungen auf Hochgeschwindigkeitsstrecken möglich",
-    "fr": "Grève Italo le 16 décembre : retards possibles sur les lignes à grande vitesse",
+    "it": "Sciopero Italo il 16 dicembre: possibili disagi sull’alta velocità",
+    "en": "Italo strike on 16 December: possible disruption on high-speed trains",
+    "de": "Italo-Streik am 16. Dezember: Einschränkungen im Hochgeschwindigkeitsverkehr",
+    "fr": "Grève Italo le 16 décembre : perturbations possibles sur les trains à grande vitesse",
     "es": "Huelga de Italo el 16 de diciembre: posibles retrasos en alta velocidad"
    },
    "text": {
-    "it": "Il personale di Italo-NTV sciopera il 16 dicembre: uno stop di 23 ore dalle 3:00 del 16 alle 2:00 del 17 dicembre e due fermate di 8 ore dalle 9:01 alle 16:59. Trenitalia e Trenord non risultano direttamente coinvolte. Conviene controllare in anticipo i treni garantiti e le possibilità di rimborso.",
-    "en": "Italo-NTV staff will strike on 16 December: one 23-hour stop from 03:00 on the 16th until 02:00 on the 17th, plus two 8-hour stops from 09:01 to 16:59. Trenitalia and Trenord are not directly affected. Please check the guaranteed trains and refund options beforehand.",
-    "de": "Das Personal von Italo-NTV streikt am 16. Dezember: einmal 23 Stunden von 3:00 Uhr am 16. bis 2:00 Uhr am 17. Dezember, dazu zwei Streiks von je 8 Stunden zwischen 9:01 und 16:59 Uhr. Trenitalia und Trenord sind nicht direkt betroffen. Bitte vorab die garantierten Züge und Erstattungsmöglichkeiten prüfen.",
-    "fr": "Le personnel d’Italo-NTV fait grève le 16 décembre : un arrêt de 23 heures de 3h00 le 16 à 2h00 le 17, plus deux arrêts de 8 heures de 9h01 à 16h59. Trenitalia et Trenord ne sont pas directement concernés. Vérifiez à l’avance les trains garantis et les possibilités de remboursement.",
-    "es": "El personal de Italo-NTV hará huelga el 16 de diciembre: un paro de 23 horas desde las 3:00 del día 16 hasta las 2:00 del 17, y dos paros de 8 horas entre las 9:01 y las 16:59. Trenitalia y Trenord no están directamente afectadas. Conviene consultar antes los trenes garantizados y las opciones de reembolso."
+    "it": "Il personale di bordo e di macchina di Italo sciopera per 23 ore, dalle 3 del 16 dicembre alle 2 del 17 dicembre. È previsto anche un secondo stop di 8 ore, dalle 9.01 alle 16.59 del 16 dicembre. Verificate i treni garantiti prima di partire.",
+    "en": "Italo’s train and onboard crews are on strike for 23 hours, from 3:00 on 16 December until 2:00 on 17 December. A second 8-hour stoppage is planned on 16 December from 9:01 to 16:59. Please check which trains are guaranteed before you travel.",
+    "de": "Das Zug- und Bordpersonal von Italo streikt 23 Stunden lang, von 3 Uhr am 16. Dezember bis 2 Uhr am 17. Dezember. Zusätzlich ist am 16. Dezember ein zweiter Ausstand von 9.01 bis 16.59 Uhr angekündigt. Bitte prüfen Sie vor der Fahrt, welche Züge garantiert fahren.",
+    "fr": "Les équipes de conduite et de bord d’Italo font grève pendant 23 heures, de 3 h le 16 décembre à 2 h le 17 décembre. Un second arrêt de 8 heures est prévu le 16 décembre, de 9 h 01 à 16 h 59. Vérifiez les trains garantis avant de partir.",
+    "es": "El personal de conducción y de a bordo de Italo está en huelga durante 23 horas, desde las 3:00 del 16 de diciembre hasta las 2:00 del 17 de diciembre. También hay prevista otra parada de 8 horas el 16 de diciembre, de 9:01 a 16:59. Consulte los trenes garantizados antes de viajar."
    },
-   "quelle": "https://bolognatoday.it/economia/sciopero-italo-treni-16-dicembre-2026-bologna-orari-garantiti.html",
-   "quelle_name": "BolognaToday"
+   "quelle": "https://newsroom24.it/notizia/2026/12/09/scioperi-dicembre-2026-il-calendario-con-le-date-degli-stop-di-treni-mezzi-pubblici-e-aerei",
+   "quelle_name": "Newsroom Italia"
   },
   {
-   "datum": "2026-12-14",
-   "bis": "2026-12-15",
+   "datum": "2026-12-17",
+   "bis": "2027-01-07",
    "titel": {
-    "it": "Scioperi negli aeroporti di Roma e Bologna il 14 e 15 dicembre",
-    "en": "Airport strikes in Rome and Bologna on 14 and 15 December",
-    "de": "Flughafenstreiks in Rom und Bologna am 14. und 15. Dezember",
-    "fr": "Grèves dans les aéroports de Rome et Bologne les 14 et 15 décembre",
-    "es": "Huelgas en los aeropuertos de Roma y Bolonia el 14 y 15 de diciembre"
+    "it": "Pausa natalizia per gli scioperi nel trasporto pubblico locale",
+    "en": "Christmas break from strikes in local public transport",
+    "de": "Weihnachtspause für Streiks im Nahverkehr",
+    "fr": "Trêve de Noël pour les grèves dans les transports locaux",
+    "es": "Tregua navideña de huelgas en el transporte público local"
    },
    "text": {
-    "it": "Il 14 dicembre sciopera per 24 ore il personale di Aviation Services a Fiumicino e Ciampino. Il 15 dicembre è previsto uno stop di 24 ore del personale Enav all’aeroporto di Bologna. Prima di partire controllate lo stato del vostro volo con la compagnia aerea.",
-    "en": "On 14 December, Aviation Services staff at Rome Fiumicino and Ciampino will strike for 24 hours. On 15 December, Enav staff at Bologna airport are due to stop work for 24 hours. Please check your flight status with your airline before travelling.",
-    "de": "Am 14. Dezember streikt das Personal von Aviation Services an den Flughäfen Rom-Fiumicino und Ciampino 24 Stunden lang. Am 15. Dezember ist am Flughafen Bologna ein 24-stündiger Ausstand des Enav-Personals angekündigt. Bitte den Flugstatus vor der Anreise bei der Fluggesellschaft prüfen.",
-    "fr": "Le 14 décembre, le personnel d’Aviation Services fait grève 24 heures à Rome-Fiumicino et Ciampino. Le 15 décembre, un arrêt de 24 heures du personnel Enav est prévu à l’aéroport de Bologne. Vérifiez l’état de votre vol auprès de la compagnie avant de partir.",
-    "es": "El 14 de diciembre, el personal de Aviation Services hace huelga durante 24 horas en Roma Fiumicino y Ciampino. El 15 de diciembre está previsto un paro de 24 horas del personal de Enav en el aeropuerto de Bolonia. Antes de viajar, consulte el estado de su vuelo con la aerolínea."
+    "it": "Dal 17 dicembre 2026 al 7 gennaio 2027 le regole nazionali non consentono scioperi nel trasporto pubblico locale. Questo riguarda autobus, tram, metropolitane, filobus e servizi lagunari. Per gli spostamenti urbani durante le feste il rischio di stop è quindi ridotto.",
+    "en": "From 17 December 2026 to 7 January 2027, national rules do not allow strikes in local public transport. This covers buses, trams, metros, trolleybuses and lagoon services. Getting around town over the holidays should therefore be more predictable.",
+    "de": "Vom 17. Dezember 2026 bis zum 7. Januar 2027 sind nach den nationalen Regeln keine Streiks im Nahverkehr erlaubt. Das betrifft Busse, Straßenbahnen, U-Bahnen, Oberleitungsbusse und die Lagunenverbindungen. Innerhalb der Städte ist über die Feiertage also weniger mit Ausfällen zu rechnen.",
+    "fr": "Du 17 décembre 2026 au 7 janvier 2027, les règles nationales interdisent les grèves dans les transports publics locaux. Cela concerne les bus, tramways, métros, trolleybus et services lagunaires. Les déplacements en ville pendant les fêtes devraient donc être plus prévisibles.",
+    "es": "Del 17 de diciembre de 2026 al 7 de enero de 2027, las normas nacionales no permiten huelgas en el transporte público local. Esto incluye autobuses, tranvías, metros, trolebuses y servicios lagunares. Los desplazamientos urbanos durante las fiestas serán, por tanto, más previsibles."
    },
-   "quelle": "https://www.sicurauto.it/news/traffico-e-viabilita/sciopero-trasporti-dicembre-2026-giorni-e-orari-a-rischio-caos/",
-   "quelle_name": "SicurAUTO.it"
+   "quelle": "https://www.missionline.it/sciopero-mezzi-pubblici-bus-metro-taxi-dicembre-2026/",
+   "quelle_name": "Missionline"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "",
+   "datum": "2026-12-15",
+   "bis": "2027-01-06",
    "titel": {
-    "it": "Venezia: nessun contributo di accesso fino a fine anno",
-    "en": "Venice: no access fee for the rest of the year",
-    "de": "Venedig: Bis Jahresende keine Eintrittsgebühr",
-    "fr": "Venise : pas de contribution d’accès jusqu’à la fin de l’année",
-    "es": "Venecia: sin tasa de acceso hasta final de año"
+    "it": "Mercatini di Natale di Bolzano e Merano aperti fino al 6 gennaio",
+    "en": "Bolzano and Merano Christmas markets open until 6 January",
+    "de": "Weihnachtsmärkte in Bozen und Meran bis 6. Januar geöffnet",
+    "fr": "Marchés de Noël de Bolzano et Merano jusqu’au 6 janvier",
+    "es": "Mercadillos navideños de Bolzano y Merano hasta el 6 de enero"
    },
    "text": {
-    "it": "La sperimentazione 2026 del contributo di accesso a Venezia è terminata il 26 luglio. Al momento si può visitare la città senza pagare né chiedere esenzioni. Il contributo tornerà dal 2027, con modalità ancora da comunicare.",
-    "en": "The 2026 trial of Venice’s day-visitor access fee ended on 26 July. For now, you can visit the city without paying or applying for an exemption. The fee returns in 2027, with details still to be announced.",
-    "de": "Die Testphase 2026 der Venedig-Eintrittsgebühr für Tagesgäste endete am 26. Juli. Derzeit kann man die Stadt ohne Zahlung oder Befreiungsantrag besuchen. Ab 2027 wird die Gebühr wieder erhoben, die Details werden noch bekannt gegeben.",
-    "fr": "La phase d’essai 2026 de la contribution d’accès à Venise s’est achevée le 26 juillet. Actuellement, on peut visiter la ville sans payer ni demander d’exemption. La contribution reviendra en 2027, les modalités seront communiquées ultérieurement.",
-    "es": "La prueba de 2026 de la tasa de acceso a Venecia terminó el 26 de julio. Por ahora se puede visitar la ciudad sin pagar ni solicitar exención. La tasa volverá en 2027, con detalles aún por comunicar."
+    "it": "I mercatini di Natale di Bolzano e Merano sono aperti dal 26 novembre fino al 6 gennaio 2027. Il 25 dicembre le casette restano chiuse. Orari ridotti sono previsti anche il 24 e il 31 dicembre.",
+    "en": "The Christmas markets in Bolzano and Merano have been open since 26 November and run until 6 January 2027. The stalls are closed on 25 December. Shorter hours also apply on 24 and 31 December.",
+    "de": "Die Weihnachtsmärkte in Bozen und Meran laufen seit dem 26. November und dauern bis zum 6. Januar 2027. Am 25. Dezember bleiben die Stände geschlossen. Am 24. und 31. Dezember gelten außerdem verkürzte Zeiten.",
+    "fr": "Les marchés de Noël de Bolzano et de Merano sont ouverts depuis le 26 novembre et durent jusqu’au 6 janvier 2027. Les stands sont fermés le 25 décembre. Des horaires réduits s’appliquent aussi les 24 et 31 décembre.",
+    "es": "Los mercadillos navideños de Bolzano y Merano están abiertos desde el 26 de noviembre hasta el 6 de enero de 2027. Los puestos cierran el 25 de diciembre. El 24 y el 31 de diciembre también habrá horario reducido."
    },
-   "quelle": "https://cda.veneziaunica.it/",
-   "quelle_name": "Venezia Unica – Contributo di Accesso"
+   "quelle": "https://ameve.eu/mercatini-di-natale-2026-date-mete-e-consigli-per-evitare-la-folla/",
+   "quelle_name": "AmeVe Blog"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "2026-12-27",
+   "datum": "2026-12-15",
+   "bis": "2026-12-26",
    "titel": {
-    "it": "Mercatini di Natale a Bologna, Arezzo, Bolzano e Aosta",
-    "en": "Christmas markets in Bologna, Arezzo, Bolzano and Aosta",
-    "de": "Weihnachtsmärkte in Bologna, Arezzo, Bozen und Aosta",
-    "fr": "Marchés de Noël à Bologne, Arezzo, Bolzano et Aoste",
-    "es": "Mercadillos navideños en Bolonia, Arezzo, Bolzano y Aosta"
+    "it": "Mercatino di Natale di Verona fino al 26 dicembre",
+    "en": "Verona Christmas market until 26 December",
+    "de": "Weihnachtsmarkt in Verona bis 26. Dezember",
+    "fr": "Marché de Noël de Vérone jusqu’au 26 décembre",
+    "es": "Mercadillo de Navidad de Verona hasta el 26 de diciembre"
    },
    "text": {
-    "it": "A Bologna l’Antica Fiera di Santa Lucia si tiene sotto il portico della Chiesa dei Servi fino al 27 dicembre; fino alla stessa data Arezzo ospita il Villaggio Tirolese in Piazza Grande. Il Christkindlmarkt di Bolzano e il Marché Vert Noël di Aosta proseguono fino al 6 gennaio 2027.",
-    "en": "In Bologna, the Antica Fiera di Santa Lucia runs under the portico of the Chiesa dei Servi until 27 December, and Arezzo hosts its Tyrolean Village in Piazza Grande until the same date. Bolzano’s Christkindlmarkt and Aosta’s Marché Vert Noël continue until 6 January 2027.",
-    "de": "In Bologna findet die Antica Fiera di Santa Lucia unter dem Portikus der Chiesa dei Servi bis 27. Dezember statt, in Arezzo gibt es bis zum selben Tag das Tiroler Dorf auf der Piazza Grande. Der Christkindlmarkt in Bozen und der Marché Vert Noël in Aosta laufen bis 6. Januar 2027.",
-    "fr": "À Bologne, l’Antica Fiera di Santa Lucia se tient sous le portique de l’église des Servi jusqu’au 27 décembre ; Arezzo accueille jusqu’à la même date son Village tyrolien sur la Piazza Grande. Le Christkindlmarkt de Bolzano et le Marché Vert Noël d’Aoste se poursuivent jusqu’au 6 janvier 2027.",
-    "es": "En Bolonia, la Antica Fiera di Santa Lucia se celebra bajo el pórtico de la Chiesa dei Servi hasta el 27 de diciembre, y Arezzo acoge hasta la misma fecha su Pueblo Tirolés en la Piazza Grande. El Christkindlmarkt de Bolzano y el Marché Vert Noël de Aosta continúan hasta el 6 de enero de 2027."
+    "it": "A Verona il mercatino di Natale, ispirato alla tradizione di Norimberga, resta aperto fino al 26 dicembre 2026. Le bancarelle si trovano nel centro storico, tra via Pallone, Piazza dei Signori e Piazza Bra. Un’idea per una passeggiata prima delle feste.",
+    "en": "Verona’s Christmas market, inspired by the Nuremberg tradition, stays open until 26 December 2026. The stalls are spread across the old town, including Via Pallone, Piazza dei Signori and Piazza Bra. It makes a nice outing before the holidays.",
+    "de": "Der Weihnachtsmarkt in Verona, angelehnt an die Nürnberger Tradition, ist noch bis zum 26. Dezember 2026 geöffnet. Die Stände verteilen sich über die Altstadt, unter anderem Via Pallone, Piazza dei Signori und Piazza Bra. Ein schöner Spaziergang vor den Feiertagen.",
+    "fr": "Le marché de Noël de Vérone, inspiré de la tradition de Nuremberg, reste ouvert jusqu’au 26 décembre 2026. Les stands se répartissent dans le centre historique, notamment via Pallone, Piazza dei Signori et Piazza Bra. Une belle balade avant les fêtes.",
+    "es": "El mercadillo de Navidad de Verona, inspirado en la tradición de Núremberg, sigue abierto hasta el 26 de diciembre de 2026. Los puestos se reparten por el casco antiguo, entre ellos Via Pallone, Piazza dei Signori y Piazza Bra. Un buen paseo antes de las fiestas."
    },
-   "quelle": "https://www.dailygreen.it/natale-i-mercatini-nelle-citta/",
-   "quelle_name": "Dailygreen"
+   "quelle": "https://www.italiaatavola.net/check-in/2026/11/22/mercatini-di-natale-in-italia-dai-borghi-alle-grandi-citta-tutte-le-date-2026/122515/",
+   "quelle_name": "Italia a Tavola"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "2026-12-14",
+   "datum": "2026-12-15",
+   "bis": "2027-03-08",
    "titel": {
-    "it": "Roma: Natale in città dall’Immacolata, tra presepi e mercatini",
-    "en": "Rome: Christmas events kick off on 8 December, with nativity scenes and markets",
-    "de": "Rom: Weihnachtsprogramm ab dem 8. Dezember mit Krippen und Märkten",
-    "fr": "Rome : le programme de Noël démarre le 8 décembre, crèches et marchés",
-    "es": "Roma: la Navidad empieza el 8 de diciembre, con belenes y mercadillos"
+    "it": "Monet & Friends Alive a Bari: mostra immersiva fino all’8 marzo",
+    "en": "Monet & Friends Alive in Bari: immersive show until 8 March",
+    "de": "Monet & Friends Alive in Bari: immersive Ausstellung bis 8. März",
+    "fr": "Monet & Friends Alive à Bari : exposition immersive jusqu’au 8 mars",
+    "es": "Monet & Friends Alive en Bari: exposición inmersiva hasta el 8 de marzo"
    },
    "text": {
-    "it": "Dall’8 dicembre, festa dell’Immacolata, Roma entra nel clima natalizio: accensione dell’albero in piazza San Pietro, mostra internazionale dei presepi, concerti e mercatini creativi. Tra questi c’è Ficus Xmas Edition nell’area del Circo Massimo. La selezione copre la settimana fino al 14 dicembre.",
-    "en": "From 8 December, the Feast of the Immaculate Conception, Rome gets into the Christmas spirit: the tree is lit in St Peter’s Square, and there is an international nativity scene exhibition, concerts and craft markets. One of them is Ficus Xmas Edition near the Circus Maximus. The listing covers the week up to 14 December.",
-    "de": "Ab dem 8. Dezember, dem Fest Mariä Empfängnis, kommt Rom in Weihnachtsstimmung: Der Baum auf dem Petersplatz wird beleuchtet, dazu gibt es eine internationale Krippenausstellung, Konzerte und Kreativmärkte. Einer davon ist Ficus Xmas Edition im Bereich des Circus Maximus. Die Auswahl gilt für die Woche bis 14. Dezember.",
-    "fr": "À partir du 8 décembre, fête de l’Immaculée Conception, Rome entre dans l’ambiance de Noël : illumination du sapin place Saint-Pierre, exposition internationale de crèches, concerts et marchés créatifs. Parmi eux, Ficus Xmas Edition près du Circo Massimo. La sélection couvre la semaine jusqu’au 14 décembre.",
-    "es": "Desde el 8 de diciembre, fiesta de la Inmaculada, Roma entra en ambiente navideño: encendido del árbol en la plaza de San Pedro, exposición internacional de belenes, conciertos y mercadillos creativos. Uno de ellos es Ficus Xmas Edition, junto al Circo Máximo. La selección abarca la semana hasta el 14 de diciembre."
+    "it": "Dall’8 dicembre 2026 all’8 marzo 2027 il Teatro Margherita di Bari ospita Monet & Friends Alive, un’esperienza dedicata all’Impressionismo. Proiezioni digitali e giochi di luce portano in scena opere di Monet, Renoir, Manet e altri artisti.",
+    "en": "From 8 December 2026 to 8 March 2027, Bari’s Teatro Margherita hosts Monet & Friends Alive, an immersive experience devoted to Impressionism. Digital projections and light effects bring works by Monet, Renoir, Manet and other artists to life.",
+    "de": "Vom 8. Dezember 2026 bis zum 8. März 2027 zeigt das Teatro Margherita in Bari Monet & Friends Alive, ein immersives Erlebnis rund um den Impressionismus. Digitale Projektionen und Lichteffekte lassen Werke von Monet, Renoir, Manet und anderen lebendig werden.",
+    "fr": "Du 8 décembre 2026 au 8 mars 2027, le Teatro Margherita de Bari accueille Monet & Friends Alive, une expérience immersive consacrée à l’impressionnisme. Projections numériques et jeux de lumière font revivre des œuvres de Monet, Renoir, Manet et d’autres artistes.",
+    "es": "Del 8 de diciembre de 2026 al 8 de marzo de 2027, el Teatro Margherita de Bari acoge Monet & Friends Alive, una experiencia inmersiva dedicada al Impresionismo. Proyecciones digitales y juegos de luz dan vida a obras de Monet, Renoir, Manet y otros artistas."
    },
-   "quelle": "https://www.viaggiando-italia.it/eventi-in-lazio-dal-7-al-14-dicembre-2026-tra-natale-mercatini-e-roma%D2%9F%D3%99/",
-   "quelle_name": "Viaggiando Italia"
+   "quelle": "https://www.voloscontato.it/sagre-ed-eventi/sagre-ed-eventi-del-weekend-11-12-13-dicembre-2026.php",
+   "quelle_name": "Volo Scontato"
   }
  ]
 }

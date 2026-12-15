@@ -1,105 +1,105 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-15",
  "items": [
   {
    "datum": "2026-12-21",
    "bis": "2026-12-22",
    "titel": {
-    "el": "48ωρη απεργία πλοίων στις 21 και 22 Δεκεμβρίου",
-    "en": "48-hour ferry strike on 21 and 22 December",
-    "de": "48-stündiger Fährstreik am 21. und 22. Dezember",
-    "fr": "Grève de 48 heures des ferries les 21 et 22 décembre",
-    "it": "Sciopero di 48 ore dei traghetti il 21 e 22 dicembre"
+    "de": "Fährstreik: Schiffe bleiben am 21. und 22. Dezember im Hafen",
+    "en": "Ferry strike: ships stay in port on 21 and 22 December",
+    "el": "Απεργία στα πλοία: Δεμένα τα πλοία 21 και 22 Δεκεμβρίου",
+    "fr": "Grève des ferries : navires à quai les 21 et 22 décembre",
+    "it": "Sciopero dei traghetti: navi ferme il 21 e 22 dicembre"
    },
    "text": {
-    "el": "Η ΠΝΟ προκήρυξε πανελλαδική απεργία σε όλες τις κατηγορίες πλοίων από τις 00:01 της Δευτέρας 21 Δεκεμβρίου έως τα μεσάνυχτα της Τρίτης 22 Δεκεμβρίου. Για τη γραμμή Πέραμα–Σαλαμίνα και Φανερωμένη θα υπάρξει ειδικός σχεδιασμός. Όσοι ταξιδεύουν προς τα νησιά ή επιστρέφουν πριν τα Χριστούγεννα καλό είναι να προγραμματίσουν έγκαιρα.",
-    "en": "The Panhellenic Seamen's Federation (PNO) has called a nationwide strike for all ship categories, from 00:01 on Monday 21 December to midnight on Tuesday 22 December. Special arrangements are planned for the Perama–Salamis and Faneromeni ferry lines. If you are travelling to or from the islands before Christmas, please plan ahead.",
-    "de": "Die Panhellenische Seeleute-Föderation (PNO) hat für alle Schiffskategorien einen landesweiten Streik angekündigt, und zwar von Montag, 21. Dezember, 00:01 Uhr bis Dienstag, 22. Dezember, 24:00 Uhr. Für die Fährlinien Perama–Salamis und Faneromeni ist eine Sonderregelung vorgesehen. Wer vor Weihnachten zu den Inseln oder zurück aufs Festland reist, sollte frühzeitig planen.",
-    "fr": "La fédération des marins grecs (PNO) a appelé à une grève nationale pour toutes les catégories de navires, du lundi 21 décembre à 00h01 au mardi 22 décembre à minuit. Un dispositif spécial est prévu pour les lignes Perama–Salamine et Faneromeni. Si vous voyagez vers les îles ou en revenez avant Noël, pensez à anticiper.",
-    "it": "La federazione dei marittimi greci (PNO) ha proclamato uno sciopero nazionale per tutte le categorie di navi, dalle 00:01 di lunedì 21 dicembre alla mezzanotte di martedì 22 dicembre. Per le linee Perama–Salamina e Faneromeni è previsto un piano speciale. Chi viaggia da o verso le isole prima di Natale dovrebbe organizzarsi per tempo."
+    "de": "Die Seeleutegewerkschaft PNO ruft für Montag, 21., und Dienstag, 22. Dezember, zu einem 48-stündigen landesweiten Streik auf. Betroffen sind alle Schiffskategorien, also auch die Inselverbindungen. Wer Tickets für diese Tage hat, sollte sich bei Reederei oder Reisebüro melden und ggf. auf den 20. oder 23. Dezember ausweichen.",
+    "en": "The seafarers' union PNO has called a 48-hour nationwide strike for Monday 21 and Tuesday 22 December. All ship categories are affected, including island ferry links. If you hold tickets for those days, contact your ferry company or agency and consider travelling on 20 or 23 December instead.",
+    "el": "Η ΠΝΟ προκήρυξε 48ωρη πανελλαδική απεργία τη Δευτέρα 21 και την Τρίτη 22 Δεκεμβρίου. Επηρεάζονται όλες οι κατηγορίες πλοίων, άρα και τα νησιωτικά δρομολόγια. Αν έχετε εισιτήριο για τις ημέρες αυτές, επικοινωνήστε με την εταιρεία ή το πρακτορείο και εξετάστε ταξίδι στις 20 ή 23 Δεκεμβρίου.",
+    "fr": "Le syndicat des marins PNO a appelé à une grève nationale de 48 heures le lundi 21 et le mardi 22 décembre. Toutes les catégories de navires sont concernées, y compris les liaisons vers les îles. Si vous avez un billet pour ces jours-là, contactez la compagnie ou l'agence et envisagez de voyager le 20 ou le 23 décembre.",
+    "it": "Il sindacato dei marittimi PNO ha indetto uno sciopero nazionale di 48 ore per lunedì 21 e martedì 22 dicembre. Sono coinvolte tutte le categorie di navi, compresi i collegamenti con le isole. Se avete un biglietto per quei giorni, contattate la compagnia o l'agenzia e valutate di partire il 20 o il 23 dicembre."
    },
-   "quelle": "https://www.dnews.gr/eidhseis/ellada/626522/apergia-pno-demena-ta-ploia-sta-limania-stis-21-kai-22-dekemvriou",
-   "quelle_name": "Dnews"
+   "quelle": "https://www.huffingtonpost.gr/kinonia/apergia-pno-21-22-dekemvriou-2026-ploia/",
+   "quelle_name": "HuffPost Greece"
   },
   {
-   "datum": "2026-12-08",
+   "datum": "2026-12-15",
    "bis": "2027-01-10",
    "titel": {
-    "el": "Χριστούγεννα στην Αθήνα: 130 εκδηλώσεις και Athens Santa Run",
-    "en": "Christmas in Athens: 130 events and the Athens Santa Run",
-    "de": "Weihnachten in Athen: 130 Veranstaltungen und der Athens Santa Run",
-    "fr": "Noël à Athènes : 130 événements et l'Athens Santa Run",
-    "it": "Natale ad Atene: 130 eventi e l'Athens Santa Run"
+    "de": "Athen feiert Weihnachten mit 130 Veranstaltungen",
+    "en": "Athens celebrates Christmas with 130 events",
+    "el": "Χριστούγεννα στην Αθήνα με 130 εκδηλώσεις",
+    "fr": "Noël à Athènes : 130 événements au programme",
+    "it": "Natale ad Atene con 130 eventi"
    },
    "text": {
-    "el": "Το εορταστικό πρόγραμμα του Δήμου Αθηναίων περιλαμβάνει 130 εκδηλώσεις σε περισσότερα από 45 σημεία και διαρκεί έως τις 10 Ιανουαρίου. Στις 19 και 20 Δεκεμβρίου γιορτάζεται το χειμερινό ηλιοστάσιο με μουσική και δράσεις στην πόλη. Την Κυριακή 20 Δεκεμβρίου στις 10:00 διοργανώνεται ο αγώνας Athens Santa Run.",
-    "en": "The City of Athens festive programme offers 130 events at more than 45 locations and runs until 10 January. On 19 and 20 December the city marks the winter solstice with music and cultural activities. The Athens Santa Run takes place on Sunday 20 December at 10:00.",
-    "de": "Das Festprogramm der Stadt Athen bietet 130 Veranstaltungen an mehr als 45 Orten und läuft bis zum 10. Januar. Am 19. und 20. Dezember feiert die Stadt die Wintersonnenwende mit Musik und Kulturaktionen. Am Sonntag, 20. Dezember, findet um 10:00 Uhr der Athens Santa Run statt.",
-    "fr": "Le programme de fêtes de la Ville d'Athènes propose 130 événements en plus de 45 lieux, jusqu'au 10 janvier. Les 19 et 20 décembre, la ville célèbre le solstice d'hiver avec de la musique et des animations. L'Athens Santa Run a lieu le dimanche 20 décembre à 10h00.",
-    "it": "Il programma natalizio del Comune di Atene offre 130 eventi in oltre 45 luoghi ed è in corso fino al 10 gennaio. Il 19 e 20 dicembre la città celebra il solstizio d'inverno con musica e iniziative culturali. L'Athens Santa Run si svolge domenica 20 dicembre alle 10:00."
+    "de": "Unter dem Motto „Χορός των Αστεριών“ (Tanz der Sterne) bietet die Stadt Athen bis zum 10. Januar 2027 rund 130 Veranstaltungen an über 45 Orten. Dazu gehören Konzerte, Theater und Straßenfeste. Vom 23. bis 26. Dezember gibt es Konzerte auf dem Syntagma-Platz, am 26. Dezember folgt die „Nacht der Wünsche“ auf dem Kotzia-Platz.",
+    "en": "Under the title «Dance of the Stars», the City of Athens offers about 130 events at more than 45 locations until 10 January 2027. Expect concerts, theatre and street parties. Concerts take place on Syntagma Square from 23 to 26 December, followed by the Night of Wishes on Kotzia Square on 26 December.",
+    "el": "Με τίτλο «Χορός των Αστεριών», ο Δήμος Αθηναίων προσφέρει έως τις 10 Ιανουαρίου 2027 περίπου 130 εκδηλώσεις σε πάνω από 45 σημεία. Περιλαμβάνονται συναυλίες, θέατρο και street events. Από 23 έως 26 Δεκεμβρίου θα γίνονται συναυλίες στο Σύνταγμα, ενώ στις 26 Δεκεμβρίου ακολουθεί η Νύχτα των Ευχών στην πλατεία Κοτζιά.",
+    "fr": "Sous le titre «Danse des étoiles», la Ville d'Athènes propose jusqu'au 10 janvier 2027 environ 130 événements dans plus de 45 lieux. Au programme : concerts, théâtre et fêtes de rue. Des concerts ont lieu place Syntagma du 23 au 26 décembre, suivis de la Nuit des vœux place Kotzia le 26 décembre.",
+    "it": "Con il titolo «Danza delle stelle», il Comune di Atene propone fino al 10 gennaio 2027 circa 130 eventi in oltre 45 luoghi. In programma concerti, teatro e feste di strada. Dal 23 al 26 dicembre ci sono concerti in piazza Syntagma, il 26 dicembre segue la Notte dei desideri in piazza Kotzia."
    },
-   "quelle": "https://www.topontiki.gr/2026/11/30/christougenna-stin-athina-130-ekdilosis-se-perissotera-apo-45-simia-to-programma-tou-dimou-athineon/",
-   "quelle_name": "Το Ποντίκι"
+   "quelle": "https://www.vradini.gr/people-style/xristoygenna-2026-stin-athina-dorean-synaylies-parti-kai-lamperi-protoxronia-sto-syntagma/1812364/",
+   "quelle_name": "Βραδυνή"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "2027-01-07",
-   "titel": {
-    "el": "Christmas World στο Κέντρο Πολιτισμού Ίδρυμα Σταύρος Νιάρχος",
-    "en": "Christmas World at the Stavros Niarchos Foundation Cultural Center",
-    "de": "Christmas World im Kulturzentrum der Stavros-Niarchos-Stiftung",
-    "fr": "Christmas World au Centre culturel de la Fondation Stavros Niarchos",
-    "it": "Christmas World al Centro Culturale della Fondazione Stavros Niarchos"
-   },
-   "text": {
-    "el": "Έως τις 7 Ιανουαρίου το πάρκο του ΚΠΙΣΝ γεμίζει με φωτεινές εγκαταστάσεις, συναυλίες και δραστηριότητες για όλες τις ηλικίες. Κεντρικό σημείο είναι το υπαίθριο παγοδρόμιο δίπλα στο Κανάλι, που λειτουργεί καθημερινά. Το Φεστιβάλ Φωτεινών Εγκαταστάσεων επιστρέφει με το έργο Dreamscape.",
-    "en": "Until 7 January the SNFCC park is filled with light installations, concerts and activities for all ages. A highlight is the open-air ice rink along the Canal, open daily. The Light Installations Festival returns with the work Dreamscape.",
-    "de": "Bis zum 7. Januar verwandelt sich der Park des SNFCC mit Lichtinstallationen, Konzerten und Angeboten für alle Altersgruppen. Ein Highlight ist die Freiluft-Eisbahn am Kanal, die täglich geöffnet ist. Das Lichtinstallationen-Festival kehrt mit dem Werk Dreamscape zurück.",
-    "fr": "Jusqu'au 7 janvier, le parc du SNFCC se remplit d'installations lumineuses, de concerts et d'activités pour tous les âges. La patinoire en plein air le long du Canal, ouverte tous les jours, en est un temps fort. Le festival des installations lumineuses revient avec l'œuvre Dreamscape.",
-    "it": "Fino al 7 gennaio il parco dello SNFCC si riempie di installazioni luminose, concerti e attività per tutte le età. Un punto forte è la pista di pattinaggio all'aperto lungo il Canale, aperta ogni giorno. Il Festival delle installazioni luminose torna con l'opera Dreamscape."
-   },
-   "quelle": "https://www.travelling-greece.com/athens-welcomes-christmas-with-ice-skating-light-installations-and-festive-events-at-snfcc/",
-   "quelle_name": "Travelling Greece"
-  },
-  {
-   "datum": "2026-12-11",
+   "datum": "2026-12-15",
    "bis": "2026-12-20",
    "titel": {
-    "el": "The Meet Market Christmas Edition στην Ερμού και Πειραιώς",
-    "en": "The Meet Market Christmas Edition at Ermou and Peiraios",
-    "de": "The Meet Market Christmas Edition an der Ermou/Peiraios",
-    "fr": "The Meet Market Christmas Edition à Ermou et Peiraios",
-    "it": "The Meet Market Christmas Edition a Ermou e Peiraios"
+    "de": "The Meet Market: Weihnachtsmarkt im ehemaligen OSY-Depot",
+    "en": "The Meet Market: Christmas edition at the former OSY depot",
+    "el": "The Meet Market: χριστουγεννιάτικη αγορά στο πρώην αμαξοστάσιο ΟΣΥ",
+    "fr": "The Meet Market : édition de Noël dans l'ancien dépôt OSY",
+    "it": "The Meet Market: edizione natalizia nell'ex deposito OSY"
    },
    "text": {
-    "el": "Από 11 έως 20 Δεκεμβρίου η χριστουγεννιάτικη αγορά The Meet Market φιλοξενείται στην παλιά αμαξοστοιχία-αμαξοστάσιο ΟΣΥ, στη γωνία Ερμού και Πειραιώς. Παράλληλα, το δωρεάν Χριστουγεννιάτικο Χωριό στο Πεδίον του Άρεως λειτουργεί έως τις 7 Ιανουαρίου.",
-    "en": "From 11 to 20 December the Christmas market The Meet Market is held at the old OSY bus depot at the corner of Ermou and Peiraios streets. The free Christmas village in Pedion tou Areos park also continues until 7 January.",
-    "de": "Vom 11. bis 20. Dezember findet der Weihnachtsmarkt The Meet Market im alten OSY-Busdepot an der Ecke Ermou/Peiraios statt. Außerdem ist das kostenlose Weihnachtsdorf im Pedion-tou-Areos-Park noch bis zum 7. Januar geöffnet.",
-    "fr": "Du 11 au 20 décembre, le marché de Noël The Meet Market s'installe dans l'ancien dépôt de bus OSY, à l'angle des rues Ermou et Peiraios. Le village de Noël gratuit du parc Pedion tou Areos reste ouvert jusqu'au 7 janvier.",
-    "it": "Dall'11 al 20 dicembre il mercatino natalizio The Meet Market si tiene nell'ex deposito bus OSY, all'angolo tra le vie Ermou e Peiraios. Il villaggio di Natale gratuito nel parco Pedion tou Areos resta aperto fino al 7 gennaio."
+    "de": "Der Weihnachtsmarkt The Meet Market findet noch bis zum 20. Dezember im alten OSY-Busdepot an der Ecke Ermou- und Peiraios-Straße statt. Die zweite Ausgabe läuft vom 14. bis 20. Dezember. Eine gute Gelegenheit für Geschenke und einen Bummel im Zentrum.",
+    "en": "The Meet Market Christmas edition runs until 20 December at the old OSY bus depot on the corner of Ermou and Peiraios streets. The second edition takes place from 14 to 20 December. A good chance to pick up gifts while exploring central Athens.",
+    "el": "Η χριστουγεννιάτικη έκδοση του The Meet Market διαρκεί έως τις 20 Δεκεμβρίου στο παλιό αμαξοστάσιο του ΟΣΥ, στη γωνία Ερμού και Πειραιώς. Η δεύτερη έκδοση πραγματοποιείται από 14 έως 20 Δεκεμβρίου. Μια καλή ευκαιρία για δώρα και βόλτα στο κέντρο.",
+    "fr": "L'édition de Noël de The Meet Market se tient jusqu'au 20 décembre dans l'ancien dépôt de bus OSY, à l'angle des rues Ermou et Peiraios. La seconde édition a lieu du 14 au 20 décembre. Une bonne occasion de dénicher des cadeaux en flânant dans le centre.",
+    "it": "L'edizione natalizia di The Meet Market si tiene fino al 20 dicembre nell'ex deposito degli autobus OSY, all'angolo tra via Ermou e via Peiraios. La seconda edizione si svolge dal 14 al 20 dicembre. Una buona occasione per fare regali e passeggiare in centro."
    },
    "quelle": "https://greekcitytimes.com/2026/12/04/athens-christmas-markets-2026/",
    "quelle_name": "Greek City Times"
   },
   {
-   "datum": "2026-12-08",
-   "bis": "2027-01-06",
+   "datum": "2026-12-20",
+   "bis": "2026-12-20",
    "titel": {
-    "el": "DEI Christmas Factory 2026 στην Τεχνόπολη, Γκάζι",
-    "en": "DEI Christmas Factory 2026 at Technopolis, Gazi",
-    "de": "DEI Christmas Factory 2026 in der Technopolis, Gazi",
-    "fr": "DEI Christmas Factory 2026 à Technopolis, Gazi",
-    "it": "DEI Christmas Factory 2026 a Technopolis, Gazi"
+    "de": "Athens Santa Run am 20. Dezember",
+    "en": "Athens Santa Run on 20 December",
+    "el": "Athens Santa Run στις 20 Δεκεμβρίου",
+    "fr": "Athens Santa Run le 20 décembre",
+    "it": "Athens Santa Run il 20 dicembre"
    },
    "text": {
-    "el": "Έως τις 6 Ιανουαρίου η Τεχνόπολη Δήμου Αθηναίων στο Γκάζι φιλοξενεί το Christmas Factory με θέμα Christmas Without Borders. Τα παιδιά συλλέγουν σφραγίδες σε 10 χώρες μέσα από εργαστήρια και παραστάσεις δρόμου. Η είσοδος είναι με εισιτήριο.",
-    "en": "Until 6 January, Technopolis City of Athens in Gazi hosts the Christmas Factory under the theme Christmas Without Borders. Children collect stamps across 10 countries through workshops and street entertainment. Entry is ticketed.",
-    "de": "Bis zum 6. Januar findet in der Technopolis im Stadtteil Gazi die Christmas Factory unter dem Motto Christmas Without Borders statt. Kinder sammeln mit Workshops und Straßenunterhaltung Stempel in 10 Ländern. Der Eintritt ist kostenpflichtig.",
-    "fr": "Jusqu'au 6 janvier, Technopolis, dans le quartier de Gazi, accueille la Christmas Factory sur le thème Christmas Without Borders. Les enfants collectent des tampons dans 10 pays grâce à des ateliers et des animations de rue. L'entrée est payante.",
-    "it": "Fino al 6 gennaio Technopolis, nel quartiere Gazi, ospita la Christmas Factory sul tema Christmas Without Borders. I bambini raccolgono timbri in 10 paesi tra laboratori e spettacoli di strada. L'ingresso è a pagamento."
+    "de": "Am Sonntag, 20. Dezember, startet um 10:00 Uhr am Rathaus von Athen der Athens Santa Run. Der festliche Lauf gehört zum Weihnachtsprogramm der Stadt und ist ein schöner Anlass, das geschmückte Zentrum zu erleben.",
+    "en": "On Sunday 20 December at 10:00, the Athens Santa Run starts at Athens City Hall. The festive run is part of the city's Christmas programme and a fun way to see the decorated centre.",
+    "el": "Την Κυριακή 20 Δεκεμβρίου στις 10:00 ξεκινά από το Δημαρχιακό Μέγαρο το Athens Santa Run. Η γιορτινή διαδρομή ανήκει στο χριστουγεννιάτικο πρόγραμμα της πόλης και είναι ωραίος τρόπος να γνωρίσετε το στολισμένο κέντρο.",
+    "fr": "Le dimanche 20 décembre à 10 h 00, l'Athens Santa Run part de l'hôtel de ville d'Athènes. Cette course festive fait partie du programme de Noël de la ville et permet de découvrir le centre décoré.",
+    "it": "Domenica 20 dicembre alle 10:00 parte dal municipio di Atene l'Athens Santa Run. La corsa festiva fa parte del programma natalizio della città ed è un bel modo per vivere il centro addobbato."
    },
-   "quelle": "https://www.thisisathens.org/events/dei-christmas-factory-2026-christmas-without-borders",
-   "quelle_name": "This is Athens"
+   "quelle": "https://www.dimocracy.gr/christougenna-stous-dimous/dimos-athinaion/",
+   "quelle_name": "Dimocracy"
+  },
+  {
+   "datum": "2026-12-25",
+   "bis": "2026-12-26",
+   "titel": {
+    "de": "Akropolis und Akropolis-Museum an den Weihnachtstagen geschlossen",
+    "en": "Acropolis and Acropolis Museum closed on Christmas days",
+    "el": "Κλειστά η Ακρόπολη και το Μουσείο Ακρόπολης τα Χριστούγεννα",
+    "fr": "Acropole et musée de l'Acropole fermés à Noël",
+    "it": "Acropoli e Museo dell'Acropoli chiusi a Natale"
+   },
+   "text": {
+    "de": "Am 25. und 26. Dezember bleiben die Akropolis und das Akropolis-Museum geschlossen. Am Heiligabend, dem 24. Dezember, öffnet das Museum von 9 bis 15 Uhr. Wer beides sehen möchte, plant am besten einen frühen Besuch auf der Akropolis ein.",
+    "en": "The Acropolis and the Acropolis Museum are closed on 25 and 26 December. On Christmas Eve, 24 December, the museum is open from 9 am to 3 pm. If you want to see both, an early Acropolis slot is a good idea.",
+    "el": "Η Ακρόπολη και το Μουσείο Ακρόπολης θα παραμείνουν κλειστά στις 25 και 26 Δεκεμβρίου. Την παραμονή, 24 Δεκεμβρίου, το μουσείο λειτουργεί 9:00–15:00. Αν θέλετε να δείτε και τα δύο, προγραμματίστε πρωινή επίσκεψη στην Ακρόπολη.",
+    "fr": "L'Acropole et le musée de l'Acropole sont fermés les 25 et 26 décembre. Le 24 décembre, le musée est ouvert de 9 h à 15 h. Pour voir les deux, mieux vaut réserver un créneau tôt le matin à l'Acropole.",
+    "it": "L'Acropoli e il Museo dell'Acropoli sono chiusi il 25 e 26 dicembre. Il 24 dicembre il museo è aperto dalle 9 alle 15. Per vedere entrambi conviene prenotare un ingresso mattutino all'Acropoli."
+   },
+   "quelle": "https://www.athenaos.gr/travel-guide/christmas-in-athens-2026-what-to-do-on-24-25-and-26-december",
+   "quelle_name": "Athenaos"
   }
  ]
 }

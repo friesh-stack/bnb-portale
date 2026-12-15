@@ -1,61 +1,61 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-15",
  "items": [
   {
-   "datum": "2026-12-08",
+   "datum": "2026-12-15",
    "bis": "",
    "titel": {
-    "de": "Fähre nach Wangerooge: Fahrzeiten richten sich nach der Tide",
-    "en": "Ferry to Wangerooge: Sailing times depend on the tide"
+    "de": "Fähre nach Wangerooge: Fahrplan richtet sich nach den Gezeiten",
+    "en": "Ferry to Wangerooge: timetable follows the tides"
    },
    "text": {
-    "de": "Die Schiffe zwischen Harlesiel und Wangerooge fahren nach einem täglich wechselnden Fahrplan, der sich an den Gezeiten orientiert. Bitte prüfen Sie vor Ihrer An- oder Abreise die aktuellen Abfahrtszeiten im Wangerooge-Fahrplan 2026 der Schifffahrt und Inselbahn.",
-    "en": "The ships between Harlesiel and Wangerooge run on a timetable that changes daily and follows the tides. Before you arrive or depart, please check the current sailing times in the 2026 Wangerooge timetable from Schifffahrt und Inselbahn."
+    "de": "Die Schiffe zwischen Harlesiel und Wangerooge fahren nach einem täglich wechselnden Fahrplan. Wind und Wetter können zu Änderungen führen. Den aktuellen Fahrplan finden Sie in der Online-Buchung der Schifffahrt und Inselbahn Wangerooge. Bitte prüfen Sie die Abfahrtszeiten vor der Anreise.",
+    "en": "Ships between Harlesiel and Wangerooge run on a timetable that changes every day. Wind and weather can lead to changes. You can find the current schedule in the online booking of the island ferry and railway operator. Please check the departure times before you travel."
    },
    "quelle": "https://www.siw-wangerooge.de/siw-de/Linienverkehr",
-   "quelle_name": "Schifffahrt und Inselbahn Wangerooge"
-  },
-  {
-   "datum": "2026-12-08",
-   "bis": "2026-12-22",
-   "titel": {
-    "de": "Winterwetter: kühl, Frost möglich",
-    "en": "Winter weather: cool, with a chance of frost"
-   },
-   "text": {
-    "de": "Für die kommenden zwei Wochen erwartet die Wettervorhersage auf Wangerooge Temperaturen zwischen etwa minus 2 und 8 Grad, dazu im Schnitt nur gut 2 Sonnenstunden pro Tag. Warme Kleidung und winddichte Jacken sind für Spaziergänge am Strand empfehlenswert.",
-    "en": "The forecast for Wangerooge over the next two weeks shows temperatures between about minus 2 and 8 degrees, with only a little over 2 hours of sunshine a day on average. Warm clothing and a windproof jacket are a good idea for walks on the beach."
-   },
-   "quelle": "https://wetter.de/deutschland/wetter-wangerooge-18220467/wetterbericht-aktuell.html",
-   "quelle_name": "wetter.de"
+   "quelle_name": "Schiffahrt und Inselbahn Wangerooge (SIW)"
   },
   {
    "datum": "2026-12-29",
-   "bis": "2026-12-29",
+   "bis": "2026-12-30",
    "titel": {
-    "de": "Führung „Wangerooge bei Nacht“ (ab 12 Jahren)",
-    "en": "Guided tour „Wangerooge by Night“ (ages 12 and up)"
+    "de": "Abendspaziergang: Wangerooge bei Nacht",
+    "en": "Evening walk: Wangerooge by night"
    },
    "text": {
-    "de": "Am 29. Dezember lädt der Nationalpark Wattenmeer von 17:00 bis 18:30 Uhr zu einer Abendführung über die Insel ein. Sie ist für Teilnehmende ab 12 Jahren gedacht, Karten gibt es über wangerooge.de.",
-    "en": "On 29 December, the Wadden Sea National Park offers an evening guided tour of the island from 5:00 to 6:30 pm. It is suitable for ages 12 and up, and tickets are available via wangerooge.de."
+    "de": "Bei dieser geführten Tour ab 12 Jahren geht es entlang der Strandpromenade zu Leuchttürmen, Sternen und Meer. Termine sind der 29. und 30. Dezember, jeweils von 17:00 bis 18:30 Uhr. Eine Anmeldung ist erforderlich, gebucht wird über die Kurverwaltung Wangerooge.",
+    "en": "This guided walk for ages 12 and up leads along the beach promenade to lighthouses, stars and the sea. It takes place on 29 and 30 December, each day from 5:00 to 6:30 pm. Registration is required and bookings are made through the Wangerooge spa administration."
    },
-   "quelle": "https://www.nationalpark-wattenmeer.de/event/wangerooge-bei-nacht-ab-12-jahren-77/",
-   "quelle_name": "Nationalpark Wattenmeer"
+   "quelle": "https://www.mein-ostfriesland.de/veranstaltungen-2/veranstaltung/30122026-1700--100796160--wangerooge-bei-nacht-ab-12-jahren",
+   "quelle_name": "Mein Ostfriesland"
   },
   {
    "datum": "2026-12-31",
    "bis": "2026-12-31",
    "titel": {
     "de": "Jahres-Abbaden der DLRG am Silvestertag",
-    "en": "DLRG New Year's Eve dip in the North Sea"
+    "en": "DLRG New Year’s Eve dip in the North Sea"
    },
    "text": {
-    "de": "Am 31. Dezember verabschieden mutige Schwimmerinnen und Schwimmer das alte Jahr mit dem traditionellen Abbaden der DLRG in der Nordsee. Zuschauen ist ein schöner Programmpunkt zum Jahresende. Uhrzeit und Treffpunkt finden Sie auf wangerooge.de.",
-    "en": "On 31 December, brave swimmers say goodbye to the old year with the traditional DLRG dip in the North Sea. Watching is a nice way to spend the end of the year. Time and meeting point are listed on wangerooge.de."
+    "de": "Zum Jahresabschluss verabschiedet die DLRG auf Wangerooge das Jahr mit dem traditionellen Abbaden. Mutige Schwimmer wagen sich dabei in die kühle Nordsee. Zuschauer sind sicher willkommen, warme Kleidung ist empfehlenswert.",
+    "en": "To close the year, the DLRG on Wangerooge holds its traditional dip in the sea. Brave swimmers head into the chilly North Sea. Spectators will surely be welcome, and warm clothing is a good idea."
    },
    "quelle": "https://ostfriesische-inseln.de/Veranstaltungshighlights",
    "quelle_name": "Ostfriesische Inseln"
+  },
+  {
+   "datum": "2026-12-15",
+   "bis": "",
+   "titel": {
+    "de": "Führungen und Wattwanderungen im Nationalpark-Haus",
+    "en": "Guided tours and mudflat hikes at the National Park House"
+   },
+   "text": {
+    "de": "Das Nationalpark-Haus Wangerooge bietet öffentliche Veranstaltungen von Haus- und Inselführungen bis zu Wattwanderungen an. Die aktuellen Termine stehen im Veranstaltungskalender. Gebucht werden kann per Telefon, per E-Mail oder online bei der Kurverwaltung.",
+    "en": "The Wangerooge National Park House offers public events ranging from house and island tours to mudflat hikes. Current dates are listed in the event calendar. You can book by phone, by email or online through the spa administration."
+   },
+   "quelle": "https://www.nationalpark-wattenmeer.de/besuchen/infozentren/nationalpark-haus-wangerooge/veranstaltungen-nhwo/",
+   "quelle_name": "Nationalpark Wattenmeer"
   }
  ]
 }
