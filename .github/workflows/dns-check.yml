@@ -20,4 +20,5 @@ jobs:
             tld=${d##*.}; echo "TLD-NS: $(dig +short NS $tld. | head -1)"
             echo "Delegation: $(dig +norec +short NS $d @$(dig +short NS $tld. | head -1) | tr '\n' ' ')"
             echo "HTTP:  $(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 15 http://$d/ || echo fehler)"
+            echo "HTTPS: $(curl -s -o /tmp/p.html -w '%{http_code}' --max-time 15 https://$d/ || echo fehler) · Titel: $(grep -o '<title>[^<]*' /tmp/p.html | head -1 | cut -c8-) · Größe: $(wc -c < /tmp/p.html 2>/dev/null) · se-b2r im Code: $(grep -c 'se-b2r.com' /tmp/p.html 2>/dev/null) · ch-b2r im Code: $(grep -c 'ch-b2r.ch' /tmp/p.html 2>/dev/null)"
           done
