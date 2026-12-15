@@ -2439,9 +2439,6 @@
     {
       "slug": "sverige",
       "domain": "se-bnb.com",
-      "zusatz_domains": [
-        "sebnb.se"
-      ],
       "repo": "sebnb",
       "modus": "neu",
       "allinkl": "dns",
