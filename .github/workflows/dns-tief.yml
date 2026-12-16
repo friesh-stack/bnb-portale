@@ -1,0 +1,41 @@
+name: DNS tief prüfen (nur lesen)
+on:
+  workflow_dispatch:
+    inputs:
+      domains:
+        description: "Domains, durch Leerzeichen getrennt"
+        required: true
+permissions: {}
+jobs:
+  dns:
+    runs-on: ubuntu-latest
+    env:
+      DOMAINS: ${{ inputs.domains }}
+    steps:
+      - name: Server einzeln abfragen
+        run: |
+          for d in $DOMAINS; do
+            echo "=== $d"
+            for s in ns5.kasserver.com ns6.kasserver.com 8.8.8.8 1.1.1.1 9.9.9.9; do
+              echo "$s A=$(dig +short A $d @$s | sort | tr '\n' ' ') AAAA=$(dig +short AAAA $d @$s | wc -l) www=$(dig +short CNAME www.$d @$s) CAA=$(dig +short CAA $d @$s | tr '\n' ' ') status=$(dig A $d @$s | grep -o 'status: [A-Z]*') ttl=$(dig +noall +answer A $d @$s | awk '{print $2}' | head -1)"
+            done
+            echo "SOA $(dig +short SOA $d @ns5.kasserver.com) | DS $(dig +short DS $d @1.1.1.1 | tr '\n' ' ')"
+            echo "Zertifikat: $(echo | timeout 10 openssl s_client -connect $d:443 -servername $d 2>/dev/null | openssl x509 -noout -subject -dates 2>/dev/null | tr '\n' ' ')"
+            echo "Server: $(curl -sI --max-time 10 http://$d/ | grep -iE '^(server|x-github|HTTP)' | tr -d '\r' | tr '\n' ' ')"
+          done
+      - name: Pruefprogramm von GitHub
+        run: |
+          sudo gem install github-pages-health-check --no-document >/dev/null 2>&1 || (sudo apt-get update -qq; sudo apt-get install -y -qq ruby-dev build-essential libcurl4 >/dev/null; sudo gem install github-pages-health-check --no-document | tail -2)
+          cat > /tmp/p.rb <<'R'
+          require "github-pages-health-check"
+          ENV["DOMAINS"].split.each do |d|
+            begin
+              c = GitHubPages::HealthCheck::Site.new(d)
+              h = c.to_hash
+              puts "== #{d} valid=#{h[:valid?]} reason=#{h[:reason].inspect} served=#{h[:served_by_pages?]} a=#{h[:a_record?]} apex=#{h[:apex_domain?]} pages_ip=#{h[:pointed_to_github_pages_ip?]} caa_fehler=#{h[:caa_error].inspect} https_moeglich=#{h[:https_eligible?]} https=#{h[:responds_to_https?]} https_fehler=#{h[:https_error].inspect}"
+            rescue => e
+              puts "== #{d} Fehler #{e.class} #{e.message}"
+            end
+          end
+          R
+          ruby /tmp/p.rb
