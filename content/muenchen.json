@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "items": [
   {
-   "datum": "2026-12-15",
+   "datum": "2026-12-16",
    "bis": "2026-12-24",
    "titel": {
     "de": "Christkindlmarkt am Marienplatz noch bis Heiligabend",
     "en": "Christkindlmarkt at Marienplatz open until Christmas Eve"
    },
    "text": {
-    "de": "Der Münchner Christkindlmarkt rund um den Marienplatz hat täglich geöffnet, Montag bis Samstag von 10 bis 21 Uhr und sonntags von 10 bis 20 Uhr. Am 24. Dezember schließen die Stände schon um 14 Uhr.",
-    "en": "Munich's Christkindlmarkt around Marienplatz is open daily, Monday to Saturday from 10 am to 9 pm and Sundays from 10 am to 8 pm. On 24 December the stalls close at 2 pm."
+    "de": "Der Münchner Christkindlmarkt rund um den Marienplatz läuft noch bis Donnerstag, 24. Dezember 2026. Montag bis Samstag ist bis 21 Uhr geöffnet, sonntags bis 20 Uhr. Am 24. Dezember gelten die Zeiten von 10 bis 14 Uhr.",
+    "en": "Munich's Christkindlmarkt around Marienplatz runs until Thursday, December 24, 2026. It is open until 9 pm Monday to Saturday and until 8 pm on Sundays. On December 24 it is open from 10 am to 2 pm."
    },
-   "quelle": "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
-   "quelle_name": "muenchen.de"
+   "quelle": "https://www.christkindlmarkt-muenchen.de/en/informationen/munchner-christkindlmarkt-2026-opening-hours-and-how-get-there",
+   "quelle_name": "Münchner Christkindlmarkt"
   },
   {
-   "datum": "2026-12-15",
+   "datum": "2026-12-16",
    "bis": "2026-12-23",
    "titel": {
     "de": "Tollwood-Winterfestival auf der Theresienwiese",
     "en": "Tollwood Winter Festival at Theresienwiese"
    },
    "text": {
-    "de": "Das Tollwood-Winterfestival läuft noch bis zum 23. Dezember auf der Theresienwiese. Am Freitag, 18. Dezember, ist es von 14 bis 23:30 Uhr geöffnet. Es bietet Markt, Kultur und Gastronomie.",
-    "en": "The Tollwood Winter Festival continues on Theresienwiese until 23 December. On Friday, 18 December, it is open from 2 pm to 11:30 pm. It offers a market, cultural events and food."
+    "de": "Das Tollwood-Winterfestival 2026 findet noch bis zum 23. Dezember auf der Theresienwiese statt. Am Freitag, 18. Dezember, ist von 14 bis 23:30 Uhr geöffnet.",
+    "en": "The Tollwood Winter Festival 2026 continues at Theresienwiese until December 23. On Friday, December 18, it is open from 2 pm to 11:30 pm."
    },
-   "quelle": "https://www.muenchen.de/veranstaltungen/event/wochenende",
+   "quelle": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche",
    "quelle_name": "muenchen.de"
   },
   {
-   "datum": "2026-12-15",
-   "bis": "2026-12-27",
-   "titel": {
-    "de": "Weihnachts- und Wintermarkt am Flughafen München",
-    "en": "Christmas and winter market at Munich Airport"
-   },
-   "text": {
-    "de": "Im MAC-Forum am Flughafen München läuft noch bis zum 27. Dezember der Weihnachts- und Wintermarkt. Er ist am Freitag, 18. Dezember, von 11 bis 21 Uhr geöffnet und eignet sich gut für alle, die vor oder nach dem Flug noch etwas Weihnachtsstimmung wollen.",
-    "en": "The Christmas and winter market in the MAC Forum at Munich Airport runs until 27 December. On Friday, 18 December, it is open from 11 am to 9 pm. It is a nice stop before or after your flight."
-   },
-   "quelle": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-   "quelle_name": "muenchen.de"
-  },
-  {
-   "datum": "2026-12-15",
-   "bis": "",
+   "datum": "2026-12-16",
+   "bis": "2026-12-23",
    "titel": {
     "de": "Adventsmusik vom Rathausbalkon",
     "en": "Advent music from the Town Hall balcony"
    },
    "text": {
-    "de": "Vom Balkon des Neuen Rathauses am Marienplatz erklingt an fast jedem Tag um 17:15 Uhr Adventsmusik. Diese Woche treten unter anderem Bläserensemble, Chöre und Musikgruppen auf, der Besuch ist ein schöner Abschluss eines Bummels über den Christkindlmarkt.",
-    "en": "Advent music is played from the balcony of the New Town Hall at Marienplatz at 5:15 pm on almost every day. Brass ensembles, choirs and other groups perform this week. It makes a nice end to a stroll through the Christkindlmarkt."
+    "de": "Vom Balkon des Neuen Rathauses erklingt an fast jedem Tag um 17:15 Uhr Adventsmusik. In der Woche vor Weihnachten gibt es Auftritte bis einschließlich Mittwoch, 23. Dezember. Ein schöner Abschluss für einen Bummel über den Christkindlmarkt.",
+    "en": "Advent music rings out from the balcony of the New Town Hall at 5:15 pm on almost every day. In the week before Christmas, performances continue through Wednesday, December 23. It is a lovely way to round off a stroll through the Christmas market."
    },
-   "quelle": "https://muc-blog.com/veranstaltungen-muenchen-kw51-14-20-dezember-2026/",
+   "quelle": "https://muc-blog.com/veranstaltungen-muenchen-kw52-21-27-dezember-2026/",
    "quelle_name": "muc-blog.com"
   },
   {
-   "datum": "2026-12-18",
-   "bis": "",
+   "datum": "2026-12-16",
+   "bis": "2026-12-18",
    "titel": {
-    "de": "CAVALLUNA Kids – WinterWünscheLand im Showpalast",
-    "en": "CAVALLUNA Kids – WinterWünscheLand at Showpalast"
+    "de": "S-Bahn: Einschränkungen rund um die Stammstrecke bis 18. Dezember",
+    "en": "S-Bahn: Restrictions around the main trunk line until December 18"
    },
    "text": {
-    "de": "Die Pferdeshow für Familien startet am Freitag, 18. Dezember, um 15 Uhr im Showpalast München. Am Wochenende gibt es Vorstellungen um 10 und 14:30 Uhr.",
-    "en": "The horse show for families opens on Friday, 18 December, at 3 pm at Showpalast München. At the weekend there are performances at 10 am and 2:30 pm."
+    "de": "Wegen Bauarbeiten am zweiten S-Bahn-Tunnel gibt es noch bis zum 18. Dezember Einschränkungen auf der Stammstrecke und angrenzenden Ästen. Besonders betroffen sind laut DB die Linien S2, S5 und S8. Teils enden Züge am Stadtrand, auf einigen Abschnitten fahren Busse. Bitte vor der Fahrt die aktuelle Fahrplanauskunft prüfen.",
+    "en": "Construction on the second S-Bahn tunnel means restrictions on the central section and adjacent branches until December 18. According to DB, lines S2, S5 and S8 are affected most. Some trains terminate at the city outskirts, and buses replace trains on some sections. Please check the current journey planner before you travel."
    },
-   "quelle": "https://muc-blog.com/veranstaltungen-muenchen-kw51-14-20-dezember-2026/",
-   "quelle_name": "muc-blog.com"
+   "quelle": "https://munchen.news/en/munich/s-bahn-in-december/",
+   "quelle_name": "On Duty of Munich"
+  },
+  {
+   "datum": "2026-12-16",
+   "bis": "2026-12-20",
+   "titel": {
+    "de": "Wetter: kühl, am Wochenende Regen",
+    "en": "Weather: cool, with rain at the weekend"
+   },
+   "text": {
+    "de": "Für Donnerstag und Freitag sind Höchstwerte von etwa 7 bis 8 Grad bei starker Bewölkung angesagt. Am Samstag ist leichter Regen bei 1 bis 4 Grad möglich, am Sonntag Regenschauer bei 2 bis 5 Grad. Warme Kleidung und ein Schirm sind für Märkte und Stadtbummel empfehlenswert.",
+    "en": "Thursday and Friday are expected to be cloudy, with highs of roughly 7 to 8 degrees. Saturday may bring light rain at 1 to 4 degrees, and Sunday showers at 2 to 5 degrees. Warm clothes and an umbrella are a good idea for markets and sightseeing."
+   },
+   "quelle": "https://www.wetter.net/wetter/deutschland/muenchen",
+   "quelle_name": "wetter.net"
   }
  ]
 }

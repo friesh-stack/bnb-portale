@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "items": [
   {
    "datum": "2026-12-04",
    "bis": "2027-01-02",
    "titel": {
     "de": "Sylter Wintermarkt in der Neuen Mitte Westerland",
-    "en": "Sylt Winter Market in Westerland’s Neue Mitte"
+    "en": "Sylt Winter Market in Westerland"
    },
    "text": {
-    "de": "Der Wintermarkt in der Neuen Mitte in Westerland hat täglich von 12 bis 20 Uhr geöffnet. An Heiligabend und Silvester schließt er schon um 16 Uhr. Der Eintritt ist frei.",
-    "en": "The winter market in Westerland’s Neue Mitte is open daily from 12 to 8 pm. On Christmas Eve and New Year’s Eve it closes at 4 pm. Admission is free."
+    "de": "Der Wintermarkt in der Neuen Mitte (Neue Straße 6) hat täglich von 12 bis 20 Uhr geöffnet, der Eintritt ist frei. Es gibt Hütten mit Speisen, Kunsthandwerk und Süßem, dazu ein kleines Karussell für Kinder. An Heiligabend und Silvester schließt der Markt schon um 16 Uhr.",
+    "en": "The winter market in Westerland's Neue Mitte (Neue Straße 6) is open daily from 12 to 8 pm, with free entry. You will find stalls with food, crafts and sweet treats, plus a small carousel for children. On Christmas Eve and New Year's Eve it closes at 4 pm."
    },
    "quelle": "https://sylt1.tv/gluehwein-im-windschatten-sylter-wintermarkt-oeffnet-am-4-dezember-in-westerland/",
    "quelle_name": "SYLT1"
   },
   {
+   "datum": "2026-11-20",
+   "bis": "2027-01-02",
+   "titel": {
+    "de": "Winterzauber am Meer an der Sturmhaube in Kampen",
+    "en": "Winter Magic by the Sea at the Sturmhaube in Kampen"
+   },
+   "text": {
+    "de": "Die Außenterrasse der Sturmhaube in Kampen wird zu einem gemütlichen Weihnachtsmarkt direkt am Strand. Er läuft noch bis zum 2. Januar 2027. Ein Spaziergang am Meer lässt sich so gut mit einer winterlichen Pause verbinden.",
+    "en": "The outdoor terrace of the Sturmhaube in Kampen has become a cosy Christmas market right by the beach. It runs until 2 January 2027. It is a nice way to combine a walk by the sea with a warming winter break."
+   },
+   "quelle": "https://www.sylt.de/veranstaltungen/weihnachtsmaerkte",
+   "quelle_name": "Sylt Marketing (sylt.de)"
+  },
+  {
    "datum": "2026-12-13",
+   "bis": "2026-12-23",
+   "titel": {
+    "de": "Neue Fahrzeiten bei Marschbahn und blauem Autozug",
+    "en": "New timetables for the Marschbahn and the blue car train"
+   },
+   "text": {
+    "de": "Seit dem 13. Dezember dauert die Zugfahrt zwischen Hamburg und Sylt laut NAH.SH etwa 15 Minuten länger. Beim blauen Autozug gilt bis zum 23. Dezember der Winterfahrplan. Ab dem 24. Dezember folgt bis zum 3. Januar 2027 ein eigener Weihnachtsfahrplan, bitte die Abfahrtszeiten vorab prüfen.",
+    "en": "Since 13 December, the train journey between Hamburg and Sylt takes about 15 minutes longer, according to NAH.SH. The blue car train runs on its winter timetable until 23 December. A separate Christmas timetable then applies from 24 December to 3 January 2027, so please check departure times in advance."
+   },
+   "quelle": "https://syltexklusiv.com/dritter-advent-sylt-keitum-hoernum-12-dezember-2026/",
+   "quelle_name": "Sylt Exklusiv"
+  },
+  {
+   "datum": "2026-12-16",
    "bis": "",
    "titel": {
-    "de": "Neue Fahrpläne bei Sylt Shuttle, Autozug und Marschbahn",
-    "en": "New timetables for Sylt Shuttle, Autozug and Marschbahn"
+    "de": "Ausstellungen in Kampen und Keitum",
+    "en": "Exhibitions in Kampen and Keitum"
    },
    "text": {
-    "de": "Seit dem Fahrplanwechsel am 13. Dezember fahren der rote Sylt Shuttle und der blaue Autozug zu neuen Zeiten. Auf der Marschbahn soll außerdem ein Trassentausch zwischen Regionalzügen und Autozügen beginnen. Wer über Weihnachten anreist, sollte die gewohnten Abfahrtszeiten vorab prüfen.",
-    "en": "Since the timetable change on 13 December, the red Sylt Shuttle and the blue Autozug run at new times. On the Marschbahn, a swap of train paths between regional trains and car trains is also due to start. If you travel over Christmas, please check your usual departure times beforehand."
+    "de": "Im Kaamp-Hüs in Kampen zeigt Oliver Marco Pohl die Ausstellung Kathedralen des Lichts. Das Sylt Museum in Keitum zeigt die Sonderausstellung Creatures von David Batchelder. Beide sind eine gute Idee für einen Tag mit wechselhaftem Wetter.",
+    "en": "At the Kaamp-Hüs in Kampen, Oliver Marco Pohl is showing his exhibition Kathedralen des Lichts. The Sylt Museum in Keitum presents the special exhibition Creatures by David Batchelder. Both are a good idea for a day with changeable weather."
    },
-   "quelle": "https://sylt1.tv/fahrplanwechsel-13-dezember-2026-sylt-marschbahn-autozug/",
+   "quelle": "https://sylt1.tv/was-ist-heute-los-auf-sylt-event-highlights-13-dezember-2026/",
    "quelle_name": "SYLT1"
   },
   {
-   "datum": "2026-12-15",
-   "bis": "2026-12-17",
+   "datum": "2026-12-16",
+   "bis": "",
    "titel": {
-    "de": "Sylt-Wetter: Wind am Mittwoch, ruhiger Strandtag am Donnerstag",
-    "en": "Sylt weather: windy on Wednesday, calmer beach day on Thursday"
+    "de": "Schlittschuhbahn und Lebendiger Advent",
+    "en": "Ice rink and Living Advent calendar"
    },
    "text": {
-    "de": "Bis Donnerstag bleibt es mit 6 bis 8 Grad grau und regnerisch. Am Mittwoch weht der Wind kräftig mit Böen bis etwa 59 km/h. Für einen Strandspaziergang empfiehlt sich der Donnerstag, denn dann lässt der Wind nach und es fällt nur wenig Regen.",
-    "en": "Until Thursday it stays grey and rainy at 6 to 8 degrees. On Wednesday the wind is strong, with gusts of up to about 59 km/h. Thursday looks best for a beach walk, as the wind eases and only light rain is expected."
-   },
-   "quelle": "https://sylt1.tv/sylt-wetter-von-montag-bis-donnerstag-17-millimeter-regen-grau-in-grau/",
-   "quelle_name": "SYLT1"
-  },
-  {
-   "datum": "2026-12-15",
-   "bis": "2026-12-15",
-   "titel": {
-    "de": "Heute auf Sylt: Lebendiger Advent, Winterführung und Ausstellungen",
-    "en": "Today on Sylt: Living Advent, winter tour and exhibitions"
-   },
-   "text": {
-    "de": "Heute gibt es um 16 Uhr in Kampen und um 18 Uhr in Keitum (bei Amici) den Lebendigen Advent. Um 14:30 Uhr startet in Rantum eine Winterführung am Rantumbecken, und in Wenningstedt ist ab 15 Uhr Schlittschuhlaufen im Saal am Kliff möglich. Ganztägig zeigt das Sylt Museum in Keitum die Sonderausstellung Creatures, im Kaamp-Hüs läuft die Ausstellung Kathedralen des Lichts.",
-    "en": "Today, Living Advent takes place in Kampen at 4 pm and in Keitum (at Amici) at 6 pm. A winter tour at the Rantumbecken starts at 2:30 pm in Rantum, and ice skating at the Saal am Kliff in Wenningstedt opens at 3 pm. All day, the Sylt Museum in Keitum shows the special exhibition Creatures, and the Kaamp-Hüs hosts Cathedrals of Light."
+    "de": "In Wenningstedt gibt es im Saal am Kliff eine Schlittschuhbahn, die am Nachmittag geöffnet hat. In Kampen und Keitum öffnen im Rahmen des Lebendigen Adventskalenders weiterhin abends weihnachtliche Treffpunkte. Aktuelle Zeiten findet ihr in den Veranstaltungshinweisen.",
+    "en": "In Wenningstedt, an ice rink in the Saal am Kliff is open in the afternoons. In Kampen and Keitum, the Living Advent calendar continues with festive gatherings in the late afternoon and evening. Please check the event listings for current times."
    },
    "quelle": "https://sylt1.tv/was-ist-heute-los-auf-sylt-event-highlights-15-dezember-2026/",
    "quelle_name": "SYLT1"
-  },
-  {
-   "datum": "2026-12-19",
-   "bis": "2026-12-19",
-   "titel": {
-    "de": "Weihnachtskonzert des Kammerchors Sylt in St. Nicolai",
-    "en": "Christmas concert by the Kammerchor Sylt at St. Nicolai"
-   },
-   "text": {
-    "de": "Der Kammerchor Sylt lädt am Samstag, 19. Dezember, zu seinem Weihnachtskonzert in die Kirche St. Nicolai ein. Auf dem Programm stehen festliche Klänge und Weihnachtslieder aus aller Welt.",
-    "en": "The Kammerchor Sylt invites you to its Christmas concert at St. Nicolai church on Saturday, 19 December. The programme features festive music and Christmas songs from around the world."
-   },
-   "quelle": "https://www.dein-sylt.online/",
-   "quelle_name": "Dein Sylt / Sylter Spiegel"
   }
  ]
 }
