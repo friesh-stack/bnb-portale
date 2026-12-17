@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "items": [
   {
-   "datum": "2026-12-16",
+   "datum": "2026-12-17",
    "bis": "2027-01-03",
    "titel": {
     "de": "Warnemünder Weihnachts- und Neujahrsmarkt am Kirchenplatz",
-    "en": "Warnemünde Christmas and New Year market at Kirchenplatz"
+    "en": "Warnemünde Christmas and New Year Market at Kirchenplatz"
    },
    "text": {
-    "de": "Der kleine Markt am Kirchenplatz hat bis zum 3. Januar 2027 geöffnet. Die Ruhetage am Montag und Dienstag gelten laut Veranstalter nur bis Mitte Dezember, danach ist täglich geöffnet. Am Sonntag, 20. Dezember, kommt der Weihnachtsmann um 15.30 Uhr zur Sprechstunde. An Heiligabend schließt der Markt schon um 14 Uhr, das Glühweinzelt hat bis 18 Uhr geöffnet.",
-    "en": "The small market at Kirchenplatz stays open until 3 January 2027. According to the organiser, the Monday and Tuesday closing days only applied until mid-December, and the market is now open daily. Father Christmas holds his office hours on Sunday, 20 December, at 3.30 pm. On Christmas Eve the market closes at 2 pm, and the mulled-wine tent stays open until 6 pm."
+    "de": "Der Markt im Zentrum von Warnemünde läuft noch bis zum 3. Januar 2027. Vom 20. bis 23. Dezember ist er jeweils bis 21 Uhr geöffnet. An Heiligabend ist er von 11 bis 14 Uhr geöffnet, das Glühweinzelt bis 18 Uhr.",
+    "en": "The market in the heart of Warnemünde continues until 3 January 2027. From 20 to 23 December it is open until 9 pm each day. On Christmas Eve it is open from 11 am to 2 pm, and the mulled wine tent stays open until 6 pm."
    },
    "quelle": "https://der-warnemuender.de/dwmnewslesen,Warnemuender-Weihnachtsmarkt-2026-Neuer-Verein-Programm-und-Silvesterparty,showNews-10977.html",
    "quelle_name": "Der Warnemünder"
   },
   {
-   "datum": "2026-12-16",
-   "bis": "2026-12-24",
+   "datum": "2026-12-17",
+   "bis": "2026-12-22",
    "titel": {
-    "de": "Lebendiger Adventskalender in Warnemünde",
-    "en": "Living Advent calendar in Warnemünde"
+    "de": "Rostocker Weihnachtsmarkt: letzte Tage",
+    "en": "Rostock Christmas Market: final days"
    },
    "text": {
-    "de": "Noch bis Heiligabend öffnen Gastgeber in Warnemünde ihre Türen für kleine Adventsveranstaltungen. Heute, am 16. Dezember, gibt es um 18.30 Uhr in der Warnemünder Kirche ein Krippenspiel. Am 20. Dezember lädt die Freiwillige Feuerwehr Familien zu Stockbrot, Waffeln und Punsch ein. Den Abschluss bildet am 24. Dezember die Bescherung am Alten Strom.",
-    "en": "Until Christmas Eve, hosts in Warnemünde are opening their doors for small Advent events. Today, 16 December, a nativity play takes place at 6.30 pm in Warnemünde church. On 20 December the volunteer fire brigade invites families to enjoy twist bread, waffles and punch. The series ends on 24 December with the Christmas gift-giving at the Alter Strom."
+    "de": "Der große Weihnachtsmarkt in der Rostocker Innenstadt reicht vom Neuen Markt bis zum Kröpeliner Tor und endet am 22. Dezember. Er ist montags bis donnerstags von 11 bis 20 Uhr geöffnet, freitags und samstags bis 21.30 Uhr, sonntags von 11.30 bis 20 Uhr. Der Eintritt ist frei.",
+    "en": "The large Christmas market in Rostock city centre runs from Neuer Markt to Kröpeliner Tor and ends on 22 December. It is open Monday to Thursday from 11 am to 8 pm, Friday and Saturday until 9:30 pm, and Sunday from 11:30 am to 8 pm. Admission is free."
    },
-   "quelle": "https://der-warnemuender.de/dwmnewslesen,Lebendiger-Adventskalender-Warnemuende-2026:-23-Veranstaltungen-vom-1.-bis-24.-Dezember,showNews-10986.html",
-   "quelle_name": "Der Warnemünder"
+   "quelle": "https://www.ostsee-netz.de/168/geschichten/rostock-weihnachtsmarkt.html",
+   "quelle_name": "Ostsee-Netz"
   },
   {
    "datum": "2026-12-18",
    "bis": "2026-12-20",
    "titel": {
     "de": "Selliner Weihnachtsmarkt auf Rügen",
-    "en": "Sellin Christmas market on Rügen"
+    "en": "Sellin Christmas Market on Rügen"
    },
    "text": {
-    "de": "Der Weihnachtsmarkt in Sellin ist der letzte große Markt des Rügener Advents. Er findet zwischen Friedensberg und Kurverwaltung statt. Geöffnet ist am Freitag von 15 bis 23 Uhr, am Samstag von 12 bis 23 Uhr und am Sonntag von 12 bis 20 Uhr. Der Eintritt ist frei.",
-    "en": "The Sellin Christmas market is the last major market of Advent on Rügen. It takes place between Friedensberg and the spa administration building. Opening hours are Friday 3 to 11 pm, Saturday noon to 11 pm and Sunday noon to 8 pm. Entry is free."
+    "de": "Im Ostseebad Sellin findet von Freitag, 18., bis Sonntag, 20. Dezember der Weihnachtsmarkt statt. Er ist der letzte der Rügener Adventsmärkte in diesem Jahr. Genaue Öffnungszeiten sollten Sie vor Ort oder beim Veranstalter erfragen.",
+    "en": "Sellin hosts its Christmas market from Friday 18 to Sunday 20 December. It is the last of Rügen's Advent markets this year. Please check the exact opening times locally or with the organiser."
    },
-   "quelle": "https://www.ruegen.de/vor-ort/veranstaltungen/highlights/weihnachtsmaerkte-auf-ruegen-2026",
-   "quelle_name": "ruegen.de"
+   "quelle": "https://makerbude.com/weihnachtsmarkt/ruegen",
+   "quelle_name": "Makerbude"
   },
   {
-   "datum": "2026-12-16",
-   "bis": "2026-12-22",
+   "datum": "2026-12-19",
+   "bis": "2026-12-19",
    "titel": {
-    "de": "Rostocker Weihnachtsmarkt noch bis 22. Dezember",
-    "en": "Rostock Christmas market until 22 December"
+    "de": "Mönchguter Adventszauber am Schulmuseum Middelhagen",
+    "en": "Mönchgut Advent Magic at the Middelhagen School Museum"
    },
    "text": {
-    "de": "Der Rostocker Weihnachtsmarkt gilt als der größte im Norden und läuft noch bis zum 22. Dezember. Er ist mit Lichterglanz, Glühweinduft und Karussells ein beliebtes Ausflugsziel, zum Beispiel von Warnemünde aus.",
-    "en": "The Rostock Christmas market is billed as the largest in the north and runs until 22 December. With its lights, mulled-wine aroma and carousels, it is a popular day trip, for example from Warnemünde."
+    "de": "Am Samstag, 19. Dezember, lädt der Mönchguter Adventszauber nach Middelhagen auf der Halbinsel Mönchgut ein. Er findet am Schulmuseum statt. Ein schönes Ziel für einen vorweihnachtlichen Ausflug im Südosten Rügens.",
+    "en": "On Saturday, 19 December, the Mönchgut Advent Magic event takes place in Middelhagen on the Mönchgut peninsula. It is held at the school museum. It makes a nice pre-Christmas outing in the southeast of Rügen."
    },
-   "quelle": "https://www.hotel-am-alten-strom.de/de/region-warnemuende/veranstaltungen-in-der-region/",
-   "quelle_name": "Hotel Am Alten Strom"
+   "quelle": "https://makerbude.com/weihnachtsmarkt/ruegen",
+   "quelle_name": "Makerbude"
   },
   {
-   "datum": "2026-12-16",
-   "bis": "2027-03-31",
+   "datum": "2026-12-19",
+   "bis": "2026-12-19",
    "titel": {
-    "de": "Hiddensee: Bauarbeiten am Fähranleger in Vitte",
-    "en": "Hiddensee: construction work at the Vitte ferry pier"
+    "de": "Schiffsfahrt von Warnemünde zum Rostocker Weihnachtsmarkt",
+    "en": "Boat trip from Warnemünde to the Rostock Christmas Market"
    },
    "text": {
-    "de": "Der Fähranleger in Vitte auf Hiddensee wird bis Ende März 2027 erneuert. Während der Bauzeit gibt es einen provisorischen Ersatzanleger, im Hafenbereich kann es zeitweise zu Einschränkungen kommen. Ab Anfang April 2027 soll der reguläre Fährbetrieb wieder laufen. Aktuelle Fahrtinformationen finden Sie auf der Seite des Seebads Hiddensee.",
-    "en": "The ferry pier in Vitte on Hiddensee is being renovated until the end of March 2027. A temporary replacement pier is in use during construction, and there may be occasional restrictions in the harbour area. Regular ferry operation is due to resume in early April 2027. Current travel information is available on the Seebad Hiddensee website."
+    "de": "Am Samstag, 19. Dezember, fährt die Warnow Personenschifffahrt von Warnemünde zum Rostocker Stadthafen. Die Abfahrten sind um 11, 14 und 16.30 Uhr. So lässt sich der Weg zum Weihnachtsmarkt mit einer Fahrt über das Wasser verbinden.",
+    "en": "On Saturday, 19 December, Warnow Personenschifffahrt sails from Warnemünde to Rostock Stadthafen. Departures are at 11 am, 2 pm and 4:30 pm. This lets you combine a trip to the Christmas market with a boat ride."
    },
-   "quelle": "https://www.seebad-hiddensee.de/aktuelle-faehrverbindung/",
-   "quelle_name": "Seebad Hiddensee"
+   "quelle": "https://warnow-personenschifffahrt.de/shop/produktkategorie/weihnachtsmarkt/",
+   "quelle_name": "Warnow Personenschifffahrt"
   }
  ]
 }

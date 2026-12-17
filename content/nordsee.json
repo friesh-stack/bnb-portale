@@ -1,16 +1,44 @@
 {
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "items": [
   {
-   "datum": "2026-12-16",
+   "datum": "2026-12-18",
+   "bis": "2026-12-18",
+   "titel": {
+    "de": "Juist: Fahrplanänderungen der Fähre am Freitag möglich",
+    "en": "Juist: ferry timetable changes possible on Friday"
+   },
+   "text": {
+    "de": "Wegen der gemeldeten Wasserstände kann es am Freitag, 18.12., zu Änderungen im Schiffsverkehr mit Juist kommen. Zuganschlüsse sind dann nicht gewährleistet. Bitte vor der Anreise den Online-Fahrplan der Reederei prüfen.",
+    "en": "Because of the reported water levels, the ferry service to Juist may change on Friday, 18 December. Train connections cannot be guaranteed. Please check the operator's online timetable before you travel."
+   },
+   "quelle": "https://www.inselfaehre.de/",
+   "quelle_name": "FRISIA Inselfähren"
+  },
+  {
+   "datum": "2026-12-13",
+   "bis": "",
+   "titel": {
+    "de": "Föhr und Amrum: Neuer Fährfahrplan der W.D.R. seit 13. Dezember",
+    "en": "Föhr and Amrum: new W.D.R. ferry timetable since 13 December"
+   },
+   "text": {
+    "de": "Seit dem Fahrplanwechsel am 13.12. fahren einige Fähren zwischen Dagebüll, Föhr und Amrum nicht mehr direkt, sondern mit Zwischenstopp auf Föhr. Die Überfahrt von Amrum nach Dagebüll dauert dann etwa 125 statt 90 Minuten. Die aktuellen Meldungen der Reederei vor der Abreise zu prüfen, lohnt sich.",
+    "en": "Since the timetable change on 13 December, some ferries between Dagebüll, Föhr and Amrum no longer run directly but stop at Föhr first. The crossing from Amrum to Dagebüll then takes about 125 instead of 90 minutes. It is worth checking the operator's latest notices before you travel."
+   },
+   "quelle": "https://www.amrum-news.de/2026/11/27/weniger-direktfaehren-laengere-ueberfahrten/",
+   "quelle_name": "Amrum News"
+  },
+  {
+   "datum": "2026-12-17",
    "bis": "2027-01-02",
    "titel": {
     "de": "Sylter Wintermarkt in Westerland",
     "en": "Sylt Winter Market in Westerland"
    },
    "text": {
-    "de": "Noch bis zum 2. Januar 2027 lädt der Wintermarkt in der Neuen Mitte (Neue Straße 6) täglich von 12 bis 20 Uhr zum Bummeln ein. An Heiligabend und Silvester schließt er schon um 16 Uhr. Der Eintritt ist frei. Vom 18. bis 20. Dezember ist außerdem der TSV Westerland mit einem Stand dabei.",
-    "en": "The winter market in Westerland's Neue Mitte (Neue Straße 6) is open daily from 12 to 20 until 2 January 2027. On Christmas Eve and New Year's Eve it closes at 16:00. Admission is free. From 18 to 20 December the local sports club TSV Westerland will also have a stand."
+    "de": "Noch bis zum 2. Januar 2027 lädt der Wintermarkt in der Neuen Mitte in Westerland zum Bummeln ein. Geöffnet ist täglich von 12 bis 20 Uhr, der Eintritt ist frei. Die Adresse lautet Neue Straße 6.",
+    "en": "The winter market in the Neue Mitte in Westerland stays open until 2 January 2027. It is open daily from 12 noon to 8 pm and admission is free. The address is Neue Straße 6."
    },
    "quelle": "https://sylt1.tv/gluehwein-im-windschatten-sylter-wintermarkt-oeffnet-am-4-dezember-in-westerland/",
    "quelle_name": "SYLT1"
@@ -20,39 +48,25 @@
    "bis": "2026-12-20",
    "titel": {
     "de": "Amrumer Winterzauber in Norddorf",
-    "en": "Amrum Winter Magic in Norddorf"
+    "en": "Amrum Winter Magic market in Norddorf"
    },
    "text": {
-    "de": "Am Samstag, 19., und Sonntag, 20. Dezember, findet in Norddorf auf Amrum wieder der kleine Weihnachtsmarkt Amrumer Winterzauber statt. Ein Besuch bietet sich als gemütlicher Abstecher in der Adventszeit an. Genaue Uhrzeiten bitte vorab bei der AmrumTouristik erfragen.",
-    "en": "On Saturday 19 and Sunday 20 December, the small Christmas market called Amrumer Winterzauber returns to Norddorf on Amrum. It makes a cosy outing during Advent. Please check opening times with AmrumTouristik beforehand."
+    "de": "Am Wochenende, 19. und 20.12., öffnet in Norddorf auf Amrum erneut der kleine Weihnachtsmarkt mit Buden zum Stöbern und Glühwein. Er findet auf der Terrasse des Seeblick Resorts statt und beginnt jeweils um 13 Uhr. Weitere Termine gibt es auch nach Weihnachten.",
+    "en": "On the weekend of 19 and 20 December, the small Christmas market opens again in Norddorf on Amrum, with stalls to browse and mulled wine. It takes place on the terrace of the Seeblick Resort and starts at 1 pm each day. More dates follow after Christmas."
    },
    "quelle": "https://www.nordseetourismus.de/weihnachten-und-silvester-nordsee",
    "quelle_name": "Nordsee-Tourismus-Service"
   },
   {
-   "datum": "2026-12-16",
-   "bis": "",
-   "titel": {
-    "de": "Neuer Fährfahrplan Dagebüll – Föhr – Amrum",
-    "en": "New ferry timetable Dagebüll – Föhr – Amrum"
-   },
-   "text": {
-    "de": "Seit dem 13. Dezember gilt bei der Wyker Dampfschiffs-Reederei ein neuer Fahrplan. Die Freitagsfähre um 12.05 Uhr von Amrum nach Dagebüll legt jetzt einen Zwischenstopp auf Föhr ein, die Überfahrt dauert dadurch 125 statt 90 Minuten. Vor der Abreise lohnt ein Blick auf die aktuellen Reedereimeldungen.",
-    "en": "A new timetable has applied to the Wyker Dampfschiffs-Reederei ferries since 13 December. The Friday 12:05 sailing from Amrum to Dagebüll now calls at Föhr first, so the crossing takes 125 instead of 90 minutes. Before you travel, check the operator's latest notices."
-   },
-   "quelle": "https://www.amrum-news.de/2026/11/27/weniger-direktfaehren-laengere-ueberfahrten/",
-   "quelle_name": "Amrum News"
-  },
-  {
-   "datum": "2026-12-16",
+   "datum": "2026-12-17",
    "bis": "2026-12-31",
    "titel": {
-    "de": "Norderney: Fähre im Dezember und an den Feiertagen",
-    "en": "Norderney: ferry in December and over the holidays"
+    "de": "Norderney: Winterfahrplan ohne Schnellfähre, verkürzt an den Feiertagen",
+    "en": "Norderney: winter timetable without the fast ferry, reduced over the holidays"
    },
    "text": {
-    "de": "Die Schnellfähre nach Norderney fährt im Dezember nicht, die Inselfähre Norddeich–Norderney verkehrt nach Winterfahrplan. An Heiligabend und Silvester ist der Fahrplan verkürzt: Die letzte Abfahrt ab Norddeich ist um 15:30 Uhr, ab Norderney um 16:45 Uhr. Am 25. und 26. Dezember entfallen ebenfalls einzelne Fahrten.",
-    "en": "The fast ferry to Norderney does not run in December, but the regular Norddeich–Norderney ferry sails on its winter timetable. On Christmas Eve and New Year's Eve the schedule is shortened: the last departure from Norddeich is at 15:30 and from Norderney at 16:45. Some sailings are also dropped on 25 and 26 December."
+    "de": "Im Dezember fährt die Schnellfähre nach Norderney nicht. An Heiligabend und Silvester gibt es weniger Fahrten, die letzte Fähre legt ab Norddeich um 15:30 Uhr und ab Norderney um 16:45 Uhr ab. Am 25. Dezember sind es sechs Fahrten je Richtung.",
+    "en": "The fast ferry to Norderney does not run in December. On Christmas Eve and New Year's Eve there are fewer sailings, with the last departure from Norddeich at 3:30 pm and from Norderney at 4:45 pm. On 25 December there are six sailings in each direction."
    },
    "quelle": "https://www.norderney.org/dezember/",
    "quelle_name": "Norderney.org"

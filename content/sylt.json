@@ -1,74 +1,74 @@
 {
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "items": [
   {
-   "datum": "2026-12-04",
+   "datum": "2026-12-17",
    "bis": "2027-01-02",
    "titel": {
     "de": "Sylter Wintermarkt in der Neuen Mitte Westerland",
-    "en": "Sylt Winter Market in Westerland"
+    "en": "Sylt Winter Market in Westerland’s Neue Mitte"
    },
    "text": {
-    "de": "Der Wintermarkt in der Neuen Mitte (Neue Straße 6) hat täglich von 12 bis 20 Uhr geöffnet, der Eintritt ist frei. Es gibt Hütten mit Speisen, Kunsthandwerk und Süßem, dazu ein kleines Karussell für Kinder. An Heiligabend und Silvester schließt der Markt schon um 16 Uhr.",
-    "en": "The winter market in Westerland's Neue Mitte (Neue Straße 6) is open daily from 12 to 8 pm, with free entry. You will find stalls with food, crafts and sweet treats, plus a small carousel for children. On Christmas Eve and New Year's Eve it closes at 4 pm."
+    "de": "Der Wintermarkt in der Neuen Mitte ist noch bis zum 2. Januar täglich von 12 bis 20 Uhr geöffnet. An Heiligabend und Silvester schließt er schon um 16 Uhr. Ein schöner Ort für Punsch, Leckereien und Kunsthandwerk.",
+    "en": "The winter market in Westerland’s Neue Mitte is open daily from 12 to 8 pm until 2 January. On Christmas Eve and New Year’s Eve it closes at 4 pm. A nice spot for mulled wine, treats and handicrafts."
    },
-   "quelle": "https://sylt1.tv/gluehwein-im-windschatten-sylter-wintermarkt-oeffnet-am-4-dezember-in-westerland/",
-   "quelle_name": "SYLT1"
+   "quelle": "https://www.insel-sylt.de/weihnachtsmaerkte-auf-sylt/",
+   "quelle_name": "Insel Sylt Tourismus-Service"
   },
   {
-   "datum": "2026-11-20",
+   "datum": "2026-12-17",
+   "bis": "2027-01-03",
+   "titel": {
+    "de": "Wenningstedt: Schlittschuhbahn und Wintertreff",
+    "en": "Wenningstedt: Ice rink and Wintertreff"
+   },
+   "text": {
+    "de": "Die Schlittschuhbahn im Haus am Kliff ist bis zum 3. Januar von 15 bis 20 Uhr geöffnet. Geschlossen bleibt sie am 24., 25. und 31. Dezember sowie am 1. Januar. Am 20. Dezember gibt es von 16 bis 18 Uhr eine Kinderdisco auf dem Eis.",
+    "en": "The ice rink at Haus am Kliff is open from 3 to 8 pm until 3 January. It is closed on 24, 25 and 31 December and on 1 January. On 20 December there is a children’s disco on the ice from 4 to 6 pm."
+   },
+   "quelle": "https://wenningstedt-braderup.orts.app/-syltvester-party-wintertreff-co-volles-programm-in-sylts-goldener-mitte_VQwI",
+   "quelle_name": "Gemeinde Wenningstedt-Braderup"
+  },
+  {
+   "datum": "2026-12-17",
    "bis": "2027-01-02",
    "titel": {
     "de": "Winterzauber am Meer an der Sturmhaube in Kampen",
-    "en": "Winter Magic by the Sea at the Sturmhaube in Kampen"
+    "en": "Winterzauber am Meer at the Sturmhaube in Kampen"
    },
    "text": {
-    "de": "Die Außenterrasse der Sturmhaube in Kampen wird zu einem gemütlichen Weihnachtsmarkt direkt am Strand. Er läuft noch bis zum 2. Januar 2027. Ein Spaziergang am Meer lässt sich so gut mit einer winterlichen Pause verbinden.",
-    "en": "The outdoor terrace of the Sturmhaube in Kampen has become a cosy Christmas market right by the beach. It runs until 2 January 2027. It is a nice way to combine a walk by the sea with a warming winter break."
+    "de": "An der Sturmhaube nahe dem Roten Kliff gibt es bis zum 2. Januar den Winterzauber am Meer. An den Veranstaltungstagen geht es ab 12 Uhr los. Eine gemütliche Pause nach dem Winterspaziergang.",
+    "en": "The Winterzauber am Meer runs at the Sturmhaube near the Red Cliff until 2 January. On event days it starts at 12 noon. A cosy stop after a winter walk."
    },
-   "quelle": "https://www.sylt.de/veranstaltungen/weihnachtsmaerkte",
+   "quelle": "https://www.sylt.de/veranstaltungen",
    "quelle_name": "Sylt Marketing (sylt.de)"
   },
   {
    "datum": "2026-12-13",
-   "bis": "2026-12-23",
+   "bis": "",
    "titel": {
-    "de": "Neue Fahrzeiten bei Marschbahn und blauem Autozug",
-    "en": "New timetables for the Marschbahn and the blue car train"
+    "de": "Neuer Winterfahrplan bei Marschbahn und Autozügen",
+    "en": "New winter timetable for the Marschbahn and car trains"
    },
    "text": {
-    "de": "Seit dem 13. Dezember dauert die Zugfahrt zwischen Hamburg und Sylt laut NAH.SH etwa 15 Minuten länger. Beim blauen Autozug gilt bis zum 23. Dezember der Winterfahrplan. Ab dem 24. Dezember folgt bis zum 3. Januar 2027 ein eigener Weihnachtsfahrplan, bitte die Abfahrtszeiten vorab prüfen.",
-    "en": "Since 13 December, the train journey between Hamburg and Sylt takes about 15 minutes longer, according to NAH.SH. The blue car train runs on its winter timetable until 23 December. A separate Christmas timetable then applies from 24 December to 3 January 2027, so please check departure times in advance."
+    "de": "Seit dem 13. Dezember gilt auf der Marschbahn ein neuer Fahrplan. Der RE6 zwischen Westerland und Hamburg-Altona hat in Niebüll 15 Minuten mehr Puffer, die Fahrt dauert dadurch etwas länger. Auch der blaue Autozug fährt nach seinem Winterfahrplan 2026/27, bitte die Zeiten vor der Abreise prüfen.",
+    "en": "A new timetable has applied on the Marschbahn since 13 December. The RE6 between Westerland and Hamburg-Altona has a 15-minute buffer in Niebüll, so the journey takes slightly longer. The blue car train also runs on its 2026/27 winter timetable, so please check times before you travel."
    },
    "quelle": "https://syltexklusiv.com/dritter-advent-sylt-keitum-hoernum-12-dezember-2026/",
    "quelle_name": "Sylt Exklusiv"
   },
   {
-   "datum": "2026-12-16",
-   "bis": "",
+   "datum": "2026-12-24",
+   "bis": "2027-01-03",
    "titel": {
-    "de": "Ausstellungen in Kampen und Keitum",
-    "en": "Exhibitions in Kampen and Keitum"
+    "de": "Weihnachtsfahrplan bei Sylt Shuttle und blauem Autozug",
+    "en": "Christmas timetable for Sylt Shuttle and the blue car train"
    },
    "text": {
-    "de": "Im Kaamp-Hüs in Kampen zeigt Oliver Marco Pohl die Ausstellung Kathedralen des Lichts. Das Sylt Museum in Keitum zeigt die Sonderausstellung Creatures von David Batchelder. Beide sind eine gute Idee für einen Tag mit wechselhaftem Wetter.",
-    "en": "At the Kaamp-Hüs in Kampen, Oliver Marco Pohl is showing his exhibition Kathedralen des Lichts. The Sylt Museum in Keitum presents the special exhibition Creatures by David Batchelder. Both are a good idea for a day with changeable weather."
+    "de": "Vom 24. Dezember bis 3. Januar fährt der blaue Autozug nach einem eigenen Weihnachtsfahrplan. Beim roten Sylt Shuttle entfallen am 24. und 31. Dezember die beiden letzten Abendzüge, am 25. und 26. Dezember die ersten Frühzüge. Aktuelle Zeiten stehen auf syltshuttle.de und autozug-sylt.de.",
+    "en": "From 24 December to 3 January the blue car train runs a special Christmas timetable. On the red Sylt Shuttle, the last two evening trains are cancelled on 24 and 31 December, and the first early trains on 25 and 26 December. Current times are on syltshuttle.de and autozug-sylt.de."
    },
-   "quelle": "https://sylt1.tv/was-ist-heute-los-auf-sylt-event-highlights-13-dezember-2026/",
-   "quelle_name": "SYLT1"
-  },
-  {
-   "datum": "2026-12-16",
-   "bis": "",
-   "titel": {
-    "de": "Schlittschuhbahn und Lebendiger Advent",
-    "en": "Ice rink and Living Advent calendar"
-   },
-   "text": {
-    "de": "In Wenningstedt gibt es im Saal am Kliff eine Schlittschuhbahn, die am Nachmittag geöffnet hat. In Kampen und Keitum öffnen im Rahmen des Lebendigen Adventskalenders weiterhin abends weihnachtliche Treffpunkte. Aktuelle Zeiten findet ihr in den Veranstaltungshinweisen.",
-    "en": "In Wenningstedt, an ice rink in the Saal am Kliff is open in the afternoons. In Kampen and Keitum, the Living Advent calendar continues with festive gatherings in the late afternoon and evening. Please check the event listings for current times."
-   },
-   "quelle": "https://sylt1.tv/was-ist-heute-los-auf-sylt-event-highlights-15-dezember-2026/",
+   "quelle": "https://sylt1.tv/oeffnungszeiten-weihnachten-und-silvester-auf-sylt-wer-hat-wann-offen/",
    "quelle_name": "SYLT1"
   }
  ]

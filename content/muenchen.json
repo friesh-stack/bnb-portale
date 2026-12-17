@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "items": [
   {
-   "datum": "2026-12-16",
+   "datum": "2026-12-17",
    "bis": "2026-12-24",
    "titel": {
     "de": "Christkindlmarkt am Marienplatz noch bis Heiligabend",
     "en": "Christkindlmarkt at Marienplatz open until Christmas Eve"
    },
    "text": {
-    "de": "Der Münchner Christkindlmarkt rund um den Marienplatz läuft noch bis Donnerstag, 24. Dezember 2026. Montag bis Samstag ist bis 21 Uhr geöffnet, sonntags bis 20 Uhr. Am 24. Dezember gelten die Zeiten von 10 bis 14 Uhr.",
-    "en": "Munich's Christkindlmarkt around Marienplatz runs until Thursday, December 24, 2026. It is open until 9 pm Monday to Saturday and until 8 pm on Sundays. On December 24 it is open from 10 am to 2 pm."
+    "de": "Der traditionelle Christkindlmarkt rund um den Marienplatz läuft noch bis zum 24. Dezember. Er ist montags bis samstags von 10 bis 21 Uhr und sonntags von 10 bis 20 Uhr geöffnet. An Heiligabend schließt er schon um 14 Uhr.",
+    "en": "The traditional Christkindlmarkt around Marienplatz runs until 24 December. It is open Monday to Saturday from 10 am to 9 pm and on Sundays from 10 am to 8 pm. On Christmas Eve it closes early, at 2 pm."
    },
-   "quelle": "https://www.christkindlmarkt-muenchen.de/en/informationen/munchner-christkindlmarkt-2026-opening-hours-and-how-get-there",
-   "quelle_name": "Münchner Christkindlmarkt"
+   "quelle": "https://www.muenchen.travel/pois/maerkte-feste/christkindlmarkt-marienplatz",
+   "quelle_name": "muenchen.travel"
   },
   {
-   "datum": "2026-12-16",
-   "bis": "2026-12-23",
+   "datum": "2026-12-17",
+   "bis": "2026-12-22",
    "titel": {
-    "de": "Tollwood-Winterfestival auf der Theresienwiese",
-    "en": "Tollwood Winter Festival at Theresienwiese"
+    "de": "Weihnachtsdorf in der Residenz",
+    "en": "Christmas village at the Residenz"
    },
    "text": {
-    "de": "Das Tollwood-Winterfestival 2026 findet noch bis zum 23. Dezember auf der Theresienwiese statt. Am Freitag, 18. Dezember, ist von 14 bis 23:30 Uhr geöffnet.",
-    "en": "The Tollwood Winter Festival 2026 continues at Theresienwiese until December 23. On Friday, December 18, it is open from 2 pm to 11:30 pm."
+    "de": "Im Kaiserhof der Residenz steht noch bis zum 22. Dezember ein Weihnachtsdorf. Es ist am Freitag, 18. Dezember, von 11 bis 21 Uhr geöffnet. Weitere Märkte sind etwa der Adventsspektakel am Wittelsbacherplatz und der Markt am Chinesischen Turm, beide bis 23. Dezember.",
+    "en": "A Christmas village is set up in the Kaiserhof of the Residenz until 22 December. On Friday, 18 December, it is open from 11 am to 9 pm. Other markets include the Adventsspektakel at Wittelsbacherplatz and the market at the Chinesischer Turm, both until 23 December."
    },
-   "quelle": "https://www.muenchen.de/veranstaltungen/event/termine-der-woche",
+   "quelle": "https://www.muenchen.de/veranstaltungen/event/wochenende",
    "quelle_name": "muenchen.de"
   },
   {
-   "datum": "2026-12-16",
-   "bis": "2026-12-23",
-   "titel": {
-    "de": "Adventsmusik vom Rathausbalkon",
-    "en": "Advent music from the Town Hall balcony"
-   },
-   "text": {
-    "de": "Vom Balkon des Neuen Rathauses erklingt an fast jedem Tag um 17:15 Uhr Adventsmusik. In der Woche vor Weihnachten gibt es Auftritte bis einschließlich Mittwoch, 23. Dezember. Ein schöner Abschluss für einen Bummel über den Christkindlmarkt.",
-    "en": "Advent music rings out from the balcony of the New Town Hall at 5:15 pm on almost every day. In the week before Christmas, performances continue through Wednesday, December 23. It is a lovely way to round off a stroll through the Christmas market."
-   },
-   "quelle": "https://muc-blog.com/veranstaltungen-muenchen-kw52-21-27-dezember-2026/",
-   "quelle_name": "muc-blog.com"
-  },
-  {
-   "datum": "2026-12-16",
-   "bis": "2026-12-18",
-   "titel": {
-    "de": "S-Bahn: Einschränkungen rund um die Stammstrecke bis 18. Dezember",
-    "en": "S-Bahn: Restrictions around the main trunk line until December 18"
-   },
-   "text": {
-    "de": "Wegen Bauarbeiten am zweiten S-Bahn-Tunnel gibt es noch bis zum 18. Dezember Einschränkungen auf der Stammstrecke und angrenzenden Ästen. Besonders betroffen sind laut DB die Linien S2, S5 und S8. Teils enden Züge am Stadtrand, auf einigen Abschnitten fahren Busse. Bitte vor der Fahrt die aktuelle Fahrplanauskunft prüfen.",
-    "en": "Construction on the second S-Bahn tunnel means restrictions on the central section and adjacent branches until December 18. According to DB, lines S2, S5 and S8 are affected most. Some trains terminate at the city outskirts, and buses replace trains on some sections. Please check the current journey planner before you travel."
-   },
-   "quelle": "https://munchen.news/en/munich/s-bahn-in-december/",
-   "quelle_name": "On Duty of Munich"
-  },
-  {
-   "datum": "2026-12-16",
+   "datum": "2026-12-17",
    "bis": "2026-12-20",
    "titel": {
-    "de": "Wetter: kühl, am Wochenende Regen",
-    "en": "Weather: cool, with rain at the weekend"
+    "de": "WinterWunderWERK: Eislaufen am Ostbahnhof",
+    "en": "WinterWunderWERK: ice skating near Ostbahnhof"
    },
    "text": {
-    "de": "Für Donnerstag und Freitag sind Höchstwerte von etwa 7 bis 8 Grad bei starker Bewölkung angesagt. Am Samstag ist leichter Regen bei 1 bis 4 Grad möglich, am Sonntag Regenschauer bei 2 bis 5 Grad. Warme Kleidung und ein Schirm sind für Märkte und Stadtbummel empfehlenswert.",
-    "en": "Thursday and Friday are expected to be cloudy, with highs of roughly 7 to 8 degrees. Saturday may bring light rain at 1 to 4 degrees, and Sunday showers at 2 to 5 degrees. Warm clothes and an umbrella are a good idea for markets and sightseeing."
+    "de": "Im Werksviertel-Mitte hinter dem Ostbahnhof gibt es bis zum 20. Dezember eine Echteis-Bahn auf dem Knödelplatz. Dazu kommen Eisstockschießen, Food-Trucks, Glühwein und Live-Musik. Donnerstags findet das Eis-Clubbing statt.",
+    "en": "Until 20 December, the Werksviertel-Mitte behind Ostbahnhof offers a real-ice rink on Knödelplatz. There are also curling-style Eisstock lanes, food trucks, mulled wine and live music. Thursdays feature the Eis-Clubbing party."
    },
-   "quelle": "https://www.wetter.net/wetter/deutschland/muenchen",
-   "quelle_name": "wetter.net"
+   "quelle": "https://www.in-muenchen.de/events/winterwunderwerk-im-werksviertel.html",
+   "quelle_name": "in-muenchen.de"
+  },
+  {
+   "datum": "2026-12-18",
+   "bis": "2026-12-20",
+   "titel": {
+    "de": "Letzte Fahrten der Christkindltram",
+    "en": "Last rides on the Christkindltram"
+   },
+   "text": {
+    "de": "Die weihnachtliche MVG-Straßenbahn fährt noch bis zum 20. Dezember, jeweils freitags, samstags und sonntags. Sie startet alle 45 Minuten am Sendlinger-Tor-Platz. Eine Runde durch die Innenstadt dauert etwa 30 Minuten.",
+    "en": "The festive MVG tram runs until 20 December, on Fridays, Saturdays and Sundays only. It departs from Sendlinger-Tor-Platz every 45 minutes. One loop through the city centre takes about 30 minutes."
+   },
+   "quelle": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachten/christkindltram",
+   "quelle_name": "muenchen.de"
+  },
+  {
+   "datum": "2026-12-17",
+   "bis": "2027-01-10",
+   "titel": {
+    "de": "Eiszauber am Stachus",
+    "en": "Eiszauber ice rink at Stachus"
+   },
+   "text": {
+    "de": "Mitten in der Innenstadt lädt der Münchner Eiszauber am Stachus auf einer Freiluft-Eisbahn mit 750 Quadratmetern zum Schlittschuhlaufen ein. Die Bahn bleibt bis zum 10. Januar 2027 geöffnet. Im Winter ist sie täglich von 10:30 bis 22 Uhr geöffnet, an Heiligabend und Silvester kürzer.",
+    "en": "In the heart of the city, the Münchner Eiszauber at Stachus offers a 750-square-metre outdoor ice rink. It stays open until 10 January 2027. This winter it is open daily from 10:30 am to 10 pm, with shorter hours on Christmas Eve and New Year's Eve."
+   },
+   "quelle": "https://muc-blog.com/winter-muenchen/",
+   "quelle_name": "muc-blog.com"
   }
  ]
 }
