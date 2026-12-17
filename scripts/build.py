@@ -491,9 +491,10 @@ class Seite:
 <h2>1. Verantwortlicher</h2>
 <p>{E(b["name"])}, {E(b["strasse"])}, {E(b["ort"])}, E-Mail: {E(b["email"])}</p>
 <h2>2. Das Wichtigste in Kürze</h2>
-<p>Diese Website setzt keine Cookies, kein Tracking und keine Analyse-Werkzeuge ein. Schriften, Kartenbibliothek und Fotos werden von unserem eigenen Webspace geladen. Nur wenn Sie die Karte ausdrücklich laden, werden Kartenkacheln von OpenStreetMap abgerufen.{' Ebenso werden im Strategiespiel Orte und Wetter erst abgerufen, wenn Sie diese antippen.' if self.p.get('spiel') else ''}</p>
-<h2>3. Hosting und Server-Logfiles</h2>
+<p>Diese Website setzt keine Cookies und bildet keine Nutzerprofile. Seitenaufrufe zählen wir nur anonym (siehe Punkt 3). Schriften, Kartenbibliothek und Fotos werden von unserem eigenen Webspace geladen. Nur wenn Sie die Karte ausdrücklich laden, werden Kartenkacheln von OpenStreetMap abgerufen.{' Ebenso werden im Strategiespiel Orte und Wetter erst abgerufen, wenn Sie diese antippen.' if self.p.get('spiel') else ''}</p>
+<h2>3. Hosting und anonyme Zählung</h2>
 <p>Die Website wird über GitHub Pages bereitgestellt (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie IP-Adresse, Zeitpunkt und aufgerufene Seite, um die Seite auszuliefern und die Sicherheit zu gewährleisten (Art. 6 Abs. 1 lit. f DSGVO).</p>
+<p>Wir zählen, wie oft unsere Seiten aufgerufen werden. Gespeichert werden nur Tagessummen: Datum, aufgerufene Seite, Land und die Website, von der der Aufruf kam. Wir bilden keine Nutzerprofile und speichern dabei keine IP-Adressen. Der Zähler läuft bei Cloudflare, Inc. (USA), die Summen liegen in der EU. Beim Aufruf erhält Cloudflare aus technischen Gründen Ihre IP-Adresse. Rechtsgrundlage ist unser berechtigtes Interesse zu erfahren, welche Inhalte gelesen werden (Art. 6 Abs. 1 lit. f DSGVO). Wenn Sie nicht mitgezählt werden möchten: <a href='/?nichtzaehlen'>Auf diesem Gerät nicht mitzählen</a>. Der Browser merkt sich dann nur diese eine Einstellung.</p>
 <h2>4. Karte (OpenStreetMap)</h2>
 <p>Die Karte wird erst nach Klick auf „Karte laden“ angezeigt. Dann werden Kartenkacheln von Servern der OpenStreetMap Foundation (St John’s Innovation Centre, Cowley Road, Cambridge, CB4 0WS, Vereinigtes Königreich) geladen; dabei wird Ihre IP-Adresse übertragen (Art. 6 Abs. 1 lit. a DSGVO – Ihre Einwilligung durch den Klick).</p>
 {self.spiel_datenschutz()}
@@ -542,7 +543,18 @@ def baue(cfg, p, alle):
         shutil.copy(fb, ziel / "fussball.json")
     if p.get("angebot") == "allgemein":
         (ziel / "vermieter.html").write_text(s.vermieter(), encoding="utf-8")
+    zaehler(ziel)
     return ziel
+
+
+def zaehler(ziel):
+    """Anonymer Seitenzähler (ohne Cookies); Übersicht: https://d-pai.de/zahlen.html"""
+    tag = '<script defer src="/zaehler.js"></script>'
+    shutil.copy(ROOT / "assets" / "zaehler.js", ziel / "zaehler.js")
+    for f in ziel.rglob("*.html"):
+        t = f.read_text(encoding="utf-8")
+        if "</head>" in t and tag not in t:
+            f.write_text(t.replace("</head>", tag + "</head>", 1), encoding="utf-8")
 
 GOOGLE_VERIFY = "google1b379f35d5114125.html"  # Google Search Console – Bestätigungsdatei für alle Domains
 
