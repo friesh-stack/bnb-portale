@@ -528,6 +528,7 @@ def baue(cfg, p, alle):
             (ziel / "CNAME").write_text(p["domain"] + "\n", encoding="utf-8")
         (ziel / ".nojekyll").write_text("", encoding="utf-8")
     (ziel / "aktuell.html").write_text(s.aktuell(), encoding="utf-8")
+    google_datei(ziel)
     extra = ROOT / "extra" / p["repo"]  # feste Zusatzdateien, z. B. das Vermietungsportal auf eu-bnb.com/vermieten
     if extra.is_dir():
         shutil.copytree(extra, ziel, dirs_exist_ok=True)
@@ -542,6 +543,12 @@ def baue(cfg, p, alle):
     if p.get("angebot") == "allgemein":
         (ziel / "vermieter.html").write_text(s.vermieter(), encoding="utf-8")
     return ziel
+
+GOOGLE_VERIFY = "google1b379f35d5114125.html"  # Google Search Console – Bestätigungsdatei für alle Domains
+
+
+def google_datei(ziel):
+    (ziel / GOOGLE_VERIFY).write_text(f"google-site-verification: {GOOGLE_VERIFY}", encoding="utf-8")
 
 
 def baue_umleitung(p):
@@ -560,6 +567,7 @@ def baue_umleitung(p):
 """
     for name in ("index.html", "404.html"):
         (ziel / name).write_text(seite, encoding="utf-8")
+    google_datei(ziel)
     (ziel / "CNAME").write_text(p["domain"] + "\n", encoding="utf-8")
     (ziel / ".nojekyll").write_text("", encoding="utf-8")
     return ziel
