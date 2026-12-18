@@ -1,58 +1,30 @@
 {
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "items": [
   {
-   "datum": "2026-12-17",
+   "datum": "2026-12-04",
    "bis": "2027-01-02",
    "titel": {
     "de": "Sylter Wintermarkt in der Neuen Mitte Westerland",
-    "en": "Sylt Winter Market in Westerland’s Neue Mitte"
+    "en": "Sylt Winter Market in Westerland's Neue Mitte"
    },
    "text": {
-    "de": "Der Wintermarkt in der Neuen Mitte ist noch bis zum 2. Januar täglich von 12 bis 20 Uhr geöffnet. An Heiligabend und Silvester schließt er schon um 16 Uhr. Ein schöner Ort für Punsch, Leckereien und Kunsthandwerk.",
-    "en": "The winter market in Westerland’s Neue Mitte is open daily from 12 to 8 pm until 2 January. On Christmas Eve and New Year’s Eve it closes at 4 pm. A nice spot for mulled wine, treats and handicrafts."
+    "de": "Der Wintermarkt in der Neuen Mitte (Neue Straße 6) hat täglich von 12 bis 20 Uhr geöffnet. Der Eintritt ist frei. Es gibt Hütten mit Kulinarischem und Kunsthandwerk, außerdem eine geschützte Stube und ein kleines Kinderkarussell. Am 24. und 31. Dezember schließt der Markt laut Veranstalterangaben schon um 16 Uhr.",
+    "en": "The winter market at Neue Mitte (Neue Straße 6) is open daily from 12 to 8 pm, and admission is free. Stalls offer food and crafts, and there is a sheltered lounge and a small children's carousel. According to the organiser, it closes at 4 pm on 24 and 31 December."
    },
-   "quelle": "https://www.insel-sylt.de/weihnachtsmaerkte-auf-sylt/",
-   "quelle_name": "Insel Sylt Tourismus-Service"
-  },
-  {
-   "datum": "2026-12-17",
-   "bis": "2027-01-03",
-   "titel": {
-    "de": "Wenningstedt: Schlittschuhbahn und Wintertreff",
-    "en": "Wenningstedt: Ice rink and Wintertreff"
-   },
-   "text": {
-    "de": "Die Schlittschuhbahn im Haus am Kliff ist bis zum 3. Januar von 15 bis 20 Uhr geöffnet. Geschlossen bleibt sie am 24., 25. und 31. Dezember sowie am 1. Januar. Am 20. Dezember gibt es von 16 bis 18 Uhr eine Kinderdisco auf dem Eis.",
-    "en": "The ice rink at Haus am Kliff is open from 3 to 8 pm until 3 January. It is closed on 24, 25 and 31 December and on 1 January. On 20 December there is a children’s disco on the ice from 4 to 6 pm."
-   },
-   "quelle": "https://wenningstedt-braderup.orts.app/-syltvester-party-wintertreff-co-volles-programm-in-sylts-goldener-mitte_VQwI",
-   "quelle_name": "Gemeinde Wenningstedt-Braderup"
-  },
-  {
-   "datum": "2026-12-17",
-   "bis": "2027-01-02",
-   "titel": {
-    "de": "Winterzauber am Meer an der Sturmhaube in Kampen",
-    "en": "Winterzauber am Meer at the Sturmhaube in Kampen"
-   },
-   "text": {
-    "de": "An der Sturmhaube nahe dem Roten Kliff gibt es bis zum 2. Januar den Winterzauber am Meer. An den Veranstaltungstagen geht es ab 12 Uhr los. Eine gemütliche Pause nach dem Winterspaziergang.",
-    "en": "The Winterzauber am Meer runs at the Sturmhaube near the Red Cliff until 2 January. On event days it starts at 12 noon. A cosy stop after a winter walk."
-   },
-   "quelle": "https://www.sylt.de/veranstaltungen",
-   "quelle_name": "Sylt Marketing (sylt.de)"
+   "quelle": "https://sylt1.tv/gluehwein-im-windschatten-sylter-wintermarkt-oeffnet-am-4-dezember-in-westerland/",
+   "quelle_name": "SYLT1"
   },
   {
    "datum": "2026-12-13",
    "bis": "",
    "titel": {
-    "de": "Neuer Winterfahrplan bei Marschbahn und Autozügen",
-    "en": "New winter timetable for the Marschbahn and car trains"
+    "de": "Neuer Fahrplan: Marschbahn-Fahrt dauert 15 Minuten länger",
+    "en": "New timetable: Marschbahn journey takes 15 minutes longer"
    },
    "text": {
-    "de": "Seit dem 13. Dezember gilt auf der Marschbahn ein neuer Fahrplan. Der RE6 zwischen Westerland und Hamburg-Altona hat in Niebüll 15 Minuten mehr Puffer, die Fahrt dauert dadurch etwas länger. Auch der blaue Autozug fährt nach seinem Winterfahrplan 2026/27, bitte die Zeiten vor der Abreise prüfen.",
-    "en": "A new timetable has applied on the Marschbahn since 13 December. The RE6 between Westerland and Hamburg-Altona has a 15-minute buffer in Niebüll, so the journey takes slightly longer. The blue car train also runs on its 2026/27 winter timetable, so please check times before you travel."
+    "de": "Seit dem Fahrplanwechsel am 13. Dezember dauert die Regionalexpress-Fahrt zwischen Sylt und Hamburg 15 Minuten länger. Der Nahverkehrsverbund NAH.SH will damit Verspätungen auf dem Abschnitt Niebüll–Westerland besser auffangen. Richtung Hamburg fahren die Züge in Westerland entsprechend früher ab. Bitte vor der Reise die aktuelle Fahrplanauskunft prüfen.",
+    "en": "Since the timetable change on 13 December, the regional express between Sylt and Hamburg takes 15 minutes longer. The transport association NAH.SH wants to better absorb delays on the Niebüll–Westerland section. Trains towards Hamburg therefore leave Westerland earlier. Please check the current journey planner before you travel."
    },
    "quelle": "https://syltexklusiv.com/dritter-advent-sylt-keitum-hoernum-12-dezember-2026/",
    "quelle_name": "Sylt Exklusiv"
@@ -61,14 +33,42 @@
    "datum": "2026-12-24",
    "bis": "2027-01-03",
    "titel": {
-    "de": "Weihnachtsfahrplan bei Sylt Shuttle und blauem Autozug",
-    "en": "Christmas timetable for Sylt Shuttle and the blue car train"
+    "de": "Blauer Autozug: Weihnachtsfahrplan mit Zusatzverbindungen",
+    "en": "Blue car shuttle: Christmas timetable with extra services"
    },
    "text": {
-    "de": "Vom 24. Dezember bis 3. Januar fährt der blaue Autozug nach einem eigenen Weihnachtsfahrplan. Beim roten Sylt Shuttle entfallen am 24. und 31. Dezember die beiden letzten Abendzüge, am 25. und 26. Dezember die ersten Frühzüge. Aktuelle Zeiten stehen auf syltshuttle.de und autozug-sylt.de.",
-    "en": "From 24 December to 3 January the blue car train runs a special Christmas timetable. On the red Sylt Shuttle, the last two evening trains are cancelled on 24 and 31 December, and the first early trains on 25 and 26 December. Current times are on syltshuttle.de and autozug-sylt.de."
+    "de": "Der blaue AUTOZUG Sylt fährt vom 24. Dezember bis 3. Januar nach einem eigenen Weihnachtsfahrplan. An besonders gefragten Tagen gibt es zusätzliche Verbindungen. Bis zum 23. Dezember gilt noch der Winterfahrplan. Wer um die Feiertage anreist oder abreist, sollte die Zeiten früh prüfen.",
+    "en": "From 24 December to 3 January, the blue AUTOZUG Sylt runs on its own Christmas timetable, with extra services on the busiest days. Until 23 December the regular winter timetable still applies. If you travel around the holidays, it is worth checking the times early."
    },
-   "quelle": "https://sylt1.tv/oeffnungszeiten-weihnachten-und-silvester-auf-sylt-wer-hat-wann-offen/",
+   "quelle": "https://www.autozug-sylt.de/en/timetable/",
+   "quelle_name": "RDC AUTOZUG Sylt"
+  },
+  {
+   "datum": "2026-12-19",
+   "bis": "2026-12-19",
+   "titel": {
+    "de": "Weihnachtskonzert des Kammerchors Sylt in St. Nicolai",
+    "en": "Christmas concert by the Sylt Chamber Choir at St. Nicolai"
+   },
+   "text": {
+    "de": "Der Kammerchor Sylt singt unter der Leitung von Beate Salzig in der Stadtkirche St. Nicolai in Westerland. Beginn ist am Samstag, 19. Dezember, um 18 Uhr, Einlass ab 17.30 Uhr. Der Eintritt ist frei.",
+    "en": "The Sylt Chamber Choir, led by Beate Salzig, performs at St. Nicolai church in Westerland. The concert starts on Saturday, 19 December, at 6 pm, with doors opening at 5:30 pm. Admission is free."
+   },
+   "quelle": "https://syltexklusiv.com/sylt-18-12-2026/",
+   "quelle_name": "Sylt Exklusiv"
+  },
+  {
+   "datum": "2026-12-18",
+   "bis": "2026-12-20",
+   "titel": {
+    "de": "Wetter am Wochenende: grau, windig und mild",
+    "en": "Weekend weather: grey, windy and mild"
+   },
+   "text": {
+    "de": "Am Freitag bleibt es grau mit Regen. In Westerland sind es 3 bis 7 Grad, und der Südostwind bringt Böen bis etwa 49 km/h. Am Samstag bleibt es bei rund 6 Grad, am Sonntag ist es deutlich ruhiger. Für Strandspaziergänge sind warme, winddichte Kleidung und festes Schuhwerk ratsam.",
+    "en": "Friday stays grey with rain. Westerland sees 3 to 7 degrees, and the south-easterly wind brings gusts of up to about 49 km/h. Saturday stays around 6 degrees, and Sunday is much calmer. For beach walks, warm, windproof clothing and sturdy shoes are a good idea."
+   },
+   "quelle": "https://sylt1.tv/sylt-wetter-am-wochenende-suedostwind-sechs-grad-und-ein-ruhiger-sonntag/",
    "quelle_name": "SYLT1"
   }
  ]

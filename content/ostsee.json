@@ -1,30 +1,30 @@
 {
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "items": [
   {
-   "datum": "2026-12-17",
+   "datum": "2026-12-18",
    "bis": "2027-01-03",
    "titel": {
-    "de": "Warnemünder Weihnachts- und Neujahrsmarkt am Kirchenplatz",
-    "en": "Warnemünde Christmas and New Year Market at Kirchenplatz"
+    "de": "Weihnachts- und Neujahrsmarkt in Warnemünde",
+    "en": "Christmas and New Year Market in Warnemünde"
    },
    "text": {
-    "de": "Der Markt im Zentrum von Warnemünde läuft noch bis zum 3. Januar 2027. Vom 20. bis 23. Dezember ist er jeweils bis 21 Uhr geöffnet. An Heiligabend ist er von 11 bis 14 Uhr geöffnet, das Glühweinzelt bis 18 Uhr.",
-    "en": "The market in the heart of Warnemünde continues until 3 January 2027. From 20 to 23 December it is open until 9 pm each day. On Christmas Eve it is open from 11 am to 2 pm, and the mulled wine tent stays open until 6 pm."
+    "de": "Der Markt auf dem Kirchenplatz läuft noch bis zum 3. Januar 2027. Am Sonntag, 20.12., hat er von 11.30 bis 21 Uhr geöffnet. Am 24.12. schließt der Markt schon um 14 Uhr, das Glühweinzelt bleibt bis 18 Uhr offen.",
+    "en": "The market on Kirchenplatz runs until 3 January 2027. On Sunday, 20 December, it is open from 11:30 am to 9 pm. On 24 December the market closes at 2 pm, while the mulled wine tent stays open until 6 pm."
    },
    "quelle": "https://der-warnemuender.de/dwmnewslesen,Warnemuender-Weihnachtsmarkt-2026-Neuer-Verein-Programm-und-Silvesterparty,showNews-10977.html",
    "quelle_name": "Der Warnemünder"
   },
   {
-   "datum": "2026-12-17",
+   "datum": "2026-12-18",
    "bis": "2026-12-22",
    "titel": {
     "de": "Rostocker Weihnachtsmarkt: letzte Tage",
     "en": "Rostock Christmas Market: final days"
    },
    "text": {
-    "de": "Der große Weihnachtsmarkt in der Rostocker Innenstadt reicht vom Neuen Markt bis zum Kröpeliner Tor und endet am 22. Dezember. Er ist montags bis donnerstags von 11 bis 20 Uhr geöffnet, freitags und samstags bis 21.30 Uhr, sonntags von 11.30 bis 20 Uhr. Der Eintritt ist frei.",
-    "en": "The large Christmas market in Rostock city centre runs from Neuer Markt to Kröpeliner Tor and ends on 22 December. It is open Monday to Thursday from 11 am to 8 pm, Friday and Saturday until 9:30 pm, and Sunday from 11:30 am to 8 pm. Admission is free."
+    "de": "Der große Weihnachtsmarkt in der Rostocker Innenstadt endet am 22. Dezember. Er reicht vom Neuen Markt bis zum Kröpeliner Tor, und der Eintritt ist frei. Geöffnet ist montags bis donnerstags von 11 bis 20 Uhr, freitags und samstags bis 21.30 Uhr, sonntags von 11.30 bis 20 Uhr.",
+    "en": "The big Christmas market in Rostock city centre ends on 22 December. It stretches from Neuer Markt to Kröpeliner Tor, and entry is free. Opening hours are 11 am to 8 pm Monday to Thursday, until 9:30 pm on Friday and Saturday, and 11:30 am to 8 pm on Sunday."
    },
    "quelle": "https://www.ostsee-netz.de/168/geschichten/rostock-weihnachtsmarkt.html",
    "quelle_name": "Ostsee-Netz"
@@ -37,8 +37,8 @@
     "en": "Sellin Christmas Market on Rügen"
    },
    "text": {
-    "de": "Im Ostseebad Sellin findet von Freitag, 18., bis Sonntag, 20. Dezember der Weihnachtsmarkt statt. Er ist der letzte der Rügener Adventsmärkte in diesem Jahr. Genaue Öffnungszeiten sollten Sie vor Ort oder beim Veranstalter erfragen.",
-    "en": "Sellin hosts its Christmas market from Friday 18 to Sunday 20 December. It is the last of Rügen's Advent markets this year. Please check the exact opening times locally or with the organiser."
+    "de": "Im Ostseebad Sellin findet von Freitag, 18. bis Sonntag, 20. Dezember der Weihnachtsmarkt statt. Er ist der letzte der Rügener Adventsmärkte in diesem Jahr.",
+    "en": "The Christmas market in the Baltic resort of Sellin takes place from Friday 18 to Sunday 20 December. It is the last of Rügen's Advent markets this year."
    },
    "quelle": "https://makerbude.com/weihnachtsmarkt/ruegen",
    "quelle_name": "Makerbude"
@@ -51,8 +51,8 @@
     "en": "Mönchgut Advent Magic at the Middelhagen School Museum"
    },
    "text": {
-    "de": "Am Samstag, 19. Dezember, lädt der Mönchguter Adventszauber nach Middelhagen auf der Halbinsel Mönchgut ein. Er findet am Schulmuseum statt. Ein schönes Ziel für einen vorweihnachtlichen Ausflug im Südosten Rügens.",
-    "en": "On Saturday, 19 December, the Mönchgut Advent Magic event takes place in Middelhagen on the Mönchgut peninsula. It is held at the school museum. It makes a nice pre-Christmas outing in the southeast of Rügen."
+    "de": "Am Samstag, 19. Dezember, gibt es auf Mönchgut in Middelhagen einen weiteren Adventszauber. Die genauen Uhrzeiten stehen in der Quelle nicht, bitte vorab beim Veranstalter nachfragen.",
+    "en": "On Saturday, 19 December, another Advent Magic event takes place in Middelhagen on the Mönchgut peninsula. The source does not give exact times, so please check with the organiser beforehand."
    },
    "quelle": "https://makerbude.com/weihnachtsmarkt/ruegen",
    "quelle_name": "Makerbude"
@@ -65,8 +65,8 @@
     "en": "Boat trip from Warnemünde to the Rostock Christmas Market"
    },
    "text": {
-    "de": "Am Samstag, 19. Dezember, fährt die Warnow Personenschifffahrt von Warnemünde zum Rostocker Stadthafen. Die Abfahrten sind um 11, 14 und 16.30 Uhr. So lässt sich der Weg zum Weihnachtsmarkt mit einer Fahrt über das Wasser verbinden.",
-    "en": "On Saturday, 19 December, Warnow Personenschifffahrt sails from Warnemünde to Rostock Stadthafen. Departures are at 11 am, 2 pm and 4:30 pm. This lets you combine a trip to the Christmas market with a boat ride."
+    "de": "Am Samstag, 19. Dezember, fährt die Warnow Personenschifffahrt von Warnemünde zum Rostocker Stadthafen. Abfahrten sind laut Angebot um 11, 14 und 16.30 Uhr. Buchung über den Online-Shop des Anbieters.",
+    "en": "On Saturday, 19 December, Warnow Personenschifffahrt sails from Warnemünde to Rostock's city harbour. According to the listing, departures are at 11 am, 2 pm and 4:30 pm. Booking is via the operator's online shop."
    },
    "quelle": "https://warnow-personenschifffahrt.de/shop/produktkategorie/weihnachtsmarkt/",
    "quelle_name": "Warnow Personenschifffahrt"

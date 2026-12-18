@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "items": [
   {
-   "datum": "2026-12-17",
+   "datum": "2026-12-18",
+   "bis": "2026-12-23",
+   "titel": {
+    "de": "Tollwood-Winterfestival auf der Theresienwiese",
+    "en": "Tollwood Winter Festival at Theresienwiese"
+   },
+   "text": {
+    "de": "Das Winterfestival verbindet Kunsthandwerk, Konzerte, Akrobatik und kulinarische Angebote. Es läuft noch bis zum 23. Dezember. Anreise am einfachsten mit der U4 oder U5 bis Theresienwiese.",
+    "en": "The winter festival combines crafts, concerts, acrobatics and food stalls. It runs until 23 December. The easiest way to get there is by U4 or U5 to Theresienwiese."
+   },
+   "quelle": "https://www.munich.travel/en/pois/markets-festivals/tollwood-winter-festival",
+   "quelle_name": "München Tourismus (munich.travel)"
+  },
+  {
+   "datum": "2026-12-18",
    "bis": "2026-12-24",
    "titel": {
-    "de": "Christkindlmarkt am Marienplatz noch bis Heiligabend",
-    "en": "Christkindlmarkt at Marienplatz open until Christmas Eve"
+    "de": "Christkindlmarkt am Marienplatz bis Heiligabend",
+    "en": "Christkindlmarkt at Marienplatz until Christmas Eve"
    },
    "text": {
-    "de": "Der traditionelle Christkindlmarkt rund um den Marienplatz läuft noch bis zum 24. Dezember. Er ist montags bis samstags von 10 bis 21 Uhr und sonntags von 10 bis 20 Uhr geöffnet. An Heiligabend schließt er schon um 14 Uhr.",
-    "en": "The traditional Christkindlmarkt around Marienplatz runs until 24 December. It is open Monday to Saturday from 10 am to 9 pm and on Sundays from 10 am to 8 pm. On Christmas Eve it closes early, at 2 pm."
+    "de": "Der Christkindlmarkt vor dem Rathaus hat bis zum 24. Dezember geöffnet. Er ist montags bis samstags von 10 bis 21 Uhr und sonntags von 10 bis 20 Uhr offen.",
+    "en": "The Christkindlmarkt in front of the town hall is open until 24 December. Hours are 10 am to 9 pm Monday to Saturday and 10 am to 8 pm on Sundays."
    },
-   "quelle": "https://www.muenchen.travel/pois/maerkte-feste/christkindlmarkt-marienplatz",
-   "quelle_name": "muenchen.travel"
-  },
-  {
-   "datum": "2026-12-17",
-   "bis": "2026-12-22",
-   "titel": {
-    "de": "Weihnachtsdorf in der Residenz",
-    "en": "Christmas village at the Residenz"
-   },
-   "text": {
-    "de": "Im Kaiserhof der Residenz steht noch bis zum 22. Dezember ein Weihnachtsdorf. Es ist am Freitag, 18. Dezember, von 11 bis 21 Uhr geöffnet. Weitere Märkte sind etwa der Adventsspektakel am Wittelsbacherplatz und der Markt am Chinesischen Turm, beide bis 23. Dezember.",
-    "en": "A Christmas village is set up in the Kaiserhof of the Residenz until 22 December. On Friday, 18 December, it is open from 11 am to 9 pm. Other markets include the Adventsspektakel at Wittelsbacherplatz and the market at the Chinesischer Turm, both until 23 December."
-   },
-   "quelle": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-   "quelle_name": "muenchen.de"
-  },
-  {
-   "datum": "2026-12-17",
-   "bis": "2026-12-20",
-   "titel": {
-    "de": "WinterWunderWERK: Eislaufen am Ostbahnhof",
-    "en": "WinterWunderWERK: ice skating near Ostbahnhof"
-   },
-   "text": {
-    "de": "Im Werksviertel-Mitte hinter dem Ostbahnhof gibt es bis zum 20. Dezember eine Echteis-Bahn auf dem Knödelplatz. Dazu kommen Eisstockschießen, Food-Trucks, Glühwein und Live-Musik. Donnerstags findet das Eis-Clubbing statt.",
-    "en": "Until 20 December, the Werksviertel-Mitte behind Ostbahnhof offers a real-ice rink on Knödelplatz. There are also curling-style Eisstock lanes, food trucks, mulled wine and live music. Thursdays feature the Eis-Clubbing party."
-   },
-   "quelle": "https://www.in-muenchen.de/events/winterwunderwerk-im-werksviertel.html",
-   "quelle_name": "in-muenchen.de"
+   "quelle": "https://muc-blog.com/veranstaltungen-muenchen-kw51-14-20-dezember-2026/",
+   "quelle_name": "muc-blog.com"
   },
   {
    "datum": "2026-12-18",
    "bis": "2026-12-20",
    "titel": {
-    "de": "Letzte Fahrten der Christkindltram",
-    "en": "Last rides on the Christkindltram"
+    "de": "Letzte Tage: Pink Christmas und Pasinger Christkindlmarkt",
+    "en": "Last days: Pink Christmas and Pasing Christkindlmarkt"
    },
    "text": {
-    "de": "Die weihnachtliche MVG-Straßenbahn fährt noch bis zum 20. Dezember, jeweils freitags, samstags und sonntags. Sie startet alle 45 Minuten am Sendlinger-Tor-Platz. Eine Runde durch die Innenstadt dauert etwa 30 Minuten.",
-    "en": "The festive MVG tram runs until 20 December, on Fridays, Saturdays and Sundays only. It departs from Sendlinger-Tor-Platz every 45 minutes. One loop through the city centre takes about 30 minutes."
+    "de": "Der queere Weihnachtsmarkt Pink Christmas am Stephansplatz und der Pasinger Christkindlmarkt schließen am Sonntag, 20. Dezember. Wer noch vorbeischauen möchte, hat dieses Wochenende die letzte Gelegenheit.",
+    "en": "The Pink Christmas market at Stephansplatz and the Pasing Christkindlmarkt close on Sunday, 20 December. This weekend is your last chance to visit."
    },
-   "quelle": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachten/christkindltram",
-   "quelle_name": "muenchen.de"
+   "quelle": "https://muc-blog.com/veranstaltungen-muenchen-kw51-14-20-dezember-2026/",
+   "quelle_name": "muc-blog.com"
   },
   {
-   "datum": "2026-12-17",
+   "datum": "2026-12-18",
    "bis": "2027-01-10",
    "titel": {
-    "de": "Eiszauber am Stachus",
-    "en": "Eiszauber ice rink at Stachus"
+    "de": "Eislaufen beim Münchner Eiszauber am Stachus",
+    "en": "Ice skating at the Münchner Eiszauber at Stachus"
    },
    "text": {
-    "de": "Mitten in der Innenstadt lädt der Münchner Eiszauber am Stachus auf einer Freiluft-Eisbahn mit 750 Quadratmetern zum Schlittschuhlaufen ein. Die Bahn bleibt bis zum 10. Januar 2027 geöffnet. Im Winter ist sie täglich von 10:30 bis 22 Uhr geöffnet, an Heiligabend und Silvester kürzer.",
-    "en": "In the heart of the city, the Münchner Eiszauber at Stachus offers a 750-square-metre outdoor ice rink. It stays open until 10 January 2027. This winter it is open daily from 10:30 am to 10 pm, with shorter hours on Christmas Eve and New Year's Eve."
+    "de": "Die künstliche Eisfläche am Karlsplatz ist bis 10. Januar 2027 täglich von 10:30 bis 22 Uhr geöffnet. An Heiligabend schließt sie bereits um 16 Uhr. Schlittschuhe und Helme lassen sich vor Ort leihen.",
+    "en": "The artificial ice rink at Karlsplatz is open daily from 10:30 am to 10 pm until 10 January 2027. On Christmas Eve it closes at 4 pm. Skates and helmets can be rented on site."
    },
-   "quelle": "https://muc-blog.com/winter-muenchen/",
-   "quelle_name": "muc-blog.com"
+   "quelle": "https://www.mycitytrip.com/muenchen/munchen-im-winter-5599",
+   "quelle_name": "mycitytrip.com"
+  },
+  {
+   "datum": "2026-12-18",
+   "bis": "2027-03-29",
+   "titel": {
+    "de": "Ausstellung Mater von Gonzalo Borondo in der Villa Stuck",
+    "en": "Mater exhibition by Gonzalo Borondo at Villa Stuck"
+   },
+   "text": {
+    "de": "Die Villa Stuck zeigt noch bis zum 29. März 2027 die Ausstellung Mater von Gonzalo Borondo. Ein guter Tipp für einen Museumsbesuch an kalten Wintertagen.",
+    "en": "Villa Stuck is showing the exhibition Mater by Gonzalo Borondo until 29 March 2027. It is a good tip for a museum visit on cold winter days."
+   },
+   "quelle": "https://www.muenchen.de/veranstaltungen/event/heute",
+   "quelle_name": "muenchen.de"
   }
  ]
 }

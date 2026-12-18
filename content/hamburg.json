@@ -1,75 +1,75 @@
 {
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "items": [
   {
-   "datum": "2026-12-17",
-   "bis": "2026-12-23",
+   "datum": "2026-12-24",
+   "bis": "2026-12-24",
    "titel": {
-    "de": "Historischer Weihnachtsmarkt am Rathausmarkt noch bis 23. Dezember",
-    "en": "Historic Christmas market at Rathausmarkt until 23 December"
+    "de": "HVV: Sonderfahrplan an Heiligabend",
+    "en": "HVV: special timetable on Christmas Eve"
    },
    "text": {
-    "de": "Der Weihnachtsmarkt vor dem Rathaus ist täglich von 11 bis 21 Uhr geöffnet. Auch Santa Pauli auf dem Spielbudenplatz und die Märkte an St. Petri und am Jungfernstieg laufen bis zum 23. Dezember.",
-    "en": "The Christmas market in front of City Hall is open daily from 11 am to 9 pm. Santa Pauli on Spielbudenplatz and the markets at St. Petri and Jungfernstieg also run until 23 December."
+    "de": "Am 24. Dezember fahren U- und S-Bahnen nur nach dem Samstagsfahrplan. Ab etwa 18 Uhr gilt ein 20-Minuten-Takt. Bitte planen Sie Ihre Abendfahrten rechtzeitig und prüfen Sie die Verbindung vorab.",
+    "en": "On 24 December, U-Bahn and S-Bahn trains run to the Saturday timetable only. From about 6 pm, trains come every 20 minutes. Please plan your evening trips in good time and check your connection beforehand."
    },
-   "quelle": "https://www.erlebe-hamburg.de/ratgeber/weihnachtsmarkt-hamburg/",
-   "quelle_name": "erlebe-hamburg.de"
+   "quelle": "https://bahnblogstelle.com/268312/sonderfahrplan-gilt-ueber-die-feiertage-im-hvv/",
+   "quelle_name": "Bahnblogstelle (HVV-Meldung)"
   },
   {
-   "datum": "2026-12-17",
-   "bis": "2026-12-30",
+   "datum": "2026-12-18",
+   "bis": "2026-12-23",
    "titel": {
-    "de": "Diese Weihnachtsmärkte haben über die Feiertage geöffnet",
-    "en": "Christmas markets open beyond the holidays"
+    "de": "Historischer Weihnachtsmarkt auf dem Rathausmarkt",
+    "en": "Historic Christmas Market at the Rathausmarkt"
    },
    "text": {
-    "de": "Wer nach Heiligabend noch Budenzauber sucht, wird fündig: Der Weihnachtsmarkt Harburg läuft bis 28. Dezember. Die Märkte in Bergedorf, Barmbek, Eimsbüttel (Osterstraße), Eppendorf und der HafenCity laufen bis 30. Dezember.",
-    "en": "If you still want market atmosphere after Christmas Eve, there are options: Harburg's market runs until 28 December. The markets in Bergedorf, Barmbek, Eimsbüttel (Osterstraße), Eppendorf and HafenCity stay open until 30 December."
+    "de": "Der Weihnachtsmarkt vor dem Rathaus ist noch bis zum 23. Dezember geöffnet, täglich von 11 bis 21 Uhr. Ein Höhepunkt ist der fliegende Weihnachtsmann, der dreimal täglich über den Markt schwebt.",
+    "en": "The Christmas market in front of City Hall is open until 23 December, daily from 11 am to 9 pm. A highlight is the flying Santa Claus, who glides over the market three times a day."
    },
    "quelle": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
    "quelle_name": "hamburg.de"
   },
   {
-   "datum": "2026-12-17",
+   "datum": "2026-12-18",
    "bis": "2027-01-10",
    "titel": {
     "de": "Christmas Garden im Loki-Schmidt-Garten",
     "en": "Christmas Garden at Loki-Schmidt-Garten"
    },
    "text": {
-    "de": "Der Botanische Garten in Klein Flottbek verwandelt sich in eine glitzernde Weihnachtswelt mit beleuchtetem Rundweg. Die Anreise klappt bequem mit der S1 bis Klein Flottbek.",
-    "en": "The botanical garden in Klein Flottbek turns into a sparkling Christmas world with an illuminated trail. You can easily get there on the S1 to Klein Flottbek."
+    "de": "Der Botanische Garten in Klein Flottbek verwandelt sich noch bis zum 10. Januar 2027 in eine glitzernde Lichterwelt. Ein beleuchteter Rundweg lädt zum winterlichen Abendspaziergang ein. Anreise mit der S1 bis Klein Flottbek.",
+    "en": "The botanical garden in Klein Flottbek is turned into a sparkling world of lights until 10 January 2027. A illuminated trail invites you on a wintry evening stroll. You can get there by S1 to Klein Flottbek."
    },
    "quelle": "https://www.hamburg.de/freizeit/jahreszeiten/winter",
    "quelle_name": "hamburg.de"
   },
   {
-   "datum": "2026-12-20",
-   "bis": "2026-12-20",
-   "titel": {
-    "de": "Der Weihnachtsmann fährt S-Bahn am vierten Advent",
-    "en": "Santa rides the S-Bahn on the fourth Sunday of Advent"
-   },
-   "text": {
-    "de": "Am Sonntag, 20. Dezember, ist ein Weihnachtszug auf der S1 zwischen Hasselbrook und Blankenese unterwegs. Mitfahren kann man mit einem gültigen hvv- oder Deutschlandticket, Sitzplätze lassen sich nicht reservieren.",
-    "en": "On Sunday, 20 December, a Christmas train runs on the S1 between Hasselbrook and Blankenese. A valid hvv or Deutschlandticket is enough to ride, and seats cannot be reserved."
-   },
-   "quelle": "https://historische-s-bahn.hamburg/2026/11/der-weihnachtsmann-faehrt-s-bahn-2026/",
-   "quelle_name": "Historische S-Bahn Hamburg"
-  },
-  {
-   "datum": "2026-12-17",
+   "datum": "2026-12-18",
    "bis": "2026-12-31",
    "titel": {
     "de": "Punschfahrt auf der Alster",
     "en": "Punch cruise on the Alster"
    },
    "text": {
-    "de": "Bis zum 31. Dezember gibt es ab dem Anleger Jungfernstieg eine einstündige Punschfahrt über die Alster. Eine gemütliche Idee für kalte Wintertage.",
-    "en": "Until 31 December, a one-hour punch cruise on the Alster departs from the Jungfernstieg pier. A cosy idea for cold winter days."
+    "de": "Täglich legen am Anleger Jungfernstieg Schiffe zur einstündigen Punschfahrt ab, mit Glühwein, Kakao und Kuchen. Die Fahrt kostet 20 Euro, Kinder zahlen 10 Euro. Das Angebot gilt noch bis zum 31. Dezember.",
+    "en": "Boats leave the Jungfernstieg pier daily for a one-hour punch cruise with mulled wine, cocoa and cake. The trip costs 20 euros, and children pay 10 euros. The offer runs until 31 December."
    },
    "quelle": "https://www.weihnachtszeit-hamburg.de/hamburg-im-winter/",
    "quelle_name": "weihnachtszeit-hamburg.de"
+  },
+  {
+   "datum": "2026-12-24",
+   "bis": "2026-12-30",
+   "titel": {
+    "de": "Diese Weihnachtsmärkte haben nach Heiligabend noch geöffnet",
+    "en": "Christmas markets still open after Christmas Eve"
+   },
+   "text": {
+    "de": "Wer nach dem 23. Dezember noch Budenzauber sucht: Der Markt in Harburg läuft bis 28. Dezember. HafenCity, Osterstraße, Eppendorf, Barmbek und Bergedorf sind bis 30. Dezember geöffnet. Der Wandsbeker Winterzauber dauert bis zum 1. Januar.",
+    "en": "If you still want festive market stalls after 23 December: the Harburg market runs until 28 December. HafenCity, Osterstrasse, Eppendorf, Barmbek and Bergedorf stay open until 30 December. The Wandsbek Winterzauber continues until 1 January."
+   },
+   "quelle": "https://www.hamburgausflug.de/weihnachtsmaerkte-in-hamburg/",
+   "quelle_name": "hamburgausflug.de"
   }
  ]
 }
