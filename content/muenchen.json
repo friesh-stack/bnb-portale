@@ -3,70 +3,70 @@
  "items": [
   {
    "datum": "2026-12-18",
-   "bis": "2026-12-23",
-   "titel": {
-    "de": "Tollwood-Winterfestival auf der Theresienwiese",
-    "en": "Tollwood Winter Festival at Theresienwiese"
-   },
-   "text": {
-    "de": "Das Winterfestival verbindet Kunsthandwerk, Konzerte, Akrobatik und kulinarische Angebote. Es läuft noch bis zum 23. Dezember. Anreise am einfachsten mit der U4 oder U5 bis Theresienwiese.",
-    "en": "The winter festival combines crafts, concerts, acrobatics and food stalls. It runs until 23 December. The easiest way to get there is by U4 or U5 to Theresienwiese."
-   },
-   "quelle": "https://www.munich.travel/en/pois/markets-festivals/tollwood-winter-festival",
-   "quelle_name": "München Tourismus (munich.travel)"
-  },
-  {
-   "datum": "2026-12-18",
    "bis": "2026-12-24",
    "titel": {
     "de": "Christkindlmarkt am Marienplatz bis Heiligabend",
     "en": "Christkindlmarkt at Marienplatz until Christmas Eve"
    },
    "text": {
-    "de": "Der Christkindlmarkt vor dem Rathaus hat bis zum 24. Dezember geöffnet. Er ist montags bis samstags von 10 bis 21 Uhr und sonntags von 10 bis 20 Uhr offen.",
-    "en": "The Christkindlmarkt in front of the town hall is open until 24 December. Hours are 10 am to 9 pm Monday to Saturday and 10 am to 8 pm on Sundays."
+    "de": "Der traditionelle Christkindlmarkt vor dem Neuen Rathaus läuft noch bis zum 24. Dezember. Ein Besuch lohnt sich besonders vor den Feiertagen, wenn noch einmal viel Weihnachtsstimmung in der Altstadt herrscht.",
+    "en": "The traditional Christkindlmarkt in front of the New Town Hall runs until 24 December. It is a good time for a visit before the holidays, when the old town is in full festive mood."
    },
-   "quelle": "https://muc-blog.com/veranstaltungen-muenchen-kw51-14-20-dezember-2026/",
-   "quelle_name": "muc-blog.com"
+   "quelle": "https://www.muenchen.travel/artikel/veranstaltungskalender/dezember-muenchen",
+   "quelle_name": "München Tourismus (muenchen.travel)"
+  },
+  {
+   "datum": "2026-12-18",
+   "bis": "2026-12-23",
+   "titel": {
+    "de": "Winter-Tollwood auf der Theresienwiese",
+    "en": "Winter Tollwood on the Theresienwiese"
+   },
+   "text": {
+    "de": "Das Tollwood-Winterfestival ist ein alternativer Weihnachtsmarkt mit Artistik und Kultur. Es ist noch bis zum 23. Dezember geöffnet, danach folgt laut Veranstaltungskalender die Silvesterparty.",
+    "en": "The Tollwood Winter Festival is an alternative Christmas market with acrobatics and culture. It stays open until 23 December, and the event calendar lists a New Year's Eve party afterwards."
+   },
+   "quelle": "https://www.muenchen.de/veranstaltungen/event/heute",
+   "quelle_name": "muenchen.de"
+  },
+  {
+   "datum": "2026-12-18",
+   "bis": "2027-01-03",
+   "titel": {
+    "de": "Neu: FLARE Festival für zeitgenössische Kunst",
+    "en": "New: FLARE contemporary art festival"
+   },
+   "text": {
+    "de": "Heute startet in der Alten Paketposthalle im Pineapple Park das neue Kunstfestival FLARE, die Eröffnung beginnt ab 16 Uhr. Es zeigt kuratierte Ausstellungen, Artist Sessions und Live-Performances und läuft bis zum 3. Januar 2027.",
+    "en": "The new FLARE art festival opens today in the Alte Paketposthalle at Pineapple Park, with the opening starting at 4 pm. It offers curated exhibitions, artist sessions and live performances, and runs until 3 January 2027."
+   },
+   "quelle": "https://www.flare-festival.de/",
+   "quelle_name": "FLARE Festival"
   },
   {
    "datum": "2026-12-18",
    "bis": "2026-12-20",
    "titel": {
-    "de": "Letzte Tage: Pink Christmas und Pasinger Christkindlmarkt",
-    "en": "Last days: Pink Christmas and Pasing Christkindlmarkt"
+    "de": "Pink Christmas und Werksviertel-Markt: letzte Tage",
+    "en": "Pink Christmas and Werksviertel market: final days"
    },
    "text": {
-    "de": "Der queere Weihnachtsmarkt Pink Christmas am Stephansplatz und der Pasinger Christkindlmarkt schließen am Sonntag, 20. Dezember. Wer noch vorbeischauen möchte, hat dieses Wochenende die letzte Gelegenheit.",
-    "en": "The Pink Christmas market at Stephansplatz and the Pasing Christkindlmarkt close on Sunday, 20 December. This weekend is your last chance to visit."
+    "de": "Der queere Weihnachtsmarkt Pink Christmas am Stephansplatz und der Weihnachtsmarkt im Werksviertel-Mitte am Knödelplatz schließen am 20. Dezember. Wer noch vorbeischauen möchte, hat dafür dieses Wochenende Zeit.",
+    "en": "The Pink Christmas market at Stephansplatz and the Christmas market in Werksviertel-Mitte at Knödelplatz both close on 20 December. This weekend is your last chance to stop by."
    },
-   "quelle": "https://muc-blog.com/veranstaltungen-muenchen-kw51-14-20-dezember-2026/",
-   "quelle_name": "muc-blog.com"
+   "quelle": "https://www.muenchen.de/veranstaltungen/event/heute",
+   "quelle_name": "muenchen.de"
   },
   {
    "datum": "2026-12-18",
-   "bis": "2027-01-10",
+   "bis": "2026-12-27",
    "titel": {
-    "de": "Eislaufen beim Münchner Eiszauber am Stachus",
-    "en": "Ice skating at the Münchner Eiszauber at Stachus"
+    "de": "Weihnachts- und Wintermarkt am Flughafen München",
+    "en": "Christmas and winter market at Munich Airport"
    },
    "text": {
-    "de": "Die künstliche Eisfläche am Karlsplatz ist bis 10. Januar 2027 täglich von 10:30 bis 22 Uhr geöffnet. An Heiligabend schließt sie bereits um 16 Uhr. Schlittschuhe und Helme lassen sich vor Ort leihen.",
-    "en": "The artificial ice rink at Karlsplatz is open daily from 10:30 am to 10 pm until 10 January 2027. On Christmas Eve it closes at 4 pm. Skates and helmets can be rented on site."
-   },
-   "quelle": "https://www.mycitytrip.com/muenchen/munchen-im-winter-5599",
-   "quelle_name": "mycitytrip.com"
-  },
-  {
-   "datum": "2026-12-18",
-   "bis": "2027-03-29",
-   "titel": {
-    "de": "Ausstellung Mater von Gonzalo Borondo in der Villa Stuck",
-    "en": "Mater exhibition by Gonzalo Borondo at Villa Stuck"
-   },
-   "text": {
-    "de": "Die Villa Stuck zeigt noch bis zum 29. März 2027 die Ausstellung Mater von Gonzalo Borondo. Ein guter Tipp für einen Museumsbesuch an kalten Wintertagen.",
-    "en": "Villa Stuck is showing the exhibition Mater by Gonzalo Borondo until 29 March 2027. It is a good tip for a museum visit on cold winter days."
+    "de": "Im MAC-Forum am Flughafen findet noch bis zum 27. Dezember ein Weihnachts- und Wintermarkt statt, der täglich ab 11 Uhr öffnet. Er ist überdacht und damit auch bei schlechtem Wetter eine Option, etwa vor dem Abflug oder nach der Landung.",
+    "en": "A Christmas and winter market takes place at the MAC-Forum at Munich Airport until 27 December and opens daily from 11 am. It is covered, so it works in any weather, for example before departure or after landing."
    },
    "quelle": "https://www.muenchen.de/veranstaltungen/event/heute",
    "quelle_name": "muenchen.de"

@@ -2,74 +2,74 @@
  "stand": "2026-12-18",
  "items": [
   {
-   "datum": "2026-12-04",
+   "datum": "2026-12-18",
    "bis": "2027-01-02",
    "titel": {
     "de": "Sylter Wintermarkt in der Neuen Mitte Westerland",
     "en": "Sylt Winter Market in Westerland's Neue Mitte"
    },
    "text": {
-    "de": "Der Wintermarkt in der Neuen Mitte (Neue Straße 6) hat täglich von 12 bis 20 Uhr geöffnet. Der Eintritt ist frei. Es gibt Hütten mit Kulinarischem und Kunsthandwerk, außerdem eine geschützte Stube und ein kleines Kinderkarussell. Am 24. und 31. Dezember schließt der Markt laut Veranstalterangaben schon um 16 Uhr.",
-    "en": "The winter market at Neue Mitte (Neue Straße 6) is open daily from 12 to 8 pm, and admission is free. Stalls offer food and crafts, and there is a sheltered lounge and a small children's carousel. According to the organiser, it closes at 4 pm on 24 and 31 December."
+    "de": "Der Wintermarkt in der Neuen Mitte (Neue Straße 6) hat täglich von 12 bis 20 Uhr geöffnet. Am 24. und 31. Dezember schließt er schon um 16 Uhr. Der Eintritt ist frei. Es gibt Kulinarisches, Kunsthandwerk und einen windgeschützten Platz für eine Auszeit.",
+    "en": "The winter market in Westerland's Neue Mitte (Neue Straße 6) is open daily from 12 noon to 8 pm. On 24 and 31 December it closes at 4 pm. Admission is free. You will find food, handicrafts and a sheltered spot for a break."
    },
    "quelle": "https://sylt1.tv/gluehwein-im-windschatten-sylter-wintermarkt-oeffnet-am-4-dezember-in-westerland/",
    "quelle_name": "SYLT1"
   },
   {
-   "datum": "2026-12-13",
-   "bis": "",
+   "datum": "2026-12-18",
+   "bis": "2027-01-02",
    "titel": {
-    "de": "Neuer Fahrplan: Marschbahn-Fahrt dauert 15 Minuten länger",
-    "en": "New timetable: Marschbahn journey takes 15 minutes longer"
+    "de": "Winterzauber an der Sturmhaube in Kampen",
+    "en": "Winter Magic at the Sturmhaube in Kampen"
    },
    "text": {
-    "de": "Seit dem Fahrplanwechsel am 13. Dezember dauert die Regionalexpress-Fahrt zwischen Sylt und Hamburg 15 Minuten länger. Der Nahverkehrsverbund NAH.SH will damit Verspätungen auf dem Abschnitt Niebüll–Westerland besser auffangen. Richtung Hamburg fahren die Züge in Westerland entsprechend früher ab. Bitte vor der Reise die aktuelle Fahrplanauskunft prüfen.",
-    "en": "Since the timetable change on 13 December, the regional express between Sylt and Hamburg takes 15 minutes longer. The transport association NAH.SH wants to better absorb delays on the Niebüll–Westerland section. Trains towards Hamburg therefore leave Westerland earlier. Please check the current journey planner before you travel."
+    "de": "Die Außenterrasse der Sturmhaube in Kampen ist bis zum 2. Januar ein gemütlicher Weihnachtsmarkt. Er passt gut zu einem Strandspaziergang an kühlen Wintertagen.",
+    "en": "Until 2 January, the outdoor terrace of the Sturmhaube in Kampen is a cosy Christmas market. It makes a nice stop after a beach walk on a chilly winter day."
    },
-   "quelle": "https://syltexklusiv.com/dritter-advent-sylt-keitum-hoernum-12-dezember-2026/",
-   "quelle_name": "Sylt Exklusiv"
+   "quelle": "https://www.sylt.de/veranstaltungen/weihnachtsmaerkte",
+   "quelle_name": "Sylt Marketing (sylt.de)"
   },
   {
-   "datum": "2026-12-24",
-   "bis": "2027-01-03",
+   "datum": "2026-12-18",
+   "bis": "2026-12-18",
    "titel": {
-    "de": "Blauer Autozug: Weihnachtsfahrplan mit Zusatzverbindungen",
-    "en": "Blue car shuttle: Christmas timetable with extra services"
+    "de": "Musikalischer Abend in der Friesenkapelle Wenningstedt",
+    "en": "Musical evening at the Friesenkapelle in Wenningstedt"
    },
    "text": {
-    "de": "Der blaue AUTOZUG Sylt fährt vom 24. Dezember bis 3. Januar nach einem eigenen Weihnachtsfahrplan. An besonders gefragten Tagen gibt es zusätzliche Verbindungen. Bis zum 23. Dezember gilt noch der Winterfahrplan. Wer um die Feiertage anreist oder abreist, sollte die Zeiten früh prüfen.",
-    "en": "From 24 December to 3 January, the blue AUTOZUG Sylt runs on its own Christmas timetable, with extra services on the busiest days. Until 23 December the regular winter timetable still applies. If you travel around the holidays, it is worth checking the times early."
+    "de": "Heute um 19 Uhr gibt es in der Friesenkapelle (Bi Kiar 9) in Wenningstedt einen musikalischen Abend. Der Termin steht im offiziellen Veranstaltungskalender von Sylt Marketing. Nähere Infos zum Programm finden Sie über den Link.",
+    "en": "Today at 7 pm there is a musical evening at the Friesenkapelle (Bi Kiar 9) in Wenningstedt. The date is listed in the official Sylt Marketing events calendar. Please follow the link for programme details."
    },
-   "quelle": "https://www.autozug-sylt.de/en/timetable/",
-   "quelle_name": "RDC AUTOZUG Sylt"
+   "quelle": "https://syltexklusiv.com/sylt-18-12-2026/",
+   "quelle_name": "Sylt Exklusiv"
   },
   {
    "datum": "2026-12-19",
    "bis": "2026-12-19",
    "titel": {
     "de": "Weihnachtskonzert des Kammerchors Sylt in St. Nicolai",
-    "en": "Christmas concert by the Sylt Chamber Choir at St. Nicolai"
+    "en": "Christmas concert by the Kammerchor Sylt at St. Nicolai"
    },
    "text": {
-    "de": "Der Kammerchor Sylt singt unter der Leitung von Beate Salzig in der Stadtkirche St. Nicolai in Westerland. Beginn ist am Samstag, 19. Dezember, um 18 Uhr, Einlass ab 17.30 Uhr. Der Eintritt ist frei.",
-    "en": "The Sylt Chamber Choir, led by Beate Salzig, performs at St. Nicolai church in Westerland. The concert starts on Saturday, 19 December, at 6 pm, with doors opening at 5:30 pm. Admission is free."
+    "de": "Am Samstag, 19. Dezember, lädt der Kammerchor Sylt unter der Leitung von Beate Salzig zum Weihnachtskonzert in die Stadtkirche St. Nicolai in Westerland. Das Konzert beginnt um 18 Uhr, Einlass ist ab 17.30 Uhr. Der Eintritt ist frei.",
+    "en": "On Saturday, 19 December, the Kammerchor Sylt, led by Beate Salzig, gives a Christmas concert at St. Nicolai church in Westerland. It starts at 6 pm, with doors opening at 5.30 pm. Admission is free."
    },
    "quelle": "https://syltexklusiv.com/sylt-18-12-2026/",
    "quelle_name": "Sylt Exklusiv"
   },
   {
-   "datum": "2026-12-18",
-   "bis": "2026-12-20",
+   "datum": "2026-12-24",
+   "bis": "2026-12-24",
    "titel": {
-    "de": "Wetter am Wochenende: grau, windig und mild",
-    "en": "Weekend weather: grey, windy and mild"
+    "de": "Heiligabend: Eingeschränkter Fahrplan bei Syltfähre und Autozug",
+    "en": "Christmas Eve: reduced timetables for the Sylt ferry and car shuttles"
    },
    "text": {
-    "de": "Am Freitag bleibt es grau mit Regen. In Westerland sind es 3 bis 7 Grad, und der Südostwind bringt Böen bis etwa 49 km/h. Am Samstag bleibt es bei rund 6 Grad, am Sonntag ist es deutlich ruhiger. Für Strandspaziergänge sind warme, winddichte Kleidung und festes Schuhwerk ratsam.",
-    "en": "Friday stays grey with rain. Westerland sees 3 to 7 degrees, and the south-easterly wind brings gusts of up to about 49 km/h. Saturday stays around 6 degrees, and Sunday is much calmer. For beach walks, warm, windproof clothing and sturdy shoes are a good idea."
+    "de": "Die Syltfähre zwischen Havneby und List fährt an Heiligabend nur zweimal pro Richtung. Die Reise sollte daher am Vormittag oder frühen Nachmittag liegen. Der blaue Autozug von RDC fährt vom 24.12.2026 bis 03.01.2027 nach Sonderfahrplan. Der DB Sylt Shuttle hat im Winterfahrplan Ausnahmen für Heiligabend und Silvester.",
+    "en": "On Christmas Eve the Sylt ferry between Havneby and List runs only twice in each direction, so plan to travel in the morning or early afternoon. The blue RDC car shuttle runs a special timetable from 24 Dec 2026 to 3 Jan 2027. The DB Sylt Shuttle winter timetable also has exceptions for Christmas Eve and New Year's Eve."
    },
-   "quelle": "https://sylt1.tv/sylt-wetter-am-wochenende-suedostwind-sechs-grad-und-ein-ruhiger-sonntag/",
-   "quelle_name": "SYLT1"
+   "quelle": "https://www.netz-trends.de/syltfaehre-weihnachten-fahrplan-2026/",
+   "quelle_name": "NETZ-TRENDS"
   }
  ]
 }

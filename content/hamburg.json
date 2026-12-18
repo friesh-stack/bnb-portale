@@ -2,6 +2,34 @@
  "stand": "2026-12-18",
  "items": [
   {
+   "datum": "2026-12-18",
+   "bis": "2026-12-23",
+   "titel": {
+    "de": "Historischer Weihnachtsmarkt am Rathausmarkt noch bis 23. Dezember",
+    "en": "Historic Christmas Market at Rathausmarkt open until 23 December"
+   },
+   "text": {
+    "de": "Der Weihnachtsmarkt vor dem Rathaus ist noch bis zum 23. Dezember geöffnet. Auch die Märkte an der Spitalerstraße und bei St. Petri laufen bis zu diesem Tag.",
+    "en": "The Christmas market in front of the City Hall is open until 23 December. The markets on Spitalerstraße and at St. Petri also run until that day."
+   },
+   "quelle": "https://www.alle-weihnachtsmaerkte.de/weihnachtsmaerkte/hamburg/",
+   "quelle_name": "alle-weihnachtsmaerkte.de"
+  },
+  {
+   "datum": "2026-12-18",
+   "bis": "2026-12-31",
+   "titel": {
+    "de": "Diese Weihnachtsmärkte haben über die Feiertage geöffnet",
+    "en": "These Christmas markets stay open beyond the holidays"
+   },
+   "text": {
+    "de": "Einige Märkte öffnen auch nach Weihnachten. Der Markt in Harburg läuft bis zum 28. Dezember. Bergedorf, Barmbek, Osterstraße, Eppendorf und HafenCity folgen bis zum 30. Dezember, der Winterhuder Weihnachtstreff bis zum 31. Dezember.",
+    "en": "Some markets stay open after Christmas. The Harburg market runs until 28 December. Bergedorf, Barmbek, Osterstraße, Eppendorf and HafenCity follow until 30 December, and the Winterhude Christmas gathering until 31 December."
+   },
+   "quelle": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
+   "quelle_name": "hamburg.de"
+  },
+  {
    "datum": "2026-12-24",
    "bis": "2026-12-24",
    "titel": {
@@ -9,67 +37,39 @@
     "en": "HVV: special timetable on Christmas Eve"
    },
    "text": {
-    "de": "Am 24. Dezember fahren U- und S-Bahnen nur nach dem Samstagsfahrplan. Ab etwa 18 Uhr gilt ein 20-Minuten-Takt. Bitte planen Sie Ihre Abendfahrten rechtzeitig und prüfen Sie die Verbindung vorab.",
-    "en": "On 24 December, U-Bahn and S-Bahn trains run to the Saturday timetable only. From about 6 pm, trains come every 20 minutes. Please plan your evening trips in good time and check your connection beforehand."
+    "de": "Am 24. Dezember fahren U- und S-Bahnen nach dem Samstagsfahrplan. Ab etwa 18 Uhr gilt ein 20-Minuten-Takt. Der HVV hat auch für die übrigen Feiertage und den Jahreswechsel Sonderfahrpläne angekündigt, bitte vorab informieren.",
+    "en": "On 24 December, U-Bahn and S-Bahn trains run on the Saturday timetable. From about 6 pm they run every 20 minutes. The HVV has also announced special timetables for the other holidays and New Year, so please check in advance."
    },
    "quelle": "https://bahnblogstelle.com/268312/sonderfahrplan-gilt-ueber-die-feiertage-im-hvv/",
-   "quelle_name": "Bahnblogstelle (HVV-Meldung)"
+   "quelle_name": "Bahnblogstelle"
   },
   {
    "datum": "2026-12-18",
-   "bis": "2026-12-23",
+   "bis": "",
    "titel": {
-    "de": "Historischer Weihnachtsmarkt auf dem Rathausmarkt",
-    "en": "Historic Christmas Market at the Rathausmarkt"
+    "de": "S1: Zehn-Minuten-Takt zwischen Hasselbrook und Poppenbüttel",
+    "en": "S1: ten-minute service between Hasselbrook and Poppenbüttel"
    },
    "text": {
-    "de": "Der Weihnachtsmarkt vor dem Rathaus ist noch bis zum 23. Dezember geöffnet, täglich von 11 bis 21 Uhr. Ein Höhepunkt ist der fliegende Weihnachtsmann, der dreimal täglich über den Markt schwebt.",
-    "en": "The Christmas market in front of City Hall is open until 23 December, daily from 11 am to 9 pm. A highlight is the flying Santa Claus, who glides over the market three times a day."
+    "de": "Seit dem Fahrplanwechsel am 13. Dezember fährt die S1 wegen Bauarbeiten zwischen Hasselbrook und Poppenbüttel morgens und nachmittags nur noch alle zehn Minuten. Wer nach Poppenbüttel möchte, steigt in Ohlsdorf um. Der Flughafen bleibt aus der Innenstadt ohne Umstieg erreichbar.",
+    "en": "Since the timetable change on 13 December, the S1 between Hasselbrook and Poppenbüttel runs only every ten minutes in the morning and afternoon because of construction work. Travellers to Poppenbüttel change trains at Ohlsdorf. The airport can still be reached from the city centre without changing."
    },
-   "quelle": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg",
+   "quelle": "https://hamburg.t-online.de/region/hamburg/id_101548092/hamburg-hvv-fahrplanwechsel-im-dezember-das-aendert-sich-fuer-pendler.html",
+   "quelle_name": "t-online Hamburg"
+  },
+  {
+   "datum": "2026-12-18",
+   "bis": "2027-01-31",
+   "titel": {
+    "de": "Auf Weltreise mit der Maus in der BallinStadt",
+    "en": "Around the world with the Mouse at BallinStadt"
+   },
+   "text": {
+    "de": "Das Auswanderermuseum BallinStadt zeigt noch bis zum 31. Januar 2027 eine Sonderausstellung zur „Sendung mit der Maus“. Sie ist als interaktive Reise rund um die Welt angelegt und eignet sich gut für einen Familienausflug bei kaltem Wetter.",
+    "en": "The BallinStadt Emigration Museum is showing a special exhibition on the German children’s TV show „Sendung mit der Maus“ until 31 January 2027. It is an interactive journey around the world and a good family outing on a cold day."
+   },
+   "quelle": "https://www.hamburg.de/kultur/ausstellung",
    "quelle_name": "hamburg.de"
-  },
-  {
-   "datum": "2026-12-18",
-   "bis": "2027-01-10",
-   "titel": {
-    "de": "Christmas Garden im Loki-Schmidt-Garten",
-    "en": "Christmas Garden at Loki-Schmidt-Garten"
-   },
-   "text": {
-    "de": "Der Botanische Garten in Klein Flottbek verwandelt sich noch bis zum 10. Januar 2027 in eine glitzernde Lichterwelt. Ein beleuchteter Rundweg lädt zum winterlichen Abendspaziergang ein. Anreise mit der S1 bis Klein Flottbek.",
-    "en": "The botanical garden in Klein Flottbek is turned into a sparkling world of lights until 10 January 2027. A illuminated trail invites you on a wintry evening stroll. You can get there by S1 to Klein Flottbek."
-   },
-   "quelle": "https://www.hamburg.de/freizeit/jahreszeiten/winter",
-   "quelle_name": "hamburg.de"
-  },
-  {
-   "datum": "2026-12-18",
-   "bis": "2026-12-31",
-   "titel": {
-    "de": "Punschfahrt auf der Alster",
-    "en": "Punch cruise on the Alster"
-   },
-   "text": {
-    "de": "Täglich legen am Anleger Jungfernstieg Schiffe zur einstündigen Punschfahrt ab, mit Glühwein, Kakao und Kuchen. Die Fahrt kostet 20 Euro, Kinder zahlen 10 Euro. Das Angebot gilt noch bis zum 31. Dezember.",
-    "en": "Boats leave the Jungfernstieg pier daily for a one-hour punch cruise with mulled wine, cocoa and cake. The trip costs 20 euros, and children pay 10 euros. The offer runs until 31 December."
-   },
-   "quelle": "https://www.weihnachtszeit-hamburg.de/hamburg-im-winter/",
-   "quelle_name": "weihnachtszeit-hamburg.de"
-  },
-  {
-   "datum": "2026-12-24",
-   "bis": "2026-12-30",
-   "titel": {
-    "de": "Diese Weihnachtsmärkte haben nach Heiligabend noch geöffnet",
-    "en": "Christmas markets still open after Christmas Eve"
-   },
-   "text": {
-    "de": "Wer nach dem 23. Dezember noch Budenzauber sucht: Der Markt in Harburg läuft bis 28. Dezember. HafenCity, Osterstraße, Eppendorf, Barmbek und Bergedorf sind bis 30. Dezember geöffnet. Der Wandsbeker Winterzauber dauert bis zum 1. Januar.",
-    "en": "If you still want festive market stalls after 23 December: the Harburg market runs until 28 December. HafenCity, Osterstrasse, Eppendorf, Barmbek and Bergedorf stay open until 30 December. The Wandsbek Winterzauber continues until 1 January."
-   },
-   "quelle": "https://www.hamburgausflug.de/weihnachtsmaerkte-in-hamburg/",
-   "quelle_name": "hamburgausflug.de"
   }
  ]
 }
