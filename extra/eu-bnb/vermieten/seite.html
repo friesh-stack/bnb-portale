@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="de" translate="no" class="notranslate">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Ferienunterkunft</title>
+<meta name="description" content="Ferienwohnung – Fotos, Preise, freie Termine und direkte Anfrage beim Vermieter.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#f6f1e7;--sand2:#ece3d0;--ink:#1d2a33;--muted:#5d6b74;--sea:#1f5f7a;--sea2:#2f8bab;--foam:#e7f2f6;--pine:#2f5a43;--sun:#e2a03f;--red:#c8553d;--line:#e3dccd;--r:16px;--sh:0 10px 30px rgba(29,42,51,.10)}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.6}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0 0 .4em}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+.hero{position:relative;min-height:52vh;display:flex;align-items:flex-end;color:#fff;background:#1f5f7a center/cover no-repeat}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(10,25,35,.72))}
+.hero .wrap{position:relative;z-index:1;padding-bottom:32px;width:100%}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);color:#fff}
+.hero p{margin:0;opacity:.92;font-size:1.05rem}
+.akt{background:var(--sun);color:#1d2a33;font-weight:600;padding:12px 0;text-align:center}
+.akt .wrap{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap}
+.unit{background:#fff;border-radius:var(--r);box-shadow:var(--sh);margin:28px 0;overflow:hidden}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:4px;background:var(--sand2)}
+.gal img{flex:none;width:100%;max-width:100%;aspect-ratio:3/2;object-fit:cover;scroll-snap-align:start}
+@media(min-width:760px){.gal img{width:50%}}
+.ub{padding:20px}
+.feat{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.feat span{background:var(--foam);color:var(--sea);border-radius:999px;padding:4px 11px;font-size:.88rem;font-weight:600}
+table{width:100%;border-collapse:collapse;margin:10px 0}
+td{padding:9px 6px;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-weight:700}
+.kals{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:10px}
+.kal{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;font-size:.78rem;text-align:center}
+.kal span{padding:5px 0;border-radius:6px;background:#e5f3e9}.kal span.b{background:#f3c6bb;color:#8a3324}.kal span.o{background:#f8dfa6}.kal span.x{background:none}.kal span.h{background:none;font-weight:700;color:var(--muted)}
+.kalm{font-weight:700;margin-bottom:4px}
+.leg{display:flex;gap:14px;font-size:.85rem;color:var(--muted);margin-top:8px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:4px}
+.btn{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:999px;padding:12px 18px;font:600 1rem Inter,sans-serif;background:var(--sea);color:#fff;text-decoration:none;cursor:pointer}
+.btn.wa{background:#25d366}
+.kontakt{background:#fff;border-radius:var(--r);box-shadow:var(--sh);padding:22px;margin:28px 0}
+.kontakt .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+footer{padding:30px 0 40px;color:var(--muted);font-size:.88rem;text-align:center}
+footer a{color:var(--sea)}
+.lade{padding:80px 0;text-align:center;color:var(--muted)}
+</style>
+</head>
+<body>
+<div id="app"><div class="lade">Die Seite wird geladen …</div></div>
+<footer><div class="wrap">Ein Angebot auf <a href="https://eu-bnb.com/vermieten/">BnB Europa</a> – Ferienwohnungen &amp; Ferienhäuser · <a href="https://eu-bnb.com/vermieten/#impressum">Impressum</a> · <a href="https://eu-bnb.com/vermieten/#datenschutz">Datenschutz</a></div></footer>
+<script>
+/* Die Website eines Vermieters – immer aktuell aus dem Portal (gepflegt in der Vermieter-App). Aufruf: seite.html?v=<Vermieter-ID> */
+var BACKEND="https://script.google.com/macros/s/AKfycbzQEO4bUXbMKPhnaymyvKKkOXet_W8XIdZSW1AzUaB0BEUZy35e9pYFUT34HBIaUy16/exec";
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function dDE(s){var p=String(s).split("-");return p[2]+"."+p[1]+"."+p[0]}
+function nr(x){return x?Math.round(x)+" €":"–"}
+var vid=new URLSearchParams(location.search).get("v")||"";
+function kal(l){var h="",d0=new Date();d0.setDate(1);var MN=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
+  function typ(s){var r="";(l.belegt||[]).forEach(function(x){if(s>=x.von&&s<x.bis)r=r==="b"?"b":(x.typ==="o"?"o":"b")});return r}
+  for(var m=0;m<6;m++){var d=new Date(d0.getFullYear(),d0.getMonth()+m,1),n=new Date(d.getFullYear(),d.getMonth()+1,0).getDate(),off=(d.getDay()+6)%7;
+    h+='<div><div class="kalm">'+MN[d.getMonth()]+" "+d.getFullYear()+'</div><div class="kal">'+["Mo","Di","Mi","Do","Fr","Sa","So"].map(function(x){return'<span class="h">'+x+'</span>'}).join("");
+    for(var i=0;i<off;i++)h+='<span class="x"></span>';
+    for(var t=1;t<=n;t++)h+='<span class="'+typ(iso(new Date(d.getFullYear(),d.getMonth(),t)))+'">'+t+'</span>';h+='</div></div>'}
+  return'<div class="kals">'+h+'</div><div class="leg"><span><i style="background:#e5f3e9"></i>frei</span><span><i style="background:#f8dfa6"></i>reserviert</span><span><i style="background:#f3c6bb"></i>belegt</span></div>'}
+function seite(v,ls){
+  var heute=iso(new Date()),firma=v.firma||"Ferienunterkunft",ort=(ls[0]&&ls[0].ort)||"";
+  document.title=firma+" – Ferienunterkunft in "+ort;
+  var titel=(ls[0]&&ls[0].fotos&&ls[0].fotos[0]&&ls[0].fotos[0].src)||"";
+  var akt=ls.map(function(l){return l.angebot}).filter(function(a){return a&&a.text&&(!a.bis||a.bis>=heute)});
+  var wa=String(v.whatsapp||"").replace(/[^\d]/g,"").replace(/^00/,"").replace(/^0/,"49"),mail=v.email||"";
+  var h='<section class="hero" style="background-image:url(\''+esc(titel)+'\')"><div class="wrap"><h1>'+esc(firma)+'</h1><p>'+esc(ls.length>1?ls.length+" Unterkünfte in "+ort:(ls[0].typ||"Ferienunterkunft")+" in "+ort)+'</p></div></section>';
+  if(akt.length)h+='<div class="akt"><div class="wrap">📣 '+akt.map(function(a){return esc(a.text)+(a.bis?' <small>(bis '+dDE(a.bis)+')</small>':'')}).join(" · ")+'</div></div>';
+  h+='<main class="wrap">';
+  ls.forEach(function(l){var p=l.preise||{};
+    h+='<article class="unit">'+((l.fotos||[]).length?'<div class="gal">'+l.fotos.map(function(f){return'<img src="'+esc(f.src)+'" alt="'+esc(f.cap||l.name)+'" loading="lazy">'}).join("")+'</div>':'')+
+      '<div class="ub"><h2>'+esc(l.name)+'</h2><p style="color:var(--muted);margin:0 0 8px">'+[l.typ,l.qm?l.qm+" m²":"",l.max?"bis "+l.max+" Gäste":"",l.hund?"🐕 Hunde willkommen":""].filter(Boolean).map(esc).join(" · ")+'</p>'+
+      (l.kurz?'<p>'+esc(l.kurz).replace(/\n/g,"<br>")+'</p>':'')+
+      ((l.feat||[]).length?'<div class="feat">'+l.feat.map(function(f){return'<span>'+esc(f)+'</span>'}).join("")+'</div>':'')+
+      ((p.vor||p.zwischen||p.haupt)?'<h3>Preise pro Nacht</h3><table><tr><td>Vor- &amp; Nachsaison</td><td>'+nr(p.vor)+'</td></tr><tr><td>Zwischensaison</td><td>'+nr(p.zwischen)+'</td></tr><tr><td>Hauptsaison</td><td>'+nr(p.haupt)+'</td></tr>'+(l.reinigung?'<tr><td>Endreinigung</td><td>'+nr(l.reinigung)+'</td></tr>':'')+'</table>':'')+
+      '<h3>Freie Termine</h3>'+kal(l)+'</div></article>'});
+  h+='<section class="kontakt" id="anfrage"><h2>Anfragen</h2><p>Schreiben Sie direkt an '+esc(v.anrede||firma)+' – ohne Vermittlungsgebühr.</p><div class="row">'+
+    (wa?'<a class="btn wa" href="https://wa.me/'+wa+'?text='+encodeURIComponent("Guten Tag, ich interessiere mich für "+firma+" ("+location.href+").")+'" target="_blank" rel="noopener">💬 Per WhatsApp anfragen</a>':'')+
+    (mail?'<a class="btn" href="mailto:'+esc(mail)+'?subject='+encodeURIComponent("Anfrage "+firma)+'">✉️ Per E-Mail anfragen</a>':'')+
+    '<a class="btn" style="background:var(--foam);color:var(--sea)" href="https://eu-bnb.com/vermieten/">Im Portal ansehen</a></div></section></main>';
+  $("app").innerHTML=h}
+if(!vid)$("app").innerHTML='<div class="lade">Diese Seite braucht eine Vermieter-Kennung (seite.html?v=…).</div>';
+else fetch(BACKEND+"?action=listings").then(function(r){return r.json()}).then(function(j){
+  var v=(j.vermieter||[]).filter(function(x){return x.id===vid})[0],ls=(j.listings||[]).filter(function(l){return l.vid===vid}).sort(function(a,b){return(a.idx||0)-(b.idx||0)});
+  if(!v||!ls.length){$("app").innerHTML='<div class="lade">Diese Unterkunft wurde nicht gefunden.</div>';return}
+  seite(v,ls)}).catch(function(){$("app").innerHTML='<div class="lade">Die Seite konnte gerade nicht geladen werden. Bitte später noch einmal versuchen.</div>'});
+</script>
+</body>
+</html>

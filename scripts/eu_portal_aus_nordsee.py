@@ -51,7 +51,7 @@ s=s[:i]+'''<section class="lsec" id="lInsel">
         <h2>Ihre Unterkunft als eigene Unterseite – auf dem Portal Ihres Landes</h2>
         <p class="lead">Gäste suchen nach dem Land, nicht nach dem Anbieter. Deshalb bekommen Sie Ihre Unterseite direkt auf dem passenden Länderportal – in der Landessprache, auf Englisch und Deutsch.</p>
         <div class="isles">'''+isles+'''</div>
-        <div class="islprice"><div><b>0 %</b><small>Provision auf Ihre Buchungen</small></div><div><b>14 Tage</b><small>gratis testen</small></div><div><b>3</b><small>Sprachen je Seite</small></div></div>
+        <div class="islprice"><div><b>0 %</b><small>Provision auf Ihre Buchungen</small></div><div><b>30 Tage</b><small>gratis testen</small></div><div><b>3</b><small>Sprachen je Seite</small></div></div>
         <div style="text-align:center;margin-top:18px"><button class="btn" onclick="pickPaket('website')">Jetzt Länderseite anlegen</button></div>
       </div>
     </section>'''+s[j:]

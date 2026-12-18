@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="de" translate="no" class="notranslate">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="google" content="notranslate">
+<title>Meine Unterkunft – Vermieter-App</title>
+<meta name="theme-color" content="#1f5f7a">
+<link rel="manifest" href="app.webmanifest">
+<link rel="icon" href="app-icon-192.png">
+<link rel="apple-touch-icon" href="app-icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#f6f1e7;--sand2:#ece3d0;--ink:#1d2a33;--muted:#5d6b74;--sea:#1f5f7a;--sea2:#2f8bab;--foam:#e7f2f6;--pine:#2f5a43;--sun:#e2a03f;--red:#c8553d;--line:#e3dccd;--r:16px;--sh:0 8px 24px rgba(29,42,51,.10)}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.5;font-size:16px;padding-bottom:84px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0 0 .4em}
+h1{font-size:1.45rem}h2{font-size:1.15rem}
+.wrap{max-width:720px;margin:0 auto;padding:14px}
+header{background:var(--sea);color:#fff;padding:14px 14px 12px;position:sticky;top:0;z-index:5;box-shadow:var(--sh)}
+header .wrap{padding:0 2px;display:flex;align-items:center;gap:10px}
+header h1{color:#fff;margin:0;flex:1;font-size:1.2rem}
+header small{display:block;font-family:Inter,sans-serif;font-weight:500;opacity:.8;font-size:.78rem}
+.card{background:#fff;border-radius:var(--r);box-shadow:var(--sh);padding:16px;margin:14px 0}
+.card h2{display:flex;align-items:center;gap:8px}
+label{display:block;font-weight:600;font-size:.88rem;margin:10px 0 4px;color:var(--muted)}
+input,textarea,select{width:100%;font:inherit;padding:11px 12px;border:1.5px solid var(--line);border-radius:12px;background:#fffdf8;color:var(--ink)}
+input:focus,textarea:focus{outline:none;border-color:var(--sea2)}
+textarea{min-height:130px;resize:vertical}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:999px;padding:11px 16px;font:600 .95rem Inter,sans-serif;background:var(--sea);color:#fff;cursor:pointer;text-decoration:none}
+.btn.ghost{background:var(--foam);color:var(--sea)}
+.btn.sun{background:var(--sun);color:#1d2a33}
+.btn.red{background:#fbe9e5;color:var(--red)}
+.btn.small{padding:7px 12px;font-size:.85rem}
+.btn:disabled{opacity:.5}
+.btn.rec{background:var(--red);color:#fff;animation:pul 1.2s infinite}
+@keyframes pul{50%{box-shadow:0 0 0 8px rgba(200,85,61,.2)}}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.muted{color:var(--muted);font-size:.9rem}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 2px;scrollbar-width:none}
+.tabs button{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font:600 .9rem Inter;cursor:pointer;color:var(--ink)}
+.tabs button.on{background:var(--sea);border-color:var(--sea);color:#fff}
+.fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.fotos .f{position:relative;aspect-ratio:1;border-radius:12px;overflow:hidden;background:var(--sand2)}
+.fotos img{width:100%;height:100%;object-fit:cover;display:block}
+.fotos .f .t{position:absolute;left:6px;top:6px;background:var(--sun);color:#1d2a33;font:700 .7rem Inter;padding:2px 7px;border-radius:999px}
+.fotos .f .p{position:absolute;right:6px;top:6px;background:rgba(29,42,51,.75);color:#fff;font:600 .68rem Inter;padding:2px 7px;border-radius:999px}
+.fotos .f .acts{position:absolute;inset:auto 0 0 0;display:flex;justify-content:space-between;padding:5px;background:linear-gradient(transparent,rgba(0,0,0,.55))}
+.fotos .f .acts button{border:0;border-radius:999px;background:rgba(255,255,255,.92);font-size:.85rem;padding:3px 8px;cursor:pointer}
+.add{border:2px dashed var(--line);display:flex;align-items:center;justify-content:center;flex-direction:column;color:var(--muted);font-weight:600;font-size:.85rem;cursor:pointer;background:#fffdf8}
+.add b{font-size:1.8rem;line-height:1;color:var(--sea)}
+.beleg{list-style:none;margin:8px 0 0;padding:0}
+.beleg li{display:flex;justify-content:space-between;align-items:center;padding:8px 10px;border-radius:10px;background:#fbe9e5;margin-bottom:6px;font-weight:600;font-size:.92rem}
+.beleg li.o{background:#fdf1d8}
+.kal{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin-top:6px;font-size:.75rem;text-align:center}
+.kal span{padding:5px 0;border-radius:6px;background:#e5f3e9}
+.kal span.b{background:#f3c6bb}.kal span.o{background:#f8dfa6}.kal span.x{background:none}.kal span.h{font-weight:700;background:none;color:var(--muted)}
+.kalm{font-weight:700;margin-top:12px;font-size:.9rem}
+#bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:10px;z-index:6;box-shadow:0 -6px 20px rgba(0,0,0,.06)}
+#bar .dot{width:12px;height:12px;border-radius:50%;flex:none;background:var(--pine)}
+#bar .dot.wait{background:var(--sun)}#bar .dot.off{background:var(--red)}#bar .dot.run{background:var(--sea2);animation:pul 1s infinite}
+#bar .txt{flex:1;font-size:.88rem;line-height:1.3}
+.hidden{display:none!important}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font-size:.9rem;z-index:9;max-width:90%;box-shadow:var(--sh)}
+.install{background:var(--foam);border:1.5px solid #cfe3ea}
+.hint{background:#fffbea;border-left:4px solid var(--sun);padding:10px 12px;border-radius:10px;font-size:.9rem;margin-top:10px}
+.login{max-width:420px;margin:30px auto}
+.chk{display:flex;gap:8px;align-items:center;font-weight:500;color:var(--ink)}
+.chk input{width:auto}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1 id="hTitel">Meine Unterkunft<small id="hSub">Vermieter-App · BnB Europa</small></h1><button class="btn small ghost hidden" id="outBtn" onclick="abmelden()">Abmelden</button></div></header>
+
+<!-- Anmelden -->
+<div class="wrap hidden" id="vLogin"><div class="card login">
+  <h2>Anmelden</h2>
+  <p class="muted">Mit derselben E-Mail-Adresse und demselben Passwort wie auf eu-bnb.com/vermieten.</p>
+  <label for="l_mail">E-Mail</label><input id="l_mail" type="email" autocomplete="email">
+  <label for="l_pw">Passwort</label><input id="l_pw" type="password" autocomplete="current-password">
+  <div id="codeRow" class="hidden"><label for="l_code">Code aus der E-Mail</label><input id="l_code" inputmode="numeric" maxlength="6" placeholder="6-stelliger Code"></div>
+  <p id="lErr" class="hint hidden"></p>
+  <div class="row" style="margin-top:14px"><button class="btn" id="lBtn" onclick="anmelden()">Anmelden</button><a class="btn ghost" href="./#vermieter-login">Noch kein Konto?</a></div>
+</div></div>
+
+<!-- App -->
+<div class="wrap hidden" id="vApp">
+  <div class="card install hidden" id="instCard">
+    <h2>📲 Als App auf den Startbildschirm</h2>
+    <p class="muted" id="instTxt">Dann öffnen Sie Ihre Unterkunft mit einem Tipp – auch ohne Internet. Änderungen werden automatisch hochgeladen, sobald wieder Netz da ist.</p>
+    <div class="row"><button class="btn" id="instBtn" onclick="installieren()">App installieren</button><button class="btn ghost small" onclick="instWeg()">Später</button></div>
+  </div>
+
+  <div class="tabs" id="tabs"></div>
+
+  <div id="leer" class="card hidden"><h2>Noch keine Unterkunft</h2><p class="muted">Legen Sie Ihre erste Unterkunft einmal auf eu-bnb.com/vermieten an. Danach pflegen Sie hier Texte, Fotos, Preise und Belegung.</p><a class="btn" href="./#entwurf">Unterkunft anlegen</a></div>
+
+  <div id="ed">
+    <div class="card">
+      <h2>📣 Aktuelles &amp; Angebote</h2>
+      <p class="muted">Erscheint oben auf Ihrer Seite und im Portal, z. B. „Last Minute im März – 15 % günstiger“.</p>
+      <textarea id="e_akt" style="min-height:80px" placeholder="z. B. Ostern noch frei – 7 Nächte zum Preis von 6"></textarea>
+      <div class="grid2"><div><label for="e_aktbis">Anzeigen bis</label><input id="e_aktbis" type="date"></div><div style="display:flex;align-items:flex-end;gap:6px"><button class="btn ghost small" onclick="mic('e_akt',this)">🎤 Sprechen</button><button class="btn ghost small" onclick="ki('akt',this)">✨ KI</button></div></div>
+    </div>
+
+    <div class="card">
+      <h2>📝 Beschreibung</h2>
+      <label for="e_name">Name der Unterkunft</label><input id="e_name">
+      <label for="e_kurz">Text für Ihre Gäste</label>
+      <textarea id="e_kurz" placeholder="Eintippen oder auf „Sprechen“ tippen und einfach erzählen …"></textarea>
+      <div class="row" style="margin-top:8px"><button class="btn ghost" onclick="mic('e_kurz',this)">🎤 Sprechen</button><button class="btn ghost" onclick="ki('kurz',this)">✨ Von der KI schön formulieren</button></div>
+      <label for="e_feat">Ausstattung (mit Komma getrennt)</label><input id="e_feat" placeholder="WLAN, Kamin, Terrasse, Strandkorb">
+      <div class="grid2">
+        <div><label for="e_max">Gäste max.</label><input id="e_max" type="number" min="1" max="30" inputmode="numeric"></div>
+        <div><label for="e_qm">Größe (m²)</label><input id="e_qm" type="number" min="5" inputmode="numeric"></div>
+      </div>
+      <label class="chk"><input type="checkbox" id="e_hund"> Hunde willkommen</label>
+    </div>
+
+    <div class="card">
+      <h2>📷 Fotos</h2>
+      <p class="muted">Direkt aus der Galerie oder mit der Kamera. Das erste Foto ist das Titelbild.</p>
+      <div class="fotos" id="fotos"></div>
+      <input type="file" id="fileIn" accept="image/*" multiple class="hidden">
+    </div>
+
+    <div class="card">
+      <h2>💶 Preise pro Nacht</h2>
+      <div class="grid2">
+        <div><label for="p_vor">Vor- &amp; Nachsaison €</label><input id="p_vor" type="number" inputmode="decimal" min="0"></div>
+        <div><label for="p_zw">Zwischensaison €</label><input id="p_zw" type="number" inputmode="decimal" min="0"></div>
+        <div><label for="p_haupt">Hauptsaison €</label><input id="p_haupt" type="number" inputmode="decimal" min="0"></div>
+        <div><label for="p_rein">Endreinigung €</label><input id="p_rein" type="number" inputmode="decimal" min="0"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>📅 Belegung</h2>
+      <p class="muted">Tragen Sie belegte Zeiträume ein. Gäste sehen sofort, wann frei ist.</p>
+      <div class="grid2"><div><label for="b_von">Anreise</label><input id="b_von" type="date"></div><div><label for="b_bis">Abreise</label><input id="b_bis" type="date"></div></div>
+      <div class="row" style="margin-top:10px"><button class="btn" onclick="belegAdd('b')">＋ Belegt</button><button class="btn sun" onclick="belegAdd('o')">＋ Reserviert/angefragt</button></div>
+      <ul class="beleg" id="belegList"></ul>
+      <div id="kal"></div>
+    </div>
+
+    <div class="card">
+      <h2>🔗 Ansehen</h2>
+      <div class="row"><a class="btn ghost" id="lnkSeite" target="_blank" rel="noopener">Meine Website ↗</a><a class="btn ghost" id="lnkPortal" target="_blank" rel="noopener">Im Portal ↗</a></div>
+      <p class="muted" style="margin-top:8px">Ihre Änderungen erscheinen dort, sobald sie hochgeladen sind (grüner Punkt unten).</p>
+    </div>
+  </div>
+</div>
+
+<div id="bar" class="hidden"><span class="dot" id="dot"></span><span class="txt" id="barTxt">Bereit</span><button class="btn small" id="syncBtn" onclick="sync(true)">Jetzt hochladen</button></div>
+
+<script>
+/* ================= Einstellungen ================= */
+var CFG={
+  backend:"https://script.google.com/macros/s/AKfycbzQEO4bUXbMKPhnaymyvKKkOXet_W8XIdZSW1AzUaB0BEUZy35e9pYFUT34HBIaUy16/exec",
+  claude:"https://blue-lagune-proxy.friesh.workers.dev", model:"claude-sonnet-5-5", model2:"claude-sonnet-4-6",
+  gast:"https://eu-bnb.com/vermieten/"   // Gäste-Portal (dort liegt seite.html)
+};
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function lsGet(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var _tt;function toast(m,ms){var t=document.querySelector(".toast");if(!t){t=document.createElement("div");t.className="toast";document.body.appendChild(t)}t.textContent=m;t.classList.remove("hidden");clearTimeout(_tt);_tt=setTimeout(function(){t.classList.add("hidden")},ms||2600)}
+function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function dDE(s){if(!s)return"";var p=s.split("-");return p[2]+"."+p[1]+"."+p[0]}
+
+/* ================= Speicher auf dem Handy (IndexedDB) ================= */
+var IDB={db:null,open:function(){var me=this;return new Promise(function(res){if(me.db)return res();var r=indexedDB.open("vm_app",1);r.onupgradeneeded=function(){r.result.createObjectStore("kv")};r.onsuccess=function(){me.db=r.result;res()};r.onerror=function(){res()}})},
+  get:function(k){var me=this;return this.open().then(function(){return new Promise(function(res){if(!me.db)return res(null);var q=me.db.transaction("kv").objectStore("kv").get(k);q.onsuccess=function(){res(q.result||null)};q.onerror=function(){res(null)}})})},
+  set:function(k,v){var me=this;return this.open().then(function(){return new Promise(function(res){if(!me.db)return res();var t=me.db.transaction("kv","readwrite");t.objectStore("kv").put(v,k);t.oncomplete=res;t.onerror=res})})}};
+
+/* ================= Backend ================= */
+function api(action,data){
+  var raw=JSON.stringify(Object.assign({action:action},data||{}));
+  return fetch(CFG.backend,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:raw})
+    .then(function(r){return r.text()}).then(function(t){var j;try{j=JSON.parse(t)}catch(e){throw new Error("Server antwortet nicht richtig")}if(!j||!j.ok)throw new Error((j&&j.error)||"Fehler");return j})}
+function claude(text,maxTok,alt){
+  return fetch(CFG.claude,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({model:alt||CFG.model,max_tokens:maxTok||900,messages:[{role:"user",content:[{type:"text",text:text}]}]})})
+   .then(function(r){return r.json().then(function(j){if(!r.ok||j.error){if(!alt&&/model/i.test(JSON.stringify(j.error||"")))return claude(text,maxTok,CFG.model2);throw new Error((j.error&&(j.error.message||j.error))||"KI nicht erreichbar")}return(j.content||[]).map(function(c){return c.text||""}).join("").trim()})})}
+
+/* ================= Anmelden ================= */
+var S=lsGet("om_session",null),CODE=false;
+function anmelden(){var mail=$("l_mail").value.trim().toLowerCase(),pw=$("l_pw").value;fehler("");
+  if(!mail||(!pw&&!CODE)){fehler("Bitte E-Mail und Passwort eingeben.");return}
+  var b=$("lBtn");b.disabled=true;
+  var p=CODE?api("verify",{email:mail,code:$("l_code").value.replace(/\D/g,"")}):api("login",{email:mail,passwort:pw,name:""});
+  p.then(function(j){if(j.needCode){CODE=true;$("codeRow").classList.remove("hidden");fehler("Wir haben Ihnen einen Code per E-Mail geschickt.",1);b.textContent="Code bestätigen";return}
+      S={name:j.name,email:mail,vid:j.vid,nr:j.nr,token:j.token,bezahlt:!!j.bezahlt};lsSet("om_session",S);start()})
+   .catch(function(e){fehler(e.message)}).then(function(){b.disabled=false})}
+function fehler(m,ok){var e=$("lErr");e.classList.toggle("hidden",!m);e.textContent=m||"";e.style.borderLeftColor=ok?"var(--pine)":"var(--red)"}
+function abmelden(){if(DIRTY&&!confirm("Es gibt noch nicht hochgeladene Änderungen. Trotzdem abmelden?"))return;S=null;lsSet("om_session",null);location.reload()}
+
+/* ================= Daten ================= */
+var V=null,LS=[],CUR=0,DIRTY=false,STAND=null,SYNCING=false;
+function laden(){
+  return IDB.get("stand_"+S.vid).then(function(loc){
+    if(loc){V=loc.v;LS=loc.ls||[];DIRTY=!!loc.dirty;STAND=loc.stand||null}
+    if(DIRTY||!navigator.onLine)return;          /* eigene, noch nicht hochgeladene Änderungen haben Vorrang */
+    return fetch(CFG.backend+"?action=listings&_="+Date.now()).then(function(r){return r.json()}).then(function(j){if(!j||!j.ok)return;
+      V=(j.vermieter||[]).filter(function(v){return v.id===S.vid})[0]||V||{id:S.vid,nr:S.nr,firma:S.name,anrede:S.name,email:S.email};
+      LS=(j.listings||[]).filter(function(l){return l.vid===S.vid}).sort(function(a,b){return(a.idx||0)-(b.idx||0)});
+      merken()}).catch(function(){})})}
+function merken(){return IDB.set("stand_"+S.vid,{v:V,ls:LS,dirty:DIRTY,stand:STAND})}
+function L(){return LS[CUR]}
+
+/* ================= Anzeigen ================= */
+function render(){
+  $("leer").classList.toggle("hidden",LS.length>0);$("ed").classList.toggle("hidden",!LS.length);
+  $("hSub").textContent=(V&&V.firma||S.name)+" · Vermieter-App";
+  $("tabs").innerHTML=LS.length>1?LS.map(function(l,i){return'<button class="'+(i===CUR?"on":"")+'" onclick="wahl('+i+')">'+esc(l.name||"Unterkunft "+(i+1))+'</button>'}).join(""):"";
+  if(!LS.length)return;var l=L();
+  var a=l.angebot||{};$("e_akt").value=a.text||"";$("e_aktbis").value=a.bis||"";
+  $("e_name").value=l.name||"";$("e_kurz").value=l.kurz||"";$("e_feat").value=(l.feat||[]).join(", ");
+  $("e_max").value=l.max||"";$("e_qm").value=l.qm||"";$("e_hund").checked=!!l.hund;
+  var p=l.preise||{};$("p_vor").value=p.vor||"";$("p_zw").value=p.zwischen||"";$("p_haupt").value=p.haupt||"";$("p_rein").value=l.reinigung||"";
+  fotos();beleg();
+  $("lnkSeite").href=CFG.gast+"seite.html?v="+encodeURIComponent(S.vid);
+  $("lnkPortal").href=CFG.gast+"#objekt="+encodeURIComponent(l.id);
+}
+function wahl(i){CUR=i;render();window.scrollTo({top:0,behavior:"smooth"})}
+
+/* Eingaben übernehmen */
+function bind(id,fn){$(id).addEventListener("input",function(){if(!L())return;fn(L(),$(id));geaendert()})}
+bind("e_akt",function(l,e){l.angebot=Object.assign({},l.angebot,{text:e.value.trim()})});
+bind("e_aktbis",function(l,e){l.angebot=Object.assign({},l.angebot,{bis:e.value})});
+bind("e_name",function(l,e){l.name=e.value;render2tabs()});
+bind("e_kurz",function(l,e){l.kurz=e.value});
+bind("e_feat",function(l,e){l.feat=e.value.split(",").map(function(s){return s.trim()}).filter(Boolean)});
+bind("e_max",function(l,e){l.max=+e.value||null});
+bind("e_qm",function(l,e){l.qm=+e.value||null});
+$("e_hund").addEventListener("change",function(){if(L()){L().hund=$("e_hund").checked;geaendert()}});
+function preis(id,k){bind(id,function(l,e){l.preise=l.preise||{};l.preise[k]=+e.value||null})}
+preis("p_vor","vor");preis("p_zw","zwischen");preis("p_haupt","haupt");
+bind("p_rein",function(l,e){l.reinigung=+e.value||0});
+function render2tabs(){var b=document.querySelectorAll("#tabs button")[CUR];if(b)b.textContent=L().name||"Unterkunft"}
+
+/* ================= Fotos ================= */
+function fotos(){var l=L(),f=l.fotos||[];
+  $("fotos").innerHTML=f.map(function(p,i){return'<div class="f"><img src="'+esc(p.src)+'" alt="" loading="lazy">'+(i===0?'<span class="t">Titelbild</span>':'')+(/^data:/.test(p.src)?'<span class="p">wartet</span>':'')+
+    '<div class="acts">'+(i?'<button onclick="fotoVor('+i+')" title="Als Titelbild">★</button>':'<span></span>')+'<button onclick="fotoWeg('+i+')" title="Löschen">🗑</button></div></div>'}).join("")+
+    '<label class="f add" for="fileIn"><b>＋</b>Foto hinzufügen</label>'}
+$("fileIn").addEventListener("change",function(){var fs=[].slice.call(this.files||[]);this.value="";if(!fs.length)return;toast(fs.length+" Foto(s) werden vorbereitet …");
+  fs.reduce(function(p,f){return p.then(function(){return klein(f).then(function(src){var l=L();l.fotos=l.fotos||[];l.fotos.push({src:src,cap:""})})})},Promise.resolve())
+   .then(function(){fotos();geaendert()}).catch(function(){toast("Ein Foto ließ sich nicht lesen")})});
+function klein(file){return new Promise(function(res,rej){var u=URL.createObjectURL(file),img=new Image();
+  img.onload=function(){var m=1600,w=img.naturalWidth,h=img.naturalHeight,s=Math.min(1,m/Math.max(w,h)),c=document.createElement("canvas");c.width=Math.round(w*s);c.height=Math.round(h*s);c.getContext("2d").drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(u);res(c.toDataURL("image/jpeg",.82))};
+  img.onerror=function(){URL.revokeObjectURL(u);rej()};img.src=u})}
+function fotoWeg(i){if(!confirm("Dieses Foto löschen?"))return;L().fotos.splice(i,1);fotos();geaendert()}
+function fotoVor(i){var f=L().fotos;f.unshift(f.splice(i,1)[0]);fotos();geaendert();toast("Neues Titelbild")}
+
+/* ================= Belegung ================= */
+function beleg(){var l=L(),b=(l.belegt||[]).slice().sort(function(x,y){return x.von<y.von?-1:1});l.belegt=b;var h=iso(new Date());
+  $("belegList").innerHTML=b.filter(function(x){return x.bis>=h}).map(function(x){var i=l.belegt.indexOf(x);return'<li class="'+(x.typ==="o"?"o":"")+'"><span>'+(x.typ==="o"?"🟡 Reserviert":"🔴 Belegt")+" · "+dDE(x.von)+" – "+dDE(x.bis)+'</span><button class="btn red small" onclick="belegWeg('+i+')">✕</button></li>'}).join("")||'<li style="background:#e5f3e9">Alles frei – noch keine Belegung eingetragen</li>';
+  kal()}
+function belegAdd(t){var v=$("b_von").value,b=$("b_bis").value;if(!v||!b){toast("Bitte An- und Abreise wählen");return}if(b<=v){toast("Die Abreise muss nach der Anreise liegen");return}
+  var l=L();l.belegt=l.belegt||[];l.belegt.push({von:v,bis:b,typ:t});$("b_von").value=$("b_bis").value="";beleg();geaendert();toast("Eingetragen")}
+function belegWeg(i){L().belegt.splice(i,1);beleg();geaendert()}
+function belegTyp(d){var r="";(L().belegt||[]).forEach(function(x){if(d>=x.von&&d<x.bis)r=r==="b"?"b":(x.typ==="o"?"o":"b")});return r}
+function kal(){var h="",d0=new Date();d0.setDate(1);var MN=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
+  for(var m=0;m<6;m++){var d=new Date(d0.getFullYear(),d0.getMonth()+m,1),n=new Date(d.getFullYear(),d.getMonth()+1,0).getDate(),off=(d.getDay()+6)%7;
+    h+='<div class="kalm">'+MN[d.getMonth()]+" "+d.getFullYear()+'</div><div class="kal">'+["Mo","Di","Mi","Do","Fr","Sa","So"].map(function(x){return'<span class="h">'+x+'</span>'}).join("");
+    for(var i=0;i<off;i++)h+='<span class="x"></span>';
+    for(var t=1;t<=n;t++){var s=iso(new Date(d.getFullYear(),d.getMonth(),t));h+='<span class="'+belegTyp(s)+'">'+t+'</span>'}h+='</div>'}
+  $("kal").innerHTML=h}
+
+/* ================= Sprechen ================= */
+var REC=null;
+function mic(id,btn){var SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){toast("Ihr Browser kann keine Sprache erkennen – bitte Chrome verwenden",3500);return}
+  if(REC){REC.stop();return}
+  var feld=$(id),start=feld.value?feld.value.replace(/\s*$/," "):"",fest="";REC=new SR();REC.lang="de-DE";REC.continuous=true;REC.interimResults=true;
+  btn.classList.add("rec");var alt=btn.textContent;btn.textContent="⏹ Fertig";
+  REC.onresult=function(e){var zw="";for(var i=e.resultIndex;i<e.results.length;i++){if(e.results[i].isFinal)fest+=e.results[i][0].transcript+" ";else zw+=e.results[i][0].transcript}feld.value=start+fest+zw;feld.dispatchEvent(new Event("input"))};
+  REC.onerror=function(e){if(e.error==="not-allowed")toast("Bitte das Mikrofon erlauben",3500)};
+  REC.onend=function(){REC=null;btn.classList.remove("rec");btn.textContent=alt;feld.value=(start+fest).trim();feld.dispatchEvent(new Event("input"))};
+  REC.start()}
+
+/* ================= KI ================= */
+function ki(was,btn){var l=L(),feld=was==="akt"?$("e_akt"):$("e_kurz"),t=feld.value.trim();if(!t){toast("Bitte erst etwas eintippen oder sprechen");return}
+  if(!navigator.onLine){toast("Die KI braucht Internet – der Text bleibt so lange gespeichert");return}
+  var alt=btn.textContent;btn.disabled=true;btn.textContent="✨ Moment …";
+  var auftrag=was==="akt"
+    ?"Formuliere aus dieser Notiz eines Vermieters eine kurze, freundliche Meldung für die Startseite seiner Ferienwohnung (höchstens 2 Sätze, keine Übertreibungen, keine erfundenen Fakten, kein Anführungszeichen). Notiz: "+t
+    :"Schreibe aus diesen Angaben einen einladenden, ehrlichen Beschreibungstext für die Ferienunterkunft „"+(l.name||"")+"“. 3 bis 5 Sätze, Sie-Form, warm und konkret, keine Superlative, nichts erfinden, was nicht in den Angaben steht. Nur den Text ausgeben. Angaben: "+t;
+  claude(auftrag,600).then(function(r){feld.value=r.replace(/^["„]|["“]$/g,"");feld.dispatchEvent(new Event("input"));toast("Fertig – Sie können den Text noch anpassen")})
+   .catch(function(e){toast("KI: "+e.message,3500)}).then(function(){btn.disabled=false;btn.textContent=alt})}
+
+/* ================= Hochladen ================= */
+var _st;
+function geaendert(){DIRTY=true;merken();status();clearTimeout(_st);_st=setTimeout(function(){sync()},4000)}
+function status(t){var d=$("dot"),x=$("barTxt");d.className="dot";
+  if(SYNCING){d.classList.add("run");x.textContent=t||"Wird hochgeladen …";return}
+  if(DIRTY&&!navigator.onLine){d.classList.add("off");x.textContent="Offline gespeichert – wird automatisch hochgeladen, sobald Internet da ist";return}
+  if(DIRTY){d.classList.add("wait");x.textContent="Änderungen gespeichert – werden gleich hochgeladen";return}
+  x.textContent=STAND?"✓ Alles online · "+new Date(STAND).toLocaleString("de-DE",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}):"✓ Alles aktuell"}
+function sync(hand){if(SYNCING||!S)return;if(!DIRTY){if(hand)toast("Alles ist schon online");return}
+  if(!navigator.onLine){status();if(hand)toast("Kein Internet – die App lädt automatisch hoch, sobald Netz da ist",3500);return}
+  SYNCING=true;var up=[];LS.forEach(function(l){(l.fotos||[]).forEach(function(f){if(/^data:/.test(f.src))up.push(f)})});
+  status(up.length?"Foto 1 von "+up.length+" wird hochgeladen …":"");
+  (function next(i){if(i>=up.length){status("Wird gespeichert …");return api("saveListings",{token:S.token,vermieter:V,listings:LS})}
+    status("Foto "+(i+1)+" von "+up.length+" wird hochgeladen …");
+    return api("uploadPhoto",{token:S.token,name:S.vid+"_"+Date.now()+"_"+i+".jpg",data:up[i].src.split(",")[1]}).then(function(j){up[i].src=j.url;merken();return next(i+1)})})(0)
+  .then(function(){DIRTY=false;STAND=Date.now();SYNCING=false;merken();status();fotos();if(hand)toast("Alles online ✓")})
+  .catch(function(e){SYNCING=false;status();if(/token|anmeld|sitzung|login/i.test(e.message)){toast("Bitte neu anmelden – Ihre Änderungen bleiben gespeichert",4500);S=null;lsSet("om_session",null);$("vApp").classList.add("hidden");$("bar").classList.add("hidden");$("vLogin").classList.remove("hidden")}else toast("Hochladen klappt gerade nicht – neuer Versuch folgt automatisch",3500);setTimeout(sync,60000)})}
+window.addEventListener("online",function(){status();sync()});
+window.addEventListener("offline",status);
+document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")sync()});
+
+/* ================= Installieren ================= */
+var DEFER=null;
+window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();DEFER=e;if(!lsGet("vm_inst_weg",0))$("instCard").classList.remove("hidden")});
+function installieren(){if(DEFER){DEFER.prompt();DEFER.userChoice.then(function(){DEFER=null;$("instCard").classList.add("hidden")})}}
+function instWeg(){lsSet("vm_inst_weg",1);$("instCard").classList.add("hidden")}
+(function(){var ios=/iphone|ipad|ipod/i.test(navigator.userAgent),stand=window.matchMedia("(display-mode: standalone)").matches||navigator.standalone;
+  if(ios&&!stand&&!lsGet("vm_inst_weg",0)){$("instCard").classList.remove("hidden");$("instBtn").classList.add("hidden");$("instTxt").innerHTML="Tippen Sie unten auf <b>Teilen</b> und dann auf <b>„Zum Home-Bildschirm“</b>. Dann öffnen Sie Ihre Unterkunft mit einem Tipp – auch ohne Internet."}})();
+if("serviceWorker" in navigator)navigator.serviceWorker.register("app-sw.js").catch(function(){});
+
+/* ================= Start ================= */
+function start(){$("vLogin").classList.add("hidden");$("vApp").classList.remove("hidden");$("bar").classList.remove("hidden");$("outBtn").classList.remove("hidden");
+  $("barTxt").textContent="Lade Ihre Unterkünfte …";
+  laden().then(function(){render();status();if(DIRTY)sync()})}
+if(S&&S.token)start();else{$("vLogin").classList.remove("hidden");if(S&&S.email)$("l_mail").value=S.email}
+</script>
+</body>
+</html>
