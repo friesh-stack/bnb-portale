@@ -1,189 +1,122 @@
 {
- "stand": "2026-12-23 18:46 UTC",
- "zeitraum_tage": 7,
+ "stand": "2026-12-23 18:47 UTC",
+ "zeitraum_tage": 30,
+ "hinweis": "a = Aufrufe, b = Besucher (anonym). Startseiten-Abschnitte erscheinen als /#abschnitt.",
  "gruppen": {
   "moenchgut": {
-   "aufrufe_gesamt": 2,
+   "aufrufe_gesamt": 1,
    "top3": [],
    "top10": []
   },
   "lesezeichen": {
-   "aufrufe_gesamt": 234,
+   "aufrufe_gesamt": 117,
    "top3": [
     {
-     "host": "se-b2r.com",
+     "host": "*-b2r",
      "pfad": "/rechte-check.html",
-     "aufrufe": 1
+     "aufrufe": 1,
+     "besucher": 1
     },
     {
-     "host": "se-b2r.com",
+     "host": "*-b2r",
      "pfad": "/wochenbrief.html",
-     "aufrufe": 1
+     "aufrufe": 1,
+     "besucher": 1
     }
    ],
    "top10": [
     {
-     "host": "se-b2r.com",
+     "host": "*-b2r",
      "pfad": "/rechte-check.html",
-     "aufrufe": 1
+     "aufrufe": 1,
+     "besucher": 1
     },
     {
-     "host": "se-b2r.com",
+     "host": "*-b2r",
      "pfad": "/wochenbrief.html",
-     "aufrufe": 1
+     "aufrufe": 1,
+     "besucher": 1
     }
    ]
   },
   "bnb": {
-   "aufrufe_gesamt": 526,
+   "aufrufe_gesamt": 263,
    "top3": [
     {
      "host": "ch-bnb.com",
      "pfad": "/#aktuell",
-     "aufrufe": 1
+     "aufrufe": 1,
+     "besucher": 0
     },
     {
      "host": "ch-bnb.com",
      "pfad": "/#entdecken",
-     "aufrufe": 1
+     "aufrufe": 1,
+     "besucher": 0
     },
     {
      "host": "ch-bnb.com",
      "pfad": "/#karte",
-     "aufrufe": 1
+     "aufrufe": 1,
+     "besucher": 0
     }
    ],
    "top10": [
     {
      "host": "ch-bnb.com",
      "pfad": "/#aktuell",
-     "aufrufe": 1
+     "aufrufe": 1,
+     "besucher": 0
     },
     {
      "host": "ch-bnb.com",
      "pfad": "/#entdecken",
-     "aufrufe": 1
+     "aufrufe": 1,
+     "besucher": 0
     },
     {
      "host": "ch-bnb.com",
      "pfad": "/#karte",
-     "aufrufe": 1
+     "aufrufe": 1,
+     "besucher": 0
     },
     {
      "host": "ch-bnb.com",
      "pfad": "/#unterkuenfte",
-     "aufrufe": 1
+     "aufrufe": 1,
+     "besucher": 0
     },
     {
      "host": "fi-bnb.com",
      "pfad": "/spiel.html",
-     "aufrufe": 1
+     "aufrufe": 1,
+     "besucher": 1
     },
     {
      "host": "gr-bnb.com",
      "pfad": "/spiel.html",
-     "aufrufe": 1
+     "aufrufe": 1,
+     "besucher": 1
     },
     {
      "host": "h-bnb.com",
      "pfad": "/spiel.html",
-     "aufrufe": 1
+     "aufrufe": 1,
+     "besucher": 1
     },
     {
      "host": "it-bnb.com",
      "pfad": "/de/",
-     "aufrufe": 1
+     "aufrufe": 1,
+     "besucher": 1
     },
     {
      "host": "p-bnb.com",
      "pfad": "/spiel.html",
-     "aufrufe": 1
+     "aufrufe": 1,
+     "besucher": 1
     }
    ]
   }
- },
- "format_probe": {
-  "heute": "2026-12-23",
-  "ab": "2026-12-17",
-  "tage": [
-   {
-    "tag": "2026-12-18",
-    "seite": "d-pai.de",
-    "a": 42,
-    "b": 24
-   },
-   {
-    "tag": "2026-12-20",
-    "seite": "d-pai.de",
-    "a": 29,
-    "b": 13
-   },
-   {
-    "tag": "2026-12-23",
-    "seite": "usa-astro.com",
-    "a": 28,
-    "b": 28
-   }
-  ],
-  "pfade": [
-   {
-    "seite": "d-pai.de",
-    "pfad": "/",
-    "a": 59,
-    "b": 53
-   },
-   {
-    "seite": "it-pai.com",
-    "pfad": "/robots/1x-neo.html",
-    "a": 40,
-    "b": 36
-   },
-   {
-    "seite": "it-bnb.com",
-    "pfad": "/",
-    "a": 37,
-    "b": 37
-   }
-  ],
-  "laender": [
-   {
-    "seite": "d-pai.de",
-    "land": "DE",
-    "a": 102,
-    "b": 49
-   },
-   {
-    "seite": "it-pai.com",
-    "land": "IT",
-    "a": 51,
-    "b": 36
-   },
-   {
-    "seite": "it-bnb.com",
-    "land": "US",
-    "a": 36,
-    "b": 36
-   }
-  ],
-  "quellen": [
-   {
-    "seite": "d-pai.de",
-    "quelle": "intern",
-    "a": 53,
-    "b": 0
-   },
-   {
-    "seite": "d-pai.de",
-    "quelle": "direkt",
-    "a": 50,
-    "b": 50
-   },
-   {
-    "seite": "usa-pai.com",
-    "quelle": "direkt",
-    "a": 33,
-    "b": 33
-   }
-  ]
  }
 }
