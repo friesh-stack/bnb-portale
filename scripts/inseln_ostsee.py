@@ -1,0 +1,44 @@
+#!/usr/bin/env python3
+"""Eigene Inhalte für usedombnb.de und hiddenseebnb.de. Kann beliebig oft laufen."""
+import re,os,sys,json
+H=os.path.dirname(os.path.abspath(__file__));B=sys.argv[1] if len(sys.argv)>1 else os.path.abspath(H+'/../..')
+D={'usedombnb':dict(n='Usedom',bes=['Kaiser, Künstler und Raketen','Die Insel misst 445 Quadratkilometer, 373 davon liegen in Deutschland. Kaum irgendwo an der Küste wechseln Glanz, Stille und schwere Geschichte so schnell.',[
+('Wie die Bäder kaiserlich wurden','1824 und 1825 begann der Badebetrieb in Swinemünde und Heringsdorf. Nach 1871 bauten Berliner Bankiers und Adlige ihre Villen in die erste Reihe. Die Ahlbecker Seebrücke von 1882 steht noch heute auf ihren Holzpfählen.'),
+('42 Kilometer Strand am Stück','Von Peenemünde bis Swinemünde reicht der Sand, an manchen Stellen 70 Meter breit. Auf der Europa-Promenade laufen Sie zwölf Kilometer am Meer entlang und überqueren dabei die Grenze.'),
+('Nur 300 Meter zwischen zwei Wassern','Bei Zempin und Koserow ist die Insel so schmal, dass Sie morgens in der Ostsee baden und abends am Achterwasser sitzen können. Der Streckelsberg gleich daneben ragt 58 Meter auf.'),
+('Auf den Spuren von Feininger','Der Maler Lyonel Feininger verbrachte viele Sommer zwischen 1908 und 1921 hier. Ein Radweg führt zu den Kirchen und Mühlen, die er gezeichnet hat. In Lüttenort zeigt das Atelier von Otto Niemeyer-Holstein, wie ein Künstler am Meer lebte.'),
+('Peenemünde ohne Beschönigung','Im Norden wurden im Zweiten Weltkrieg Raketen entwickelt. Das Museum im alten Kraftwerk erklärt Technik und Opfer. Auf dem Golm, mit 69 Metern der höchste Berg, erinnert eine Gedenkstätte an die Toten von Swinemünde.'),
+('Das stille Hinterland','Gothensee, Schmollensee und der Lieper Winkel gehören zum Naturpark. Hier rasten Kraniche, und abends hört man vor allem Frösche.')]],
+unt=['Noch sind die Usedomer Betten rar','Wir sammeln gerade die ersten Ferienwohnungen zwischen Peenemünde und Ahlbeck. Schauen Sie ins Portal, dort erscheinen neue Häuser zuerst. Sie schreiben dem Vermieter selbst und zahlen keine Gebühr an uns.','Usedomer Angebote ansehen'],
+vm=['Ihr Haus auf Usedom zeigen','Ob Villa in Bansin oder Bungalow in Trassenheide: Erzählen Sie uns davon, die KI schreibt die Seite, und Ihre Fotos machen den Rest. Ab 9,99 € im Monat, der erste Monat ist frei.','So geht es für Usedomer Vermieter'],
+faq=[('Wie weit ist es von Usedom nach Polen?','Von Ahlbeck laufen Sie in gut einer halben Stunde über die Promenade nach Swinemünde. Auch die Bäderbahn fährt hinüber. Bitte Ausweis mitnehmen.'),('Wann scheint auf Usedom die Sonne?','Im Schnitt rund 1900 Stunden im Jahr. Zinnowitz gehört zu den sonnigsten Orten, die der Deutsche Wetterdienst misst.'),('Wohin bei Regen auf Usedom?','Ins Technikmuseum Peenemünde, in die Tauchgondel von Zinnowitz oder in eine der Thermen und Saunen der Seebäder.')],
+weg=['Was kostet die Buchung','Sind Hunde'],fuss='UsedomBnB ist ein Wegweiser zu privaten Vermietern auf der Insel. Verträge schließen Sie mit ihnen selbst.'),
+'hiddenseebnb.de':dict(n='Hiddensee',bes=['Dat söte Länneken','So nennen Einheimische ihre Insel, das süße Ländchen. Rund 17 Kilometer lang, an der schmalsten Stelle nur 250 Meter breit, knapp 1000 Menschen leben hier.',[
+('Seit 1927 ohne Autos','Damals verbot die Insel den privaten Autoverkehr, und dabei blieb es. Heute teilen sich Pferdewagen, ein kleiner Elektrobus und sehr viele Fahrräder die Wege.'),
+('102 Stufen über dem Meer','Der Leuchtturm auf dem Dornbusch wurde 1888 fertig. Höchstens 15 Gäste dürfen gleichzeitig hinauf, ab Windstärke 6 bleibt die Tür zu. Der Bakenberg in der Nähe ist mit 72 Metern der höchste Punkt.'),
+('Rosen am Kirchenhimmel','Die Inselkirche in Kloster stammt von 1332, aus der Zeit der Zisterzienser. Ihr blaues Tonnengewölbe ist seit 1922 mit Rosen bemalt. Auf dem Friedhof liegt Gerhart Hauptmann begraben.'),
+('Gold aus der Sturmflut','Nach dem Hochwasser von 1872 tauchte kostbarer Schmuck aus der Wikingerzeit auf. Das Original liegt in Stralsund, eine Nachbildung zeigt das Heimatmuseum in Kloster.'),
+('Stummfilmstar und Tänzerin','In den Zwanzigern traf sich hier die Berliner Bohème. Asta Nielsen besaß in Vitte das runde Haus Karusel, die Tänzerin Gret Palucca kam ein Leben lang. Auch Ringelnatz war gern zu Gast.'),
+('Land, das wächst','Am Bessin im Nordosten lagert das Meer ab, was es am Steilufer abträgt. Der Neubessin wird jedes Jahr 30 bis 60 Meter länger. Der Gellen im Süden gehört den Vögeln und darf nicht betreten werden.')]],
+unt=['Wohnen, wo abends Ruhe einkehrt','Auf Hiddensee gibt es nur wenige Unterkünfte, für den Sommer sind viele schon im Winter vergeben. Die ersten Gastgeber tragen sich gerade bei uns ein. Fragen Sie sie direkt, ohne Aufschlag.','Zimmer und Wohnungen auf Hiddensee'],
+vm=['Vermieter auf der autofreien Insel','Wer nach Hiddensee kommt, sucht keine Hotelkette. Zeigen Sie Ihr Reetdachhaus oder Ihr Zimmer mit einer eigenen kleinen Website, ab 9,99 € im Monat und einen Monat gratis.','Mehr für Hiddenseer Gastgeber'],
+faq=[('Was schmeckt nach Hiddensee?','Sanddorn. Er wächst überall in den Dünen und kommt als Saft, Torte, Eis oder Likör auf den Tisch. Dazu frisch geräucherter Fisch.'),('Wann blüht die Dünenheide?','Meist im August und Anfang September. Sie ist die größte erhaltene Küstenheide an der deutschen Ostsee.'),('Lohnt sich ein Tagesausflug?','Ja, aber leihen Sie gleich am Hafen ein Rad und merken Sie sich die letzte Fähre. Ohne Übernachtung verpassen Sie den schönsten Teil, den stillen Abend.')],
+weg=['Was kostet die Buchung','Sind Hunde auf'],fuss='HiddenseeBnB empfiehlt private Quartiere auf der Insel. Vertrag und Bezahlung regeln Sie mit dem Haus.')}
+CSS='<style id="insel">.ig{display:grid;grid-template-columns:repeat(2,1fr);gap:26px 44px;margin-top:26px}.ig h3{margin:0 0 6px;font-size:1.3rem}.ig p{margin:0}@media(max-width:720px){.ig{grid-template-columns:1fr}}</style>'
+for r,d in D.items():
+    p=f'{B}/{r}/index.html';t=open(p,encoding='utf-8').read();n=d['n']
+    t=re.sub(r'<style id="insel">.*?</style>','',t,flags=re.S);t=re.sub(r'<section id="besonders">.*?</section>\n*','',t,flags=re.S);t=t.replace('</head>',CSS+'</head>',1)
+    b=d['bes'];m='<section id="orte">';assert t.count(m)==1
+    t=t.replace(m,f'<section id="besonders"><div class="wrap"><h2>{b[0]}</h2><p class="lead">{b[1]}</p><div class="ig">'+''.join(f'<div><h3>{a}</h3><p>{x}</p></div>' for a,x in b[2])+f'</div><p class="muted" style="font-size:.86rem;margin-top:24px">Quelle: <a href="https://de.wikipedia.org/wiki/{n}" target="_blank" rel="noopener">Wikipedia: {n}</a>, Dezember 2026.</p></div></section>\n\n'+m)
+    t=re.sub(r'<section class="white" id="unterkuenfte">.*?</section>',lambda _:f'<section class="white" id="unterkuenfte"><div class="wrap"><h2>{d["unt"][0]}</h2><p class="lead">{d["unt"][1]}</p><p style="margin-top:20px"><a class="btn" href="https://xn--ostseebad-mnchgut-9zb.de/?ort={n}">{d["unt"][2]}</a></p></div></section>',t,flags=re.S)
+    t=re.sub(r'<section id="vermieter">.*?</section>',lambda _:f'<section id="vermieter"><div class="wrap"><h2>{d["vm"][0]}</h2><p class="lead">{d["vm"][1]}</p><p style="margin-top:20px"><a class="btn sun" href="https://ruegenwebdesign.de/">{d["vm"][2]}</a></p></div></section>',t,flags=re.S)
+    f=t.index('<details>');z=t.rindex('</details>')+10;alt=re.findall(r'<summary>(.*?)</summary><p>(.*?)</p>',t[f:z],re.S);neu=[q[0] for q in d['faq']]
+    qs=[q for q in alt if q[0] not in neu and not any(q[0].startswith(w) for w in d['weg'])]+d['faq']
+    t=t[:f]+''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q,a in qs)+t[z:]
+    t=re.sub(r'<div class="eyebrow">Fragen &amp; Antworten</div><h2>.*?</h2>',f'<h2>{"Usedom kurz erklärt" if n=="Usedom" else "Vor der Überfahrt gefragt"}</h2>',t)
+    t=re.sub(r'(<div class="eyebrow">Orte</div>)?<h2>Wo möchten Sie wohnen\?</h2><p class="muted">.*?</p>',lambda _:'<h2>Acht Orte zwischen Peene und Swine</h2><p class="muted">Von mondän bis still. Tippen Sie auf einen Ort, um die Angebote dort zu sehen.</p>' if n=='Usedom' else '<h2>Vier Dörfer, ein Ländchen</h2><p class="muted">Kloster ist künstlerisch, Vitte lebendig, Neuendorf weit und Grieben am stillsten.</p>',t)
+    a=t.index('<footer>');z=t.index('</footer>');s=t[a:z];s=re.sub(r'<p>(?!🌊).*?</p>',f'<p>{d["fuss"]}</p>',s,count=1,flags=re.S);s=re.sub(r'<p>🌊.*?</p>\n?','',s,flags=re.S);t=t[:a]+s+t[z:]
+    # FAQ-Daten für Suchmaschinen
+    ld={"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":re.sub('<[^>]+>','',x)}} for q,x in qs]}
+    t=re.sub(r'<script type="application/ld\+json" id="insel-ld">.*?</script>','',t,flags=re.S).replace('</head>','<script type="application/ld+json" id="insel-ld">'+json.dumps(ld,ensure_ascii=False)+'</script></head>',1)
+    open(p,'w',encoding='utf-8').write(t);print(r,len(qs))
