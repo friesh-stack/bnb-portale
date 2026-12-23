@@ -11,7 +11,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: friesh-stack/literatur-news
+          path: quelle
+          token: ${{ secrets.GH_PAT }}
       - name: Literaturseite nach db2r kopieren
         env:
           GH_PAT: ${{ secrets.GH_PAT }}
+          QUELLE_DIR: ${{ github.workspace }}/quelle
         run: cd scripts && python3 spiegel_db2r.py | tee -a "$GITHUB_STEP_SUMMARY"

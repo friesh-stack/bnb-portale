@@ -28,6 +28,16 @@ def _robots(txt):
 UMSCHREIBEN = {"sitemap.xml": _sitemap, "robots.txt": _robots}
 
 
+def landesseiten():
+    """Seiten in der Sprache des Landes (literatur-news/scripts/statisch.py); braucht QUELLE_DIR"""
+    d = os.environ.get("QUELLE_DIR", "")
+    if not d:
+        return {}
+    sys.path.insert(0, os.path.join(d, "scripts"))
+    import statisch
+    return statisch.bauen(d, DOMAIN)
+
+
 def main():
     gh = gd.GH(os.environ.get("GH_PAT", ""))
     p = {"repo": ZIEL, "domain": DOMAIN, "modus": "neu", "allinkl": "dns"}
@@ -44,13 +54,17 @@ def main():
     vorhanden = {e["path"]: e["sha"] for e in gh("GET", f"/repos/{OWNER}/{ZIEL}/git/trees/{zbaum_sha}?recursive=1")["tree"]
                  if e["type"] == "blob"}
 
+    fertig = landesseiten()
     eintraege = []
     for pfad, sha in sorted(quell.items()):
         blob = None
-        if pfad in UMSCHREIBEN:
-            blob = gh("GET", f"/repos/{OWNER}/{QUELLE}/git/blobs/{sha}")
-            roh = base64.b64decode(blob["content"]).decode("utf-8")
-            neu_txt = UMSCHREIBEN[pfad](roh).encode("utf-8")
+        if pfad in UMSCHREIBEN or pfad in fertig:
+            if pfad in fertig:
+                neu_txt = fertig[pfad].encode("utf-8")
+            else:
+                blob = gh("GET", f"/repos/{OWNER}/{QUELLE}/git/blobs/{sha}")
+                roh = base64.b64decode(blob["content"]).decode("utf-8")
+                neu_txt = UMSCHREIBEN[pfad](roh).encode("utf-8")
             if vorhanden.get(pfad) == gd.blob_sha(neu_txt):
                 continue
             neu = gh("POST", f"/repos/{OWNER}/{ZIEL}/git/blobs", {"content": base64.b64encode(neu_txt).decode(), "encoding": "base64"})
