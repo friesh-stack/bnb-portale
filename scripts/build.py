@@ -403,7 +403,7 @@ class Seite:
         p = self.p
         s0 = self.sp[0]
         titel = f'{p["marke"]} – {UI[s0]["news_titel"].format(ri=self.region_in(s0))}'
-        return (self.kopf(titel, titel, aktiv="aktuell") + "<main>\n" + self.news_block() + self.karte_block()
+        return (self.kopf(titel, titel, aktiv="aktuell") + "<main>\n" + self.news_block().replace("<h2>", '<h1 class="wie-h2">', 1).replace("</h2>", "</h1>", 1) + self.karte_block()
                 + self.gastgeber_block() + "</main>\n" + self.fuss(self.fotos()))
 
     # ---------- Vermieter-Seite (für Portale ohne eigene Webdesign-Seite) ----------
@@ -543,6 +543,8 @@ def baue(cfg, p, alle):
         shutil.copy(fb, ziel / "fussball.json")
     if p.get("angebot") == "allgemein":
         (ziel / "vermieter.html").write_text(s.vermieter(), encoding="utf-8")
+    import suche_portale
+    suche_portale.anwenden(s, p, ziel, SPRACHNAME)
     zaehler(ziel)
     return ziel
 

@@ -68,6 +68,10 @@ jobs:
           GH_PAT: ${{ secrets.GH_PAT }}
         run: python scripts/github_deploy.py ${{ inputs.portale }}
 
+      - name: Bing und Partner über neue Inhalte informieren (IndexNow)
+        continue-on-error: true
+        run: sleep 90 && python scripts/suche_portale.py melden ${{ inputs.portale }}
+
       - name: All-Inkl Domains einrichten
         if: inputs.allinkl == 'probelauf' || inputs.allinkl == 'anwenden'
         env:

@@ -5,7 +5,7 @@
   function setzeSprache(l) {
     document.querySelectorAll('[lang]').forEach(function (el) {
       if (el === document.documentElement) return;
-      if (verfuegbar.indexOf(el.getAttribute('lang')) < 0) return;
+      if (verfuegbar.indexOf(el.getAttribute('lang')) < 0 || el.hasAttribute('data-fest')) return;
       el.hidden = el.getAttribute('lang') !== l;
     });
     btns.forEach(function (b) { b.classList.toggle('an', b.dataset.lang === l); });
@@ -18,6 +18,7 @@
   btns.forEach(function (b) { b.addEventListener('click', function () { setzeSprache(b.dataset.lang); }); });
   var auswahl = document.querySelector('.lang-select');
   if (auswahl) auswahl.addEventListener('change', function () { setzeSprache(auswahl.value); });
+  if (!verfuegbar.length) window.__bnbLang = document.documentElement.lang.slice(0, 2);
   if (verfuegbar.length) {
     var start = null;
     try { start = localStorage.getItem('bnb_lang'); } catch (e) {}
