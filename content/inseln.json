@@ -1,0 +1,909 @@
+{
+ "sylt": {
+  "name": "Sylt",
+  "folge": [
+   "gesch",
+   "strand",
+   "orte",
+   "plan"
+  ],
+  "titel": "Sylt: Strände, Orte und Ferienwohnungen direkt vom Gastgeber",
+  "besch": "Rotes Kliff, Uwe-Düne, Ellenbogen und knapp 40 Kilometer Sandstrand: Sylt Ort für Ort erklärt, mit Hundestränden, Anreise über den Damm und Ferienwohnungen.",
+  "h1": "Sylt zwischen Brandung und Watt",
+  "sub": "Knapp 40 Kilometer Weststrand, ein Kliff, das abends rot leuchtet, und zwölf Orte mit eigenem Kopf. Hier finden Sie Ihren und die passende Ferienwohnung dazu.",
+  "zahl": [
+   [
+    "38 km",
+    "von List bis Hörnum"
+   ],
+   [
+    "52,5 m",
+    "hoch ist die Uwe-Düne"
+   ],
+   [
+    "320 m",
+    "an der schmalsten Stelle bei List"
+   ],
+   [
+    "12.000",
+    "Strandkörbe am Weststrand"
+   ]
+  ],
+  "nav": [
+   [
+    "besonders",
+    "Kliff und Dünen"
+   ],
+   [
+    "straende",
+    "Strände"
+   ],
+   [
+    "orte",
+    "Orte"
+   ],
+   [
+    "anreise",
+    "Autozug und Bahn"
+   ],
+   [
+    "fragen",
+    "Fragen"
+   ]
+  ],
+  "bes": [
+   "Sylt wandert, bröckelt und bleibt trotzdem",
+   "Kaum eine deutsche Insel kämpft so sichtbar mit dem Meer. Seit 1972 wurden rund 60 Millionen Kubikmeter Sand vor die Westküste gespült."
+  ],
+  "gs": [
+   [
+    5,
+    "Rotes Kliff auf Sylt im Abendlicht",
+    "Das Rote Kliff bei Kampen",
+    "Zwischen Wenningstedt und Kampen fällt die Insel steil zum Strand ab. Das Eisen im Geestboden ist gerostet und färbt die Wand. Am schönsten ist sie kurz vor Sonnenuntergang, vom Strand aus gesehen. Oben am Rand bitte Abstand halten, denn nach jeder Sturmflut bricht ein Stück ab."
+   ],
+   [
+    3,
+    "Halbinsel Ellenbogen mit Leuchtturm List Ost",
+    "Der Ellenbogen, Deutschlands Norden",
+    "Nördlicher geht es hierzulande nicht. Die schmale Halbinsel bei List trägt zwei Leuchttürme, Schafe und sehr viel Wind. Wegen der starken Strömung ist Baden hier lebensgefährlich. Zum Schauen und Laufen gibt es kaum einen besseren Ort."
+   ],
+   [
+    4,
+    "Hörnum Odde vom Leuchtturm aus gesehen",
+    "Die Odde bei Hörnum",
+    "Am anderen Ende der Insel wird das Land jedes Jahr kleiner, weil die Strömung den Sand fortträgt. Wer die Südspitze noch umrunden will, geht bei ablaufendem Wasser los. Vom Hafen in Hörnum starten die Schiffe zu den Seehundbänken."
+   ],
+   [
+    1,
+    "Quermarkenfeuer am Roten Kliff",
+    "Fünf Leuchttürme und ein Steinzeitgrab",
+    "Der älteste Turm steht seit 1855 in Kampen, schwarz-weiß und 38 Meter hoch. Viel älter ist der Denghoog in Wenningstedt, ein Ganggrab aus der Jungsteinzeit. Von der Uwe-Düne sehen Sie beide Küsten auf einmal."
+   ]
+  ],
+  "strand": [
+   "Welcher Sylter Strand passt?",
+   "Die Westseite hat Brandung, die Ostseite ruhiges Wattwasser. Für Hunde gibt es 16 ausgewiesene Abschnitte.",
+   "Strand",
+   "Gut zu wissen",
+   [
+    [
+     "Westerland",
+     "Promenade, Musikmuschel und Kurhaus gleich nebenan. Der lebhafteste Strand der Insel."
+    ],
+    [
+     "Wenningstedt",
+     "Breit und bei Familien beliebt, mit Treppen vom Kliff hinunter."
+    ],
+    [
+     "Kampen, Buhne 16",
+     "Der bekannteste FKK-Strand Deutschlands. Der Hundeabschnitt liegt am Strandübergang 25."
+    ],
+    [
+     "List, Weststrand",
+     "Weite Dünen und viel Platz. Hier heizt auch eine Strandsauna."
+    ],
+    [
+     "Rantum, Samoa und Sansibar",
+     "Naturnah hinter hohen Dünen, teils FKK."
+    ],
+    [
+     "Hörnum, Oststrand",
+     "Flacheres, ruhigeres Wasser auf der Wattseite."
+    ]
+   ],
+   "Baden Sie nur an bewachten Abschnitten und achten Sie auf die Flaggen. Buhnen und Strömung sind auch für gute Schwimmer gefährlich."
+  ],
+  "orte": [
+   "Zwölf Orte, zwölf Charaktere",
+   "Im Westen wohnen Sie nah an der Brandung, im Osten zwischen Friesenhäusern und Wattwiesen."
+  ],
+  "plan": [
+   "Ein Tag vom Norden in den Süden",
+   [
+    [
+     "8 Uhr",
+     "Mit dem Bus nach List, Fischbrötchen am nördlichsten Hafen Deutschlands."
+    ],
+    [
+     "10 Uhr",
+     "Spaziergang am Ellenbogen oder auf der Heide am Watt."
+    ],
+    [
+     "13 Uhr",
+     "Kaffee im alten Kapitänsdorf Keitum, danach die Kirche St. Severin."
+    ],
+    [
+     "16 Uhr",
+     "Baden in Rantum oder Hörnum."
+    ],
+    [
+     "Abends",
+     "Hinauf auf die Uwe-Düne und zusehen, wie das Rote Kliff aufleuchtet."
+    ]
+   ]
+  ],
+  "jahr": [
+   "Das Sylter Jahr",
+   [
+    [
+     "21. Februar",
+     "Biikebrennen: Große Feuer vertreiben den Winter, danach gibt es Grünkohl. Den Brauch belebte der Keitumer Lehrer C. P. Hansen neu."
+    ],
+    [
+     "Mai und Juni",
+     "Lange Abende, blühende Dünenrosen, noch freie Strandkörbe."
+    ],
+    [
+     "Juli und August",
+     "Hochsaison. Autozug und Unterkunft früh reservieren."
+    ],
+    [
+     "August bis September",
+     "Die Braderuper Heide färbt sich lila."
+    ],
+    [
+     "Winter",
+     "Leere Strände, Sauna am Meer und Austern aus List."
+    ]
+   ]
+  ],
+  "akt": "Was gerade auf Sylt los ist",
+  "an": [
+   "Über den Damm auf die Insel",
+   "Seit 1927 verbindet der elf Kilometer lange Hindenburgdamm Sylt mit dem Festland. Eine Straße gibt es bis heute nicht.",
+   [
+    [
+     "Mit Auto",
+     "In Niebüll fahren Sie auf den Autozug und bleiben bis Westerland im Wagen sitzen."
+    ],
+    [
+     "Mit der Bahn",
+     "Züge aus Hamburg halten in Morsum, Keitum und Westerland. Vor dem Bahnhof warten die Inselbusse."
+    ],
+    [
+     "Über Dänemark",
+     "Von Rømø setzt eine Autofähre in rund 40 Minuten nach List über."
+    ],
+    [
+     "Mit dem Flugzeug",
+     "Der Flughafen liegt zwischen Westerland und Tinnum."
+    ]
+   ]
+  ],
+  "kur": "Jede Gemeinde hat ihren eigenen Satz. Die Gästekarte bekommen Sie vom Gastgeber, sie gilt auch als Strandzugang. Stand November 2026, verbindlich ist <a href=\"https://www.sylt.de/\" target=\"_blank\" rel=\"noopener\">sylt.de</a>.",
+  "ft": "Was Sylt-Gäste oft wissen wollen",
+  "faq": [
+   [
+    "Wo ist es auf Sylt ruhig?",
+    "In Morsum, Archsum und Keitum auf der Wattseite sowie in Rantum und Hörnum im Süden. Am meisten los ist in Westerland."
+   ],
+   [
+    "Brauche ich auf Sylt ein Auto?",
+    "Nein. Busse fahren von List bis Hörnum, und ein Radweg folgt der alten Inselbahn durch die Dünen."
+   ],
+   [
+    "Kann man auf Sylt Austern essen?",
+    "Ja. Zwischen List und Kampen wird seit den 1980er-Jahren die Pazifische Auster gezüchtet. Die heimische Art ist um 1950 verschwunden."
+   ],
+   [
+    "Welche Sprache ist Sölring?",
+    "Das Friesisch der Insel. Nur noch einige hundert Menschen sprechen es, auf Ortsschildern begegnet es Ihnen oft."
+   ]
+  ],
+  "ql": [
+   [
+    "Wikipedia: Sylt",
+    "https://de.wikipedia.org/wiki/Sylt"
+   ],
+   [
+    "Sylt Marketing",
+    "https://www.sylt.de/"
+   ],
+   [
+    "FRS Syltfähre",
+    "https://www.frs-syltfaehre.de/"
+   ]
+  ],
+  "vm": [
+   "Sie vermieten auf Sylt?",
+   "Zeigen Sie, was Ihr Haus in Keitum oder Ihre Wohnung in Westerland besonders macht. Ihre eigene Seite auf syltbnb.de kostet ab 9,99 € im Monat, die ersten 30 Tage sind gratis.",
+   "Sylter Unterkunft eintragen"
+  ],
+  "fuss": "Anfragen gehen direkt an den Sylter Gastgeber. Wir nehmen keine Provision und sind nicht Vertragspartner."
+ },
+ "amrum": {
+  "name": "Amrum",
+  "folge": [
+   "strand",
+   "gesch",
+   "plan",
+   "orte"
+  ],
+  "titel": "Amrum: Kniepsand, Leuchtturm und Ferienwohnungen",
+  "besch": "Der Kniepsand ist bis zu 1,5 Kilometer breit. Dazu Leuchtturm mit 197 Stufen, Friesendorf Nebel und sprechende Grabsteine: So planen Sie Ihren Urlaub auf Amrum.",
+  "h1": "Amrum hat Platz für alle",
+  "sub": "Eine Sandfläche halb so groß wie die Insel selbst, dahinter Dünen, Wald und fünf kleine Dörfer. Wer Weite sucht, ist hier richtig.",
+  "zahl": [
+   [
+    "1,5 km",
+    "breit ist der Kniepsand"
+   ],
+   [
+    "197",
+    "Stufen bis zur Aussicht am Leuchtturm"
+   ],
+   [
+    "180 ha",
+    "Wald, so viel Anteil hat keine andere Nordseeinsel"
+   ],
+   [
+    "152",
+    "sprechende Grabsteine in Nebel"
+   ]
+  ],
+  "nav": [
+   [
+    "straende",
+    "Kniepsand"
+   ],
+   [
+    "besonders",
+    "Entdecken"
+   ],
+   [
+    "orte",
+    "Dörfer"
+   ],
+   [
+    "anreise",
+    "Fähre"
+   ],
+   [
+    "fragen",
+    "Fragen"
+   ]
+  ],
+  "strand": [
+   "Der Kniepsand, Strand der Superlative",
+   "Rund 15 Kilometer lang und zehn Quadratkilometer groß. Streng genommen ist er eine Sandbank, die sich an die Insel gelegt hat.",
+   "Zugang",
+   "So ist es dort",
+   [
+    [
+     "Wittdün",
+     "Kürzester Weg zum Wasser und eine Promenade, die Wandelbahn. FKK ist in Richtung Leuchtturm möglich."
+    ],
+    [
+     "Süddorf und Nebel",
+     "Bohlenwege führen durch die Dünen. Danach laufen Sie noch ein gutes Stück über Sand, ein Bollerwagen hilft."
+    ],
+    [
+     "Norddorf",
+     "Beliebt bei Familien, mit Surfschule und Restaurant am Übergang. Auch hier gibt es getrennte Bereiche für Hunde und FKK."
+    ],
+    [
+     "Odde",
+     "Die Nordspitze gehört den Vögeln. Baden und Lagern sind dort tabu."
+    ]
+   ],
+   "Bei Nebel verliert man auf der riesigen Fläche leicht die Richtung. Merken Sie sich Ihren Übergang und gehen Sie bei Sichtverlust sofort zurück."
+  ],
+  "bes": [
+   "Was es nur auf Amrum gibt",
+   "Auf gut 20 Quadratkilometern liegen Wald, Heide, Marsch und Geschichten von Seefahrern dicht beieinander."
+  ],
+  "gs": [
+   [
+    2,
+    "Amrumer Leuchtturm in der Abenddämmerung",
+    "197 Stufen zum besten Blick",
+    "Der rot-weiße Leuchtturm brennt seit dem 1. Januar 1875. Er misst knapp 42 Meter und steht auf einer 25 Meter hohen Düne. Von oben sehen Sie bei klarer Luft die Nachbarinseln und die Halligen. Der Turm ist nicht jeden Tag offen, schauen Sie vorher nach den Zeiten."
+   ],
+   [
+    4,
+    "Reetgedecktes Haus in Nebel auf Amrum",
+    "Nebel und seine redenden Steine",
+    "Auf dem Friedhof von St. Clemens erzählen 152 Grabsteine aus den Jahren 1678 bis 1858 ganze Lebensläufe. Einer gehört Hark Olufs. Er geriet 1724 als junger Seemann in Algerien in die Sklaverei, stieg dort zum General auf und kam zwölf Jahre später heim. Ein paar Schritte weiter zeigt das Öömrang Hüs, wie eine Kapitänsfamilie um 1750 wohnte."
+   ],
+   [
+    6,
+    "Quermarkenfeuer bei Norddorf",
+    "Vogelkoje, Wald und Grabhügel",
+    "In der Vogelkoje Meeram fingen die Insulaner bis 1936 Wildenten. Heute führt ein Naturpfad hindurch. Der Wald ringsum wird seit 2001 mit freiwilligen Helfern umgebaut. Bei Steenodde liegt der Esenhugh, der größte Grabhügel der Insel."
+   ],
+   [
+    3,
+    "Bohlenweg durch die Dünen bei Nebel",
+    "Wo die Eiderente brütet",
+    "Die Odde ganz im Norden steht seit 1936 unter Naturschutz. Eiderenten, Austernfischer und Seeschwalben ziehen hier ihre Jungen groß. Vogelwarte bieten Führungen an, auf eigene Faust bleiben Sie bitte auf dem Weg."
+   ]
+  ],
+  "orte": [
+   "Fünf Dörfer und ein Strand",
+   "Zwischen dem Hafen im Süden und der Odde im Norden liegen nur rund zehn Kilometer."
+  ],
+  "plan": [
+   "Amrum an einem Tag mit dem Rad",
+   [
+    [
+     "Start",
+     "Wittdün, Rad am Hafen leihen."
+    ],
+    [
+     "Erster Halt",
+     "Der Leuchtturm. Bei klarer Sicht hinaufsteigen."
+    ],
+    [
+     "Mittag",
+     "Friesentorte in Nebel, dann Mühle und Friedhof."
+    ],
+    [
+     "Nachmittag",
+     "Durch den Wald zur Vogelkoje und weiter nach Norddorf an den Strand."
+    ],
+    [
+     "Rückweg",
+     "Auf der Wattseite über Steenodde, mit Abendlicht über den Halligen."
+    ]
+   ]
+  ],
+  "jahr": [
+   "Durchs Amrumer Jahr",
+   [
+    [
+     "21. Februar",
+     "Biakefeuer in den Dörfern, ein uralter Brauch zum Winterende."
+    ],
+    [
+     "April bis Juli",
+     "Brutzeit auf der Odde, die beste Zeit für Vogelfreunde."
+    ],
+    [
+     "Sommer",
+     "Baden, Wattwandern und Strandkorb."
+    ],
+    [
+     "August und September",
+     "Blühende Heide bei Süddorf."
+    ],
+    [
+     "Silvester",
+     "Beim Hulken ziehen Verkleidete von Haus zu Haus und wollen erraten werden."
+    ]
+   ]
+  ],
+  "akt": "Neues und Termine auf Amrum",
+  "an": [
+   "Rund 90 Minuten Seeluft vorweg",
+   "Die Überfahrt beginnt in Dagebüll und führt meist über Wyk nach Wittdün. Sie ist schon ein Stück Urlaub.",
+   [
+    [
+     "Ohne Auto",
+     "Der Zug hält direkt auf der Mole. Auf der Insel verbindet die Buslinie 10 fast alle Dörfer."
+    ],
+    [
+     "Mit Auto",
+     "Den Stellplatz an Bord früh buchen. Viele lassen den Wagen am Festland, denn die Wege sind kurz."
+    ],
+    [
+     "Von Sylt",
+     "In der Saison legen Ausflugsschiffe von Hörnum aus an."
+    ],
+    [
+     "Zu Fuß",
+     "Bei Ebbe geht es übers Watt nach Föhr. Nur mit Wattführer!"
+    ]
+   ]
+  ],
+  "kur": "Der Satz gilt in allen drei Gemeinden. Wer von Föhr herüberzieht, fragt am besten nach, ob die Karte weiter gilt. Stand November 2026, verbindlich ist <a href=\"https://www.amrum.de/\" target=\"_blank\" rel=\"noopener\">amrum.de</a>.",
+  "ft": "Fragen zu Amrum",
+  "faq": [
+   [
+    "Wie weit ist es bis zum Wasser?",
+    "Von Wittdün nur wenige Minuten. Bei Nebel und Süddorf überqueren Sie den ganzen Kniepsand, das können gut 20 Minuten sein."
+   ],
+   [
+    "Ist Amrum gut für Kinder?",
+    "Ja. Das Wasser fällt an vielen Stellen flach ab, es gibt Priele zum Planschen und kaum Verkehr."
+   ],
+   [
+    "Was war mit der Pallas?",
+    "Der brennende Holzfrachter strandete 1998 vor der Insel und verlor Öl. Tausende Seevögel starben. Danach entstand in Cuxhaven das Havariekommando für Unfälle auf See."
+   ],
+   [
+    "Was heißt Öömrang?",
+    "So nennen die Amrumer ihre friesische Mundart. Etwa ein Viertel der Einwohner spricht sie noch."
+   ]
+  ],
+  "ql": [
+   [
+    "Wikipedia: Amrum",
+    "https://de.wikipedia.org/wiki/Amrum"
+   ],
+   [
+    "Amrum Touristik",
+    "https://www.amrum.de/"
+   ],
+   [
+    "Fähre W.D.R.",
+    "https://www.faehre.de/"
+   ]
+  ],
+  "vm": [
+   "Ihr Zuhause auf Amrum vermieten",
+   "Ob Reetdach in Nebel oder Wohnung in Wittdün: Wir bauen aus Ihren Fotos und Worten eine eigene Seite auf amrumbnb.de. Ab 9,99 € im Monat, 30 Tage zum Ausprobieren.",
+   "Amrumer Gastgeber werden"
+  ],
+  "fuss": "AmrumBnB stellt nur den Kontakt her. Den Mietvertrag schließen Sie mit dem Gastgeber auf der Insel."
+ },
+ "foehr": {
+  "name": "Föhr",
+  "folge": [
+   "orte",
+   "gesch",
+   "strand",
+   "plan"
+  ],
+  "titel": "Föhr: die grüne Insel mit Friesendörfern und Südstrand",
+  "besch": "15 Kilometer Sandstrand im Süden, Marsch im Norden, dazwischen 16 Friesendörfer, Kapitänshäuser, Museen und sogar Weinberge. Urlaub auf Föhr gut geplant.",
+  "h1": "Föhr, die grüne Insel",
+  "sub": "Im Windschatten der Nachbarn wachsen Alleen, Rosen und sogar Wein. Dazu ein langer Sandstrand und Dörfer, in denen noch Fering gesprochen wird.",
+  "zahl": [
+   [
+    "16",
+    "Inseldörfer und eine Stadt"
+   ],
+   [
+    "15 km",
+    "Sandstrand"
+   ],
+   [
+    "82 km²",
+    "zweitgrößte deutsche Nordseeinsel"
+   ],
+   [
+    "2.000",
+    "Menschen sprechen Fering"
+   ]
+  ],
+  "nav": [
+   [
+    "orte",
+    "Dörfer"
+   ],
+   [
+    "besonders",
+    "Kultur"
+   ],
+   [
+    "straende",
+    "Strände"
+   ],
+   [
+    "anreise",
+    "Anreise"
+   ],
+   [
+    "fragen",
+    "Fragen"
+   ]
+  ],
+  "orte": [
+   "Wyk oder lieber ein Friesendorf?",
+   "In Wyk legen die Fähren an, dort gibt es Läden und Promenade. Die Dörfer liegen fast alle auf dem höheren Geestrücken, umgeben von Weiden."
+  ],
+  "bes": [
+   "Walfänger, Kapitäne und Künstler",
+   "Im 18. Jahrhundert fuhr halb Föhr zur See. Rund 1000 Seeleute lebten damals auf der Insel, viele jagten Wale vor Grönland. Ihr Wohlstand steht noch heute in den Dörfern."
+  ],
+  "gs": [
+   [
+    2,
+    "Kirche St. Johannis in Nieblum",
+    "Der Friesendom von Nieblum",
+    "St. Johannis ist so groß, dass sie im Volksmund Dom heißt. Sie stammt wie St. Nicolai in Boldixum und St. Laurentii in Süderende aus dem 12. und 13. Jahrhundert. Auf allen drei Friedhöfen erzählen Grabsteine von Sturm, Reichtum und Heimkehr."
+   ],
+   [
+    3,
+    "Reetdachhaus in Utersum auf Föhr",
+    "Kunst im Dorf Alkersum",
+    "Mitten auf der Insel steht seit 2009 das Museum Kunst der Westküste. Es zeigt Bilder vom Meer und vom Leben an der Küste, von Dänemark bis in die Niederlande. In Wyk führt das Friesenmuseum seit 1908 durch Trachten, Walfang und Alltag. Den Eingang bilden die Kieferknochen eines Wals."
+   ],
+   [
+    6,
+    "Watt vor Utersum auf Föhr",
+    "Burg, Kojen und Weinberge",
+    "Bei Borgsum erhebt sich die Lembecksburg, ein grüner Ringwall mit 95 Metern Durchmesser. Im Norden verstecken sich sechs alte Vogelkojen zwischen Bäumen, die in Boldixum können Sie besuchen. Und seit 2009 reifen auf Föhr tatsächlich Trauben."
+   ]
+  ],
+  "strand": [
+   "Baden im Windschatten",
+   "Die Strände liegen im Süden und Westen. Amrum und die Halligen halten viel Brandung ab, deshalb ist das Wasser meist ruhig.",
+   "Ort",
+   "Strand und Hund",
+   [
+    [
+     "Wyk",
+     "Stadtstrand mit Sandwall-Promenade, weiter westlich der ruhigere Südstrand. Hundestrände liegen am Hafen, beim Leuchtfeuer und auf Höhe des Flugplatzes."
+    ],
+    [
+     "Nieblum",
+     "Bewacht und familienfreundlich. Für Hunde ist links am Ende der Strandstraße Platz."
+    ],
+    [
+     "Goting",
+     "Unterhalb eines neun Meter hohen Kliffs lassen sich schöne Steine sammeln. Drachen- und FKK-Bereich, dahinter ein Hundestrand."
+    ],
+    [
+     "Utersum",
+     "Blick auf Amrum und Sylt, die schönsten Sonnenuntergänge der Insel. Hunde dürfen an den Surferstrand."
+    ]
+   ],
+   "Bei Ebbe zieht sich das Meer weit zurück. Badezeiten hängen am Strand aus."
+  ],
+  "plan": [
+   "Mit dem Rad einmal rundherum",
+   [
+    [
+     "Vormittag",
+     "Von Wyk am Deich entlang nach Norden. Links Marsch, rechts Watt, oft mit Rückenwind."
+    ],
+    [
+     "Mittag",
+     "In Oldsum oder Süderende einkehren, dann St. Laurentii ansehen."
+    ],
+    [
+     "Nachmittag",
+     "Utersum: Schuhe aus und ins Watt."
+    ],
+    [
+     "Kaffeezeit",
+     "Nieblum mit seinen Lindenalleen und Kapitänshäusern."
+    ],
+    [
+     "Abend",
+     "Bummel auf dem Sandwall in Wyk."
+    ]
+   ]
+  ],
+  "jahr": [
+   "Föhrer Bräuche übers Jahr",
+   [
+    [
+     "21. Februar",
+     "Biikebrennen, in Wyk und in vielen Dörfern lodern die Feuer."
+    ],
+    [
+     "Sommer",
+     "Friesentracht bei Dorffesten, vor allem im Westen der Insel."
+    ],
+    [
+     "Herbst",
+     "Zugvögel rasten zu Tausenden in der Marsch."
+    ],
+    [
+     "21. Dezember",
+     "Thamsen: Junge Leute verstecken alles, was sich drehen kann, etwa Fahrräder und Schubkarren."
+    ],
+    [
+     "Weihnachten",
+     "Statt Tanne schmückt mancher den Kenkenbuum, ein Holzgestell mit Gebäckfiguren."
+    ],
+    [
+     "Silvester",
+     "Verkleidete ziehen singend und dichtend durch die Dörfer."
+    ]
+   ]
+  ],
+  "akt": "Aktuelles von der Insel Föhr",
+  "an": [
+   "In einer knappen Stunde in Wyk",
+   "Föhr liegt der Küste am nächsten. Die Fähre aus Dagebüll steuert Wyk ohne Umweg an.",
+   [
+    [
+     "Bahn und Schiff",
+     "Von Niebüll fährt ein Zug bis zum Anleger. In Wyk warten Busse in alle Dörfer."
+    ],
+    [
+     "Auto",
+     "Mitnehmen lohnt sich auf Föhr eher als anderswo, denn die Dörfer liegen verstreut. Den Platz auf der Fähre bitte reservieren."
+    ],
+    [
+     "Fahrrad",
+     "Die Insel ist flach, höchster Punkt sind gut 13 Meter. Räder gibt es in fast jedem Dorf zu leihen."
+    ],
+    [
+     "Kleinflugzeug",
+     "Bei Wyk liegt ein Flugplatz für private Maschinen."
+    ]
+   ]
+  ],
+  "kur": "Die Karte erhalten Sie bei Ihrem Gastgeber, Tagesgäste lösen sie am Hafen am Automaten. Stand November 2026, verbindlich ist <a href=\"https://www.foehr.de/\" target=\"_blank\" rel=\"noopener\">foehr.de</a>.",
+  "ft": "Häufig gefragt über Föhr",
+  "faq": [
+   [
+    "Warum heißt Föhr Friesische Karibik?",
+    "Das ist ein Werbespruch der Insel. Gemeint sind heller Sand, mildes Klima und ruhiges Wasser im Schutz von Amrum und Sylt."
+   ],
+   [
+    "Wo wohnt man mit kleinen Kindern?",
+    "In Wyk oder Nieblum. Dort sind Strand, Spielplatz und Bäcker nah beieinander."
+   ],
+   [
+    "Was tun bei Regen?",
+    "Friesenmuseum, Nationalpark-Haus und das Bad AQUAFÖHR in Wyk oder das Kunstmuseum in Alkersum."
+   ],
+   [
+    "Kann man zu Fuß nach Amrum?",
+    "Ja, bei Ebbe von Dunsum aus, aber ausschließlich mit einer geführten Gruppe."
+   ],
+   [
+    "Ist Hochdeutsch auf Föhr üblich?",
+    "Natürlich. In den westlichen Dörfern hören Sie daneben Fering, im Osten eher Plattdeutsch."
+   ]
+  ],
+  "ql": [
+   [
+    "Wikipedia: Föhr",
+    "https://de.wikipedia.org/wiki/F%C3%B6hr"
+   ],
+   [
+    "Föhr Tourismus",
+    "https://www.foehr.de/"
+   ],
+   [
+    "Hundestrände auf Föhr (PDF)",
+    "https://foehr.de/fileadmin/foehr/Dateien/Prospekte/HundeFlyer_2024_web.pdf"
+   ]
+  ],
+  "vm": [
+   "Gastgeber auf Föhr gesucht",
+   "Ein Friesenhaus in Oldsum braucht andere Worte als ein Apartment am Sandwall. Wir helfen Ihnen, beides gut zu zeigen, mit einer eigenen Seite auf foehrbnb.de ab 9,99 € im Monat. Der erste Monat ist kostenlos.",
+   "Haus oder Wohnung auf Föhr anmelden"
+  ],
+  "fuss": "FöhrBnB bringt Gäste und Föhrer Vermieter zusammen. Gebucht und bezahlt wird direkt untereinander."
+ },
+ "wangerooge": {
+  "name": "Wangerooge",
+  "folge": [
+   "gesch",
+   "plan",
+   "strand",
+   "orte"
+  ],
+  "titel": "Wangerooge: autofreie Insel mit Inselbahn und Ferienwohnungen",
+  "besch": "Keine Autos, dafür eine Inselbahn, drei Türme und ein Strand direkt am Dorf. Alles zu Wangerooge, der östlichsten bewohnten Ostfriesischen Insel.",
+  "h1": "Wangerooge, wo die Bahn das Auto ersetzt",
+  "sub": "Am Anleger steigen Sie in den kleinen Zug, im Dorf gehen Sie zu Fuß. Alles liegt nah beieinander, und nachts hören Sie nur das Meer.",
+  "zahl": [
+   [
+    "0",
+    "Privatautos"
+   ],
+   [
+    "3 km",
+    "mit der Inselbahn ins Dorf"
+   ],
+   [
+    "1804",
+    "wurde die Insel Seebad"
+   ],
+   [
+    "200",
+    "Vogelarten rasten hier jedes Jahr"
+   ]
+  ],
+  "nav": [
+   [
+    "besonders",
+    "Bahn und Türme"
+   ],
+   [
+    "straende",
+    "Strand"
+   ],
+   [
+    "orte",
+    "Inselteile"
+   ],
+   [
+    "anreise",
+    "Schiff und Flug"
+   ],
+   [
+    "fragen",
+    "Fragen"
+   ]
+  ],
+  "bes": [
+   "Klein, aber mit viel Geschichte",
+   "Wangerooge misst 8,5 Kilometer von West nach Ost und hat gut 1200 Einwohner. Die Insel gehört zum Landkreis Friesland und war lange oldenburgisch, nicht ostfriesisch."
+  ],
+  "gs": [
+   [
+    3,
+    "Inselbahn von Wangerooge mit Graugans",
+    "Mit der Inselbahn durch die Salzwiesen",
+    "Ihr Gepäck geben Sie am Festland ab, dann rollt die Schmalspurbahn vom Westanleger drei Kilometer durch Salzwiesen und Vogelgebiet. Sie fährt passend zum Schiff, und das Schiff fährt passend zur Flut. Bis 1958 führte ein zweiter Ast zum Ostanleger."
+   ],
+   [
+    6,
+    "Der Westturm von Wangerooge vom Wasser aus",
+    "Der Westturm",
+    "Das Wahrzeichen von 1932 ist 56 Meter hoch und heute eine Jugendherberge. Sein Vorgänger von 1602 wurde 1914 zu Kriegsbeginn gesprengt. Dort im Westen stand auch das alte Dorf, bis die Neujahrsflut 1855 die Insel in drei Teile riss."
+   ],
+   [
+    2,
+    "Neuer Leuchtturm von Wangerooge aus der Luft",
+    "Zwei Leuchttürme, ein Museum",
+    "Der alte Turm von 1856 steht mitten im Dorf. Darin sind das Inselmuseum und ganz oben ein Trauzimmer. Seit 1969 übernimmt der rot-weiße Neubau im Westen die Arbeit. Sein Licht reicht 56 Kilometer weit und weist den Schiffen den Weg in Jade und Weser."
+   ],
+   [
+    4,
+    "Dünen im Nordosten von Wangerooge",
+    "Ein stiller Gedenkort",
+    "Am 25. April 1945 fielen in einer Viertelstunde über 6000 Bomben auf die Insel. Rund 300 Menschen starben, mehr als die Hälfte der Wohnhäuser wurde zerstört. Auch das beliebte Café Pudding an der Promenade steht auf einem früheren Bunker."
+   ]
+  ],
+  "strand": [
+   "Vom Dorf direkt in den Sand",
+   "Der Hauptstrand liegt im Norden, etwa drei Kilometer lang und 100 Meter breit. Von vielen Wohnungen laufen Sie keine fünf Minuten.",
+   "Abschnitt",
+   "Für wen er passt",
+   [
+    [
+     "Westfeld",
+     "Bade- und Burgenstrand. Von Mitte Mai bis Mitte Oktober passt die DLRG auf."
+    ],
+    [
+     "Mittelfeld",
+     "Ebenfalls bewacht, mit Beachvolleyball."
+    ],
+    [
+     "Ostfeld",
+     "Ruhiger. Daran schließt der Hundestrand an."
+    ],
+    [
+     "Osten der Insel",
+     "Endlose Weite bis zur Ostspitze, aber ohne Aufsicht. Schutzzonen des Nationalparks beachten."
+    ]
+   ],
+   "Gebadet wird zu festen Zeiten, die sich nach Ebbe und Flut richten."
+  ],
+  "orte": [
+   "Wo auf Wangerooge?",
+   "Es gibt nur ein Dorf. Trotzdem fühlt sich jeder Inselteil anders an."
+  ],
+  "plan": [
+   "So könnte der erste Tag aussehen",
+   [
+    [
+     "Ankommen",
+     "Koffer am Bahnhof abholen, viele Gastgeber schicken eine Elektrokarre oder leihen einen Handwagen."
+    ],
+    [
+     "Gleich danach",
+     "Zum Café Pudding und aufs Meer schauen."
+    ],
+    [
+     "Nachmittags",
+     "Alter Leuchtturm, Museum und Aussicht."
+    ],
+    [
+     "Bei Niedrigwasser",
+     "Mit einer Führung ins Watt."
+    ],
+    [
+     "Am Abend",
+     "Zu Fuß in den Westen, der Sonne hinterher."
+    ]
+   ]
+  ],
+  "jahr": [
+   "Wann lohnt sich Wangerooge?",
+   [
+    [
+     "März bis Mai",
+     "Rund 80 Vogelarten brüten, das Dorf erwacht."
+    ],
+    [
+     "Mitte Mai bis Mitte Oktober",
+     "Bewachte Badezeit."
+    ],
+    [
+     "Oktober",
+     "Zugvogeltage im Wattenmeer mit Führungen und Vorträgen."
+    ],
+    [
+     "Winter",
+     "Stürme, Tee und fast leere Strände. Der Fahrplan ist dann dünner."
+    ]
+   ]
+  ],
+  "akt": "Meldungen und Termine von Wangerooge",
+  "an": [
+   "Die Flut bestimmt den Fahrplan",
+   "Vom Hafen Harlesiel aus fährt das Schiff jeden Tag zu anderen Zeiten. Schauen Sie deshalb zuerst in den Tidefahrplan und buchen Sie dann.",
+   [
+    [
+     "Parken",
+     "Ihr Auto bleibt in Harlesiel. Auf der Insel dürfen nur Rettung, Baumaschinen und Elektrokarren fahren."
+    ],
+    [
+     "Schiff und Inselbahn",
+     "Beides steckt in einer Fahrkarte und dauert zusammen etwa 90 Minuten. Die Koffer reisen im Rollcontainer mit."
+    ],
+    [
+     "Mit Zug und Bus",
+     "Bis Sande oder Wittmund mit der Bahn, weiter mit dem Bus zum Anleger."
+    ],
+    [
+     "Mit dem Inselflieger",
+     "Vom Flugplatz Harle sind es rund fünf Minuten in der Luft, unabhängig von der Tide."
+    ]
+   ]
+  ],
+  "satz": "<b>4,90 € am Tag für Erwachsene, 3,00 € für Kinder</b><br>So hoch ist der Gästebeitrag in der Hauptsaison 2026. Für 2027 war zuletzt keine Erhöhung geplant.",
+  "kur": "Den Gästebeitrag können Sie vorab online zahlen. Stand November 2026, verbindlich ist <a href=\"https://www.wangerooge.de/\" target=\"_blank\" rel=\"noopener\">wangerooge.de</a>.",
+  "ft": "Gut zu wissen vor der Reise",
+  "faq": [
+   [
+    "Wie komme ich ohne Auto mit viel Gepäck zurecht?",
+    "Gut. Sie geben die Koffer in Harlesiel auf und holen sie am Inselbahnhof ab. Auf Wunsch bringen Elektrokarren das Gepäck bis vor die Tür."
+   ],
+   [
+    "Darf ich ein Fahrrad mitnehmen?",
+    "Auf der Insel wird viel geradelt, und Sie können dort Räder leihen. Das eigene Rad fährt gegen Aufpreis im Schiff und auf der Inselbahn mit."
+   ],
+   [
+    "Ist Wangerooge eine Ostfriesische Insel?",
+    "Geografisch ja, es ist die östlichste bewohnte. Politisch gehört sie zum Landkreis Friesland, historisch zum Oldenburger Land."
+   ],
+   [
+    "Was machen wir bei schlechtem Wetter?",
+    "Das Nationalpark-Haus im Rosengarten, das Inselmuseum im alten Leuchtturm oder ein Besuch im Schwimmbad Oase."
+   ]
+  ],
+  "ql": [
+   [
+    "Wikipedia: Wangerooge",
+    "https://de.wikipedia.org/wiki/Wangerooge"
+   ],
+   [
+    "Kurverwaltung Wangerooge",
+    "https://www.wangerooge.de/"
+   ],
+   [
+    "Tourispo",
+    "https://tourispo.de/strand/badestrand-wangerooge.html"
+   ]
+  ],
+  "vm": [
+   "Vermieten auf Wangerooge",
+   "Stammgäste sind auf der Insel Gold wert. Mit einer eigenen Seite auf wangeroogebnb.de finden sie Sie jedes Jahr wieder. Ab 9,99 € im Monat, 30 Tage gratis zum Testen.",
+   "Insel-Unterkunft anmelden"
+  ],
+  "fuss": "Wir vermitteln keine Buchungen. Sie schreiben Ihrem Gastgeber auf Wangerooge und einigen sich direkt."
+ }
+}
