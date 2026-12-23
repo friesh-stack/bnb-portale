@@ -25,7 +25,8 @@ def gruppe(host):
 AUS = re.compile(r"^/?$|impressum|datenschutz|rechtliches|agb|google[0-9a-f]+\.html|404|admin|zaehler", re.I)
 
 def holen(tage):
-    with urllib.request.urlopen(API + str(tage), timeout=60) as a:
+    q = urllib.request.Request(API + str(tage), headers={"User-Agent": "Mozilla/5.0 (top-seiten; friesh-stack)", "Accept": "application/json"})
+    with urllib.request.urlopen(q, timeout=60) as a:
         return json.load(a)
 
 def eintraege(daten):
