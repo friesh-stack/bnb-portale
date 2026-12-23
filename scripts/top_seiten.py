@@ -5,7 +5,7 @@ import json, re, sys, urllib.request, datetime, collections, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 API = "https://pai-zaehler.friesh.workers.dev/daten?tage="
-TAGE = int(sys.argv[1]) if len(sys.argv) > 1 else 7
+TAGE = int(sys.argv[1]) if len(sys.argv) > 1 else 30
 
 portale = json.load(open(ROOT / "portale.json", encoding="utf-8"))["portale"]
 BNB = {p["domain"].lower() for p in portale if p.get("domain")}
@@ -29,41 +29,31 @@ def holen(tage):
     with urllib.request.urlopen(q, timeout=60) as a:
         return json.load(a)
 
-def eintraege(daten):
-    """Liefert (host, pfad, aufrufe) – robust gegenüber dem genauen Format."""
-    for liste_key in ("tage", "seiten", "pfade", "daten"):
-        for e in daten.get(liste_key) or []:
-            if not isinstance(e, dict):
-                continue
-            n = e.get("a", e.get("n", e.get("aufrufe", 0))) or 0
-            host = e.get("seite") or e.get("host") or e.get("domain") or ""
-            pfad = e.get("pfad") or e.get("p") or e.get("path")
-            if pfad is None and "/" in host:
-                host, _, rest = host.partition("/")
-                pfad = "/" + rest
-            if isinstance(e.get("pfade"), dict):          # {"/x.html": 12, ...}
-                for p2, n2 in e["pfade"].items():
-                    yield host, p2, n2
-                continue
-            yield host, pfad or "/", n
-
 def main():
     daten = holen(TAGE)
-    summe = collections.defaultdict(collections.Counter)
-    for host, pfad, n in eintraege(daten):
-        g = gruppe(host)
+    gesamt = collections.Counter()
+    for e in daten.get("tage") or []:
+        g = gruppe(e.get("seite", ""))
         if g:
-            summe[g][(host.lower(), pfad)] += int(n or 0)
-    ergebnis = {"stand": datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "zeitraum_tage": TAGE, "gruppen": {}}
+            gesamt[g] += int(e.get("a") or 0)
+    summe = collections.defaultdict(collections.Counter)
+    besucher = collections.defaultdict(collections.Counter)
+    for e in daten.get("pfade") or []:
+        host, pfad = (e.get("seite") or "").lower(), e.get("pfad") or "/"
+        g = gruppe(host)
+        if not g:
+            continue
+        # Lesezeichen ist eine Quelle (literatur-news), gespiegelt auf alle Länderseiten -> nach Pfad zusammenfassen
+        key = ("*-b2r", pfad) if g == "lesezeichen" else (host, pfad)
+        summe[g][key] += int(e.get("a") or 0)
+        besucher[g][key] += int(e.get("b") or 0)
+    ergebnis = {"stand": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "zeitraum_tage": TAGE,
+                "hinweis": "a = Aufrufe, b = Besucher (anonym). Startseiten-Abschnitte erscheinen als /#abschnitt.", "gruppen": {}}
     for g in ("moenchgut", "lesezeichen", "bnb"):
         c = summe.get(g, collections.Counter())
-        alle = [{"host": h, "pfad": p, "aufrufe": n} for (h, p), n in c.most_common()]
-        unter = [x for x in alle if not AUS.search(x["pfad"].split("#")[0].lstrip("/")) or "#" in x["pfad"]]
-        unter = [x for x in unter if x["pfad"] not in ("/", "")]
-        ergebnis["gruppen"][g] = {"aufrufe_gesamt": sum(c.values()), "top3": unter[:3], "top10": unter[:10]}
-    # kleine Formatprobe, damit man die Struktur nachvollziehen kann (nur Zählwerte, keine Personendaten)
-    probe = {k: (v[:3] if isinstance(v, list) else v) for k, v in daten.items()}
-    ergebnis["format_probe"] = probe
+        alle = [{"host": h, "pfad": p, "aufrufe": n, "besucher": besucher[g][(h, p)]} for (h, p), n in c.most_common()]
+        unter = [x for x in alle if x["pfad"] not in ("/", "") and ("#" in x["pfad"] or not AUS.search(x["pfad"].lstrip("/")))]
+        ergebnis["gruppen"][g] = {"aufrufe_gesamt": gesamt[g], "top3": unter[:3], "top10": unter[:10]}
     ziel = ROOT / "content" / "top-seiten.json"
     ziel.write_text(json.dumps(ergebnis, ensure_ascii=False, indent=1), encoding="utf-8")
     for g, v in ergebnis["gruppen"].items():

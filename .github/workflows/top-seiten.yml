@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Zählerdaten auswerten
-        run: python3 scripts/top_seiten.py 7
+        run: python3 scripts/top_seiten.py 30
       - name: Stand sichern
         run: |
           git config user.name "github-actions[bot]"
