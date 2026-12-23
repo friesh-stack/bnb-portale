@@ -21,3 +21,12 @@ jobs:
           GH_PAT: ${{ secrets.GH_PAT }}
           QUELLE_DIR: ${{ github.workspace }}/quelle
         run: cd scripts && python3 spiegel_db2r.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Suchmaschinen informieren (IndexNow)
+        continue-on-error: true
+        run: |
+          sleep 90
+          K=4b9d2e7f10c84a63b5e1f07d92ac3e58
+          for d in eu-b2r.com db2r.de at-b2r.at ch-b2r.ch dk-b2r.dk se-b2r.com uk-b2r.com us-b2r.com usedombnb.de hiddenseebnb.de; do
+            curl -s "https://$d/sitemap.xml" | grep -oE '<loc>[^<]+' | sed 's/<loc>//;s/&amp;/\&/g' | sort -u | jq -R . | jq -s --arg h "$d" --arg k "$K" '{host:$h,key:$k,urlList:.}' > /tmp/b.json
+            echo "$d $(jq '.urlList|length' /tmp/b.json) Adressen -> $(curl -s -o /dev/null -w '%{http_code}' -H 'Content-Type: application/json; charset=utf-8' -d @/tmp/b.json https://api.indexnow.org/indexnow)"
+          done
