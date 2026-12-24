@@ -46,7 +46,7 @@ def main():
     qref = gh("GET", f"/repos/{OWNER}/{QUELLE}/git/ref/heads/{q['default_branch']}")["object"]["sha"]
     qbaum = gh("GET", f"/repos/{OWNER}/{QUELLE}/git/trees/{qref}?recursive=1")["tree"]
     quell = {e["path"]: e["sha"] for e in qbaum if e["type"] == "blob"
-             and e["path"] != "CNAME" and not e["path"].startswith(".github/")}
+             and e["path"] != "CNAME" and not e["path"].startswith((".github/", "it/", "fr/", "es/", "no/"))}
 
     branch = repo["default_branch"]
     zref = gh("GET", f"/repos/{OWNER}/{ZIEL}/git/ref/heads/{branch}")["object"]["sha"]
@@ -80,6 +80,7 @@ def main():
         neu = gh("POST", f"/repos/{OWNER}/{ZIEL}/git/blobs", {"content": base64.b64encode(cname).decode(), "encoding": "base64"})
         eintraege.append({"path": "CNAME", "mode": "100644", "type": "blob", "sha": neu["sha"]})
     # Dateien, die es in der Quelle nicht mehr gibt, entfernen (README und CNAME bleiben)
+    # (die Länder-Unterseiten it/ fr/ es/ no/ gibt es nur auf eu-b2r.com)
     for pfad in vorhanden:
         if pfad not in quell and pfad not in ("CNAME", "README.md"):
             eintraege.append({"path": pfad, "mode": "100644", "type": "blob", "sha": None})
