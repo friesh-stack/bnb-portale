@@ -1,15 +1,15 @@
 {
- "stand": "2026-12-24 11:30 UTC",
+ "stand": "2026-12-25 11:33 UTC",
  "zeitraum_tage": 30,
  "hinweis": "a = Aufrufe, b = Besucher (anonym). Startseiten-Abschnitte erscheinen als /#abschnitt.",
  "gruppen": {
   "moenchgut": {
-   "aufrufe_gesamt": 3,
+   "aufrufe_gesamt": 6,
    "top3": [
     {
      "host": "xn--ostseebad-mnchgut-9zb.de",
      "pfad": "/inselzeit-moenchgut.html",
-     "aufrufe": 1,
+     "aufrufe": 3,
      "besucher": 0
     }
    ],
@@ -17,13 +17,13 @@
     {
      "host": "xn--ostseebad-mnchgut-9zb.de",
      "pfad": "/inselzeit-moenchgut.html",
-     "aufrufe": 1,
+     "aufrufe": 3,
      "besucher": 0
     }
    ]
   },
   "lesezeichen": {
-   "aufrufe_gesamt": 125,
+   "aufrufe_gesamt": 147,
    "top3": [
     {
      "host": "*-b2r",
@@ -54,8 +54,14 @@
    ]
   },
   "bnb": {
-   "aufrufe_gesamt": 302,
+   "aufrufe_gesamt": 343,
    "top3": [
+    {
+     "host": "p-bnb.com",
+     "pfad": "/spiel.html",
+     "aufrufe": 2,
+     "besucher": 2
+    },
     {
      "host": "ch-bnb.com",
      "pfad": "/#aktuell",
@@ -67,15 +73,15 @@
      "pfad": "/#entdecken",
      "aufrufe": 1,
      "besucher": 0
-    },
-    {
-     "host": "ch-bnb.com",
-     "pfad": "/#karte",
-     "aufrufe": 1,
-     "besucher": 0
     }
    ],
    "top10": [
+    {
+     "host": "p-bnb.com",
+     "pfad": "/spiel.html",
+     "aufrufe": 2,
+     "besucher": 2
+    },
     {
      "host": "ch-bnb.com",
      "pfad": "/#aktuell",
@@ -127,12 +133,6 @@
     {
      "host": "fr-bnb.com",
      "pfad": "/vermieter.html",
-     "aufrufe": 1,
-     "besucher": 1
-    },
-    {
-     "host": "gr-bnb.com",
-     "pfad": "/spiel.html",
      "aufrufe": 1,
      "besucher": 1
     }
