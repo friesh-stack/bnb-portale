@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25 11:33 UTC",
+ "stand": "2026-12-26 10:59 UTC",
  "zeitraum_tage": 30,
  "hinweis": "a = Aufrufe, b = Besucher (anonym). Startseiten-Abschnitte erscheinen als /#abschnitt.",
  "gruppen": {
@@ -23,7 +23,7 @@
    ]
   },
   "lesezeichen": {
-   "aufrufe_gesamt": 147,
+   "aufrufe_gesamt": 160,
    "top3": [
     {
      "host": "*-b2r",
@@ -54,7 +54,7 @@
    ]
   },
   "bnb": {
-   "aufrufe_gesamt": 343,
+   "aufrufe_gesamt": 367,
    "top3": [
     {
      "host": "p-bnb.com",
