@@ -1,15 +1,15 @@
 {
- "stand": "2026-12-26 10:59 UTC",
+ "stand": "2026-12-27 11:11 UTC",
  "zeitraum_tage": 30,
  "hinweis": "a = Aufrufe, b = Besucher (anonym). Startseiten-Abschnitte erscheinen als /#abschnitt.",
  "gruppen": {
   "moenchgut": {
-   "aufrufe_gesamt": 6,
+   "aufrufe_gesamt": 10,
    "top3": [
     {
      "host": "xn--ostseebad-mnchgut-9zb.de",
      "pfad": "/inselzeit-moenchgut.html",
-     "aufrufe": 3,
+     "aufrufe": 5,
      "besucher": 0
     }
    ],
@@ -17,13 +17,13 @@
     {
      "host": "xn--ostseebad-mnchgut-9zb.de",
      "pfad": "/inselzeit-moenchgut.html",
-     "aufrufe": 3,
+     "aufrufe": 5,
      "besucher": 0
     }
    ]
   },
   "lesezeichen": {
-   "aufrufe_gesamt": 160,
+   "aufrufe_gesamt": 170,
    "top3": [
     {
      "host": "*-b2r",
@@ -54,8 +54,14 @@
    ]
   },
   "bnb": {
-   "aufrufe_gesamt": 367,
+   "aufrufe_gesamt": 414,
    "top3": [
+    {
+     "host": "eu-bnb.com",
+     "pfad": "/vermieten/",
+     "aufrufe": 2,
+     "besucher": 2
+    },
     {
      "host": "p-bnb.com",
      "pfad": "/spiel.html",
@@ -67,15 +73,15 @@
      "pfad": "/#aktuell",
      "aufrufe": 1,
      "besucher": 0
-    },
-    {
-     "host": "ch-bnb.com",
-     "pfad": "/#entdecken",
-     "aufrufe": 1,
-     "besucher": 0
     }
    ],
    "top10": [
+    {
+     "host": "eu-bnb.com",
+     "pfad": "/vermieten/",
+     "aufrufe": 2,
+     "besucher": 2
+    },
     {
      "host": "p-bnb.com",
      "pfad": "/spiel.html",
@@ -107,32 +113,26 @@
      "besucher": 0
     },
     {
-     "host": "fi-bnb.com",
-     "pfad": "/spiel.html",
+     "host": "ch-bnb.com",
+     "pfad": "/aktuell.html",
      "aufrufe": 1,
      "besucher": 1
     },
     {
-     "host": "fr-bnb.com",
-     "pfad": "/es/",
+     "host": "ch-bnb.com",
+     "pfad": "/en/",
      "aufrufe": 1,
      "besucher": 1
     },
     {
-     "host": "fr-bnb.com",
-     "pfad": "/nl/",
+     "host": "ch-bnb.com",
+     "pfad": "/fr/",
      "aufrufe": 1,
      "besucher": 1
     },
     {
-     "host": "fr-bnb.com",
-     "pfad": "/spiel.html",
-     "aufrufe": 1,
-     "besucher": 1
-    },
-    {
-     "host": "fr-bnb.com",
-     "pfad": "/vermieter.html",
+     "host": "ch-bnb.com",
+     "pfad": "/it/",
      "aufrufe": 1,
      "besucher": 1
     }
