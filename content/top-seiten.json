@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-27 11:11 UTC",
+ "stand": "2026-12-28 13:11 UTC",
  "zeitraum_tage": 30,
  "hinweis": "a = Aufrufe, b = Besucher (anonym). Startseiten-Abschnitte erscheinen als /#abschnitt.",
  "gruppen": {
@@ -23,8 +23,14 @@
    ]
   },
   "lesezeichen": {
-   "aufrufe_gesamt": 170,
+   "aufrufe_gesamt": 207,
    "top3": [
+    {
+     "host": "*-b2r",
+     "pfad": "/autoren-app.html",
+     "aufrufe": 3,
+     "besucher": 3
+    },
     {
      "host": "*-b2r",
      "pfad": "/rechte-check.html",
@@ -39,6 +45,12 @@
     }
    ],
    "top10": [
+    {
+     "host": "*-b2r",
+     "pfad": "/autoren-app.html",
+     "aufrufe": 3,
+     "besucher": 3
+    },
     {
      "host": "*-b2r",
      "pfad": "/rechte-check.html",
@@ -54,7 +66,7 @@
    ]
   },
   "bnb": {
-   "aufrufe_gesamt": 414,
+   "aufrufe_gesamt": 429,
    "top3": [
     {
      "host": "eu-bnb.com",
@@ -63,22 +75,28 @@
      "besucher": 2
     },
     {
-     "host": "p-bnb.com",
-     "pfad": "/spiel.html",
+     "host": "fr-bnb.com",
+     "pfad": "/nl/",
      "aufrufe": 2,
      "besucher": 2
     },
     {
-     "host": "ch-bnb.com",
-     "pfad": "/#aktuell",
-     "aufrufe": 1,
-     "besucher": 0
+     "host": "p-bnb.com",
+     "pfad": "/spiel.html",
+     "aufrufe": 2,
+     "besucher": 2
     }
    ],
    "top10": [
     {
      "host": "eu-bnb.com",
      "pfad": "/vermieten/",
+     "aufrufe": 2,
+     "besucher": 2
+    },
+    {
+     "host": "fr-bnb.com",
+     "pfad": "/nl/",
      "aufrufe": 2,
      "besucher": 2
     },
@@ -127,12 +145,6 @@
     {
      "host": "ch-bnb.com",
      "pfad": "/fr/",
-     "aufrufe": 1,
-     "besucher": 1
-    },
-    {
-     "host": "ch-bnb.com",
-     "pfad": "/it/",
      "aufrufe": 1,
      "besucher": 1
     }
