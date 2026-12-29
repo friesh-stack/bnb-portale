@@ -6,7 +6,7 @@ V = {
  "Portal-Eintrag","Fotos, Beschreibung, Preise und Ihr Punkt auf der Karte. Anfragen per E-Mail oder WhatsApp.",
  "Website + Portal","Eigene Website mit Galerie, Preisrechner, Belegungsplan und Sprachassistent – plus Portal-Eintrag.",
  "Website + Buchungsservice","Wir beantworten Anfragen, schicken Angebote, prüfen Zahlungen und kümmern uns um Kurkarte bzw. Gästetaxe, wo Ihr Ort es zulässt.",
- "0 % Provision","🎁 30 Tage gratis testen","Unverbindlich anfragen","30 Tage gratis testen",
+ "0 % Provision","⏱️ Fertig in einer Woche","Unverbindlich anfragen","Jetzt bestellen",
  "Vollservice","Den Vollservice mit Reinigung, Wäsche und Schlüsselübergabe bieten wir selbst nur auf Mönchgut (Rügen) an.",
  "🤝 Kennen Sie jemanden vor Ort?","Wer übernimmt bei Ihnen die komplette Reinigung inklusive Bettwäscheservice? Nennen Sie uns die Person – wir binden sie in die Abläufe ein, mit Reinigungsplan aus den Buchungen.",
  "💡 Ein zweites Standbein","Reinigung, Bettwäsche und Schlüsselübergabe werden vielerorts gesucht. Wer das ohnehin organisiert, kann es auch für andere Vermieter übernehmen – als zusätzliche Einnahme.",
@@ -18,7 +18,7 @@ V = {
  "Portal listing","Photos, description, prices and your pin on the map. Enquiries by e-mail or WhatsApp.",
  "Website + portal","Your own website with gallery, price calculator, availability calendar and voice assistant – plus the portal listing.",
  "Website + booking service","We answer enquiries, send offers, check payments and handle the local tourist tax where your town allows it.",
- "0 % commission","🎁 Try it free for 30 days","Enquire without obligation","Try free for 30 days",
+ "0 % commission","⏱️ Ready within a week","Enquire without obligation","Order now",
  "Full service","We offer full service with cleaning, linen and key handover ourselves only on Mönchgut (Rügen, Germany).",
  "🤝 Do you know someone locally?","Who could take care of complete cleaning including a linen service where you are? Tell us – we will include them in the workflow, with a cleaning schedule generated from the bookings.",
  "💡 A second income","Cleaning, linen and key handover are in demand in many places. If you organise this anyway, you can offer it to other hosts too – as extra income.",
@@ -30,7 +30,7 @@ V = {
  "Inserzione nel portale","Foto, descrizione, prezzi e il vostro punto sulla mappa. Richieste via e-mail o WhatsApp.",
  "Sito web + portale","Un sito proprio con galleria, calcolatore prezzi, calendario e assistente vocale – più l'inserzione nel portale.",
  "Sito web + servizio prenotazioni","Rispondiamo alle richieste, inviamo offerte, controlliamo i pagamenti e gestiamo l'imposta di soggiorno, dove il comune lo consente.",
- "0 % di commissione","🎁 30 giorni di prova gratuita","Richiesta senza impegno","Prova gratis 30 giorni",
+ "0 % di commissione","⏱️ Pronto in una settimana","Richiesta senza impegno","Ordina ora",
  "Servizio completo","Il servizio completo con pulizie, biancheria e consegna chiavi lo offriamo direttamente solo a Mönchgut (Rügen, Germania).",
  "🤝 Conoscete qualcuno sul posto?","Chi potrebbe occuparsi delle pulizie complete, compreso il servizio biancheria? Indicatecelo – lo integriamo nei processi, con un piano pulizie generato dalle prenotazioni.",
  "💡 Un secondo reddito","Pulizie, biancheria e consegna chiavi sono richieste ovunque. Chi le organizza già può offrirle anche ad altri host – come entrata aggiuntiva.",
@@ -42,7 +42,7 @@ V = {
  "Annonce sur le portail","Photos, description, prix et votre point sur la carte. Demandes par e-mail ou WhatsApp.",
  "Site web + portail","Votre propre site avec galerie, calculateur de prix, calendrier et assistant vocal – plus l'annonce sur le portail.",
  "Site web + service de réservation","Nous répondons aux demandes, envoyons les offres, vérifions les paiements et gérons la taxe de séjour, lorsque votre commune le permet.",
- "0 % de commission","🎁 30 jours d'essai gratuit","Demande sans engagement","Essai gratuit 30 jours",
+ "0 % de commission","⏱️ Prêt en une semaine","Demande sans engagement","Commander",
  "Service complet","Le service complet avec ménage, linge et remise des clés n'est assuré par nous-mêmes qu'à Mönchgut (Rügen, Allemagne).",
  "🤝 Vous connaissez quelqu'un sur place ?","Qui pourrait assurer le ménage complet, linge de lit compris ? Indiquez-le-nous – nous l'intégrons au déroulement, avec un planning de ménage issu des réservations.",
  "💡 Un revenu complémentaire","Ménage, linge et remise des clés sont recherchés partout. Si vous l'organisez déjà, vous pouvez le proposer à d'autres hôtes – comme revenu supplémentaire.",
@@ -54,7 +54,7 @@ V = {
  "Anuncio en el portal","Fotos, descripción, precios y su punto en el mapa. Consultas por e-mail o WhatsApp.",
  "Web + portal","Su propia web con galería, calculadora de precios, calendario y asistente de voz – más el anuncio en el portal.",
  "Web + servicio de reservas","Respondemos consultas, enviamos ofertas, comprobamos pagos y gestionamos la tasa turística, donde su municipio lo permita.",
- "0 % de comisión","🎁 30 días de prueba gratis","Consulta sin compromiso","Prueba gratis 30 días",
+ "0 % de comisión","⏱️ Lista en una semana","Consulta sin compromiso","Pedir ahora",
  "Servicio completo","El servicio completo con limpieza, ropa de cama y entrega de llaves solo lo ofrecemos directamente en Mönchgut (Rügen, Alemania).",
  "🤝 ¿Conoce a alguien en la zona?","¿Quién podría encargarse de la limpieza completa, incluido el servicio de ropa de cama? Díganoslo – lo integramos en el proceso, con un plan de limpieza generado a partir de las reservas.",
  "💡 Un segundo ingreso","Limpieza, ropa de cama y entrega de llaves se buscan en muchos sitios. Si ya lo organiza, puede ofrecerlo también a otros anfitriones – como ingreso adicional.",
@@ -66,7 +66,7 @@ V = {
  "Opslag på portalen","Billeder, beskrivelse, priser og dit punkt på kortet. Forespørgsler via e-mail eller WhatsApp.",
  "Hjemmeside + portal","Egen hjemmeside med galleri, prisberegner, belægningskalender og stemmeassistent – plus opslag på portalen.",
  "Hjemmeside + bookingservice","Vi besvarer forespørgsler, sender tilbud, tjekker betalinger og håndterer lokale turistafgifter, hvor de findes.",
- "0 % provision","🎁 Prøv gratis i 30 dage","Uforpligtende forespørgsel","Prøv gratis i 30 dage",
+ "0 % provision","⏱️ Klar inden for en uge","Uforpligtende forespørgsel","Bestil nu",
  "Fuld service","Fuld service med rengøring, linned og nøgleoverdragelse tilbyder vi selv kun på Mönchgut (Rügen, Tyskland).",
  "🤝 Kender du nogen lokalt?","Hvem kunne stå for den komplette rengøring inklusive linnedservice? Fortæl os det – vi inddrager personen i forløbet med en rengøringsplan ud fra bookingerne.",
  "💡 En ekstra indtægt","Rengøring, linned og nøgleoverdragelse efterspørges mange steder. Organiserer du det allerede, kan du også tilbyde det til andre udlejere – som ekstra indtægt.",
@@ -78,7 +78,7 @@ V = {
  "Annons på portalen","Bilder, beskrivning, priser och din punkt på kartan. Förfrågningar via e-post eller WhatsApp.",
  "Webbplats + portal","Egen webbplats med galleri, priskalkylator, beläggningskalender och röstassistent – plus annons på portalen.",
  "Webbplats + bokningsservice","Vi svarar på förfrågningar, skickar offerter, kontrollerar betalningar och hanterar eventuella lokala turistavgifter.",
- "0 % provision","🎁 Testa gratis i 30 dagar","Förfrågan utan förpliktelse","Testa gratis i 30 dagar",
+ "0 % provision","⏱️ Klar inom en vecka","Förfrågan utan förpliktelse","Beställ nu",
  "Helservice","Helservice med städning, sänglinne och nyckelöverlämning erbjuder vi själva bara på Mönchgut (Rügen, Tyskland).",
  "🤝 Känner du någon på orten?","Vem skulle kunna sköta den kompletta städningen inklusive linneservice? Berätta för oss – vi tar med personen i flödet, med ett städschema utifrån bokningarna.",
  "💡 En extra inkomst","Städning, linne och nyckelöverlämning efterfrågas på många håll. Ordnar du det redan kan du erbjuda det till andra värdar också – som extra inkomst.",
@@ -90,7 +90,7 @@ V = {
  "Annonse på portalen","Bilder, beskrivelse, priser og ditt punkt på kartet. Forespørsler via e-post eller WhatsApp.",
  "Nettside + portal","Egen nettside med galleri, priskalkulator, beleggskalender og stemmeassistent – pluss annonse på portalen.",
  "Nettside + bookingservice","Vi svarer på forespørsler, sender tilbud, sjekker betalinger og håndterer eventuelle lokale turistavgifter.",
- "0 % provisjon","🎁 Prøv gratis i 30 dager","Uforpliktende forespørsel","Prøv gratis i 30 dager",
+ "0 % provisjon","⏱️ Klar innen en uke","Uforpliktende forespørsel","Bestill nå",
  "Full service","Full service med rengjøring, sengetøy og nøkkeloverlevering tilbyr vi selv bare på Mönchgut (Rügen, Tyskland).",
  "🤝 Kjenner du noen lokalt?","Hvem kunne tatt seg av komplett rengjøring inkludert sengetøyservice? Si fra – vi tar personen med i opplegget, med vaskeplan ut fra bookingene.",
  "💡 En ekstra inntekt","Rengjøring, sengetøy og nøkkeloverlevering etterspørres mange steder. Ordner du dette allerede, kan du også tilby det til andre utleiere – som ekstra inntekt.",
@@ -102,7 +102,7 @@ V = {
  "Ilmoitus portaalissa","Kuvat, kuvaus, hinnat ja kohteesi kartalla. Tiedustelut sähköpostilla tai WhatsAppilla.",
  "Verkkosivu + portaali","Oma verkkosivu, jossa galleria, hintalaskuri, varauskalenteri ja ääniavustaja – sekä ilmoitus portaalissa.",
  "Verkkosivu + varauspalvelu","Vastaamme tiedusteluihin, lähetämme tarjoukset, tarkistamme maksut ja hoidamme mahdolliset paikalliset matkailumaksut.",
- "0 % välityspalkkio","🎁 Kokeile 30 päivää maksutta","Tiedustele sitoumuksetta","Kokeile 30 päivää maksutta",
+ "0 % välityspalkkio","⏱️ Valmis viikossa","Tiedustele sitoumuksetta","Tilaa nyt",
  "Täyden palvelun paketti","Täyttä palvelua siivouksineen, liinavaatteineen ja avainten luovutuksineen tarjoamme itse vain Mönchgutissa (Rügen, Saksa).",
  "🤝 Tunnetko jonkun paikallisesti?","Kuka voisi hoitaa koko siivouksen liinavaatepalveluineen? Kerro meille – otamme hänet mukaan toimintaan, ja siivousaikataulu syntyy varauksista.",
  "💡 Lisätuloja","Siivousta, liinavaatteita ja avainten luovutusta tarvitaan monessa paikassa. Jos hoidat sen jo, voit tarjota sitä myös muille vuokranantajille – lisätulona.",
@@ -120,99 +120,99 @@ for l, d in T.items():
 
 # Preise je Paket (p1 Portal-Eintrag, p2 Website + Portal, p3 Buchungsservice)
 PREISE = {
-"de":("9,99 € im Monat oder 99 € im Jahr · 30 Tage gratis","19,99 € im Monat oder 199 € im Jahr · 30 Tage gratis","Preis auf Anfrage"),
-"en":("€9.99 per month or €99 per year · 30 days free","€19.99 per month or €199 per year · 30 days free","Price on request"),
-"it":("9,99 € al mese o 99 € all'anno · 30 giorni gratis","19,99 € al mese o 199 € all'anno · 30 giorni gratis","Prezzo su richiesta"),
-"fr":("9,99 € par mois ou 99 € par an · 30 jours gratuits","19,99 € par mois ou 199 € par an · 30 jours gratuits","Prix sur demande"),
-"es":("9,99 € al mes o 99 € al año · 30 días gratis","19,99 € al mes o 199 € al año · 30 días gratis","Precio a consultar"),
-"nl":("€ 9,99 per maand of € 99 per jaar · 30 dagen gratis","€ 19,99 per maand of € 199 per jaar · 30 dagen gratis","Prijs op aanvraag"),
-"da":("9,99 € om måneden eller 99 € om året · 30 dage gratis","19,99 € om måneden eller 199 € om året · 30 dage gratis","Pris efter aftale"),
-"sv":("9,99 € per månad eller 99 € per år · 30 dagar gratis","19,99 € per månad eller 199 € per år · 30 dagar gratis","Pris på förfrågan"),
-"nb":("9,99 € per måned eller 99 € per år · 30 dager gratis","19,99 € per måned eller 199 € per år · 30 dager gratis","Pris etter avtale"),
-"fi":("9,99 € kuukaudessa tai 99 € vuodessa · 30 päivää ilmaiseksi","19,99 € kuukaudessa tai 199 € vuodessa · 30 päivää ilmaiseksi","Hinta pyynnöstä"),
-"pt":("9,99 € por mês ou 99 € por ano · 30 dias grátis","19,99 € por mês ou 199 € por ano · 30 dias grátis","Preço sob consulta"),
-"hu":("havi 9,99 € vagy évi 99 € · 30 nap ingyen","havi 19,99 € vagy évi 199 € · 30 nap ingyen","Ár egyeztetés alapján"),
-"el":("9,99 € τον μήνα ή 99 € τον χρόνο · 30 ημέρες δωρεάν","19,99 € τον μήνα ή 199 € τον χρόνο · 30 ημέρες δωρεάν","Τιμή κατόπιν αιτήματος"),
+"de":("99 € einmalig · danach 49 € im Jahr","199 € einmalig · danach 49 € im Jahr","Preis auf Anfrage"),
+"en":("€99 one-off · then €49 per year","€199 one-off · then €49 per year","Price on request"),
+"it":("99 € una tantum · poi 49 € all'anno","199 € una tantum · poi 49 € all'anno","Prezzo su richiesta"),
+"fr":("99 € une fois · puis 49 € par an","199 € une fois · puis 49 € par an","Prix sur demande"),
+"es":("99 € pago único · después 49 € al año","199 € pago único · después 49 € al año","Precio a consultar"),
+"nl":("€ 99 eenmalig · daarna € 49 per jaar","€ 199 eenmalig · daarna € 49 per jaar","Prijs op aanvraag"),
+"da":("99 € én gang · derefter 49 € om året","199 € én gang · derefter 49 € om året","Pris efter aftale"),
+"sv":("99 € en gång · sedan 49 € per år","199 € en gång · sedan 49 € per år","Pris på förfrågan"),
+"nb":("99 € én gang · deretter 49 € per år","199 € én gang · deretter 49 € per år","Pris etter avtale"),
+"fi":("99 € kertamaksu · sitten 49 € vuodessa","199 € kertamaksu · sitten 49 € vuodessa","Hinta pyynnöstä"),
+"pt":("99 € pagamento único · depois 49 € por ano","199 € pagamento único · depois 49 € por ano","Preço sob consulta"),
+"hu":("egyszeri 99 € · utána évi 49 €","egyszeri 199 € · utána évi 49 €","Ár egyeztetés alapján"),
+"el":("99 € εφάπαξ · μετά 49 € τον χρόνο","199 € εφάπαξ · μετά 49 € τον χρόνο","Τιμή κατόπιν αιτήματος"),
 }
 # Paketnamen und -texte (Dez 2026: KI-Website / Website + Belegungsplan)
 NAMEN = {
 "de": [
-"KI-Website",
-"In 10 Minuten mit der KI erstellt: Fotos oder Screenshots hochladen, Text erzählen oder eintippen – wir geben das Format vor. Mit Portal-Eintrag und Anfragen per E-Mail oder WhatsApp.",
+"Website",
+"Wir erstellen Ihre Website innerhalb einer Woche: Sie schicken uns Fotos, Texte und Preise per E-Mail oder WhatsApp. Mit Portal-Eintrag und Anfragen per E-Mail oder WhatsApp.",
 "Website + Belegungsplan",
-"Alles aus der KI-Website, dazu Belegungsplan, Sprachassistent für Ihre Gäste und alle Extras inklusive."
+"Alles aus der Website, dazu Belegungsplan, Sprachassistent für Ihre Gäste und alle Extras inklusive."
 ],
 "en": [
-"AI website",
-"Created with AI in 10 minutes: upload photos or screenshots, speak or type your text – we provide the format. Includes portal listing and enquiries by e-mail or WhatsApp.",
+"Website",
+"We build your website within a week: send us photos, texts and prices by e-mail or WhatsApp. Includes portal listing and enquiries by e-mail or WhatsApp.",
 "Website + booking calendar",
-"Everything in the AI website, plus booking calendar, a voice assistant for your guests and all extras included."
+"Everything in the website, plus booking calendar, a voice assistant for your guests and all extras included."
 ],
 "it": [
-"Sito web con IA",
-"Creato con l'IA in 10 minuti: caricate foto o screenshot, raccontate o scrivete il testo – il formato lo diamo noi. Con inserzione nel portale e richieste via e-mail o WhatsApp.",
+"Sito web",
+"Creiamo il vostro sito entro una settimana: inviateci foto, testi e prezzi via e-mail o WhatsApp. Con inserzione nel portale e richieste via e-mail o WhatsApp.",
 "Sito web + calendario",
-"Tutto del sito con IA, più calendario delle disponibilità, assistente vocale per gli ospiti e tutti gli extra inclusi."
+"Tutto del sito web, più calendario delle disponibilità, assistente vocale per gli ospiti e tutti gli extra inclusi."
 ],
 "fr": [
-"Site web IA",
-"Créé avec l'IA en 10 minutes : téléversez photos ou captures d'écran, dictez ou tapez votre texte – nous fournissons le format. Avec annonce sur le portail et demandes par e-mail ou WhatsApp.",
+"Site web",
+"Nous créons votre site en une semaine : envoyez-nous photos, textes et prix par e-mail ou WhatsApp. Avec annonce sur le portail et demandes par e-mail ou WhatsApp.",
 "Site web + calendrier",
-"Tout le site IA, plus calendrier des disponibilités, assistant vocal pour vos hôtes et tous les extras inclus."
+"Tout le site web, plus calendrier des disponibilités, assistant vocal pour vos hôtes et tous les extras inclus."
 ],
 "es": [
-"Web con IA",
-"Creada con IA en 10 minutos: suba fotos o capturas, dicte o escriba el texto – nosotros damos el formato. Con anuncio en el portal y consultas por e-mail o WhatsApp.",
+"Web",
+"Creamos su web en una semana: envíenos fotos, textos y precios por e-mail o WhatsApp. Con anuncio en el portal y consultas por e-mail o WhatsApp.",
 "Web + calendario",
-"Todo lo de la web con IA, más calendario de disponibilidad, asistente de voz para sus huéspedes y todos los extras incluidos."
+"Todo lo de la web, más calendario de disponibilidad, asistente de voz para sus huéspedes y todos los extras incluidos."
 ],
 "nl": [
-"AI-website",
-"In 10 minuten met AI gemaakt: foto's of screenshots uploaden, tekst inspreken of typen – wij leveren het format. Met portaalvermelding en aanvragen per e-mail of WhatsApp.",
+"Website",
+"Wij maken uw website binnen een week: stuur ons foto's, teksten en prijzen per e-mail of WhatsApp. Met portaalvermelding en aanvragen per e-mail of WhatsApp.",
 "Website + kalender",
-"Alles van de AI-website, plus beschikbaarheidskalender, spraakassistent voor uw gasten en alle extra's inbegrepen."
+"Alles van de website, plus beschikbaarheidskalender, spraakassistent voor uw gasten en alle extra's inbegrepen."
 ],
 "da": [
-"AI-hjemmeside",
-"Lavet med AI på 10 minutter: upload fotos eller skærmbilleder, fortæl eller skriv teksten – vi leverer formatet. Med portalopslag og forespørgsler pr. e-mail eller WhatsApp.",
+"Hjemmeside",
+"Vi laver din hjemmeside inden for en uge: send os fotos, tekster og priser på e-mail eller WhatsApp. Med portalopslag og forespørgsler på e-mail eller WhatsApp.",
 "Hjemmeside + kalender",
-"Alt fra AI-hjemmesiden plus belægningskalender, stemmeassistent til dine gæster og alle ekstra funktioner inkluderet."
+"Alt fra hjemmesiden, stemmeassistent til dine gæster og alle ekstra funktioner inkluderet."
 ],
 "sv": [
-"AI-webbplats",
-"Skapad med AI på 10 minuter: ladda upp foton eller skärmbilder, berätta eller skriv texten – vi står för formatet. Med portalannons och förfrågningar via e-post eller WhatsApp.",
+"Webbplats",
+"Vi gör din webbplats inom en vecka: skicka oss foton, texter och priser via e-post eller WhatsApp. Med portalannons och förfrågningar via e-post eller WhatsApp.",
 "Webbplats + kalender",
-"Allt i AI-webbplatsen plus beläggningskalender, röstassistent för dina gäster och alla extrafunktioner ingår."
+"Allt från webbplatsen, röstassistent för dina gäster och alla extrafunktioner ingår."
 ],
 "nb": [
-"AI-nettside",
-"Laget med AI på 10 minutter: last opp bilder eller skjermbilder, fortell eller skriv teksten – vi står for formatet. Med portaloppføring og forespørsler på e-post eller WhatsApp.",
+"Nettside",
+"Vi lager nettsiden din innen en uke: send oss bilder, tekster og priser på e-post eller WhatsApp. Med portaloppføring og forespørsler på e-post eller WhatsApp.",
 "Nettside + kalender",
-"Alt i AI-nettsiden, pluss beleggskalender, stemmeassistent for gjestene og alle ekstrafunksjoner inkludert."
+"Alt fra nettsiden, pluss beleggskalender, stemmeassistent for gjestene og alle ekstrafunksjoner inkludert."
 ],
 "fi": [
-"Tekoälysivu",
-"Valmis tekoälyn avulla 10 minuutissa: lataa kuvia tai kuvakaappauksia, kerro tai kirjoita teksti – me annamme muodon. Sisältää portaali-ilmoituksen ja yhteydenotot sähköpostilla tai WhatsAppilla.",
+"Verkkosivu",
+"Teemme verkkosivusi viikossa: lähetä meille kuvat, tekstit ja hinnat sähköpostilla tai WhatsAppilla. Sisältää portaali-ilmoituksen ja tiedustelut sähköpostilla tai WhatsAppilla.",
 "Sivu + varauskalenteri",
-"Kaikki tekoälysivusta sekä varauskalenteri, ääniavustaja vieraille ja kaikki lisäominaisuudet."
+"Kaikki verkkosivusta, ääniavustaja vieraille ja kaikki lisäominaisuudet."
 ],
 "pt": [
-"Site com IA",
-"Criado com IA em 10 minutos: carregue fotos ou capturas de ecrã, fale ou escreva o texto – nós damos o formato. Com anúncio no portal e pedidos por e-mail ou WhatsApp.",
+"Site",
+"Criamos o seu site numa semana: envie-nos fotos, textos e preços por e-mail ou WhatsApp. Com anúncio no portal e pedidos por e-mail ou WhatsApp.",
 "Site + calendário",
-"Tudo do site com IA, mais calendário de ocupação, assistente de voz para os hóspedes e todos os extras incluídos."
+"Tudo do site, mais calendário de ocupação, assistente de voz para os hóspedes e todos os extras incluídos."
 ],
 "hu": [
-"MI-weboldal",
-"10 perc alatt MI-vel: töltsön fel fotókat vagy képernyőképeket, mondja el vagy írja be a szöveget – a formátumot mi adjuk. Portálhirdetéssel, megkeresések e-mailben vagy WhatsAppon.",
+"Weboldal",
+"Egy héten belül elkészítjük a weboldalát: küldje el fotóit, szövegeit és árait e-mailben vagy WhatsAppon. Portálhirdetéssel és e-mailes vagy WhatsAppos ajánlatkéréssel.",
 "Weboldal + naptár",
-"Minden az MI-weboldalból, plusz foglaltsági naptár, hangasszisztens a vendégeknek és minden extra benne."
+"Minden, ami a weboldalban, plusz foglaltsági naptár, hangasszisztens a vendégeknek és minden extra benne."
 ],
 "el": [
-"Ιστοσελίδα με ΤΝ",
-"Έτοιμη με ΤΝ σε 10 λεπτά: ανεβάστε φωτογραφίες ή στιγμιότυπα, πείτε ή γράψτε το κείμενο – τη μορφή τη δίνουμε εμείς. Με καταχώριση στην πύλη και αιτήματα μέσω e-mail ή WhatsApp.",
+"Ιστοσελίδα",
+"Φτιάχνουμε την ιστοσελίδα σας σε μία εβδομάδα: στείλτε μας φωτογραφίες, κείμενα και τιμές με e-mail ή WhatsApp. Με καταχώριση στην πύλη και αιτήματα με e-mail ή WhatsApp.",
 "Ιστοσελίδα + ημερολόγιο",
-"Όλα της ιστοσελίδας με ΤΝ, συν ημερολόγιο διαθεσιμότητας, φωνητικό βοηθό για τους επισκέπτες και όλα τα επιπλέον."
+"Όλα όσα έχει η ιστοσελίδα, συν ημερολόγιο διαθεσιμότητας, φωνητικό βοηθό για τους επισκέπτες και όλα τα επιπλέον."
 ]
 }
 for l, d in T.items():
