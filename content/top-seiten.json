@@ -1,15 +1,15 @@
 {
- "stand": "2026-12-28 13:11 UTC",
+ "stand": "2026-12-29 12:35 UTC",
  "zeitraum_tage": 30,
  "hinweis": "a = Aufrufe, b = Besucher (anonym). Startseiten-Abschnitte erscheinen als /#abschnitt.",
  "gruppen": {
   "moenchgut": {
-   "aufrufe_gesamt": 10,
+   "aufrufe_gesamt": 16,
    "top3": [
     {
      "host": "xn--ostseebad-mnchgut-9zb.de",
      "pfad": "/inselzeit-moenchgut.html",
-     "aufrufe": 5,
+     "aufrufe": 8,
      "besucher": 0
     }
    ],
@@ -17,56 +17,68 @@
     {
      "host": "xn--ostseebad-mnchgut-9zb.de",
      "pfad": "/inselzeit-moenchgut.html",
-     "aufrufe": 5,
+     "aufrufe": 8,
      "besucher": 0
     }
    ]
   },
   "lesezeichen": {
-   "aufrufe_gesamt": 207,
+   "aufrufe_gesamt": 273,
    "top3": [
     {
      "host": "*-b2r",
      "pfad": "/autoren-app.html",
+     "aufrufe": 18,
+     "besucher": 5
+    },
+    {
+     "host": "*-b2r",
+     "pfad": "/autor.html",
      "aufrufe": 3,
-     "besucher": 3
+     "besucher": 0
     },
     {
      "host": "*-b2r",
-     "pfad": "/rechte-check.html",
-     "aufrufe": 1,
-     "besucher": 1
-    },
-    {
-     "host": "*-b2r",
-     "pfad": "/wochenbrief.html",
-     "aufrufe": 1,
-     "besucher": 1
+     "pfad": "/werk.html",
+     "aufrufe": 2,
+     "besucher": 0
     }
    ],
    "top10": [
     {
      "host": "*-b2r",
      "pfad": "/autoren-app.html",
-     "aufrufe": 3,
-     "besucher": 3
+     "aufrufe": 18,
+     "besucher": 5
     },
     {
      "host": "*-b2r",
-     "pfad": "/rechte-check.html",
-     "aufrufe": 1,
-     "besucher": 1
+     "pfad": "/autor.html",
+     "aufrufe": 3,
+     "besucher": 0
+    },
+    {
+     "host": "*-b2r",
+     "pfad": "/werk.html",
+     "aufrufe": 2,
+     "besucher": 0
     },
     {
      "host": "*-b2r",
      "pfad": "/wochenbrief.html",
+     "aufrufe": 2,
+     "besucher": 1
+    },
+    {
+     "host": "*-b2r",
+     "pfad": "/rechte-check.html",
      "aufrufe": 1,
      "besucher": 1
     }
    ]
   },
   "bnb": {
-   "aufrufe_gesamt": 429,
+   "aufrufe_gesamt": 443,
    "top3": [
     {
      "host": "eu-bnb.com",
@@ -81,7 +93,7 @@
      "besucher": 2
     },
     {
-     "host": "p-bnb.com",
+     "host": "fr-bnb.com",
      "pfad": "/spiel.html",
      "aufrufe": 2,
      "besucher": 2
@@ -99,6 +111,18 @@
      "pfad": "/nl/",
      "aufrufe": 2,
      "besucher": 2
+    },
+    {
+     "host": "fr-bnb.com",
+     "pfad": "/spiel.html",
+     "aufrufe": 2,
+     "besucher": 2
+    },
+    {
+     "host": "no-bnb.com",
+     "pfad": "/en/",
+     "aufrufe": 2,
+     "besucher": 1
     },
     {
      "host": "p-bnb.com",
@@ -133,18 +157,6 @@
     {
      "host": "ch-bnb.com",
      "pfad": "/aktuell.html",
-     "aufrufe": 1,
-     "besucher": 1
-    },
-    {
-     "host": "ch-bnb.com",
-     "pfad": "/en/",
-     "aufrufe": 1,
-     "besucher": 1
-    },
-    {
-     "host": "ch-bnb.com",
-     "pfad": "/fr/",
      "aufrufe": 1,
      "besucher": 1
     }
