@@ -7,15 +7,19 @@ friesh-stack/db2r (db2r.de) und friesh-stack/uk-b2r (uk-b2r.com).
 - die Seite erkennt den Domainnamen selbst und startet dann auf Deutsch mit Land Deutschland
 Umgebung: GH_PAT
 """
-import base64, os, sys, time
+import base64, os, re, sys, time
 import github_deploy as gd
 
 OWNER, QUELLE = "friesh-stack", "literatur-news"
 ZIELE = [("db2r", "db2r.de"), ("uk-b2r", "uk-b2r.com"), ("us-b2r", "us-b2r.com"), ("at-b2r", "at-b2r.at"), ("dk-b2r", "dk-b2r.dk"), ("ch-b2r", "ch-b2r.ch"), ("se-b2r", "se-b2r.com")]
 ZIEL, DOMAIN = ZIELE[0]
+# Länder-Unterseiten, die es nur auf eu-b2r.com gibt (werden nicht gespiegelt)
+NUR_EUROPA = ("it/", "fr/", "es/", "no/")
 
 
 def _sitemap(txt):
+    # Unterseiten, die hier nicht gespiegelt werden, nicht in die Sitemap aufnehmen (sonst 404 bei Google)
+    txt = re.sub(r"<url>\s*<loc>https://eu-b2r\.com/(?:" + "|".join(NUR_EUROPA) + r")[^<]*</loc>.*?</url>\s*", "", txt, flags=re.S)
     # Hauptadressen auf db2r.de umstellen; hreflang-Verweise auf die Europa-Seite bleiben erhalten
     txt = txt.replace("<loc>https://eu-b2r.com/", "<loc>https://" + DOMAIN + "/")
     return txt
@@ -46,7 +50,7 @@ def main():
     qref = gh("GET", f"/repos/{OWNER}/{QUELLE}/git/ref/heads/{q['default_branch']}")["object"]["sha"]
     qbaum = gh("GET", f"/repos/{OWNER}/{QUELLE}/git/trees/{qref}?recursive=1")["tree"]
     quell = {e["path"]: e["sha"] for e in qbaum if e["type"] == "blob"
-             and e["path"] != "CNAME" and not e["path"].startswith((".github/", "it/", "fr/", "es/", "no/"))}
+             and e["path"] != "CNAME" and not e["path"].startswith((".github/",) + NUR_EUROPA)}
 
     branch = repo["default_branch"]
     zref = gh("GET", f"/repos/{OWNER}/{ZIEL}/git/ref/heads/{branch}")["object"]["sha"]
